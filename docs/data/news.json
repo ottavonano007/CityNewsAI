@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T15:55:40.217027+00:00",
+  "generated_at": "2026-11-28T16:57:19.309443+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Rovigo fa la voce grossa e i Lyons non riescono a strappare punti (40-19)",
+      "url": "https://www.piacenzasera.it/2026/11/rovigo-fa-la-voce-grossa-e-i-lyons-non-riescono-a-strappare-punti-40-19/672590",
+      "summary": "Sono tre le mete marcate dai bianconeri, a firma di Scatigna, Capitan Moretto e Felipe Moretti The post Rovigo fa la voce grossa e i Lyons non riescono a strappare punti (40-19) appeared first on piacenzasera.it .",
+      "published_at": "2026-11-28T16:07:40+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "ro"
+      ],
+      "territory_codes": [
+        "RO"
+      ]
+    },
+    {
+      "title": "Si ferisce a una gamba con la motosega, 31enne trasportato a Parma",
+      "url": "https://www.piacenzasera.it/2026/11/si-ferisce-a-una-gamba-con-la-motosega-31enne-trasportato-a-parma/672588",
+      "summary": "L'uomo, un 31enne, si è procurato una ferita a un polpaccio e per questo è stato trasportato d'urgenza all'ospedale Maggiore The post Si ferisce a una gamba con la motosega, 31enne trasportato a Parma appeared first on piacenzasera.it .",
+      "published_at": "2026-11-28T15:59:02+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pr"
+      ],
+      "territory_codes": [
+        "PR"
+      ]
+    },
     {
       "title": "Le telecamere non autorizzate in pizzeria, denunciato il titolare del locale in provincia di Como",
       "url": "https://comozero.it/attualita/le-telecamere-non-autorizzate-in-pizzeria-denunciato-il-titolare-del-locale-in-provincia-di-como",
@@ -56,6 +84,20 @@
       ]
     },
     {
+      "title": "Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa",
+      "url": "https://www.ciaocomo.it/2026/11/28/teatro-sociale-di-como-con-opera-meno9-la-musica-accompagna-le-famiglie-in-dolce-attesa/348944",
+      "summary": "Giunto all’undicesima edizione, il progetto propone laboratori di canto, movimento e ascolto dal vivo sulle note del Barbiere di Siviglia di Gioachino Rossini The post Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa appeared first on CiaoComo .",
+      "published_at": "2026-11-28T13:00:31+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "Quel che non accade a Roma, succede a Como: Azione riunisce tutto il campo, non largo ma larghissimo",
       "url": "https://comozero.it/politica/quel-che-non-accade-a-roma-succede-a-como-azione-riunisce-tutto-il-campo-non-largo-ma-larghissimo",
       "summary": "Nel giorno in cui il Pd di Como formalizza la designazione di Giuseppe Cosenza candidato sindaco, ecco un’altra novità sul fronte del centrosinistra. Sabato 5 dicembre, a partire dalle ore 16.30, Azione, il partito di Carlo Calenda, organizza a Villa Gallia l’evento “Sfide e prospettive: in Azione per il futuro di Como”. L’appuntamento consiste in […] L'articolo Quel che non accade a Roma, succede a Como: Azione riunisce tutto il campo, non largo ma larghissimo proviene da ComoZero .",
@@ -71,20 +113,6 @@
         "CO",
         "CS",
         "RM"
-      ]
-    },
-    {
-      "title": "Stranieri irregolari a Piacenza, due espulsioni della Questura",
-      "url": "https://www.piacenzasera.it/2026/11/stranieri-irregolari-a-piacenza-due-espulsioni-della-questura-di-piacenza/672561",
-      "summary": "The post Stranieri irregolari a Piacenza, due espulsioni della Questura appeared first on piacenzasera.it .",
-      "published_at": "2026-11-28T12:15:17+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -104,9 +132,9 @@
       ]
     },
     {
-      "title": "Verso il voto di Como, da Forza Italia la disponibilità di Tambini. Gaddi:”Generosità disinteressata e da apprezzare”",
+      "title": "Verso il voto di Como, da Forza Italia la disponibilità di Tambini. Gaddi:”Una generosità da apprezzare”",
       "url": "https://www.ciaocomo.it/2026/11/28/verso-il-voto-di-como-da-forza-italia-la-disponibilita-di-tambini-gaddigenerosita-disinteressata-e-da-apprezzare/349022",
-      "summary": "The post Verso il voto di Como, da Forza Italia la disponibilità di Tambini. Gaddi:”Generosità disinteressata e da apprezzare” appeared first on CiaoComo .",
+      "summary": "The post Verso il voto di Como, da Forza Italia la disponibilità di Tambini. Gaddi:”Una generosità da apprezzare” appeared first on CiaoComo .",
       "published_at": "2026-11-28T12:03:45+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -118,10 +146,10 @@
       ]
     },
     {
-      "title": "Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa",
-      "url": "https://www.ciaocomo.it/2026/11/28/teatro-sociale-di-como-con-opera-meno9-la-musica-accompagna-le-famiglie-in-dolce-attesa/348944",
-      "summary": "Giunto all’undicesima edizione, il progetto propone laboratori di canto, movimento e ascolto dal vivo sulle note del Barbiere di Siviglia di Gioachino Rossini The post Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa appeared first on CiaoComo .",
-      "published_at": "2026-11-28T11:30:31+00:00",
+      "title": "«Di quadro in quadro», i pittori di Latelier espongono allo Spazio Diaz",
+      "url": "https://www.ciaocomo.it/2026/11/28/di-quadro-in-quadro-i-pittori-di-latelier-espongono-allo-spazio-diaz/349028",
+      "summary": "Mostra «Di quadro in quadro», i pittori del laboratorio artistico comasco espongono fino a domenica 29 novembre The post «Di quadro in quadro», i pittori di Latelier espongono allo Spazio Diaz appeared first on CiaoComo .",
+      "published_at": "2026-11-28T11:30:07+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -180,20 +208,6 @@
       "published_at": "2026-11-28T07:52:51+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "BookCity Como, un sabato di libri, poesia e teatro: otto appuntamenti",
-      "url": "https://www.ciaocomo.it/2026/11/28/bookcity-como-un-sabato-di-libri-poesia-e-teatro-otto-appuntamenti/348603",
-      "summary": "Laboratori con Bimba Landmann, letture dall'Orlando Furioso, filosofia e narrativa; a Villa del Grumello una riflessione sulla biodiversità e il ricordo del disastro di Seveso. The post BookCity Como, un sabato di libri, poesia e teatro: otto appuntamenti appeared first on CiaoComo .",
-      "published_at": "2026-11-28T07:00:33+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
