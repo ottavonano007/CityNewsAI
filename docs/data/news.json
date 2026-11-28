@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T17:53:02.060622+00:00",
+  "generated_at": "2026-11-28T18:59:59.677901+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "A Como si è acceso il magnifico albero di Natale: applausi in una piazza Duomo gremita",
+      "url": "https://comozero.it/attualita/a-como-si-e-acceso-il-magnifico-albero-di-natale-applausi-in-una-piazza-duomo-gremita",
+      "summary": "Inaugurazione ufficiale oggi, nel cuore di Piazza del Duomo, per il grande Albero di Natale che accompagnerà cittadini e visitatori durante tutto il periodo delle festività, nell’ambito del palinsesto di Natale a Como (qui tutti gli eventi). Un simbolo iconico della tradizione natalizia che quest’anno assume un valore ancora più speciale: l’albero è infatti un […] L'articolo A Como si è acceso il magnifico albero di Natale: applausi in una piazza Duomo gremita proviene da ComoZero .",
+      "published_at": "2026-11-28T18:56:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il “paradiso” dei Mattoncini a Piacenza Expo con 180 espositori",
+      "url": "https://www.piacenzasera.it/2026/11/il-paradiso-dei-mattoncini-a-piacenza-expo-con-180-espositori/672592",
+      "summary": "Piace Mattoncini continuerà a Piacenza Expo anche domenica per tutta la giornata con orario continuato dalle 10.00 alle 18.30 The post Il “paradiso” dei Mattoncini a Piacenza Expo con 180 espositori appeared first on piacenzasera.it .",
+      "published_at": "2026-11-28T17:44:30+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Rovigo fa la voce grossa e i Lyons non riescono a strappare punti (40-19)",
       "url": "https://www.piacenzasera.it/2026/11/rovigo-fa-la-voce-grossa-e-i-lyons-non-riescono-a-strappare-punti-40-19/672590",
@@ -276,20 +304,6 @@
       "url": "https://comozero.it/attualita/il-battello-di-babbo-natale-torna-sul-lago-di-como-quinta-edizione-questanno-arriva-anche-a-menaggio",
       "summary": "La quinta edizione del Battello di Babbo Natale della Navigazione Laghi è stata presentata oggi a Como con i saluti del prefetto Corrado Conforto Galli, confermando un appuntamento ormai consolidato sul Lago di Como e pronto ad allargare il proprio raggio d’azione. L’iniziativa, nata come esperimento e cresciuta anno dopo anno, quest’anno raggiunge anche Menaggio […] L'articolo Il Battello di Babbo Natale torna sul lago di Como: quinta edizione, quest’anno arriva anche a Menaggio proviene da ComoZero .",
       "published_at": "2026-11-27T21:21:55+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il colosso da 1,68 miliardi apre a un passo dal lago in provincia di Como: nuovo Super da 1.300 metri quadri con sorprese",
-      "url": "https://comozero.it/attualita/il-colosso-da-168-miliardi-apre-a-un-passo-dal-lago-in-provincia-di-como-nuovo-super-da-1-300-metri-quadri-con-sorprese",
-      "summary": "Penny Italia (1,68 miliardi di euro nel 2025, amplia la propria presenza sul Lago Ceresio con un nuovo punto vendita a Porlezza. Il supermercato ha aperto in via Ceresio, lungo la Statale 340 Regina, al piano terra di un moderno complesso commerciale destinato ad accogliere anche altre attività nei prossimi mesi L’apertura arriva al termine […] L'articolo Il colosso da 1,68 miliardi apre a un passo dal lago in provincia di Como: nuovo Super da 1.300 metri quadri con sorprese proviene da ComoZero .",
-      "published_at": "2026-11-27T21:03:00+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
