@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T18:59:59.677901+00:00",
+  "generated_at": "2026-11-28T19:59:50.452769+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Bimbo di due mesi resta chiuso in auto, liberato dai vigili del fuoco",
+      "url": "https://www.piacenzasera.it/2026/11/bimbo-di-due-mesi-resta-chiuso-in-auto-liberato-dai-vigili-del-fuoco/672597",
+      "summary": "Momenti di apprensione nel tardo pomeriggio di sabato 28 novembre a Piacenza per un bambino di soli due mesi rimasto chiuso in un'auto The post Bimbo di due mesi resta chiuso in auto, liberato dai vigili del fuoco appeared first on piacenzasera.it .",
+      "published_at": "2026-11-28T19:28:36+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "A Como si è acceso il magnifico albero di Natale: applausi in una piazza Duomo gremita",
       "url": "https://comozero.it/attualita/a-como-si-e-acceso-il-magnifico-albero-di-natale-applausi-in-una-piazza-duomo-gremita",
