@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:57:19.309443+00:00",
+  "generated_at": "2026-11-28T17:53:02.060622+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -178,20 +178,6 @@
       "url": "https://www.ciaocomo.it/2026/11/28/mystery-concert-di-due-opere-senza-firma-sara-il-pubblico-a-votare-la-preferita/348854",
       "summary": "Quanto conta la fama di un autore nel giudicare le sue opere? Il concerto di Como Classica non svela il programma in anticipo, saranno gli spettatori a scegliere la migliore The post Mystery Concert di due opere senza firma, sarà il pubblico a votare la preferita appeared first on CiaoComo .",
       "published_at": "2026-11-28T08:30:29+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Asst Lariana, due nuovi sportelli per le famiglie nei Consultori di Como e Fino Mornasco",
-      "url": "https://www.ciaocomo.it/2026/11/28/asst-lariana-due-nuovi-sportelli-per-le-famiglie-nei-consultori-di-como-e-fino-mornasco/349010",
-      "summary": "Personale qualificato a disposizione di genitori, coppie, nonni e caregiver per individuare percorsi di sostegno personalizzati e facilitare l’accesso ai servizi del territorio The post Asst Lariana, due nuovi sportelli per le famiglie nei Consultori di Como e Fino Mornasco appeared first on CiaoComo .",
-      "published_at": "2026-11-28T08:00:47+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
