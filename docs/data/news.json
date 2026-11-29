@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T15:54:40.709513+00:00",
+  "generated_at": "2026-11-29T16:56:53.616007+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -28,9 +28,51 @@
   ],
   "articles": [
     {
+      "title": "Un Natale per tutti grazie al Rotary: a Piacenza la prenatalizia distrettuale",
+      "url": "https://www.piacenzasera.it/2026/11/un-natale-per-tutti-grazie-al-rotary-a-piacenza-la-prenatalizia-distrettuale/672715",
+      "summary": "The post Un Natale per tutti grazie al Rotary: a Piacenza la prenatalizia distrettuale appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T16:10:32+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "L’americano innamorato di Como si candida a sindaco: la curiosa storia del californiano Adam",
+      "url": "https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam",
+      "summary": "Dopo lunghi mesi di riunioni, soffiate e di nomi già bruciati, la corsa alle prossime elezioni amministrative si è accesa in un sola mattinata. Ieri infatti – come raccontato qui e qui – i possibili candidati di centro destra e centro sinistra si sono – in parte – palesati. Questa la realtà politica – come […] L'articolo L’americano innamorato di Como si candida a sindaco: la curiosa storia del californiano Adam proviene da ComoZero .",
+      "published_at": "2026-11-29T16:01:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A Rovato il Nibbiano fermato sul pari (0-0) Fiorenzuola corsaro (2-3)",
+      "url": "https://www.piacenzasera.it/2026/11/la-capolista-nibbiano-sul-campo-del-rovato/672628",
+      "summary": "Nibbiano ancora primo in compagnia di Piacenza e Chievo. Successo importantissimo per i rossoneri arrivato in extremis con Gallo The post A Rovato il Nibbiano fermato sul pari (0-0) Fiorenzuola corsaro (2-3) appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T15:27:29+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
       "title": "Piacenza vince sul Club Milano e aggancia la vetta della classifica (1-2)",
       "url": "https://www.piacenzasera.it/2026/11/sfida-con-il-club-milano-per-il-piacenza-che-punta-in-alto-diretta/672629",
-      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Piacenza vince sul Club Milano e aggancia la vetta della classifica (1-2) appeared first on piacenzasera.it .",
+      "summary": "Successo meritato per i biancorossi sul campo in erba sintetica del Club The post Piacenza vince sul Club Milano e aggancia la vetta della classifica (1-2) appeared first on piacenzasera.it .",
       "published_at": "2026-11-29T15:22:04+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
@@ -74,34 +116,6 @@
       ]
     },
     {
-      "title": "Trasferta amara per l’Italia Chef Piacenza che cede 72-68 alla Virtus Medicina",
-      "url": "https://www.piacenzasera.it/2026/11/trasferta-amara-per-litalia-chef-piacenza-che-cede-72-68-alla-virtus-medicina/672650",
-      "summary": "Finisce 72-68 in favore di Medicina con tanti rimpianti per l’Italia Chef The post Trasferta amara per l’Italia Chef Piacenza che cede 72-68 alla Virtus Medicina appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T11:47:23+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Anche con i mattoncini Lego si fa la memoria di Falcone e Borsellino",
-      "url": "https://www.piacenzasera.it/2026/11/anche-con-i-mattoncini-lego-si-fa-la-memoria-di-falcone-e-borsellino/672645",
-      "summary": "Gli organizzatori di Piacenza Bricks hanno voluto riservare uno spazio alla storia recente e all'impegno contro la malavita The post Anche con i mattoncini Lego si fa la memoria di Falcone e Borsellino appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T11:36:05+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini",
       "url": "https://comozero.it/attualita/cardinale-oscar-cantoni-palermo-premio-pino-puglisi-don-roberto-malgesini",
       "summary": "Il cardinale Oscar Cantoni, vescovo di Como, sarà a Palermo nella giornata di domani per ricevere il Premio internazionale Beato Padre Pino Puglisi, arrivato quest’anno alla sua ventunesima edizione. L’appuntamento per la cerimonia ufficiale è fissato alle ore 21 presso il Teatro Politeama Garibaldi. A conferire il prestigioso riconoscimento al presule comasco è l’arcidiocesi di […] L'articolo Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini proviene da ComoZero .",
@@ -115,20 +129,6 @@
       "territory_codes": [
         "CO",
         "PA"
-      ]
-    },
-    {
-      "title": "Provincia: 577 amministratori scelgono Albertini o Valla. Alle 12 affluenza al 51,6% DIRETTA",
-      "url": "https://www.piacenzasera.it/2026/11/urne-aperte-in-provincia-577-amministratori-eleggono-presidente-e-consiglio-diretta/672616",
-      "summary": "Sfida tra Franco Albertini e Roberta Valla. Le elezioni si terranno dalle 8 alle 20, al Campus Agroalimentare di Piacenza: al seggio sindaci e consiglieri comunali The post Provincia: 577 amministratori scelgono Albertini o Valla. Alle 12 affluenza al 51,6% DIRETTA appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T11:22:30+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -326,20 +326,6 @@
       "published_at": "2026-11-28T07:52:51+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "L’hotel per il lusso del futuro: un’isola artificiale e galleggiante in mezzo al Lago di Como",
-      "url": "https://comozero.it/attualita/lhotel-per-il-turismo-del-futuro-unisola-artificiale-e-galleggiante-in-mezzo-al-lago-di-como",
-      "summary": "Si chiama Hidden Hotel on Lake Como il suggestivo concept firmato dallo studio Dyatlov (di cui sono tutte le immagini che vedete), un progetto che immagina una struttura ricettiva disposta ad anfiteatro intorno a un giardino interno ed interamente circondata dall’acqua. I volumi in terra rossa dialogano con il profilo del Lago di Como, puntando […] L'articolo L’hotel per il lusso del futuro: un’isola artificiale e galleggiante in mezzo al Lago di Como proviene da ComoZero .",
-      "published_at": "2026-11-28T04:53:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
