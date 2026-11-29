@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:57:49.037233+00:00",
+  "generated_at": "2026-11-29T15:54:40.709513+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -28,10 +28,10 @@
   ],
   "articles": [
     {
-      "title": "Piacenza spreca con Sereni e si fa raggiungere dal Club Milano (1-1) DIRETTA",
+      "title": "Piacenza vince sul Club Milano e aggancia la vetta della classifica (1-2)",
       "url": "https://www.piacenzasera.it/2026/11/sfida-con-il-club-milano-per-il-piacenza-che-punta-in-alto-diretta/672629",
-      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Piacenza spreca con Sereni e si fa raggiungere dal Club Milano (1-1) DIRETTA appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T14:32:04+00:00",
+      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Piacenza vince sul Club Milano e aggancia la vetta della classifica (1-2) appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T15:22:04+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -41,6 +41,20 @@
       "territory_codes": [
         "MI",
         "PC"
+      ]
+    },
+    {
+      "title": "Como, la Lega serra le fila: a Cantù assemblea straordinaria verso le amministrative del 2027",
+      "url": "https://comozero.it/attualita/como-la-lega-serra-le-fila-a-cantu-assemblea-straordinaria-verso-le-amministrative-del-2027",
+      "summary": "La Lega comasca rilancia la propria azione politica sul territorio partendo dalla base. L’occasione è stata l’assemblea straordinaria dei militanti, convocata al Campo Solare di Cantù prima del pranzo sociale della sezione locale, organizzato in collaborazione con il segretario cittadino Maurizio Facchini. All’incontro hanno partecipato i principali esponenti nazionali e regionali del partito: il ministro […] L'articolo Como, la Lega serra le fila: a Cantù assemblea straordinaria verso le amministrative del 2027 proviene da ComoZero .",
+      "published_at": "2026-11-29T14:48:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -324,20 +338,6 @@
       "url": "https://comozero.it/attualita/lhotel-per-il-turismo-del-futuro-unisola-artificiale-e-galleggiante-in-mezzo-al-lago-di-como",
       "summary": "Si chiama Hidden Hotel on Lake Como il suggestivo concept firmato dallo studio Dyatlov (di cui sono tutte le immagini che vedete), un progetto che immagina una struttura ricettiva disposta ad anfiteatro intorno a un giardino interno ed interamente circondata dall’acqua. I volumi in terra rossa dialogano con il profilo del Lago di Como, puntando […] L'articolo L’hotel per il lusso del futuro: un’isola artificiale e galleggiante in mezzo al Lago di Como proviene da ComoZero .",
       "published_at": "2026-11-28T04:53:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Una storia d’arte e di famiglia lunga 120 anni: sul Lago di Como apre al pubblico un atelier magico",
-      "url": "https://comozero.it/cultura-e-spettacolo/una-storia-darte-e-di-famiglia-tramandata-per-120-anni-sul-lago-di-como-apre-al-pubblico-un-atelier-magico",
-      "summary": "Da una storia d’arte, ma forse ancora più di famiglia, lunga quasi 120 anni, nasce sul Lago di Como una nuova sinergia tra l’Ecomuseo del Sasso di Moltrasio e l’Atelier Clerici. Un’occasione per visitare il luogo in cui creava lo scultore e disegnatore Massimo Clerici (1945-2025), artista rinomato nel territorio comasco e non solo, ricordato […] L'articolo Una storia d’arte e di famiglia lunga 120 anni: sul Lago di Como apre al pubblico un atelier magico proviene da ComoZero .",
-      "published_at": "2026-11-28T04:33:37+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
