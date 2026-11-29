@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T20:01:56.559046+00:00",
+  "generated_at": "2026-11-29T20:57:29.595622+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -28,9 +28,23 @@
   ],
   "articles": [
     {
-      "title": "Como – Juventus, segui con noi gli aggiornamenti in diretta dallo stadio Sinigaglia",
+      "title": "Assigeco vince facile contro Reggio Calabria (84 – 60) Coach Ghizzinardi  “Vittoria di squadra”",
+      "url": "https://www.piacenzasera.it/2026/11/assigeco-vince-facile-contro-reggio-calabria-84-60-coach-ghizzinardi-vittoria-di-squadra/672756",
+      "summary": "L’Assigeco non sbaglia in casa: Reggio Calabria al tappeto The post Assigeco vince facile contro Reggio Calabria (84 – 60) Coach Ghizzinardi “Vittoria di squadra” appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T19:32:52+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "rc"
+      ],
+      "territory_codes": [
+        "RC"
+      ]
+    },
+    {
+      "title": "Como – Juventus 1 a 0 (Parziale s.t.), segui con noi gli aggiornamenti in diretta dallo stadio Sinigaglia.",
       "url": "https://www.ciaocomo.it/2026/11/29/como-juventus-segui-con-noi-gli-aggiornamenti-in-diretta-dallo-stadio-sinigaglia-2/349066",
-      "summary": "The post Como – Juventus, segui con noi gli aggiornamenti in diretta dallo stadio Sinigaglia appeared first on CiaoComo .",
+      "summary": "The post Como – Juventus 1 a 0 (Parziale s.t.), segui con noi gli aggiornamenti in diretta dallo stadio Sinigaglia. appeared first on CiaoComo .",
       "published_at": "2026-11-29T19:24:49+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -42,9 +56,9 @@
       ]
     },
     {
-      "title": "Chiuso il voto Provincia: 513 su 577 amministratori al voto. Ora lo scrutinio DIRETTA",
+      "title": "Chiuso il voto Provincia: 513 su 577 amministratori al seggio. Ora lo scrutinio DIRETTA",
       "url": "https://www.piacenzasera.it/2026/11/urne-aperte-in-provincia-577-amministratori-eleggono-presidente-e-consiglio-diretta/672616",
-      "summary": "Sfida tra Franco Albertini e Roberta Valla. Chiuse alle 20 le operazioni di voto al seggio del Campus Agroalimentare di Piacenza The post Chiuso il voto Provincia: 513 su 577 amministratori al voto. Ora lo scrutinio DIRETTA appeared first on piacenzasera.it .",
+      "summary": "Sfida tra Franco Albertini e Roberta Valla. Chiuse alle 20 le operazioni di voto al seggio del Campus Agroalimentare di Piacenza The post Chiuso il voto Provincia: 513 su 577 amministratori al seggio. Ora lo scrutinio DIRETTA appeared first on piacenzasera.it .",
       "published_at": "2026-11-29T19:22:30+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
@@ -72,7 +86,7 @@
     {
       "title": "COMO-JUVENTUS La cronaca della partita in diretta",
       "url": "https://comozero.it/sport/como-juventus-la-cronaca-della-partita-in-diretta-3",
-      "summary": "COMO-JUVENTUS 0-0 Marcatori: Como (4-2-3-1): Butez; Couto, Ramon, Chalobah, Valle; Milla, Perrone; Da Cunha, Paz, Baturina; Douvikas. A disposizione: Vigorito, Sanchez, Kempf, Caqueret, Diao, Dossena, Lahdo, Kaiki, Goldaniga, Ricci, Smolcic, Liberali, Addai, Papaccioli. Allenatore: Fabregas. Juventus (3-5-2): Vicario; Kalulu, Bremer, Lucumi; Celik, McKennie, Sarr, Koopmeiners, Cambiaso; Kolo Muani, Woltemade. A disposizione: Neto, Pinsoglio, Gatti, Kelly, Conceicao, Zhegrova, Douglas […] L'articolo COMO-JUVENTUS La cronaca della partita in diretta proviene da ComoZero .",
+      "summary": "COMO-JUVENTUS 1-0 Marcatori: Nico Paz 46 pt. Como (4-2-3-1): Butez; Couto, Ramon, Chalobah, Valle; Milla, Perrone; Da Cunha, Paz, Baturina; Douvikas. A disposizione: Vigorito, Sanchez, Kempf, Caqueret, Diao, Dossena, Lahdo, Kaiki, Goldaniga, Ricci, Smolcic, Liberali, Addai, Papaccioli. Allenatore: Fabregas. Juventus (3-5-2): Vicario; Kalulu, Bremer, Lucumi; Celik, McKennie, Sarr, Koopmeiners, Cambiaso; Kolo Muani, Woltemade. A disposizione: Neto, Pinsoglio, Gatti, […] L'articolo COMO-JUVENTUS La cronaca della partita in diretta proviene da ComoZero .",
       "published_at": "2026-11-29T19:01:37+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -84,9 +98,9 @@
       ]
     },
     {
-      "title": "LIVE Como-Juventus 0-0 al 14’: lariani in pressing",
+      "title": "LIVE Como-Juventus 1-0 al 50’: lariani a caccia del raddoppio",
       "url": "https://primacomo.it/sport/live-como-juventus-le-ufficiali-butez-tra-i-pali-baturina-dal-1",
-      "summary": "Il Como di Cesc Fàbregas ospita la Juventus di Luciano Spalletti allo stadio “Sinigaglia”, in occasione della tredicesima giornata di Serie A. I biancoblù, reduci dal successo europeo contro l’AEK Atene, cercano un’altra vittoria di prestigio davanti al proprio pubblico. Calcio d’inizio alle 20:45, arbitra Maurizio Mariani della sezione di Aprilia. Di seguito tutti gli […] Continua la lettura di LIVE Como-Juventus 0-0 al 14’: lariani in pressing sul portale Prima Como .",
+      "summary": "Il Como di Cesc Fàbregas ospita la Juventus di Luciano Spalletti allo stadio “Sinigaglia”, in occasione della tredicesima giornata di Serie A. I biancoblù, reduci dal successo europeo contro l’AEK Atene, cercano un’altra vittoria di prestigio davanti al proprio pubblico. Calcio d’inizio alle 20:45, arbitra Maurizio Mariani della sezione di Aprilia. Di seguito tutti gli […] Continua la lettura di LIVE Como-Juventus 1-0 al 50’: lariani a caccia del raddoppio sul portale Prima Como .",
       "published_at": "2026-11-29T18:48:33+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
@@ -140,20 +154,6 @@
       ]
     },
     {
-      "title": "Un Natale per tutti grazie al Rotary: a Piacenza la prenatalizia distrettuale",
-      "url": "https://www.piacenzasera.it/2026/11/un-natale-per-tutti-grazie-al-rotary-a-piacenza-la-prenatalizia-distrettuale/672715",
-      "summary": "The post Un Natale per tutti grazie al Rotary: a Piacenza la prenatalizia distrettuale appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T16:10:32+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "L’americano innamorato di Como si candida a sindaco: la curiosa storia del californiano Adam",
       "url": "https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam",
       "summary": "Dopo lunghi mesi di riunioni, soffiate e di nomi già bruciati, la corsa alle prossime elezioni amministrative si è accesa in un sola mattinata. Ieri infatti – come raccontato qui e qui – i possibili candidati di centro destra e centro sinistra si sono – in parte – palesati. Questa la realtà politica – come […] L'articolo L’americano innamorato di Como si candida a sindaco: la curiosa storia del californiano Adam proviene da ComoZero .",
@@ -168,26 +168,26 @@
       ]
     },
     {
-      "title": "A Rovato il Nibbiano fermato sul pari (0-0) Fiorenzuola corsaro (2-3)",
-      "url": "https://www.piacenzasera.it/2026/11/la-capolista-nibbiano-sul-campo-del-rovato/672628",
-      "summary": "Nibbiano ancora primo in compagnia di Piacenza e Chievo. Successo importantissimo per i rossoneri arrivato in extremis con Gallo The post A Rovato il Nibbiano fermato sul pari (0-0) Fiorenzuola corsaro (2-3) appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T15:27:29+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, la Lega serra le fila: a Cantù assemblea straordinaria verso le amministrative del 2027",
       "url": "https://comozero.it/attualita/como-la-lega-serra-le-fila-a-cantu-assemblea-straordinaria-verso-le-amministrative-del-2027",
       "summary": "La Lega comasca rilancia la propria azione politica sul territorio partendo dalla base. L’occasione è stata l’assemblea straordinaria dei militanti, convocata al Campo Solare di Cantù prima del pranzo sociale della sezione locale, organizzato in collaborazione con il segretario cittadino Maurizio Facchini. All’incontro hanno partecipato i principali esponenti nazionali e regionali del partito: il ministro […] L'articolo Como, la Lega serra le fila: a Cantù assemblea straordinaria verso le amministrative del 2027 proviene da ComoZero .",
       "published_at": "2026-11-29T14:48:15+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il bikini e la libertà di scegliere, Barbara Pozzo ne parla al Museo della Seta di Como",
+      "url": "https://www.ciaocomo.it/2026/11/29/il-bikini-e-la-liberta-di-scegliere-barbara-pozzo-ne-parla-al-museo-della-seta-di-como/349065",
+      "summary": "Martedì al museo di via Castelnuovo a Como una conferenza pubblica della professoressa Pozzo The post Il bikini e la libertà di scegliere, Barbara Pozzo ne parla al Museo della Seta di Como appeared first on CiaoComo .",
+      "published_at": "2026-11-29T14:00:25+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -312,24 +312,10 @@
       ]
     },
     {
-      "title": "BookCity Como, da Pinocchio alla poesia di Rilke: l’ultima giornata si chiude con una libraia a Londra",
-      "url": "https://www.ciaocomo.it/2026/11/29/bookcity-como-da-pinocchio-alla-poesia-di-rilke-lultima-giornata-si-chiude-con-una-libraia-a-londra/348605",
-      "summary": "Al Teatro Sociale un omaggio al burattino di Collodi, a Villa del Grumello filosofia e letture sceniche; nel pomeriggio Ornella Tarantola racconta una Londra insolita e letteraria The post BookCity Como, da Pinocchio alla poesia di Rilke: l’ultima giornata si chiude con una libraia a Londra appeared first on CiaoComo .",
-      "published_at": "2026-11-29T07:00:44+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A Como si è acceso il magnifico albero di Natale: applausi in una piazza Duomo gremita",
-      "url": "https://comozero.it/attualita/a-como-si-e-acceso-il-magnifico-albero-di-natale-applausi-in-una-piazza-duomo-gremita",
-      "summary": "Inaugurazione ufficiale oggi, nel cuore di Piazza del Duomo, per il grande Albero di Natale che accompagnerà cittadini e visitatori durante tutto il periodo delle festività, nell’ambito del palinsesto di Natale a Como (qui tutti gli eventi). Un simbolo iconico della tradizione natalizia che quest’anno assume un valore ancora più speciale: l’albero è infatti un […] L'articolo A Como si è acceso il magnifico albero di Natale: applausi in una piazza Duomo gremita proviene da ComoZero .",
-      "published_at": "2026-11-28T18:56:10+00:00",
+      "title": "Como, i cuochi di domani tra tecnica, creatività e innovazione. Solo con il Cfp",
+      "url": "https://comozero.it/pubbliredazionale/centro-di-formazione-professionale-della-provincia-di-como-formare-i-cuochi-di-domani-tra-tecnica-creativita-e-innovazione",
+      "summary": "Dietro ogni piatto c’è molto più di una ricetta: ci sono competenze, organizzazione, creatività e capacità di innovare. Quella del cuoco è una professione che, nel tempo, si è evoluta profondamente, diventando un mestiere complesso e dinamico, nel quale la passione per la cucina deve necessariamente incontrare preparazione tecnica, conoscenza delle materie prime e spirito […] L'articolo Como, i cuochi di domani tra tecnica, creatività e innovazione. Solo con il Cfp proviene da ComoZero .",
+      "published_at": "2026-11-28T23:27:19+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -340,10 +326,10 @@
       ]
     },
     {
-      "title": "Le telecamere non autorizzate in pizzeria, denunciato il titolare del locale in provincia di Como",
-      "url": "https://comozero.it/attualita/le-telecamere-non-autorizzate-in-pizzeria-denunciato-il-titolare-del-locale-in-provincia-di-como",
-      "summary": "Nella serata del 27 novembre, i Carabinieri di Fino Mornasco, insieme ai militari del Nucleo Ispettorato del Lavoro di Como, hanno svolto controlli sulla sicurezza sul lavoro in due locali della zona. Le verifiche hanno riguardato due attività tra Luisago e Fino Mornasco, dove sono state identificate in totale 21 persone presenti. Durante gli accertamenti […] L'articolo Le telecamere non autorizzate in pizzeria, denunciato il titolare del locale in provincia di Como proviene da ComoZero .",
-      "published_at": "2026-11-28T13:42:24+00:00",
+      "title": "Il Como 1907, le fabbriche di seta e un campetto: la storia nascosta nel quadro di Radice con apertura straordinaria in Confindustria",
+      "url": "https://comozero.it/pubbliredazionale/il-como-1907-le-fabbriche-di-seta-e-un-campetto-la-storia-nascosta-nel-quadro-di-radice-con-apertura-straordinaria-in-confindustria",
+      "summary": "Dopo lo straordinario successo di pubblico, Confindustria apre eccezionalmente le porte della sua sede di via Raimondi sabato 28 novembre dalle 9 alle 18 per permettere, a chi lo volesse, di ammirare il capolavoro del maestro comasco Mario Radice “Partita di pallone” (1933). L’esposizione, che proseguirà dal lunedì al venerdì fino al 18 dicembre, è […] L'articolo Il Como 1907, le fabbriche di seta e un campetto: la storia nascosta nel quadro di Radice con apertura straordinaria in Confindustria proviene da ComoZero .",
+      "published_at": "2026-11-28T23:15:05+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -354,44 +340,58 @@
       ]
     },
     {
-      "title": "Quel che non accade a Roma, succede a Como: Azione riunisce tutto il campo, non largo ma larghissimo",
-      "url": "https://comozero.it/politica/quel-che-non-accade-a-roma-succede-a-como-azione-riunisce-tutto-il-campo-non-largo-ma-larghissimo",
-      "summary": "Nel giorno in cui il Pd di Como formalizza la designazione di Giuseppe Cosenza candidato sindaco, ecco un’altra novità sul fronte del centrosinistra. Sabato 5 dicembre, a partire dalle ore 16.30, Azione, il partito di Carlo Calenda, organizza a Villa Gallia l’evento “Sfide e prospettive: in Azione per il futuro di Como”. L’appuntamento consiste in […] L'articolo Quel che non accade a Roma, succede a Como: Azione riunisce tutto il campo, non largo ma larghissimo proviene da ComoZero .",
-      "published_at": "2026-11-28T12:55:19+00:00",
+      "title": "Dall’officina del 1969 al colosso con 15 sedi gioiello in Lombardia: Clerici Auto, grandi marchi e attenzione al cliente",
+      "url": "https://comozero.it/pubbliredazionale/dallofficina-del-1969-al-colosso-con-15-sedi-gioiello-in-lombardia-clerici-auto-grandi-marchi-e-attenzione-al-cliente",
+      "summary": "Dall’officina aperta da Roberto Clerici a Lurate Caccivio nel 1969 a un gruppo con quindici sedi tra Como, Varese, Milano, Monza e Sondrio. Quella di Clerici Auto è una lunga storia profondamente legata al territorio lombardo, come raccontano bene due delle sue sedi, Tavernerio e Induno Olona, che hanno segnato tappe importanti nella crescita del […] L'articolo Dall’officina del 1969 al colosso con 15 sedi gioiello in Lombardia: Clerici Auto, grandi marchi e attenzione al cliente proviene da ComoZero .",
+      "published_at": "2026-11-28T23:11:10+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
         "como",
-        "cs",
-        "rm"
+        "mi",
+        "so",
+        "va"
       ],
       "territory_codes": [
         "CO",
-        "CS",
-        "RM"
+        "MI",
+        "SO",
+        "VA"
       ]
     },
     {
-      "title": "Como, il Pd ha scelto il candidato sindaco: è Giuseppe Cosenza, oggi l’ok. Ora confronto con gli alleati",
-      "url": "https://comozero.it/politica/como-il-pd-ha-scelto-il-candidato-sindaco-e-giuseppe-cosenza-oggi-lok-ora-confronto-con-gli-alleati",
-      "summary": "A Como è un weekend di scossoni politici, questo. Dopo le turbolenze in Forza Italia, un’altra novità di peso arriva dal Pd: l’assemblea cittadina del Partito Democratico ha ufficialmente designato questa mattina Giuseppe Cosenza come candidato sindaco del partito. Al termine del confronto, a quanto si apprende, il consenso verso Cosenza è stato ampio, probabilmente […] L'articolo Como, il Pd ha scelto il candidato sindaco: è Giuseppe Cosenza, oggi l’ok. Ora confronto con gli alleati proviene da ComoZero .",
-      "published_at": "2026-11-28T12:09:43+00:00",
+      "title": "Villa Cipressi, il Natale incanta Varenna: luci, sapori e atmosfere da fiaba sul Lago di Como",
+      "url": "https://comozero.it/pubbliredazionale/villa-cipressi-il-natale-incanta-varenna-luci-sapori-e-atmosfere-da-fiaba-sul-lago-di-como",
+      "summary": "Fino al 10 gennaio 2027 torna il Christmas Garden: un percorso tra migliaia di luci, installazioni scenografiche e scorci sul lago. E per vivere appieno l’atmosfera delle feste, anche un Christmas Bar, uno shop natalizio e il ristorante Il Caminetto, con proposte dedicate a Natale e Capodanno. A Varenna il Natale si accende tra le […] L'articolo Villa Cipressi, il Natale incanta Varenna: luci, sapori e atmosfere da fiaba sul Lago di Como proviene da ComoZero .",
+      "published_at": "2026-11-28T23:07:13+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
-        "como",
-        "cs"
+        "como"
       ],
       "territory_codes": [
-        "CO",
-        "CS"
+        "CO"
       ]
     },
     {
-      "title": "Elezioni a Como, clamoroso in Forza Italia: Patrizio Tambini si candida sindaco, il video e le sue parole",
-      "url": "https://comozero.it/politica/elezioni-a-como-clamoroso-in-forza-italia-patrizio-tambini-si-candida-sindaco-il-video-e-le-sue-parole",
-      "summary": "Patrizio Tambini, ex assessore provinciale ed ex vicesegretario del Pdl oltre che storico esponente ciellino, è ufficialmente un candidato sindaco nella rosa del centrodestra lariano. Clamorosa svolta in vista delle elezioni comunali a Como: la corrente di Forza Italia che – con la polemica assenza del segretario provinciale Sergio Gaddi – si è riunita oggi […] L'articolo Elezioni a Como, clamoroso in Forza Italia: Patrizio Tambini si candida sindaco, il video e le sue parole proviene da ComoZero .",
-      "published_at": "2026-11-28T10:02:51+00:00",
+      "title": "Natale 2026 a Como. Quale momento di benessere metterai sotto l’albero?",
+      "url": "https://comozero.it/pubbliredazionale/natale-2026-a-como-quale-momento-di-benessere-metterai-sotto-lalbero",
+      "summary": "C’è chi, durante un trattamento viso, spera che il massaggio duri ancora un po’. E c’è chi, dopo una passeggiata sul lungolago a dicembre, cerca subito il tepore di una coperta. Se hai riconosciuto qualcuno, hai già un indizio per scegliere il suo regalo. Per il Natale 2026 da ReveZone, a Como, abbiamo pensato proprio […] L'articolo Natale 2026 a Como. Quale momento di benessere metterai sotto l’albero? proviene da ComoZero .",
+      "published_at": "2026-11-28T23:04:06+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Villa Monastero a Varenna: il Natale illumina la storia, tra scenografie, eventi e attività per famiglie sul Lago di Como",
+      "url": "https://comozero.it/pubbliredazionale/villa-monastero-a-varenna-il-natale-illumina-la-storia-tra-scenografie-eventi-e-attivita-per-famiglie-sul-lago-di-como",
+      "summary": "Villa Monastero di Varenna celebra per la prima volta il Natale con un percorso luminoso tra la Casa Museo e il Giardino botanico. Fino al 10 gennaio 2027, installazioni scenografiche e iniziative speciali offriranno ai visitatori un’occasione unica per scoprire la storica dimora in un’atmosfera di festa Fino al 10 gennaio 2027, uno dei luoghi […] L'articolo Villa Monastero a Varenna: il Natale illumina la storia, tra scenografie, eventi e attività per famiglie sul Lago di Como proviene da ComoZero .",
+      "published_at": "2026-11-28T23:03:04+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
