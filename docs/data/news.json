@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:56:22.475523+00:00",
+  "generated_at": "2026-11-29T23:54:57.782514+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "L’originale Consorzio de Gli Ambulanti di Forte dei Marmi® a GIUSSANO domenica 6 dicembre",
+      "url": "https://primacomo.it/tempo-libero/loriginale-consorzio-de-gli-ambulanti-di-forte-dei-marmi-a-giussano-domenica-6-dicembre",
+      "summary": "A grandissima richiesta, dopo l’enorme successo dello scorso anno in città, ecco finalmente di nuovo tornare in Brianza, a GIUSSANO, Gli Ambulanti di Forte dei Marmi, le storiche bancarelle del mercato di qualità più famoso e amato d’Italia, quello autentico, originale e inconfondibile, che da anni richiama migliaia di visitatori in tutta la Penisola. Ogni […] Continua la lettura di L’originale Consorzio de Gli Ambulanti di Forte dei Marmi® a GIUSSANO domenica 6 dicembre sul portale Prima Como .",
+      "published_at": "2026-11-29T23:00:40+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Provincia di Como, cadavere nel lago: scatta il recupero, indagini sull’identità",
       "url": "https://comozero.it/cronaca/provincia-di-como-cadavere-nel-lago-scatta-il-recupero-indagini-sullidentita",
@@ -738,20 +752,6 @@
       "url": "https://primacomo.it/cronaca/castello-via-libera-allunanimita-per-esercitare-il-diritto-di-prelazione",
       "summary": "Asso, il Consiglio comunale ha deliberato all’unanimità la volontà di esercitare il diritto di prelazione sull’unità immobiliare situata all’interno della Torre del Castello. Un primo passo verso un progetto più ampio di tutela, recupero e valorizzazione di uno dei luoghi più rappresentativi della storia di Asso. Prezzo di 40.000 euro Nella seduta di martedì il […] Continua la lettura di Castello: via libera all’unanimità per esercitare il diritto di prelazione sul portale Prima Como .",
       "published_at": "2026-11-21T16:00:38+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Centocinquant’anni di storia del Corpo musicale olgiatese",
-      "url": "https://primacomo.it/attualita/centocinquantanni-di-storia-del-corpo-musicale-olgiatese",
-      "summary": "Centocinquant’anni di storia del Corpo musicale di Olgiate Comasco: week-end di eventi celebrativi. Corpo musicale in festa Sabato 21 novembre l’associazione presieduta da Enrico Cesana attende partecipazione alle iniziative che festeggiano l’anniversario. Si comincia con la mostra allestita al Medioevo e che resterà aperta per piú giorni. Il libro Nel pomeriggio odierno, con inizio alle […] Continua la lettura di Centocinquant’anni di storia del Corpo musicale olgiatese sul portale Prima Como .",
-      "published_at": "2026-11-21T14:00:13+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
       "territory_ids": [
