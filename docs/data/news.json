@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-29T16:56:53.616007+00:00",
+  "generated_at": "2026-11-29T17:54:27.652966+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Anche con i mattoncini Lego si fa la memoria di Falcone e Borsellino",
+      "url": "https://www.piacenzasera.it/2026/11/anche-con-i-mattoncini-lego-si-fa-la-memoria-di-falcone-e-borsellino/672645",
+      "summary": "Gli organizzatori di Piacenza Bricks hanno voluto riservare uno spazio alla storia recente e all'impegno contro la malavita The post Anche con i mattoncini Lego si fa la memoria di Falcone e Borsellino appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T17:12:05+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, le mura si illuminano di verde contro la pena di morte",
+      "url": "https://www.ciaocomo.it/2026/11/29/como-le-mura-si-illuminano-di-verde-contro-la-pena-di-morte/348846",
+      "summary": "Lunedì 30 novembre la città aderisce alla 25ª edizione di “Cities for Life”, la mobilitazione internazionale promossa dalla Comunità di Sant’Egidio, a 240 anni dalla storica abolizione della pena capitale nel Granducato di Toscana The post Como, le mura si illuminano di verde contro la pena di morte appeared first on CiaoComo .",
+      "published_at": "2026-11-29T17:00:24+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Un Natale per tutti grazie al Rotary: a Piacenza la prenatalizia distrettuale",
       "url": "https://www.piacenzasera.it/2026/11/un-natale-per-tutti-grazie-al-rotary-a-piacenza-la-prenatalizia-distrettuale/672715",
