@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:09:02.260966+00:00",
+  "generated_at": "2026-11-29T07:22:55.322698+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Provincia di Como, auto si ribalta nella notte: quattro i feriti",
+      "url": "https://comozero.it/attualita/provincia-di-como-auto-si-ribalta-nella-notte-quattro-i-feriti",
+      "summary": "Grave incidente stradale nella notte tra sabato 28 e domenica 29 novembre a Cassina Rizzardi, lungo via Risorgimento. Un’autovettura si è ribaltata. L’allarme e la chiamata ai soccorsi sono scattati poco dopo la mezzanotte. Nell’impatto sono rimaste coinvolte quattro persone: tre uomini di 37, 41 e 47 anni e una donna di 62 anni. Imponente […] L'articolo Provincia di Como, auto si ribalta nella notte: quattro i feriti proviene da ComoZero .",
+      "published_at": "2026-11-29T07:20:20+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "BookCity Como, da Pinocchio alla poesia di Rilke: l’ultima giornata si chiude con una libraia a Londra",
+      "url": "https://www.ciaocomo.it/2026/11/29/bookcity-como-da-pinocchio-alla-poesia-di-rilke-lultima-giornata-si-chiude-con-una-libraia-a-londra/348605",
+      "summary": "Al Teatro Sociale un omaggio al burattino di Collodi, a Villa del Grumello filosofia e letture sceniche; nel pomeriggio Ornella Tarantola racconta una Londra insolita e letteraria The post BookCity Como, da Pinocchio alla poesia di Rilke: l’ultima giornata si chiude con una libraia a Londra appeared first on CiaoComo .",
+      "published_at": "2026-11-29T07:00:44+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Bimbo di due mesi resta chiuso in auto, liberato dai vigili del fuoco",
       "url": "https://www.piacenzasera.it/2026/11/bimbo-di-due-mesi-resta-chiuso-in-auto-liberato-dai-vigili-del-fuoco/672597",
@@ -48,6 +76,20 @@
       "published_at": "2026-11-28T18:56:10+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como e Cantù, luci e magia del Natale: iniziate le kermesse con tanta gente, le immagini con noi",
+      "url": "https://www.ciaocomo.it/2026/11/28/como-e-cantu-luci-e-magia-del-natale-iniziate-le-kermesse-con-tanta-gente-le-immagini-con-noi/349039",
+      "summary": "Accensione del grande albero in piazza Duomo, animazione con tanti ragazzi nella cittadina brianzola. Il via quasi in contemporanea. The post Como e Cantù, luci e magia del Natale: iniziate le kermesse con tanta gente, le immagini con noi appeared first on CiaoComo .",
+      "published_at": "2026-11-28T18:27:39+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -216,20 +258,6 @@
       ]
     },
     {
-      "title": "Mystery Concert di due opere senza firma, sarà il pubblico a votare la preferita",
-      "url": "https://www.ciaocomo.it/2026/11/28/mystery-concert-di-due-opere-senza-firma-sara-il-pubblico-a-votare-la-preferita/348854",
-      "summary": "Quanto conta la fama di un autore nel giudicare le sue opere? Il concerto di Como Classica non svela il programma in anticipo, saranno gli spettatori a scegliere la migliore The post Mystery Concert di due opere senza firma, sarà il pubblico a votare la preferita appeared first on CiaoComo .",
-      "published_at": "2026-11-28T08:30:29+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Scontro tra due auto con a bordo 4 giovani, muore un 29enne",
       "url": "https://primacomo.it/cronaca/scontro-tra-due-auto-con-a-bordo-4-giovani-muore-un-29enne",
       "summary": "Dramma nella notte a Lurago D’Erba dove a causa dello scontro tra due veicoli è morto un 29enne. La tragedia Alle 4 di questa mattina, le squadre dei Vigili del Fuoco dei distaccamenti di Cantù ed Erba sono intervenute nel Comune di Lurago d’Erba per l’incidente stradale che ha coinvolto due autovetture. A bordo dei […] Continua la lettura di Scontro tra due auto con a bordo 4 giovani, muore un 29enne sul portale Prima Como .",
@@ -304,20 +332,6 @@
       "url": "https://comozero.it/attualita/como-con-il-grande-albero-si-accende-il-natale-luminarie-proiezioni-pista-mercatini-e-musica-la-maxi-guida-agli-appuntamenti",
       "summary": "[Tutte le immagini, precedenti edizioni] Da sabato 28 novembre prende ufficialmente il via “Como… che incanto!”, il programma delle iniziative natalizie che accompagnerà la città fino all’Epifania. Si accendono l’albero in piazza Duomo e le proiezioni sui monumenti, mentre tornano gli appuntamenti musicali, gli spettacoli, la pista di pattinaggio e la navetta gratuita attorno alle […] L'articolo Como, con il grande Albero si accende il Natale: luminarie, proiezioni, pista, mercatini e musica. La maxi guida agli appuntamenti proviene da ComoZero .",
       "published_at": "2026-11-27T21:22:12+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il Battello di Babbo Natale torna sul lago di Como: quinta edizione, quest’anno arriva anche a Menaggio",
-      "url": "https://comozero.it/attualita/il-battello-di-babbo-natale-torna-sul-lago-di-como-quinta-edizione-questanno-arriva-anche-a-menaggio",
-      "summary": "La quinta edizione del Battello di Babbo Natale della Navigazione Laghi è stata presentata oggi a Como con i saluti del prefetto Corrado Conforto Galli, confermando un appuntamento ormai consolidato sul Lago di Como e pronto ad allargare il proprio raggio d’azione. L’iniziativa, nata come esperimento e cresciuta anno dopo anno, quest’anno raggiunge anche Menaggio […] L'articolo Il Battello di Babbo Natale torna sul lago di Como: quinta edizione, quest’anno arriva anche a Menaggio proviene da ComoZero .",
-      "published_at": "2026-11-27T21:21:55+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
