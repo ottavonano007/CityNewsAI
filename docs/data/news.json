@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:56:24.730514+00:00",
+  "generated_at": "2026-11-29T13:09:41.826425+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,80 @@
     }
   ],
   "articles": [
+    {
+      "title": "Sfida con il Club Milano per il Piacenza che punta in alto, Sereni dal primo minuto DIRETTA",
+      "url": "https://www.piacenzasera.it/2026/11/sfida-con-il-club-milano-per-il-piacenza-che-punta-in-alto-diretta/672629",
+      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Sfida con il Club Milano per il Piacenza che punta in alto, Sereni dal primo minuto DIRETTA appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T12:38:04+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mi",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "MI",
+        "PC"
+      ]
+    },
+    {
+      "title": "Trasferta amara per l’Italia Chef Piacenza che cede 72-68 alla Virtus Medicina",
+      "url": "https://www.piacenzasera.it/2026/11/trasferta-amara-per-litalia-chef-piacenza-che-cede-72-68-alla-virtus-medicina/672650",
+      "summary": "Finisce 72-68 in favore di Medicina con tanti rimpianti per l’Italia Chef The post Trasferta amara per l’Italia Chef Piacenza che cede 72-68 alla Virtus Medicina appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T11:47:23+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Anche con i mattoncini Lego si fa la memoria di Falcone e Borsellino",
+      "url": "https://www.piacenzasera.it/2026/11/anche-con-i-mattoncini-lego-si-fa-la-memoria-di-falcone-e-borsellino/672645",
+      "summary": "Gli organizzatori di Piacenza Bricks hanno voluto riservare uno spazio alla storia recente e all'impegno contro la malavita The post Anche con i mattoncini Lego si fa la memoria di Falcone e Borsellino appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T11:36:05+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini",
+      "url": "https://comozero.it/attualita/cardinale-oscar-cantoni-palermo-premio-pino-puglisi-don-roberto-malgesini",
+      "summary": "Il cardinale Oscar Cantoni, vescovo di Como, sarà a Palermo nella giornata di domani per ricevere il Premio internazionale Beato Padre Pino Puglisi, arrivato quest’anno alla sua ventunesima edizione. L’appuntamento per la cerimonia ufficiale è fissato alle ore 21 presso il Teatro Politeama Garibaldi. A conferire il prestigioso riconoscimento al presule comasco è l’arcidiocesi di […] L'articolo Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini proviene da ComoZero .",
+      "published_at": "2026-11-29T11:36:05+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "pa"
+      ],
+      "territory_codes": [
+        "CO",
+        "PA"
+      ]
+    },
+    {
+      "title": "Provincia: 577 amministratori scelgono Albertini o Valla. Alle 12 affluenza al 51,6% DIRETTA",
+      "url": "https://www.piacenzasera.it/2026/11/urne-aperte-in-provincia-577-amministratori-eleggono-presidente-e-consiglio-diretta/672616",
+      "summary": "Sfida tra Franco Albertini e Roberta Valla. Le elezioni si terranno dalle 8 alle 20, al Campus Agroalimentare di Piacenza: al seggio sindaci e consiglieri comunali The post Provincia: 577 amministratori scelgono Albertini o Valla. Alle 12 affluenza al 51,6% DIRETTA appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T11:22:30+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "“Un piccolo caso editoriale”, il nuovo romanzo di Mario Schiani in anteprima alla Feltrinelli",
       "url": "https://www.ciaocomo.it/2026/11/29/un-piccolo-caso-editoriale-il-nuovo-romanzo-di-mario-schiani-in-anteprima-alla-feltrinelli/349014",
@@ -56,36 +130,6 @@
       ]
     },
     {
-      "title": "Sfida con il Club Milano per il Piacenza che punta in alto DIRETTA",
-      "url": "https://www.piacenzasera.it/2026/11/sfida-con-il-club-milano-per-il-piacenza-che-punta-in-alto-diretta/672629",
-      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Sfida con il Club Milano per il Piacenza che punta in alto DIRETTA appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T10:22:04+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "mi",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "MI",
-        "PC"
-      ]
-    },
-    {
-      "title": "Urne aperte in Provincia: 577 amministratori scelgono Albertini o Valla DIRETTA",
-      "url": "https://www.piacenzasera.it/2026/11/urne-aperte-in-provincia-577-amministratori-eleggono-presidente-e-consiglio-diretta/672616",
-      "summary": "Sfida tra Franco Albertini e Roberta Valla. Le elezioni si terranno dalle 8 alle 20, al Campus Agroalimentare di Piacenza: al seggio sindaci e consiglieri comunali The post Urne aperte in Provincia: 577 amministratori scelgono Albertini o Valla DIRETTA appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T09:57:30+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como-Juventus, è il giorno del big match: attenzione a strade chiuse, divieti di sosta e parcheggi per i tifosi",
       "url": "https://comozero.it/attualita/como-juventus-viabilita-strade-chiuse-divieti-sosta-parcheggi-tifosi",
       "summary": "In occasione dell’attesa partita di Serie A tra Como e Juventus, in programma questa sera alle ore 20.45 presso lo stadio Giuseppe Sinigaglia, la circolazione stradale subirà importanti modifiche in diverse aree del capoluogo lariano. La Polizia Locale di Como ha ufficializzato il piano dei provvedimenti temporanei al traffico: le limitazioni non riguarderanno esclusivamente il […] L'articolo Como-Juventus, è il giorno del big match: attenzione a strade chiuse, divieti di sosta e parcheggi per i tifosi proviene da ComoZero .",
@@ -97,20 +141,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Piacenza Special sottotono nella quarta giornata di calcio a 7",
-      "url": "https://www.piacenzasera.it/2026/11/piacenza-special-sottotono-nella-quarta-giornata-di-calcio-a-7/672606",
-      "summary": "Nella quarta giornata di campionato, giocata sabato mattina al campo Stuard di San Pancrazio, un Piacenza sottotono The post Piacenza Special sottotono nella quarta giornata di calcio a 7 appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T08:43:50+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -167,20 +197,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Bimbo di due mesi resta chiuso in auto, liberato dai vigili del fuoco",
-      "url": "https://www.piacenzasera.it/2026/11/bimbo-di-due-mesi-resta-chiuso-in-auto-liberato-dai-vigili-del-fuoco/672597",
-      "summary": "Momenti di apprensione nel tardo pomeriggio di sabato 28 novembre a Piacenza per un bambino di soli due mesi rimasto chiuso in un'auto The post Bimbo di due mesi resta chiuso in auto, liberato dai vigili del fuoco appeared first on piacenzasera.it .",
-      "published_at": "2026-11-28T19:28:36+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -306,20 +322,6 @@
       "url": "https://comozero.it/cultura-e-spettacolo/una-storia-darte-e-di-famiglia-tramandata-per-120-anni-sul-lago-di-como-apre-al-pubblico-un-atelier-magico",
       "summary": "Da una storia d’arte, ma forse ancora più di famiglia, lunga quasi 120 anni, nasce sul Lago di Como una nuova sinergia tra l’Ecomuseo del Sasso di Moltrasio e l’Atelier Clerici. Un’occasione per visitare il luogo in cui creava lo scultore e disegnatore Massimo Clerici (1945-2025), artista rinomato nel territorio comasco e non solo, ricordato […] L'articolo Una storia d’arte e di famiglia lunga 120 anni: sul Lago di Como apre al pubblico un atelier magico proviene da ComoZero .",
       "published_at": "2026-11-28T04:33:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il profumo dei biscotti appena sfornati, la musica, l’arte: ‘Aspettando il Natale a Villa Carlotta’",
-      "url": "https://comozero.it/cultura-e-spettacolo/il-profumo-dei-biscotti-appena-sfornati-la-musica-larte-aspettando-il-natale-a-villa-carlotta",
-      "summary": "Il profumo dei biscotti appena sfornati, la musica del Concerto di Natale e il profumo del té caldo e dei biscotti appena sfornati accompagnano l’attesa delle feste a Villa Carlotta. Da sabato 5 a martedì 8 dicembre 2026, il museo e il giardino botanico sul Lago di Como sono aperti per «Aspettando il Natale», quattro […] L'articolo Il profumo dei biscotti appena sfornati, la musica, l’arte: ‘Aspettando il Natale a Villa Carlotta’ proviene da ComoZero .",
-      "published_at": "2026-11-27T23:19:19+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
