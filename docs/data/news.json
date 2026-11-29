@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:58:28.525661+00:00",
+  "generated_at": "2026-11-29T11:56:24.730514+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "“Un piccolo caso editoriale”, il nuovo romanzo di Mario Schiani in anteprima alla Feltrinelli",
+      "url": "https://www.ciaocomo.it/2026/11/29/un-piccolo-caso-editoriale-il-nuovo-romanzo-di-mario-schiani-in-anteprima-alla-feltrinelli/349014",
+      "summary": "Il 1° dicembre un incontro a cura di Parolario con lo scrittore e giornalista comasco Mario Schiani e la sua nuova fatica letteraria The post “Un piccolo caso editoriale”, il nuovo romanzo di Mario Schiani in anteprima alla Feltrinelli appeared first on CiaoComo .",
+      "published_at": "2026-11-29T11:00:06+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "«Mitogiardino» Giovanni Colombo ed Elena Isella raccontano la mostra",
       "url": "https://www.ciaocomo.it/2026/11/29/mitogiardino-giovanni-colombo-ed-elena-isella-raccontano-la-mostra/349024",
