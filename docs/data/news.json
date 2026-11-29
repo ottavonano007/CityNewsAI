@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:58:55.317200+00:00",
+  "generated_at": "2026-11-29T09:59:15.359069+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Piacenza Special sottotono nella quarta giornata di calcio a 7",
+      "url": "https://www.piacenzasera.it/2026/11/piacenza-special-sottotono-nella-quarta-giornata-di-calcio-a-7/672606",
+      "summary": "Nella quarta giornata di campionato, giocata sabato mattina al campo Stuard di San Pancrazio, un Piacenza sottotono The post Piacenza Special sottotono nella quarta giornata di calcio a 7 appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T08:43:50+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Como, tutto pronto per il Piano Freddo: porte aperte da domani",
       "url": "https://comozero.it/attualita/piano-freddo-como-accoglienza-senza-dimora-30-novembre",
@@ -182,20 +196,6 @@
       ]
     },
     {
-      "title": "Nuove nomine nella Diocesi di Piacenza Bobbio",
-      "url": "https://www.piacenzasera.it/2026/11/nuove-nomine-nella-diocesi-di-piacenza-bobbio/672564",
-      "summary": "I provvedimenti adottati in questi giorni The post Nuove nomine nella Diocesi di Piacenza Bobbio appeared first on piacenzasera.it .",
-      "published_at": "2026-11-28T13:40:17+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa",
       "url": "https://www.ciaocomo.it/2026/11/28/teatro-sociale-di-como-con-opera-meno9-la-musica-accompagna-le-famiglie-in-dolce-attesa/348944",
       "summary": "Giunto all’undicesima edizione, il progetto propone laboratori di canto, movimento e ascolto dal vivo sulle note del Barbiere di Siviglia di Gioachino Rossini The post Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa appeared first on CiaoComo .",
@@ -241,20 +241,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Verso il voto di Como, da Forza Italia la disponibilità di Tambini. Gaddi:”Una generosità da apprezzare”",
-      "url": "https://www.ciaocomo.it/2026/11/28/verso-il-voto-di-como-da-forza-italia-la-disponibilita-di-tambini-gaddigenerosita-disinteressata-e-da-apprezzare/349022",
-      "summary": "The post Verso il voto di Como, da Forza Italia la disponibilità di Tambini. Gaddi:”Una generosità da apprezzare” appeared first on CiaoComo .",
-      "published_at": "2026-11-28T12:03:45+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
