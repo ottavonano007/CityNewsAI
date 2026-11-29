@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T09:59:15.359069+00:00",
+  "generated_at": "2026-11-29T10:58:28.525661+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,64 @@
     }
   ],
   "articles": [
+    {
+      "title": "«Mitogiardino» Giovanni Colombo ed Elena Isella raccontano la mostra",
+      "url": "https://www.ciaocomo.it/2026/11/29/mitogiardino-giovanni-colombo-ed-elena-isella-raccontano-la-mostra/349024",
+      "summary": "Prorogata al 4 dicembre la chiusura della mostra in corso allo spazio The Art Company di via Borgovico a Como The post «Mitogiardino» Giovanni Colombo ed Elena Isella raccontano la mostra appeared first on CiaoComo .",
+      "published_at": "2026-11-29T10:30:55+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Sfida con il Club Milano per il Piacenza che punta in alto DIRETTA",
+      "url": "https://www.piacenzasera.it/2026/11/sfida-con-il-club-milano-per-il-piacenza-che-punta-in-alto-diretta/672629",
+      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Sfida con il Club Milano per il Piacenza che punta in alto DIRETTA appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T10:22:04+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mi",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "MI",
+        "PC"
+      ]
+    },
+    {
+      "title": "Urne aperte in Provincia: 577 amministratori scelgono Albertini o Valla DIRETTA",
+      "url": "https://www.piacenzasera.it/2026/11/urne-aperte-in-provincia-577-amministratori-eleggono-presidente-e-consiglio-diretta/672616",
+      "summary": "Sfida tra Franco Albertini e Roberta Valla. Le elezioni si terranno dalle 8 alle 20, al Campus Agroalimentare di Piacenza: al seggio sindaci e consiglieri comunali The post Urne aperte in Provincia: 577 amministratori scelgono Albertini o Valla DIRETTA appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T09:57:30+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como-Juventus, è il giorno del big match: attenzione a strade chiuse, divieti di sosta e parcheggi per i tifosi",
+      "url": "https://comozero.it/attualita/como-juventus-viabilita-strade-chiuse-divieti-sosta-parcheggi-tifosi",
+      "summary": "In occasione dell’attesa partita di Serie A tra Como e Juventus, in programma questa sera alle ore 20.45 presso lo stadio Giuseppe Sinigaglia, la circolazione stradale subirà importanti modifiche in diverse aree del capoluogo lariano. La Polizia Locale di Como ha ufficializzato il piano dei provvedimenti temporanei al traffico: le limitazioni non riguarderanno esclusivamente il […] L'articolo Como-Juventus, è il giorno del big match: attenzione a strade chiuse, divieti di sosta e parcheggi per i tifosi proviene da ComoZero .",
+      "published_at": "2026-11-29T09:20:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Piacenza Special sottotono nella quarta giornata di calcio a 7",
       "url": "https://www.piacenzasera.it/2026/11/piacenza-special-sottotono-nella-quarta-giornata-di-calcio-a-7/672606",
@@ -126,9 +184,9 @@
       ]
     },
     {
-      "title": "Como e Cantù, le luci e la magia del Natale: iniziate le kermesse con tanta gente, le immagini con noi",
+      "title": "Como e Cantù, le luci e la magia del Natale: iniziate le due kermesse con tanta gente, tutte le immagini con noi",
       "url": "https://www.ciaocomo.it/2026/11/28/como-e-cantu-luci-e-magia-del-natale-iniziate-le-kermesse-con-tanta-gente-le-immagini-con-noi/349039",
-      "summary": "Accensione del grande albero in piazza Duomo, animazione con tanti ragazzi nella cittadina brianzola. Il via quasi in contemporanea. The post Como e Cantù, le luci e la magia del Natale: iniziate le kermesse con tanta gente, le immagini con noi appeared first on CiaoComo .",
+      "summary": "Accensione del grande albero in piazza Duomo, animazione con tanti ragazzi nella cittadina brianzola. Il via quasi in contemporanea. The post Como e Cantù, le luci e la magia del Natale: iniziate le due kermesse con tanta gente, tutte le immagini con noi appeared first on CiaoComo .",
       "published_at": "2026-11-28T18:27:39+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -140,68 +198,12 @@
       ]
     },
     {
-      "title": "Il “paradiso” dei Mattoncini a Piacenza Expo con 180 espositori",
-      "url": "https://www.piacenzasera.it/2026/11/il-paradiso-dei-mattoncini-a-piacenza-expo-con-180-espositori/672592",
-      "summary": "Piace Mattoncini continuerà a Piacenza Expo anche domenica per tutta la giornata con orario continuato dalle 10.00 alle 18.30 The post Il “paradiso” dei Mattoncini a Piacenza Expo con 180 espositori appeared first on piacenzasera.it .",
-      "published_at": "2026-11-28T17:44:30+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Rovigo fa la voce grossa e i Lyons non riescono a strappare punti (40-19)",
-      "url": "https://www.piacenzasera.it/2026/11/rovigo-fa-la-voce-grossa-e-i-lyons-non-riescono-a-strappare-punti-40-19/672590",
-      "summary": "Sono tre le mete marcate dai bianconeri, a firma di Scatigna, Capitan Moretto e Felipe Moretti The post Rovigo fa la voce grossa e i Lyons non riescono a strappare punti (40-19) appeared first on piacenzasera.it .",
-      "published_at": "2026-11-28T16:07:40+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "ro"
-      ],
-      "territory_codes": [
-        "RO"
-      ]
-    },
-    {
-      "title": "Si ferisce a una gamba con la motosega, 31enne trasportato a Parma",
-      "url": "https://www.piacenzasera.it/2026/11/si-ferisce-a-una-gamba-con-la-motosega-31enne-trasportato-a-parma/672588",
-      "summary": "L'uomo, un 31enne, si è procurato una ferita a un polpaccio e per questo è stato trasportato d'urgenza all'ospedale Maggiore The post Si ferisce a una gamba con la motosega, 31enne trasportato a Parma appeared first on piacenzasera.it .",
-      "published_at": "2026-11-28T15:59:02+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pr"
-      ],
-      "territory_codes": [
-        "PR"
-      ]
-    },
-    {
       "title": "Le telecamere non autorizzate in pizzeria, denunciato il titolare del locale in provincia di Como",
       "url": "https://comozero.it/attualita/le-telecamere-non-autorizzate-in-pizzeria-denunciato-il-titolare-del-locale-in-provincia-di-como",
       "summary": "Nella serata del 27 novembre, i Carabinieri di Fino Mornasco, insieme ai militari del Nucleo Ispettorato del Lavoro di Como, hanno svolto controlli sulla sicurezza sul lavoro in due locali della zona. Le verifiche hanno riguardato due attività tra Luisago e Fino Mornasco, dove sono state identificate in totale 21 persone presenti. Durante gli accertamenti […] L'articolo Le telecamere non autorizzate in pizzeria, denunciato il titolare del locale in provincia di Como proviene da ComoZero .",
       "published_at": "2026-11-28T13:42:24+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa",
-      "url": "https://www.ciaocomo.it/2026/11/28/teatro-sociale-di-como-con-opera-meno9-la-musica-accompagna-le-famiglie-in-dolce-attesa/348944",
-      "summary": "Giunto all’undicesima edizione, il progetto propone laboratori di canto, movimento e ascolto dal vivo sulle note del Barbiere di Siviglia di Gioachino Rossini The post Teatro Sociale di Como, con Opera meno9 la musica accompagna le famiglie in dolce attesa appeared first on CiaoComo .",
-      "published_at": "2026-11-28T13:00:31+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -304,20 +306,6 @@
       "url": "https://comozero.it/cultura-e-spettacolo/il-profumo-dei-biscotti-appena-sfornati-la-musica-larte-aspettando-il-natale-a-villa-carlotta",
       "summary": "Il profumo dei biscotti appena sfornati, la musica del Concerto di Natale e il profumo del té caldo e dei biscotti appena sfornati accompagnano l’attesa delle feste a Villa Carlotta. Da sabato 5 a martedì 8 dicembre 2026, il museo e il giardino botanico sul Lago di Como sono aperti per «Aspettando il Natale», quattro […] L'articolo Il profumo dei biscotti appena sfornati, la musica, l’arte: ‘Aspettando il Natale a Villa Carlotta’ proviene da ComoZero .",
       "published_at": "2026-11-27T23:19:19+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, con 850mila euro è rinato l’ex Uli, sede di Ats: nuova vita per un simbolo del “Laboratorio del Moderno”",
-      "url": "https://comozero.it/attualita/como-con-850mila-euro-e-rinato-lex-uli-sede-di-ats-nuova-vita-per-un-simbolo-del-laboratorio-del-moderno",
-      "summary": "[In copertina l’ex Uli prima del restauro] Inaugurato il recupero dell’immobile di Ats Insubria, finanziato da Regione Lombardia con 850mila euro. Scoperta anche una targa dedicata alla storia del palazzo, dal concorso del 1938 alla restituzione alla comunità nel 2026 Un edificio storico da conservare, ma anche da rendere riconoscibile e fruibile, perché continui a […] L'articolo Como, con 850mila euro è rinato l’ex Uli, sede di Ats: nuova vita per un simbolo del “Laboratorio del Moderno” proviene da ComoZero .",
-      "published_at": "2026-11-27T23:13:02+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
