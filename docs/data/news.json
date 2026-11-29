@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:09:41.826425+00:00",
+  "generated_at": "2026-11-29T14:13:54.733659+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -28,10 +28,10 @@
   ],
   "articles": [
     {
-      "title": "Sfida con il Club Milano per il Piacenza che punta in alto, Sereni dal primo minuto DIRETTA",
+      "title": "Piacenza spreca con Sereni e si fa raggiungere dal Club Milano (1-1) DIRETTA",
       "url": "https://www.piacenzasera.it/2026/11/sfida-con-il-club-milano-per-il-piacenza-che-punta-in-alto-diretta/672629",
-      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Sfida con il Club Milano per il Piacenza che punta in alto, Sereni dal primo minuto DIRETTA appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T12:38:04+00:00",
+      "summary": "Franzini non potrà contare su Tremolada, vittima di un attacco di febbre The post Piacenza spreca con Sereni e si fa raggiungere dal Club Milano (1-1) DIRETTA appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T14:09:04+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -41,6 +41,22 @@
       "territory_codes": [
         "MI",
         "PC"
+      ]
+    },
+    {
+      "title": "Al cardinale Oscar Cantoni il Premio internazionale Beato Padre Pino Puglisi",
+      "url": "https://www.ciaocomo.it/2026/11/29/al-cardinale-oscar-cantoni-il-premio-internazionale-beato-padre-pino-puglisi/349056",
+      "summary": "Il vescovo di Como sarà a Palermo per ricevere il riconoscimento nel segno della testimonianza evangelica di don Roberto Malgesini e dell’impegno a favore degli ultimi The post Al cardinale Oscar Cantoni il Premio internazionale Beato Padre Pino Puglisi appeared first on CiaoComo .",
+      "published_at": "2026-11-29T13:33:22+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "pa"
+      ],
+      "territory_codes": [
+        "CO",
+        "PA"
       ]
     },
     {
