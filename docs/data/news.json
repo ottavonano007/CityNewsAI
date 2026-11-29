@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:54:27.652966+00:00",
+  "generated_at": "2026-11-29T19:01:52.626924+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "COMO-JUVENTUS La cronaca della partita in diretta",
+      "url": "https://comozero.it/sport/como-juventus-la-cronaca-della-partita-in-diretta-3",
+      "summary": "COMO-JUVENTUS Como (4-2-3-1): Butez; Couto, Ramon, Chalobah, Valle; Milla, Perrone; Da Cunha, Paz, Baturina; Douvikas. A disposizione: Vigorito, Sanchez, Kempf, Caqueret, Diao, Dossena, Lahdo, Kaiki, Goldaniga, Ricci, Smolcic, Liberali, Addai, Papaccioli. Allenatore: Fabregas. Juventus (4-3-1-2): Vicario; Kalulu, Bremer, Lucumi; Celik, McKennie, Sarr, Koopmeiners, Cambiaso; Kolo Muani, Woltemade. A disposizione: Neto, Pinsoglio, Gatti, Kelly, Conceicao, Zhegrova, Douglas Luiz, Boga, Alajbegovic, Ekhator, […] L'articolo COMO-JUVENTUS La cronaca della partita in diretta proviene da ComoZero .",
+      "published_at": "2026-11-29T19:01:37+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "LIVE Como-Juventus, le ufficiali: Butez tra i pali, Baturina dal 1’",
+      "url": "https://primacomo.it/sport/live-como-juventus-le-ufficiali-butez-tra-i-pali-baturina-dal-1",
+      "summary": "Il Como di Cesc Fàbregas ospita la Juventus di Luciano Spalletti allo stadio “Sinigaglia”, in occasione della tredicesima giornata di Serie A. I biancoblù, reduci dal successo europeo contro l’AEK Atene, cercano un’altra vittoria di prestigio davanti al proprio pubblico. Calcio d’inizio alle 20:45, arbitra Maurizio Mariani della sezione di Aprilia. Di seguito tutti gli […] Continua la lettura di LIVE Como-Juventus, le ufficiali: Butez tra i pali, Baturina dal 1’ sul portale Prima Como .",
+      "published_at": "2026-11-29T18:48:33+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Anche con i mattoncini Lego si fa la memoria di Falcone e Borsellino",
       "url": "https://www.piacenzasera.it/2026/11/anche-con-i-mattoncini-lego-si-fa-la-memoria-di-falcone-e-borsellino/672645",
@@ -144,6 +172,20 @@
       ]
     },
     {
+      "title": "“Un piccolo caso editoriale”, il nuovo romanzo di Mario Schiani in anteprima alla Feltrinelli",
+      "url": "https://www.ciaocomo.it/2026/11/29/un-piccolo-caso-editoriale-il-nuovo-romanzo-di-mario-schiani-in-anteprima-alla-feltrinelli/349014",
+      "summary": "Il 1° dicembre un incontro a cura di Parolario con lo scrittore e giornalista comasco Mario Schiani e la sua nuova fatica letteraria The post “Un piccolo caso editoriale”, il nuovo romanzo di Mario Schiani in anteprima alla Feltrinelli appeared first on CiaoComo .",
+      "published_at": "2026-11-29T12:00:06+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini",
       "url": "https://comozero.it/attualita/cardinale-oscar-cantoni-palermo-premio-pino-puglisi-don-roberto-malgesini",
       "summary": "Il cardinale Oscar Cantoni, vescovo di Como, sarà a Palermo nella giornata di domani per ricevere il Premio internazionale Beato Padre Pino Puglisi, arrivato quest’anno alla sua ventunesima edizione. L’appuntamento per la cerimonia ufficiale è fissato alle ore 21 presso il Teatro Politeama Garibaldi. A conferire il prestigioso riconoscimento al presule comasco è l’arcidiocesi di […] L'articolo Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini proviene da ComoZero .",
@@ -157,20 +199,6 @@
       "territory_codes": [
         "CO",
         "PA"
-      ]
-    },
-    {
-      "title": "“Un piccolo caso editoriale”, il nuovo romanzo di Mario Schiani in anteprima alla Feltrinelli",
-      "url": "https://www.ciaocomo.it/2026/11/29/un-piccolo-caso-editoriale-il-nuovo-romanzo-di-mario-schiani-in-anteprima-alla-feltrinelli/349014",
-      "summary": "Il 1° dicembre un incontro a cura di Parolario con lo scrittore e giornalista comasco Mario Schiani e la sua nuova fatica letteraria The post “Un piccolo caso editoriale”, il nuovo romanzo di Mario Schiani in anteprima alla Feltrinelli appeared first on CiaoComo .",
-      "published_at": "2026-11-29T11:00:06+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
@@ -698,20 +726,6 @@
       "url": "https://primacomo.it/attualita/centocinquantanni-di-storia-del-corpo-musicale-olgiatese",
       "summary": "Centocinquant’anni di storia del Corpo musicale di Olgiate Comasco: week-end di eventi celebrativi. Corpo musicale in festa Sabato 21 novembre l’associazione presieduta da Enrico Cesana attende partecipazione alle iniziative che festeggiano l’anniversario. Si comincia con la mostra allestita al Medioevo e che resterà aperta per piú giorni. Il libro Nel pomeriggio odierno, con inizio alle […] Continua la lettura di Centocinquant’anni di storia del Corpo musicale olgiatese sul portale Prima Como .",
       "published_at": "2026-11-21T14:00:13+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Mercatino di Natale solidale: servirà per riqualificare la moquette dell’altare",
-      "url": "https://primacomo.it/attualita/mercatino-di-natale-solidale-servira-per-riqualificare-la-moquette-dellaltare",
-      "summary": "Valbrona, nella frazione di Visino torna il mercatino natalizio della parrocchia Beata Vergine Assunta a cura de “Le befane di Visino”, gruppo di volontarie molto attive nella frazione. Il mercatino “Da alcuni anni organizziamo nell’ex salone del cinema il mercatino del riuso il terzo sabato di ogni mese, ad eccezione di giugno perché in quel […] Continua la lettura di Mercatino di Natale solidale: servirà per riqualificare la moquette dell’altare sul portale Prima Como .",
-      "published_at": "2026-11-21T13:00:48+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
       "territory_ids": [
