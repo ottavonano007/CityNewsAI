@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T19:01:52.626924+00:00",
+  "generated_at": "2026-11-29T20:01:56.559046+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -28,9 +28,51 @@
   ],
   "articles": [
     {
+      "title": "Como – Juventus, segui con noi gli aggiornamenti in diretta dallo stadio Sinigaglia",
+      "url": "https://www.ciaocomo.it/2026/11/29/como-juventus-segui-con-noi-gli-aggiornamenti-in-diretta-dallo-stadio-sinigaglia-2/349066",
+      "summary": "The post Como – Juventus, segui con noi gli aggiornamenti in diretta dallo stadio Sinigaglia appeared first on CiaoComo .",
+      "published_at": "2026-11-29T19:24:49+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Chiuso il voto Provincia: 513 su 577 amministratori al voto. Ora lo scrutinio DIRETTA",
+      "url": "https://www.piacenzasera.it/2026/11/urne-aperte-in-provincia-577-amministratori-eleggono-presidente-e-consiglio-diretta/672616",
+      "summary": "Sfida tra Franco Albertini e Roberta Valla. Chiuse alle 20 le operazioni di voto al seggio del Campus Agroalimentare di Piacenza The post Chiuso il voto Provincia: 513 su 577 amministratori al voto. Ora lo scrutinio DIRETTA appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T19:22:30+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "S’interrompe la striscia positiva della Bakery: Olimpia Castello vince 90-76",
+      "url": "https://www.piacenzasera.it/2026/11/sinterrompe-la-striscia-positiva-della-bakery-olimpia-castello-vince-90-76/672749",
+      "summary": "Si chiude dopo tre successi la striscia positiva biancorossa: Olimpia Castello vince 90-76 a Piacenza The post S’interrompe la striscia positiva della Bakery: Olimpia Castello vince 90-76 appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T19:11:05+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
       "title": "COMO-JUVENTUS La cronaca della partita in diretta",
       "url": "https://comozero.it/sport/como-juventus-la-cronaca-della-partita-in-diretta-3",
-      "summary": "COMO-JUVENTUS Como (4-2-3-1): Butez; Couto, Ramon, Chalobah, Valle; Milla, Perrone; Da Cunha, Paz, Baturina; Douvikas. A disposizione: Vigorito, Sanchez, Kempf, Caqueret, Diao, Dossena, Lahdo, Kaiki, Goldaniga, Ricci, Smolcic, Liberali, Addai, Papaccioli. Allenatore: Fabregas. Juventus (4-3-1-2): Vicario; Kalulu, Bremer, Lucumi; Celik, McKennie, Sarr, Koopmeiners, Cambiaso; Kolo Muani, Woltemade. A disposizione: Neto, Pinsoglio, Gatti, Kelly, Conceicao, Zhegrova, Douglas Luiz, Boga, Alajbegovic, Ekhator, […] L'articolo COMO-JUVENTUS La cronaca della partita in diretta proviene da ComoZero .",
+      "summary": "COMO-JUVENTUS 0-0 Marcatori: Como (4-2-3-1): Butez; Couto, Ramon, Chalobah, Valle; Milla, Perrone; Da Cunha, Paz, Baturina; Douvikas. A disposizione: Vigorito, Sanchez, Kempf, Caqueret, Diao, Dossena, Lahdo, Kaiki, Goldaniga, Ricci, Smolcic, Liberali, Addai, Papaccioli. Allenatore: Fabregas. Juventus (3-5-2): Vicario; Kalulu, Bremer, Lucumi; Celik, McKennie, Sarr, Koopmeiners, Cambiaso; Kolo Muani, Woltemade. A disposizione: Neto, Pinsoglio, Gatti, Kelly, Conceicao, Zhegrova, Douglas […] L'articolo COMO-JUVENTUS La cronaca della partita in diretta proviene da ComoZero .",
       "published_at": "2026-11-29T19:01:37+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -42,9 +84,9 @@
       ]
     },
     {
-      "title": "LIVE Como-Juventus, le ufficiali: Butez tra i pali, Baturina dal 1’",
+      "title": "LIVE Como-Juventus 0-0 al 14’: lariani in pressing",
       "url": "https://primacomo.it/sport/live-como-juventus-le-ufficiali-butez-tra-i-pali-baturina-dal-1",
-      "summary": "Il Como di Cesc Fàbregas ospita la Juventus di Luciano Spalletti allo stadio “Sinigaglia”, in occasione della tredicesima giornata di Serie A. I biancoblù, reduci dal successo europeo contro l’AEK Atene, cercano un’altra vittoria di prestigio davanti al proprio pubblico. Calcio d’inizio alle 20:45, arbitra Maurizio Mariani della sezione di Aprilia. Di seguito tutti gli […] Continua la lettura di LIVE Como-Juventus, le ufficiali: Butez tra i pali, Baturina dal 1’ sul portale Prima Como .",
+      "summary": "Il Como di Cesc Fàbregas ospita la Juventus di Luciano Spalletti allo stadio “Sinigaglia”, in occasione della tredicesima giornata di Serie A. I biancoblù, reduci dal successo europeo contro l’AEK Atene, cercano un’altra vittoria di prestigio davanti al proprio pubblico. Calcio d’inizio alle 20:45, arbitra Maurizio Mariani della sezione di Aprilia. Di seguito tutti gli […] Continua la lettura di LIVE Como-Juventus 0-0 al 14’: lariani in pressing sul portale Prima Como .",
       "published_at": "2026-11-29T18:48:33+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
@@ -53,6 +95,20 @@
       ],
       "territory_codes": [
         "CO"
+      ]
+    },
+    {
+      "title": "Volley Academy, soffre l’U19 mentre l’U17 festeggia",
+      "url": "https://www.piacenzasera.it/2026/11/volley-academy-soffre-lu19-mentre-lu17-festeggia/672745",
+      "summary": "I risultati delle squadre Volley Academy Piacenza relativi alla settima giornata del campionato di Serie B1 e Serie C femminile The post Volley Academy, soffre l’U19 mentre l’U17 festeggia appeared first on piacenzasera.it .",
+      "published_at": "2026-11-29T18:47:33+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
       ]
     },
     {
@@ -122,22 +178,6 @@
         "piacenza"
       ],
       "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Piacenza vince sul Club Milano e aggancia la vetta della classifica (1-2)",
-      "url": "https://www.piacenzasera.it/2026/11/sfida-con-il-club-milano-per-il-piacenza-che-punta-in-alto-diretta/672629",
-      "summary": "Successo meritato per i biancorossi sul campo in erba sintetica del Club The post Piacenza vince sul Club Milano e aggancia la vetta della classifica (1-2) appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T15:22:04+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "mi",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "MI",
         "PC"
       ]
     },
@@ -292,20 +332,6 @@
       "published_at": "2026-11-28T18:56:10+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como e Cantù, le luci e la magia del Natale: iniziate le due kermesse con tanta gente, tutte le immagini con noi",
-      "url": "https://www.ciaocomo.it/2026/11/28/como-e-cantu-luci-e-magia-del-natale-iniziate-le-kermesse-con-tanta-gente-le-immagini-con-noi/349039",
-      "summary": "Accensione del grande albero in piazza Duomo, animazione con tanti ragazzi nella cittadina brianzola. Il via quasi in contemporanea. The post Como e Cantù, le luci e la magia del Natale: iniziate le due kermesse con tanta gente, tutte le immagini con noi appeared first on CiaoComo .",
-      "published_at": "2026-11-28T18:27:39+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
