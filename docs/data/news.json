@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T15:18:18.759321+00:00",
+  "generated_at": "2026-11-30T17:12:40.740442+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,232 @@
     }
   ],
   "articles": [
+    {
+      "title": "Mezzo secolo di ‘ndrangheta nel Comasco: cinque storie per capire come la mafia ha messo radici",
+      "url": "https://comozero.it/attualita/mezzo-secolo-di-ndrangheta-nel-comasco-cinque-storie-per-capire-come-la-mafia-ha-messo-radici",
+      "summary": "Dalla vicenda di Cristina Mazzotti agli omicidi, alle intimidazioni e alle infiltrazioni nella vita delle comunità: a Cantù i giornalisti Paolo Moretti e Martina Toppi ricostruiranno mezzo secolo di presenza della criminalità organizzata sul territorio Cinquant’anni di presenza mafiosa nel Comasco, raccontati attraverso cinque vicende che restituiscono il volto e i metodi della ‘ndrangheta nel […] L'articolo Mezzo secolo di ‘ndrangheta nel Comasco: cinque storie per capire come la mafia ha messo radici proviene da ComoZero .",
+      "published_at": "2026-11-30T17:08:06+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "GivingTuesday, le mura di Como si tingono di rosso per la Giornata mondiale del dono",
+      "url": "https://www.ciaocomo.it/2026/11/30/givingtuesday-le-mura-di-como-si-tingono-di-rosso-per-la-giornata-mondiale-del-dono/348848",
+      "summary": "Martedì 1° dicembre si celebra la decima edizione italiana dell’iniziativa internazionale che nel 2019 ha riunito sul Lago di Como i rappresentanti del movimento provenienti da diversi Paesi The post GivingTuesday, le mura di Como si tingono di rosso per la Giornata mondiale del dono appeared first on CiaoComo .",
+      "published_at": "2026-11-30T17:00:48+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, l’affondo: “Overtourism senza governo, operatori silenziati, decisioni in solitaria e video vietati. Ci batteremo in Consiglio e fuori”",
+      "url": "https://comozero.it/politica/como-laffondo-overtourism-senza-governo-operatori-silenziati-decisioni-in-solitaria-e-video-vietati-ci-batteremo-in-consiglio-e-fuori",
+      "summary": "Della rivoluzione in arrivo raccontavamo il 18 novembre scorso: Più giorni da pagare, stangata multe e addio tavolo con gli operatori: tassa di soggiorno a Como, rivoluzione. Sono grosse le novità volute dall’amministrazione e contenute nella bozza della nuova versione del regolamento comunale – destinata prima alla Commissione e poi al consiglio comunale – introduce alcune […] L'articolo Como, l’affondo: “Overtourism senza governo, operatori silenziati, decisioni in solitaria e video vietati. Ci batteremo in Consiglio e fuori” proviene da ComoZero .",
+      "published_at": "2026-11-30T16:51:51+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Hitchcock Island, il documentario di Paolo Lipari al Noir in Festival di Milano",
+      "url": "https://www.ciaocomo.it/2026/11/30/hitchcock-island-il-documentario-di-paolo-lipari-al-noir-in-festival-di-milano/349199",
+      "summary": "Il legame del maestro del brivido con l'Isola Comacina e il mistero di un film mai realizzato al centro di un appuntamento speciale all'Università IULM The post Hitchcock Island, il documentario di Paolo Lipari al Noir in Festival di Milano appeared first on CiaoComo .",
+      "published_at": "2026-11-30T16:45:56+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "Auto fuori strada a La Bellaria di Carpaneto, interviene l’elisoccorso",
+      "url": "https://www.piacenzasera.it/2026/11/auto-fuori-strada-a-la-bellaria-di-carpaneto-interviene-lelisoccorso/672941",
+      "summary": "Grave incidente nel pomeriggio a Carpaneto: un uomo è stato trasportato in gravi condizioni a Parma The post Auto fuori strada a La Bellaria di Carpaneto, interviene l’elisoccorso appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T16:40:39+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pr"
+      ],
+      "territory_codes": [
+        "PR"
+      ]
+    },
+    {
+      "title": "Bicentenario Alessandro Volta, dalla Regione 500mila euro",
+      "url": "https://www.ciaocomo.it/2026/11/30/bicentenario-alessandro-volta-dalla-regione-500mila-euro/349189",
+      "summary": "Como e Pavia al centro del programma di investimenti per il recupero del patrimonio storico e la realizzazione di nuovi allestimenti museali permanenti The post Bicentenario Alessandro Volta, dalla Regione 500mila euro appeared first on CiaoComo .",
+      "published_at": "2026-11-30T16:24:03+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "pv"
+      ],
+      "territory_codes": [
+        "CO",
+        "PV"
+      ]
+    },
+    {
+      "title": "Artigianato, in 10 anni Cna continua a crescere. Crenna “Piacenza dimostra solidità e resilienza”",
+      "url": "https://www.piacenzasera.it/2026/11/artigianato-in-10-anni-cna-continua-a-crescere-crenna-piacenza-dimostra-solidita-e-resilienza/672930",
+      "summary": "In dieci anni 390mila attività e 2,8 milioni di addetti in più in Italia, in provincia di Piacenza crescita più contenuta ma continua The post Artigianato, in 10 anni Cna continua a crescere. Crenna “Piacenza dimostra solidità e resilienza” appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T16:06:05+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Club comaschi, i live della settimana",
+      "url": "https://www.ciaocomo.it/2026/11/30/club-comaschi-i-live-della-settimana/349144",
+      "summary": "Tutto quello che Como e provincia hanno da offrire: tanti i concerti e le serate di musica dal vivo in programma The post Club comaschi, i live della settimana appeared first on CiaoComo .",
+      "published_at": "2026-11-30T16:00:10+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Costi triplicati, transenne da 4 anni e mezzo: a Como i 15 gradini più surreali del mondo riapriranno (forse) nel 2028",
+      "url": "https://comozero.it/attualita/costi-triplicati-transenne-da-4-anni-e-mezzo-a-como-i-15-gradini-piu-surreali-del-mondo-riapriranno-forse-nel-2028",
+      "summary": "C’è una vicenda, a Como, che sta oggettivamente assumendo contorni surreali. E tutto per una scala. Nobile, ma pur sempre una scala. Per la precisione, quella che conduce all’ingresso della scuola media Parini di via Gramsci, 15 scalini transennati e inagibili dal marzo del 2022. Oltre quattro anni e mezzo, un tempo in cui peraltro […] L'articolo Costi triplicati, transenne da 4 anni e mezzo: a Como i 15 gradini più surreali del mondo riapriranno (forse) nel 2028 proviene da ComoZero .",
+      "published_at": "2026-11-30T15:37:57+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Elezioni provinciali, Lega “Premiato il centrodestra unito”",
+      "url": "https://www.piacenzasera.it/2026/11/elezioni-provinciali-lega-premiato-il-centrodestra-unito/672904",
+      "summary": "E' l'intervento della Lega di Piacenza, che ha visto la riconferma del consigliere uscente Federico Bonini The post Elezioni provinciali, Lega “Premiato il centrodestra unito” appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T15:35:35+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "“Radici che uniscono” l’idea Fumagalli per un dono che profuma del lago di Como",
+      "url": "https://www.ciaocomo.it/2026/11/30/radici-che-uniscono-lidea-fumagalli-per-un-dono-che-profuma-del-lago-di-como/349176",
+      "summary": "La Fumagalli Industria Alimentari presenta le confezioni Natale 2026 e il calendario 2027, dedicati al Lago di Como e alle sue eccellenze. The post “Radici che uniscono” l’idea Fumagalli per un dono che profuma del lago di Como appeared first on CiaoComo .",
+      "published_at": "2026-11-30T15:32:52+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Organizzazione e ottime prestazioni: alla 4 Piazze Running Piacenza corre veloce",
+      "url": "https://www.piacenzasera.it/2026/11/organizzazione-e-ottime-prestazioni-alla-4-piazze-running-piacenza-corre-veloce/672906",
+      "summary": "Una giornata di grande atletica, passione e partecipazione ha animato il cuore della città The post Organizzazione e ottime prestazioni: alla 4 Piazze Running Piacenza corre veloce appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T15:25:41+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, l’Ncc fa tripletta: abusivo, patente sospesa e mezzo sequestrato ma lavorava lo stesso",
+      "url": "https://comozero.it/cronaca/como-lncc-fa-tripletta-abusivo-patente-sospesa-e-mezzo-sequestrato-ma-lavorava-lo-stesso",
+      "summary": "[Copertina: archivio] Un conducente sorpreso a esercitare abusivamente il noleggio con conducente (Ncc), nonostante la patente sospesa e il veicolo già sottoposto a sequestro amministrativo. È l’esito di un controllo effettuato domenica 29 novembre dalla Polizia Locale di Como, che ha contestato diverse violazioni e disposto la confisca del mezzo La situazione riscontrata dagli agenti […] L'articolo Como, l’Ncc fa tripletta: abusivo, patente sospesa e mezzo sequestrato ma lavorava lo stesso proviene da ComoZero .",
+      "published_at": "2026-11-30T15:20:45+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Tennistavolo, i giovani della Vittorino da Feltre protagonisti a Terni",
+      "url": "https://www.piacenzasera.it/2026/11/tennistavolo-i-giovani-della-vittorino-da-feltre-protagonisti-a-terni/672902",
+      "summary": "Attilio Perazzi e Davide Milani a Terni si sono confrontati con alcuni dei migliori giovani pongisti italiani The post Tennistavolo, i giovani della Vittorino da Feltre protagonisti a Terni appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T15:19:02+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "tr"
+      ],
+      "territory_codes": [
+        "TR"
+      ]
+    },
+    {
+      "title": "Como, controlli della Polizia Locale: tantissime violazioni al Codice della Strada e trovato anche un NCC abusivo",
+      "url": "https://www.ciaocomo.it/2026/11/30/como-controlli-della-polizia-locale-38-violazioni-al-codice-della-strada-e-un-ncc-abusivo/349187",
+      "summary": "Sanzionato un conducente che circolava con patente sospesa e veicolo già sottoposto a sequestro. Cinque violazioni anche per il fenomeno dei “buttadentro” in viale Geno The post Como, controlli della Polizia Locale: tantissime violazioni al Codice della Strada e trovato anche un NCC abusivo appeared first on CiaoComo .",
+      "published_at": "2026-11-30T15:11:59+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Niente video in Consiglio: “Il diritto di cronaca non è una concessione, limitazioni inaccettabili”",
+      "url": "https://comozero.it/attualita/niente-video-in-consiglio-il-diritto-di-cronaca-non-e-una-concessione-limitazioni-inaccettabili",
+      "summary": "Come raccontavamo (qui e qui) questa sera in consiglio comunale a Como sarà discusso il “Regolamento per la disciplina delle riprese audiovisive e pubblicità delle sedute di Consiglio comunale”. Tra i diversi passaggi previsto il divieto di riprese da parte dei cittadini presenti mentre ai giornalisti deve essere concessa autorizzazione preventiva da parte del presidente. […] L'articolo Niente video in Consiglio: “Il diritto di cronaca non è una concessione, limitazioni inaccettabili” proviene da ComoZero .",
+      "published_at": "2026-11-30T15:07:06+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "A Como il centrodestra serra i ranghi, Butti: “In 15 giorni il nome del candidato”. Nardone: “Rapinese è il passato”",
       "url": "https://comozero.it/attualita/a-como-il-centrodestra-serra-i-ranghi-butti-in-15-giorni-il-nome-del-candidato-nardone-rapinese-e-il-passato",
@@ -42,24 +268,10 @@
       ]
     },
     {
-      "title": "Carabinieri, il generale Stefano Spagnol è il nuovo comandante interregionale ‘Vittorio Veneto’",
-      "url": "https://www.piacenzasera.it/2026/11/carabinieri-il-generale-stefano-spagnol-e-il-nuovo-comandante-interregionale-vittorio-veneto/672877",
-      "summary": "A Padova la cerimonia di avvicendamento al vertice del Comando Interregionale “Vittorio Veneto” tra il Comandante cedente, Generale di Corpo d’Armata Pierangelo Iannotti, e il Comandante subentrante, Generale di Corpo d’Armata Stefano Spagnol The post Carabinieri, il generale Stefano Spagnol è il nuovo comandante interregionale ‘Vittorio Veneto’ appeared first on piacenzasera.it .",
-      "published_at": "2026-11-30T14:33:08+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pd"
-      ],
-      "territory_codes": [
-        "PD"
-      ]
-    },
-    {
-      "title": "Club comaschi, i live della settimana",
-      "url": "https://www.ciaocomo.it/2026/11/30/club-comaschi-i-live-della-settimana/349144",
-      "summary": "Tutto quello che Como e provincia hanno da offrire: tanti i concerti e le serate di musica dal vivo in programma The post Club comaschi, i live della settimana appeared first on CiaoComo .",
-      "published_at": "2026-11-30T14:30:10+00:00",
+      "title": "“Canzoni Bellissime”, in uscita il nuovo album dei Sulutumana",
+      "url": "https://www.ciaocomo.it/2026/11/30/canzoni-bellissime-in-uscita-il-nuovo-album-dei-sulutumana/349182",
+      "summary": "Il racconto in anteprima del nuovo album dei Sulutumana che verrà presentato ufficialmente dal vivo martedì 22 dicembre al Teatro Sociale di Como The post “Canzoni Bellissime”, in uscita il nuovo album dei Sulutumana appeared first on CiaoComo .",
+      "published_at": "2026-11-30T14:30:16+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -126,56 +338,12 @@
       ]
     },
     {
-      "title": "Il presepe “leonardesco” di Crevenna nell’Arcivescovado di Milano: sarà inaugurato da monsignor Delpini",
-      "url": "https://www.ciaocomo.it/2026/11/30/il-presepe-leonardesco-di-crevenna-nellarcivescovado-di-milano-sara-inaugurato-da-monsignor-delpini/349155",
-      "summary": "La Natività realizzata dagli artigiani erbesi anticipa la nuova edizione di “Crevenna Borgo dei Presepi”, al via nel giorno dell’Immacolata con la riapertura dello storico presepe in movimento The post Il presepe “leonardesco” di Crevenna nell’Arcivescovado di Milano: sarà inaugurato da monsignor Delpini appeared first on CiaoComo .",
-      "published_at": "2026-11-30T12:51:35+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "mi"
-      ],
-      "territory_codes": [
-        "MI"
-      ]
-    },
-    {
-      "title": "Croce Rossa di Como, quattro nuove ambulanze per il servizio di emergenza-urgenza",
-      "url": "https://www.ciaocomo.it/2026/11/30/croce-rossa-di-como-quattro-nuove-ambulanze-per-il-servizio-di-emergenza-urgenza/349153",
-      "summary": "I mezzi, operativi in convenzione con AREU, saranno distribuiti nelle due sedi del Comitato per garantire una copertura capillare del territorio The post Croce Rossa di Como, quattro nuove ambulanze per il servizio di emergenza-urgenza appeared first on CiaoComo .",
-      "published_at": "2026-11-30T12:44:24+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“L’Europa deve avere più coraggio”, l’ex presidente del consiglio Gentiloni in Cattolica",
-      "url": "https://www.piacenzasera.it/2026/11/leuropa-deve-avere-piu-coraggio-lex-presidente-del-consiglio-gentiloni-in-cattolica/672855",
-      "summary": "Ospite dalla Facoltà di Economia e Giurisprudenza dell’Università Cattolica di Piacenza, Gentiloni ha presentato il suo libro “Diventare una potenza. Istruzioni per una rivoluzione europea” The post “L’Europa deve avere più coraggio”, l’ex presidente del consiglio Gentiloni in Cattolica appeared first on piacenzasera.it .",
-      "published_at": "2026-11-30T12:33:21+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza",
-        "pz"
-      ],
-      "territory_codes": [
-        "PC",
-        "PZ"
-      ]
-    },
-    {
-      "title": "Como, il Concerto di Natale in San Fedele celebra i quindici anni di Erone",
-      "url": "https://www.ciaocomo.it/2026/11/30/como-il-concerto-di-natale-in-san-fedele-celebra-i-quindici-anni-di-erone/349132",
-      "summary": "Martedì 8 dicembre il maestro Andrea Colzani dirigerà musiche di Vivaldi, Bach e Händel a sostegno dei progetti dell’associazione impegnata nell’assistenza ai pazienti oncologici The post Como, il Concerto di Natale in San Fedele celebra i quindici anni di Erone appeared first on CiaoComo .",
-      "published_at": "2026-11-30T12:30:37+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
+      "title": "Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo",
+      "url": "https://comozero.it/pubbliredazionale/il-cfp-della-provincia-di-como-luigi-grisoni-protagonista-in-lettonia-per-la-settimana-della-cucina-italiana-nel-mondo",
+      "summary": "Tradizione, creatività e valorizzazione delle eccellenze gastronomiche del territorio al centro di due masterclass dedicate al risotto, realizzate a Jelgava da due chef comaschi. Un’iniziativa che rafforza il legame tra formazione, cultura gastronomica e cooperazione europea, culminata in un pranzo di Gala promosso dall’Ambasciata italiana a Riga La cucina italiana e le sue eccellenze arrivano […] L'articolo Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo proviene da ComoZero .",
+      "published_at": "2026-11-30T12:52:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
@@ -212,20 +380,6 @@
       ]
     },
     {
-      "title": "Controlli straordinari a Cantù e Mariano Comense: due fratelli arrestati per spaccio, tre denunciati",
-      "url": "https://www.ciaocomo.it/2026/11/30/controlli-straordinari-a-cantu-e-mariano-comense-due-fratelli-arrestati-per-spaccio-tre-denunciati/349136",
-      "summary": "Nel fine settimana i Carabinieri hanno identificato 278 persone, controllato 79 veicoli e ispezionato cinque esercizi pubblici, con il supporto della Squadra di Intervento Operativo di Milano The post Controlli straordinari a Cantù e Mariano Comense: due fratelli arrestati per spaccio, tre denunciati appeared first on CiaoComo .",
-      "published_at": "2026-11-30T11:08:44+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "mi"
-      ],
-      "territory_codes": [
-        "MI"
-      ]
-    },
-    {
       "title": "Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori”",
       "url": "https://comozero.it/attualita/lago-di-como-i-giganteschi-investimenti-non-sono-tutto-la-vera-ricchezza-sono-le-famiglie-di-albergatori",
       "summary": "Grande partecipazione all’assemblea 2026 di Confcommercio Como. Al centro il valore delle famiglie alberghiere, il confronto con i grandi investimenti internazionali e le prospettive dell’ospitalità lariana. Le famiglie che hanno costruito la storia dell’ospitalità sul Lago di Como, il confronto con i grandi investimenti internazionali e il ruolo delle nuove generazioni. Sono stati questi i […] L'articolo Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori” proviene da ComoZero .",
@@ -256,20 +410,6 @@
       ]
     },
     {
-      "title": "Furti in abitazione nel Comasco, la Polizia smantella una presunta banda: cinque fermi e dodici colpi accertati",
-      "url": "https://www.ciaocomo.it/2026/11/30/furti-in-abitazione-nel-comasco-la-polizia-smantella-una-presunta-banda-cinque-fermi-e-dodici-colpi-accertati/349124",
-      "summary": "Le indagini della Squadra Mobile sono partite da un furto commesso in città il 18 novembre. Al vaglio degli investigatori numerosi altri episodi The post Furti in abitazione nel Comasco, la Polizia smantella una presunta banda: cinque fermi e dodici colpi accertati appeared first on CiaoComo .",
-      "published_at": "2026-11-30T10:13:18+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, sgominata banda di ladri: in un anno 12 colpi",
       "url": "https://comozero.it/cronaca/como-sgominata-banda-di-ladri-in-un-anno-12-colpi",
       "summary": "Un’operazione della Squadra Mobile della Questura di Como ha portato al fermo di cinque persone ritenute responsabili di una serie di furti e tentati furti in abitazione messi a segno nel corso del mese di novembre in diverse località della provincia. L’indagine, coordinata dalla Procura di Como e da quella di Busto Arsizio per le […] L'articolo Como, sgominata banda di ladri: in un anno 12 colpi proviene da ComoZero .",
@@ -286,70 +426,12 @@
       ]
     },
     {
-      "title": "Como-Milano in treno, odissea doppia: “Stipati come animali, l’avviso per liberare le porte. E quel parcheggio…”",
-      "url": "https://comozero.it/punti-di-vista/como-milano-in-treno-odissea-doppia-stipati-come-animali-lavviso-per-liberare-le-porte-e-quel-parcheggio",
-      "summary": "Dura la vita da pendolari. Tra ritardi, vagoni affollati e altri disguidi – nonostante Trenord abbia appena diffuso dati diversi – viaggiare tra Como e Milano è spesso un’impresa. Che non di rado parte ancor prima di mettere piede sui treni affollatissimi: dal parcheggio. Esattamente come racconta, con la lettera dai toni decisamente esasperati che […] L'articolo Como-Milano in treno, odissea doppia: “Stipati come animali, l’avviso per liberare le porte. E quel parcheggio…” proviene da ComoZero .",
-      "published_at": "2026-11-30T09:20:06+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
-      ]
-    },
-    {
       "title": "Fermata un’auto con cinque persone: a bordo piedi di porco e arnesi da scasso",
       "url": "https://primacomo.it/cronaca/fermata-unauto-con-cinque-persone-a-bordo-piedi-di-porco-e-arnesi-da-scasso",
       "summary": "Un’auto che si aggira lentamente tra le abitazioni, cinque persone a bordo e diversi attrezzi che potrebbero essere utilizzati per forzare porte e finestre. È quanto hanno trovato i Carabinieri durante un controllo effettuato domenica 29 novembre, intorno alle 18, a Faloppio, nel Comasco. Per i cinque occupanti è scattata la denuncia. L’auto sospetta tra […] Continua la lettura di Fermata un’auto con cinque persone: a bordo piedi di porco e arnesi da scasso sul portale Prima Como .",
       "published_at": "2026-11-30T09:14:27+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Meteo in provincia di Como: settimana stabile e soleggiata, ma arriva il freddo invernale",
-      "url": "https://www.ciaocomo.it/2026/11/30/meteo-provincia-como-settimana/349111",
-      "summary": "L’inverno meteorologico debutta sul Lario con giornate prevalentemente soleggiate, assenza di piogge e un sensibile calo delle temperature notturne fino a domenica 6 dicembre The post Meteo in provincia di Como: settimana stabile e soleggiata, ma arriva il freddo invernale appeared first on CiaoComo .",
-      "published_at": "2026-11-30T09:14:06+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, intercettano e bloccano un’auto con 5 persone: a bordo arnesi da scasso",
-      "url": "https://comozero.it/attualita/provincia-di-como-intercettano-e-bloccano-unauto-con-5-persone-a-bordo-arnesi-da-scasso",
-      "summary": "Carabinieri in azione per contrastare i reati predatori dopo recenti furti in abitazione registrati nella zona. Intorno alle 18 di domenica, una pattuglia ha notato un’auto con targa tedesca che procedeva a passo d’uomo e con atteggiamento sospetto tra le zone residenziali del paese. I militari della stazione di Faloppio hanno quindi fermato la vettura […] L'articolo Provincia di Como, intercettano e bloccano un’auto con 5 persone: a bordo arnesi da scasso proviene da ComoZero .",
-      "published_at": "2026-11-30T08:50:56+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, ancora un ribaltone: il Consiglio di Stato stoppa la rimozione dei tavolini in piazza De Gasperi",
-      "url": "https://comozero.it/attualita/como-ancora-una-ribaltone-il-consiglio-di-stato-stoppa-la-rimozione-dei-tavolini-in-piazza-de-gasperi",
-      "summary": "E’ durata davvero poco la vittoria del sindaco Alessandro Rapinese nella battaglia con i locali di piazza De Gasperi, nell’ambito dei lavori per la riqualificazione della zona. Il Consiglio di Stato (Sezione Quinta, presidente Francesco Caringella) ha accolto in via provvisoria l’istanza delle attività contro il Comune di Como, presentata dagli avvocati Elisabetta ed Elia […] L'articolo Como, ancora un ribaltone: il Consiglio di Stato stoppa la rimozione dei tavolini in piazza De Gasperi proviene da ComoZero .",
-      "published_at": "2026-11-30T08:24:32+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
@@ -372,70 +454,12 @@
       ]
     },
     {
-      "title": "Liti clamorose, nomi a sorpresa e silenzi: a Como si è risvegliata la politica (e c’è un vincitore del weekend)",
-      "url": "https://comozero.it/punti-di-vista/liti-clamorose-nomi-a-sorpresa-e-silenzi-a-como-si-e-risvegliata-la-politica-e-ce-un-vincitore-del-weekend",
-      "summary": "Non si può dire che la politica comasca abbia poltrito nel weekend appena trascorso. Al di là del ‘magnifico isolazionismo’ del sindaco Alessandro Rapinese, il quale prosegue dritto per la propria strada autonoma da tutto e tutti, centrodestra e centrosinistra hanno acceso i primi veri fuochi verso il voto comunale di primavera. Vediamo le prime […] L'articolo Liti clamorose, nomi a sorpresa e silenzi: a Como si è risvegliata la politica (e c’è un vincitore del weekend) proviene da ComoZero .",
-      "published_at": "2026-11-30T08:03:10+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "La Campi Reali interrompe la striscia a punti: Acqui Terme vince 3-1",
       "url": "https://primacomo.it/sport/la-campi-reali-interrompe-la-striscia-a-punti-acqui-terme-vince-3-1",
       "summary": "Si interrompe ad Acqui Terme la striscia consecutiva di partite a punti per la Campi Reali Cantù, che perde per 3-1 contro la Negrini CTE nel match conclusosi poco fa nel Palazzetto dello Sport di Valenza. I ragazzi di Coach Tommaso Invernici sono bravi a ribaltare un secondo set nel quale hanno rincorso fino al […] Continua la lettura di La Campi Reali interrompe la striscia a punti: Acqui Terme vince 3-1 sul portale Prima Como .",
       "published_at": "2026-11-30T06:27:13+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Fabregas mette le ali e incorona “il piccolo campione”.  Su Spalletti: “Sono stato bloccato”",
-      "url": "https://comozero.it/sport/fabregas-mette-le-ali-dopo-la-juve-il-gol-di-paz-ha-cambiato-la-partita-douvikas-piccolo-campione",
-      "summary": "Dopo le vittorie di Lazio, Roma e Inter, il Como risponde presente e stende la Juventus con un sonoro 3-0. I bianconeri rimangono in 10 dopo 5 minuti per il pugno di Kolo Muani rifilato ad Alex Valle e i lariani ne approfittano andando in vantaggio con la punizione chirurgica di Nico Paz e chiudendola […] L'articolo Fabregas mette le ali e incorona “il piccolo campione”. Su Spalletti: “Sono stato bloccato” proviene da ComoZero .",
-      "published_at": "2026-11-30T05:13:34+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "rm"
-      ],
-      "territory_codes": [
-        "CO",
-        "RM"
-      ]
-    },
-    {
-      "title": "Como, quattro nuovissime ambulanze della Croce Rossa per il 118",
-      "url": "https://comozero.it/sanita/como-quattro-nuovissime-ambulanze-della-croce-rossa-per-il-118",
-      "summary": "La Croce Rossa Italiana – Comitato di Como amplia la propria dotazione destinata al servizio di emergenza-urgenza 118 con l’impiego di quattro nuovi mezzi, messi a disposizione nell’ambito della convenzione con l’Agenzia Regionale Emergenza Urgenza (AREU). I veicoli saranno distribuiti tra le due sedi operative del Comitato: due alla sede di Como e altrettanti a […] L'articolo Como, quattro nuovissime ambulanze della Croce Rossa per il 118 proviene da ComoZero .",
-      "published_at": "2026-11-30T05:07:26+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Pagelle Como: Nico Paz e Douvikas sono i “gemelli galacticos”, 8 pieno. Fabregas maestro",
-      "url": "https://comozero.it/sport/pagelle-como-nico-paz-e-douvikas-sono-i-gemelli-galacticos-8-pieno-fabregas-maestro",
-      "summary": "Il Como centra la terza vittoria consecutiva tra campionato e Champions League ed infligge un pesante 3-0 alla Juventus (qui la cronaca: Kolo Muani viene espulso ad inizio gara, Nico Paz porta avanti i suoi e Douvikas chiude i conti nella ripresa. Dopo la sosta, i lariani sono una macchina praticamente perfetta. Follia di Kolo […] L'articolo Pagelle Como: Nico Paz e Douvikas sono i “gemelli galacticos”, 8 pieno. Fabregas maestro proviene da ComoZero .",
-      "published_at": "2026-11-30T05:06:43+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
