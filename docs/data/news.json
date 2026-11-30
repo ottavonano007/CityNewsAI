@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T10:32:55.821478+00:00",
+  "generated_at": "2026-11-30T12:14:14.516893+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 1,
+      "inserted": 1,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 16,
-      "inserted": 16,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -27,6 +27,92 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, quattro nuovissime ambulanze della Croce Rossa per il 118",
+      "url": "https://comozero.it/sanita/como-quattro-nuovissime-ambulanze-della-croce-rossa-per-il-118",
+      "summary": "La Croce Rossa Italiana – Comitato di Como amplia la propria dotazione destinata al servizio di emergenza-urgenza 118 con l’impiego di quattro nuovi mezzi, messi a disposizione nell’ambito della convenzione con l’Agenzia Regionale Emergenza Urgenza (AREU). I veicoli saranno distribuiti tra le due sedi operative del Comitato: due alla sede di Como e altrettanti a […] L'articolo Como, quattro nuovissime ambulanze della Croce Rossa per il 118 proviene da ComoZero .",
+      "published_at": "2026-11-30T12:07:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, Audi nel parcheggio blu senza pagare: 11 multe da giugno, Comune pronto a demolirla",
+      "url": "https://comozero.it/attualita/como-audi-sul-parcheggio-senza-pagare-11-multe-da-giugno-comune-pronto-a-demolirla",
+      "summary": "La Polizia Locale di Como ha avviato la procedura per la rimozione e addirittura la demolizione di un’Audi A4 con targa rumena ferma da oltre 60 giorni su un parcheggio a pagamento in viale Innocenzo XI (foto in copertina di repertorio). Il proprietario, residente all’estero e risultato irreperibile, ha ora 60 giorni di tempo per […] L'articolo Como, Audi nel parcheggio blu senza pagare: 11 multe da giugno, Comune pronto a demolirla proviene da ComoZero .",
+      "published_at": "2026-11-30T12:03:39+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori”",
+      "url": "https://comozero.it/attualita/lago-di-como-i-giganteschi-investimenti-non-sono-tutto-la-vera-ricchezza-sono-le-famiglie-di-albergatori",
+      "summary": "Grande partecipazione all’assemblea 2026 di Confcommercio Como. Al centro il valore delle famiglie alberghiere, il confronto con i grandi investimenti internazionali e le prospettive dell’ospitalità lariana. Le famiglie che hanno costruito la storia dell’ospitalità sul Lago di Como, il confronto con i grandi investimenti internazionali e il ruolo delle nuove generazioni. Sono stati questi i […] L'articolo Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori” proviene da ComoZero .",
+      "published_at": "2026-11-30T11:58:09+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Premio internazionale di letteratura Città di Como, ecco tutti i vincitori della XIII edizione",
+      "url": "https://comozero.it/cultura-e-spettacolo/premio-internazionale-di-letteratura-citta-di-como-ecco-tutti-i-vincitori-della-xiii-edizione",
+      "summary": "Sono 2.840 le opere in concorso. Vittorio Giacopini conquista la Narrativa edita, Mario Del Pero e Alberto Mingardi vincono ex aequo la Saggistica. Il Premio alla carriera all’immunologo Alberto Mantovani Sono 2.840 le opere arrivate da tutta Italia per la XIII edizione del Premio internazionale di letteratura Città di Como, i cui vincitori sono stati […] L'articolo Premio internazionale di letteratura Città di Como, ecco tutti i vincitori della XIII edizione proviene da ComoZero .",
+      "published_at": "2026-11-30T11:27:57+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Controlli straordinari a Cantù e Mariano Comense: due fratelli arrestati per spaccio, tre denunciati",
+      "url": "https://www.ciaocomo.it/2026/11/30/controlli-straordinari-a-cantu-e-mariano-comense-due-fratelli-arrestati-per-spaccio-tre-denunciati/349136",
+      "summary": "Nel fine settimana i Carabinieri hanno identificato 278 persone, controllato 79 veicoli e ispezionato cinque esercizi pubblici, con il supporto della Squadra di Intervento Operativo di Milano The post Controlli straordinari a Cantù e Mariano Comense: due fratelli arrestati per spaccio, tre denunciati appeared first on CiaoComo .",
+      "published_at": "2026-11-30T11:08:44+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "Furti in casa, cinque fermi tra Como e Mariano: 12 colpi accertati in provincia",
+      "url": "https://primacomo.it/cronaca/furti-in-casa-cinque-fermi-tra-como-e-mariano-12-colpi-accertati-in-provincia",
+      "summary": "Cinque persone fermate, 12 furti in abitazione accertati e diversi altri episodi ancora al vaglio degli investigatori. È il bilancio dell’operazione condotta dalla Polizia di Stato di Como, che ha portato al fermo di cinque cittadini albanesi gravemente indiziati di aver messo a segno una serie di colpi e tentato furti in diverse località della […] Continua la lettura di Furti in casa, cinque fermi tra Como e Mariano: 12 colpi accertati in provincia sul portale Prima Como .",
+      "published_at": "2026-11-30T10:52:21+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como",
+        "fm"
+      ],
+      "territory_codes": [
+        "CO",
+        "FM"
+      ]
+    },
     {
       "title": "Furti in abitazione nel Comasco, la Polizia smantella una presunta banda: cinque fermi e dodici colpi accertati",
       "url": "https://www.ciaocomo.it/2026/11/30/furti-in-abitazione-nel-comasco-la-polizia-smantella-una-presunta-banda-cinque-fermi-e-dodici-colpi-accertati/349124",
@@ -39,6 +125,22 @@
       ],
       "territory_codes": [
         "CO"
+      ]
+    },
+    {
+      "title": "Como, sgominata banda di ladri: in un anno 12 colpi",
+      "url": "https://comozero.it/cronaca/como-sgominata-banda-di-ladri-in-un-anno-12-colpi",
+      "summary": "Un’operazione della Squadra Mobile della Questura di Como ha portato al fermo di cinque persone ritenute responsabili di una serie di furti e tentati furti in abitazione messi a segno nel corso del mese di novembre in diverse località della provincia. L’indagine, coordinata dalla Procura di Como e da quella di Busto Arsizio per le […] L'articolo Como, sgominata banda di ladri: in un anno 12 colpi proviene da ComoZero .",
+      "published_at": "2026-11-30T10:09:35+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "fm"
+      ],
+      "territory_codes": [
+        "CO",
+        "FM"
       ]
     },
     {
@@ -258,34 +360,6 @@
       ]
     },
     {
-      "title": "Assigeco vince facile contro Reggio Calabria (84 – 60) Coach Ghizzinardi  “Vittoria di squadra”",
-      "url": "https://www.piacenzasera.it/2026/11/assigeco-vince-facile-contro-reggio-calabria-84-60-coach-ghizzinardi-vittoria-di-squadra/672756",
-      "summary": "L’Assigeco non sbaglia in casa: Reggio Calabria al tappeto The post Assigeco vince facile contro Reggio Calabria (84 – 60) Coach Ghizzinardi “Vittoria di squadra” appeared first on piacenzasera.it .",
-      "published_at": "2026-11-29T19:32:52+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "rc"
-      ],
-      "territory_codes": [
-        "RC"
-      ]
-    },
-    {
-      "title": "Como-Juventus 3-0: un magico Nico Paz e la doppietta di Douvikas, bianconeri travolti al Sinigaglia",
-      "url": "https://www.ciaocomo.it/2026/11/29/como-juventus-segui-con-noi-gli-aggiornamenti-in-diretta-dallo-stadio-sinigaglia-2/349066",
-      "summary": "Azzurri dominanti anche se Juve in dieci uomini per oltre 80 minuti: rosso diretto per Kolo Muani. Giocate strepitose del ragazzo argentino, il greco finalizza alla grande. Difesa ancora imbattuta. The post Como-Juventus 3-0: un magico Nico Paz e la doppietta di Douvikas, bianconeri travolti al Sinigaglia appeared first on CiaoComo .",
-      "published_at": "2026-11-29T19:24:49+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Follia di Kolo Muani e perle di Nico Paz e Douvikas: super tris del Como ai danni della Juve",
       "url": "https://comozero.it/sport/como-juventus-la-cronaca-della-partita-in-diretta-3",
       "summary": "COMO-JUVENTUS 3-0 Il Como si conferma grande nella notte del Sinigaglia e non sbaglia l’appuntamento contro la Juventus. I lariani, rimasti in superiorità numerica dopo soli 5′ minuti, faticano nel primo tempo, ma la risolvono con Nico Paz e con la doppietta di Douvikas. L’episodio che cambia la storia della gara del lago arriva dopo […] L'articolo Follia di Kolo Muani e perle di Nico Paz e Douvikas: super tris del Como ai danni della Juve proviene da ComoZero .",
@@ -318,106 +392,6 @@
       "url": "https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam",
       "summary": "Dopo lunghi mesi di riunioni, soffiate e di nomi già bruciati, la corsa alle prossime elezioni amministrative si è accesa in un sola mattinata. Ieri infatti – come raccontato qui e qui – i possibili candidati di centro destra e centro sinistra si sono – in parte – palesati. Questa la realtà politica – come […] L'articolo L’americano innamorato di Como si candida a sindaco: la curiosa storia del californiano Adam proviene da ComoZero .",
       "published_at": "2026-11-29T16:01:26+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, la Lega serra le fila: a Cantù assemblea straordinaria verso le amministrative del 2027",
-      "url": "https://comozero.it/attualita/como-la-lega-serra-le-fila-a-cantu-assemblea-straordinaria-verso-le-amministrative-del-2027",
-      "summary": "La Lega comasca rilancia la propria azione politica sul territorio partendo dalla base. L’occasione è stata l’assemblea straordinaria dei militanti, convocata al Campo Solare di Cantù prima del pranzo sociale della sezione locale, organizzato in collaborazione con il segretario cittadino Maurizio Facchini. All’incontro hanno partecipato i principali esponenti nazionali e regionali del partito: il ministro […] L'articolo Como, la Lega serra le fila: a Cantù assemblea straordinaria verso le amministrative del 2027 proviene da ComoZero .",
-      "published_at": "2026-11-29T14:48:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini",
-      "url": "https://comozero.it/attualita/cardinale-oscar-cantoni-palermo-premio-pino-puglisi-don-roberto-malgesini",
-      "summary": "Il cardinale Oscar Cantoni, vescovo di Como, sarà a Palermo nella giornata di domani per ricevere il Premio internazionale Beato Padre Pino Puglisi, arrivato quest’anno alla sua ventunesima edizione. L’appuntamento per la cerimonia ufficiale è fissato alle ore 21 presso il Teatro Politeama Garibaldi. A conferire il prestigioso riconoscimento al presule comasco è l’arcidiocesi di […] L'articolo Il cardinale Oscar Cantoni a Palermo per il Premio Beato Padre Pino Puglisi: la motivazione e il ricordo di don Roberto Malgesini proviene da ComoZero .",
-      "published_at": "2026-11-29T11:36:05+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "pa"
-      ],
-      "territory_codes": [
-        "CO",
-        "PA"
-      ]
-    },
-    {
-      "title": "Como-Juventus, è il giorno del big match: attenzione a strade chiuse, divieti di sosta e parcheggi per i tifosi",
-      "url": "https://comozero.it/attualita/como-juventus-viabilita-strade-chiuse-divieti-sosta-parcheggi-tifosi",
-      "summary": "In occasione dell’attesa partita di Serie A tra Como e Juventus, in programma questa sera alle ore 20.45 presso lo stadio Giuseppe Sinigaglia, la circolazione stradale subirà importanti modifiche in diverse aree del capoluogo lariano. La Polizia Locale di Como ha ufficializzato il piano dei provvedimenti temporanei al traffico: le limitazioni non riguarderanno esclusivamente il […] L'articolo Como-Juventus, è il giorno del big match: attenzione a strade chiuse, divieti di sosta e parcheggi per i tifosi proviene da ComoZero .",
-      "published_at": "2026-11-29T09:20:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, tutto pronto per il Piano Freddo: porte aperte da domani",
-      "url": "https://comozero.it/attualita/piano-freddo-como-accoglienza-senza-dimora-30-novembre",
-      "summary": "Rafforzare la rete di accoglienza dedicata alle persone senza dimora presenti sul territorio comasco, incrementando i posti letto disponibili in città durante i mesi più rigidi dell’anno. È questo l’obiettivo principale del Piano Freddo, che aprirà ufficialmente le sue porte nella serata di lunedì 30 novembre. L’iniziativa nasce da un percorso condiviso e da una […] L'articolo Como, tutto pronto per il Piano Freddo: porte aperte da domani proviene da ComoZero .",
-      "published_at": "2026-11-29T08:14:58+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Precipita nel lago con l’aliante: recuperato il pilota",
-      "url": "https://comozero.it/attualita/aliante-cade-lago-varese-calcinate-del-pesce-schiranna-28-novembre",
-      "summary": "Un aliante è finito nelle acque del lago di Varese, sabato 28 novembre. Il velivolo è ammarato nello specchio d’acqua davanti al lungolago di Calcinate del Pesce, nella zona della Schiranna, a breve distanza dal campo di volo per alianti dell’Aero Club Adele Orsi. Dopo la richiesta di intervento la centrale operativa della Soreu dei […] L'articolo Precipita nel lago con l’aliante: recuperato il pilota proviene da ComoZero .",
-      "published_at": "2026-11-29T07:38:34+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "va"
-      ],
-      "territory_codes": [
-        "VA"
-      ]
-    },
-    {
-      "title": "Provincia di Como, auto si ribalta nella notte: quattro i feriti",
-      "url": "https://comozero.it/attualita/provincia-di-como-auto-si-ribalta-nella-notte-quattro-i-feriti",
-      "summary": "Grave incidente stradale nella notte tra sabato 28 e domenica 29 novembre a Cassina Rizzardi, lungo via Risorgimento. Un’autovettura si è ribaltata. L’allarme e la chiamata ai soccorsi sono scattati poco dopo la mezzanotte. Nell’impatto sono rimaste coinvolte quattro persone: tre uomini di 37, 41 e 47 anni e una donna di 62 anni. Imponente […] L'articolo Provincia di Como, auto si ribalta nella notte: quattro i feriti proviene da ComoZero .",
-      "published_at": "2026-11-29T07:20:20+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, i cuochi di domani tra tecnica, creatività e innovazione. Solo con il Cfp",
-      "url": "https://comozero.it/pubbliredazionale/centro-di-formazione-professionale-della-provincia-di-como-formare-i-cuochi-di-domani-tra-tecnica-creativita-e-innovazione",
-      "summary": "Dietro ogni piatto c’è molto più di una ricetta: ci sono competenze, organizzazione, creatività e capacità di innovare. Quella del cuoco è una professione che, nel tempo, si è evoluta profondamente, diventando un mestiere complesso e dinamico, nel quale la passione per la cucina deve necessariamente incontrare preparazione tecnica, conoscenza delle materie prime e spirito […] L'articolo Como, i cuochi di domani tra tecnica, creatività e innovazione. Solo con il Cfp proviene da ComoZero .",
-      "published_at": "2026-11-28T23:27:19+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -708,22 +682,6 @@
         "como"
       ],
       "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La Unipol non si ferma più: conquista anche il derby",
-      "url": "https://primacomo.it/sport/la-unipol-non-si-ferma-piu-conquista-anche-il-derby",
-      "summary": "In una serata da oltre 1.000 spettatori paganti al PalaMeda, la Unipol Briantea84 Cantù ha incasellato la quarta vittoria consecutiva su altrettante partite in avvio di questa Serie A, più una Supercoppa vinta. Derby a Cantù, Special Bergamo Sport Montello battuto 76 a 49. I biancoblù sono partiti subito in quarta con un 21-6 dopo […] Continua la lettura di La Unipol non si ferma più: conquista anche il derby sul portale Prima Como .",
-      "published_at": "2026-11-22T08:33:50+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "bg",
-        "como"
-      ],
-      "territory_codes": [
-        "BG",
         "CO"
       ]
     }
