@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T18:13:50.446491+00:00",
+  "generated_at": "2026-11-30T19:19:23.209886+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, tragedia in autostrada: motociclista muore dopo lo schianto contro un camion",
+      "url": "https://comozero.it/cronaca/como-tragedia-in-autostrada-motociclista-muore-dopo-lo-schianto-contro-un-camion",
+      "summary": "In una dinamica ancora da chiarire questa sera c’è stato un tragico incidente lungo l’autostrada A9 Como-Chiasso in direzione Svizzera non lontano dalla dogana nella zona dello svincolo per Cernobbio. Stando alle primissime informazioni un motociclista è morto a causa dello schianto con un mezzo pesante. Seguiranno aggiornamenti. L'articolo Como, tragedia in autostrada: motociclista muore dopo lo schianto contro un camion proviene da ComoZero .",
+      "published_at": "2026-11-30T19:02:32+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Binari a Le Mose per la logistica, sì all’accordo coi privati per arrivare al “polo del ferro”",
+      "url": "https://www.piacenzasera.it/2026/11/binari-a-le-mose-per-la-logistica-si-allaccordo-coi-privati-per-arrivare-al-polo-del-ferro/672870",
+      "summary": "Il via libera alla nuova convenzione aggiornata è arrivato dal consiglio comunale di Piacenza poco dopo le 19 del 30 novembre con il sì della maggioranza di centrosinistra, mentre le opposizioni e il gruppo misto hanno scelto di non partecipare The post Binari a Le Mose per la logistica, sì all’accordo coi privati per arrivare al “polo del ferro” appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T18:26:21+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "A Como dal 17 dicembre apre un nuovo hotel 4 stelle. “Allegro e irriverente”, sarà molto diverso dagli altri",
       "url": "https://comozero.it/attualita/a-como-dal-17-dicembre-apre-un-nuovo-hotel-4-stelle-allegro-e-irriverente-sara-molto-diverso-dagli-altri",
