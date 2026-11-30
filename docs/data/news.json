@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:27:37.480469+00:00",
+  "generated_at": "2026-11-30T08:54:14.693225+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 15,
-      "inserted": 15,
+      "parsed": 16,
+      "inserted": 16,
       "ok": true
     },
     {
@@ -27,6 +27,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, ancora una ribaltone: il Consiglio di Stato stoppa la rimozione dei tavolini in piazza De Gasperi",
+      "url": "https://comozero.it/attualita/como-ancora-una-ribaltone-il-consiglio-di-stato-stoppa-la-rimozione-dei-tavolini-in-piazza-de-gasperi",
+      "summary": "E’ durata davvero poco la vittoria del sindaco Alessandro Rapinese nella battaglia con i locali di piazza De Gasperi, nell’ambito dei lavori per la riqualificazione della zona. Il Consiglio di Stato (Sezione Quinta, presidente Francesco Caringella) ha accolto in via provvisoria l’istanza delle attività contro il Comune di Como, presentata dagli avvocati Elisabetta ed Elia […] L'articolo Como, ancora una ribaltone: il Consiglio di Stato stoppa la rimozione dei tavolini in piazza De Gasperi proviene da ComoZero .",
+      "published_at": "2026-11-30T08:24:32+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Pizzeria nei guai a Fino Mornasco: 11mila euro di sanzioni. Trovato anche hashish",
+      "url": "https://primacomo.it/cronaca/pizzeria-nei-guai-a-fino-mornasco-11mila-euro-di-sanzioni-trovato-anche-hashish",
+      "summary": "Controlli dei Carabinieri nella serata di venerdì 27 novembre 2026 in due esercizi commerciali di Fino Mornasco e Luisago, nel Comasco. Le verifiche hanno portato anche a sanzioni per circa 11mila euro. Pizzeria nei guai a Fino Mornasco Una pizzeria con irregolarità sulla sicurezza dei lavoratori e un giovane trovato con hashish. È il bilancio […] Continua la lettura di Pizzeria nei guai a Fino Mornasco: 11mila euro di sanzioni. Trovato anche hashish sul portale Prima Como .",
+      "published_at": "2026-11-30T08:19:30+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Liti clamorose, nomi a sorpresa e silenzi: a Como si è risvegliata la politica (e c’è un vincitore del weekend)",
+      "url": "https://comozero.it/punti-di-vista/liti-clamorose-nomi-a-sorpresa-e-silenzi-a-como-si-e-risvegliata-la-politica-e-ce-un-vincitore-del-weekend",
+      "summary": "Non si può dire che la politica comasca abbia poltrito nel weekend appena trascorso. Al di là del ‘magnifico isolazionismo’ del sindaco Alessandro Rapinese, il quale prosegue dritto per la propria strada autonoma da tutto e tutti, centrodestra e centrosinistra hanno acceso i primi veri fuochi verso il voto comunale di primavera. Vediamo le prime […] L'articolo Liti clamorose, nomi a sorpresa e silenzi: a Como si è risvegliata la politica (e c’è un vincitore del weekend) proviene da ComoZero .",
+      "published_at": "2026-11-30T08:03:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "La Campi Reali interrompe la striscia a punti: Acqui Terme vince 3-1",
       "url": "https://primacomo.it/sport/la-campi-reali-interrompe-la-striscia-a-punti-acqui-terme-vince-3-1",
@@ -418,20 +460,6 @@
       ]
     },
     {
-      "title": "Villa Cipressi, il Natale incanta Varenna: luci, sapori e atmosfere da fiaba sul Lago di Como",
-      "url": "https://comozero.it/pubbliredazionale/villa-cipressi-il-natale-incanta-varenna-luci-sapori-e-atmosfere-da-fiaba-sul-lago-di-como",
-      "summary": "Fino al 10 gennaio 2027 torna il Christmas Garden: un percorso tra migliaia di luci, installazioni scenografiche e scorci sul lago. E per vivere appieno l’atmosfera delle feste, anche un Christmas Bar, uno shop natalizio e il ristorante Il Caminetto, con proposte dedicate a Natale e Capodanno. A Varenna il Natale si accende tra le […] L'articolo Villa Cipressi, il Natale incanta Varenna: luci, sapori e atmosfere da fiaba sul Lago di Como proviene da ComoZero .",
-      "published_at": "2026-11-28T23:07:13+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Scontro tra due auto con a bordo 4 giovani, muore un 29enne",
       "url": "https://primacomo.it/cronaca/scontro-tra-due-auto-con-a-bordo-4-giovani-muore-un-29enne",
       "summary": "Dramma nella notte a Lurago D’Erba dove a causa dello scontro tra due veicoli è morto un 29enne. La tragedia Alle 4 di questa mattina, le squadre dei Vigili del Fuoco dei distaccamenti di Cantù ed Erba sono intervenute nel Comune di Lurago d’Erba per l’incidente stradale che ha coinvolto due autovetture. A bordo dei […] Continua la lettura di Scontro tra due auto con a bordo 4 giovani, muore un 29enne sul portale Prima Como .",
@@ -736,22 +764,6 @@
       "url": "https://primacomo.it/sport/fabregas-post-como-cagliari-partita-trappola-a-cui-do-grande-valore-da-cunha-un-gioiello-straordinario",
       "summary": "Al termine della vittoria per 2-0 del Como ai danni del Cagliari, mister Cesc Fabregas è intervenuto in conferenza stampa per commentare la prestazione della propria squadra. Di seguito le sue dichiarazioni, assieme a quelle di X. Fabregas: “Dopo la mezz’ora c’era una sola squadra in campo” CAPELLO DICE CHE IL 2-0 E’ IL RISULTATO […] Continua la lettura di Fabregas post Como-Cagliari: “Partita trappola, a cui do grande valore. Da Cunha? Un gioiello straordinario” sul portale Prima Como .",
       "published_at": "2026-11-21T17:18:38+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "ca",
-        "como"
-      ],
-      "territory_codes": [
-        "CA",
-        "CO"
-      ]
-    },
-    {
-      "title": "Il Como torna a sorridere: 2-0 al Cagliari, decidono Ramon e Da Cunha",
-      "url": "https://primacomo.it/sport/il-como-torna-a-sorridere-2-0-al-cagliari-decidono-ramon-e-da-cunha",
-      "summary": "Il Como riparte con una vittoria. Dopo la sconfitta contro l’Inter e la sosta per le nazionali, la squadra di Cesc Fàbregas supera 2-0 il Cagliari al “Sinigaglia”, nella dodicesima giornata di campionato. A decidere la sfida sono due colpi di testa, firmati da Jacobo Ramon e Lucas Da Cunha, entrambi serviti da Yan Couto. […] Continua la lettura di Il Como torna a sorridere: 2-0 al Cagliari, decidono Ramon e Da Cunha sul portale Prima Como .",
-      "published_at": "2026-11-21T16:00:50+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
       "territory_ids": [
