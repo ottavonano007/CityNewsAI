@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:12:40.740442+00:00",
+  "generated_at": "2026-11-30T18:13:50.446491+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 9,
-      "inserted": 9,
+      "parsed": 8,
+      "inserted": 8,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "A Como dal 17 dicembre apre un nuovo hotel 4 stelle. “Allegro e irriverente”, sarà molto diverso dagli altri",
+      "url": "https://comozero.it/attualita/a-como-dal-17-dicembre-apre-un-nuovo-hotel-4-stelle-allegro-e-irriverente-sara-molto-diverso-dagli-altri",
+      "summary": "Como si prepara ad accogliere una ventata di energia pop e informale. Il prossimo 17 dicembre aprirà ufficialmente i battenti il Mama Shelter Lake Como, la seconda struttura italiana (costruita dalla storica azienda comasca Nessi&Majocchi) dell’anticonformista catena alberghiera francese nata a Parigi nel 2008 dall’intuizione della famiglia Trigano. Dopo il successo dell’esordio capitolino, il brand […] L'articolo A Como dal 17 dicembre apre un nuovo hotel 4 stelle. “Allegro e irriverente”, sarà molto diverso dagli altri proviene da ComoZero .",
+      "published_at": "2026-11-30T18:12:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Club comaschi, i live della settimana",
+      "url": "https://www.ciaocomo.it/2026/11/30/club-comaschi-i-live-della-settimana/349144",
+      "summary": "Tutto quello che Como e provincia hanno da offrire: tanti i concerti e le serate di musica dal vivo in programma The post Club comaschi, i live della settimana appeared first on CiaoComo .",
+      "published_at": "2026-11-30T17:30:10+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Mezzo secolo di ‘ndrangheta nel Comasco: cinque storie per capire come la mafia ha messo radici",
       "url": "https://comozero.it/attualita/mezzo-secolo-di-ndrangheta-nel-comasco-cinque-storie-per-capire-come-la-mafia-ha-messo-radici",
@@ -84,9 +112,9 @@
       ]
     },
     {
-      "title": "Auto fuori strada a La Bellaria di Carpaneto, interviene l’elisoccorso",
+      "title": "Auto fuori strada a La Bellaria di Carpaneto, grave un uomo di 70 anni",
       "url": "https://www.piacenzasera.it/2026/11/auto-fuori-strada-a-la-bellaria-di-carpaneto-interviene-lelisoccorso/672941",
-      "summary": "Grave incidente nel pomeriggio a Carpaneto: un uomo è stato trasportato in gravi condizioni a Parma The post Auto fuori strada a La Bellaria di Carpaneto, interviene l’elisoccorso appeared first on piacenzasera.it .",
+      "summary": "Grave incidente nel pomeriggio a Carpaneto: un uomo è stato trasportato in gravi condizioni a Parma The post Auto fuori strada a La Bellaria di Carpaneto, grave un uomo di 70 anni appeared first on piacenzasera.it .",
       "published_at": "2026-11-30T16:40:39+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
@@ -128,10 +156,10 @@
       ]
     },
     {
-      "title": "Club comaschi, i live della settimana",
-      "url": "https://www.ciaocomo.it/2026/11/30/club-comaschi-i-live-della-settimana/349144",
-      "summary": "Tutto quello che Como e provincia hanno da offrire: tanti i concerti e le serate di musica dal vivo in programma The post Club comaschi, i live della settimana appeared first on CiaoComo .",
-      "published_at": "2026-11-30T16:00:10+00:00",
+      "title": "Candelight, il Natale si accende nella Sala Bianca del Teatro Sociale di Como",
+      "url": "https://www.ciaocomo.it/2026/11/30/candelight-il-natale-si-accende-nella-sala-bianca-del-teatro-sociale-di-como/349204",
+      "summary": "Musiche natalizie e 100 candele accese, gli appuntamenti sono in programma il 19 e il 27 dicembre The post Candelight, il Natale si accende nella Sala Bianca del Teatro Sociale di Como appeared first on CiaoComo .",
+      "published_at": "2026-11-30T16:00:20+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -296,40 +324,12 @@
       ]
     },
     {
-      "title": "“Fuori dalla stanza”, a Como un incontro per prevenire la dispersione scolastica e il ritiro sociale",
-      "url": "https://www.ciaocomo.it/2026/11/30/fuori-dalla-stanza-a-como-un-incontro-per-prevenire-la-dispersione-scolastica-e-il-ritiro-sociale/349173",
-      "summary": "La Fondazione Castellini ospiterà un appuntamento rivolto a genitori, educatori e famiglie per imparare a riconoscere i segnali di disagio delle nuove generazioni The post “Fuori dalla stanza”, a Como un incontro per prevenire la dispersione scolastica e il ritiro sociale appeared first on CiaoComo .",
-      "published_at": "2026-11-30T13:42:58+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, stop ai video in Consiglio comunale e per i giornalisti decide il presidente. Nessi presenta 5 emendamenti: “Libertà di stampa a rischio”",
       "url": "https://comozero.it/politica/1-como-stop-ai-video-in-consiglio-comunale-per-i-giornalisti-decide-il-presidente-e-niente-tagli-ai-video-nessi-presenta-5-emendamenti-liberta-di-stampa-a-rischio",
       "summary": "Niente riprese autonome con gli smartphone da parte del pubblico, giornalisti tenuti a una comunicazione preventiva al presidente del Consiglio comunale e possibilità di interrompere le registrazioni ufficiali in caso di disordini in aula. Sono alcuni dei punti più contestati del nuovo regolamento sul tema della registrazione audiovisiva delle sedute consiliari, che approda questa sera, […] L'articolo Como, stop ai video in Consiglio comunale e per i giornalisti decide il presidente. Nessi presenta 5 emendamenti: “Libertà di stampa a rischio” proviene da ComoZero .",
       "published_at": "2026-11-30T13:02:29+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A CiaoComo di mattina presentazione della mostra “Sala del tesoro di Como” con l’assessore Colombo",
-      "url": "https://www.ciaocomo.it/2026/11/30/a-ciaocomo-di-mattina-presentazione-della-mostra-sala-del-tesoro-di-como-con-lassessore-colombo/349169",
-      "summary": "The post A CiaoComo di mattina presentazione della mostra “Sala del tesoro di Como” con l’assessore Colombo appeared first on CiaoComo .",
-      "published_at": "2026-11-30T13:01:57+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -400,22 +400,6 @@
       "published_at": "2026-11-30T10:52:21+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
-      "title": "Como, sgominata banda di ladri: in un anno 12 colpi",
-      "url": "https://comozero.it/cronaca/como-sgominata-banda-di-ladri-in-un-anno-12-colpi",
-      "summary": "Un’operazione della Squadra Mobile della Questura di Como ha portato al fermo di cinque persone ritenute responsabili di una serie di furti e tentati furti in abitazione messi a segno nel corso del mese di novembre in diverse località della provincia. L’indagine, coordinata dalla Procura di Como e da quella di Busto Arsizio per le […] L'articolo Como, sgominata banda di ladri: in un anno 12 colpi proviene da ComoZero .",
-      "published_at": "2026-11-30T10:09:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como",
         "fm"
