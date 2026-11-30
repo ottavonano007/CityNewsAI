@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:14:14.516893+00:00",
+  "generated_at": "2026-11-30T13:35:10.759256+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
@@ -28,12 +28,84 @@
   ],
   "articles": [
     {
-      "title": "Como, quattro nuovissime ambulanze della Croce Rossa per il 118",
-      "url": "https://comozero.it/sanita/como-quattro-nuovissime-ambulanze-della-croce-rossa-per-il-118",
-      "summary": "La Croce Rossa Italiana – Comitato di Como amplia la propria dotazione destinata al servizio di emergenza-urgenza 118 con l’impiego di quattro nuovi mezzi, messi a disposizione nell’ambito della convenzione con l’Agenzia Regionale Emergenza Urgenza (AREU). I veicoli saranno distribuiti tra le due sedi operative del Comitato: due alla sede di Como e altrettanti a […] L'articolo Como, quattro nuovissime ambulanze della Croce Rossa per il 118 proviene da ComoZero .",
-      "published_at": "2026-11-30T12:07:26+00:00",
+      "title": "Como, stop ai video in Consiglio comunale e per i giornalisti decide il presidente. Nessi presenta 5 emendamenti: “Libertà di stampa a rischio”",
+      "url": "https://comozero.it/politica/1-como-stop-ai-video-in-consiglio-comunale-per-i-giornalisti-decide-il-presidente-e-niente-tagli-ai-video-nessi-presenta-5-emendamenti-liberta-di-stampa-a-rischio",
+      "summary": "Niente riprese autonome con gli smartphone da parte del pubblico, giornalisti tenuti a una comunicazione preventiva al presidente del Consiglio comunale e possibilità di interrompere le registrazioni ufficiali in caso di disordini in aula. Sono alcuni dei punti più contestati del nuovo regolamento sul tema della registrazione audiovisiva delle sedute consiliari, che approda questa sera, […] L'articolo Como, stop ai video in Consiglio comunale e per i giornalisti decide il presidente. Nessi presenta 5 emendamenti: “Libertà di stampa a rischio” proviene da ComoZero .",
+      "published_at": "2026-11-30T13:02:29+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A CiaoComo di mattina presentazione della mostra “Sala del tesoro di Como” con l’assessore Colombo",
+      "url": "https://www.ciaocomo.it/2026/11/30/a-ciaocomo-di-mattina-presentazione-della-mostra-sala-del-tesoro-di-como-con-lassessore-colombo/349169",
+      "summary": "The post A CiaoComo di mattina presentazione della mostra “Sala del tesoro di Como” con l’assessore Colombo appeared first on CiaoComo .",
+      "published_at": "2026-11-30T13:01:57+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il presepe “leonardesco” di Crevenna nell’Arcivescovado di Milano: sarà inaugurato da monsignor Delpini",
+      "url": "https://www.ciaocomo.it/2026/11/30/il-presepe-leonardesco-di-crevenna-nellarcivescovado-di-milano-sara-inaugurato-da-monsignor-delpini/349155",
+      "summary": "La Natività realizzata dagli artigiani erbesi anticipa la nuova edizione di “Crevenna Borgo dei Presepi”, al via nel giorno dell’Immacolata con la riapertura dello storico presepe in movimento The post Il presepe “leonardesco” di Crevenna nell’Arcivescovado di Milano: sarà inaugurato da monsignor Delpini appeared first on CiaoComo .",
+      "published_at": "2026-11-30T12:51:35+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "Croce Rossa di Como, quattro nuove ambulanze per il servizio di emergenza-urgenza",
+      "url": "https://www.ciaocomo.it/2026/11/30/croce-rossa-di-como-quattro-nuove-ambulanze-per-il-servizio-di-emergenza-urgenza/349153",
+      "summary": "I mezzi, operativi in convenzione con AREU, saranno distribuiti nelle due sedi del Comitato per garantire una copertura capillare del territorio The post Croce Rossa di Como, quattro nuove ambulanze per il servizio di emergenza-urgenza appeared first on CiaoComo .",
+      "published_at": "2026-11-30T12:44:24+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“L’Europa deve avere più coraggio”, l’ex presidente del consiglio Gentiloni in Cattolica",
+      "url": "https://www.piacenzasera.it/2026/11/leuropa-deve-avere-piu-coraggio-lex-presidente-del-consiglio-gentiloni-in-cattolica/672855",
+      "summary": "Ospite dalla Facoltà di Economia e Giurisprudenza dell’Università Cattolica di Piacenza, Gentiloni ha presentato il suo libro “Diventare una potenza. Istruzioni per una rivoluzione europea” The post “L’Europa deve avere più coraggio”, l’ex presidente del consiglio Gentiloni in Cattolica appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T12:33:21+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza",
+        "pz"
+      ],
+      "territory_codes": [
+        "PC",
+        "PZ"
+      ]
+    },
+    {
+      "title": "Como, il Concerto di Natale in San Fedele celebra i quindici anni di Erone",
+      "url": "https://www.ciaocomo.it/2026/11/30/como-il-concerto-di-natale-in-san-fedele-celebra-i-quindici-anni-di-erone/349132",
+      "summary": "Martedì 8 dicembre il maestro Andrea Colzani dirigerà musiche di Vivaldi, Bach e Händel a sostegno dei progetti dell’associazione impegnata nell’assistenza ai pazienti oncologici The post Como, il Concerto di Natale in San Fedele celebra i quindici anni di Erone appeared first on CiaoComo .",
+      "published_at": "2026-11-30T12:30:37+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -46,20 +118,6 @@
       "url": "https://comozero.it/attualita/como-audi-sul-parcheggio-senza-pagare-11-multe-da-giugno-comune-pronto-a-demolirla",
       "summary": "La Polizia Locale di Como ha avviato la procedura per la rimozione e addirittura la demolizione di un’Audi A4 con targa rumena ferma da oltre 60 giorni su un parcheggio a pagamento in viale Innocenzo XI (foto in copertina di repertorio). Il proprietario, residente all’estero e risultato irreperibile, ha ora 60 giorni di tempo per […] L'articolo Como, Audi nel parcheggio blu senza pagare: 11 multe da giugno, Comune pronto a demolirla proviene da ComoZero .",
       "published_at": "2026-11-30T12:03:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori”",
-      "url": "https://comozero.it/attualita/lago-di-como-i-giganteschi-investimenti-non-sono-tutto-la-vera-ricchezza-sono-le-famiglie-di-albergatori",
-      "summary": "Grande partecipazione all’assemblea 2026 di Confcommercio Como. Al centro il valore delle famiglie alberghiere, il confronto con i grandi investimenti internazionali e le prospettive dell’ospitalità lariana. Le famiglie che hanno costruito la storia dell’ospitalità sul Lago di Como, il confronto con i grandi investimenti internazionali e il ruolo delle nuove generazioni. Sono stati questi i […] L'articolo Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori” proviene da ComoZero .",
-      "published_at": "2026-11-30T11:58:09+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -95,6 +153,20 @@
       ],
       "territory_codes": [
         "MI"
+      ]
+    },
+    {
+      "title": "Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori”",
+      "url": "https://comozero.it/attualita/lago-di-como-i-giganteschi-investimenti-non-sono-tutto-la-vera-ricchezza-sono-le-famiglie-di-albergatori",
+      "summary": "Grande partecipazione all’assemblea 2026 di Confcommercio Como. Al centro il valore delle famiglie alberghiere, il confronto con i grandi investimenti internazionali e le prospettive dell’ospitalità lariana. Le famiglie che hanno costruito la storia dell’ospitalità sul Lago di Como, il confronto con i grandi investimenti internazionali e il ruolo delle nuove generazioni. Sono stati questi i […] L'articolo Lago di Como, i giganteschi investimenti non sono tutto: “La vera ricchezza sono le famiglie di albergatori” proviene da ComoZero .",
+      "published_at": "2026-11-30T11:08:09+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -141,22 +213,6 @@
       "territory_codes": [
         "CO",
         "FM"
-      ]
-    },
-    {
-      "title": "Al Beltrametti Piacenza Rugby torna alla vittoria contro Livorno (22-19)",
-      "url": "https://www.piacenzasera.it/2026/11/al-beltrametti-piacenza-rugby-torna-alla-vittoria-contro-livorno-22-19/672775",
-      "summary": "Il pubblico abbastanza numeroso a fine partita sarà soddisfatto dello spettacolo che gli è stato offerto The post Al Beltrametti Piacenza Rugby torna alla vittoria contro Livorno (22-19) appeared first on piacenzasera.it .",
-      "published_at": "2026-11-30T10:05:48+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "li",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "LI",
-        "PC"
       ]
     },
     {
@@ -260,34 +316,6 @@
       ]
     },
     {
-      "title": "Anso e Fondazione Italia Digitale, a Genova la prima iniziativa nell’ambito del protocollo di collaborazione",
-      "url": "https://www.ciaocomo.it/2026/11/30/anso-e-fondazione-italia-digitale-a-genova-la-prima-iniziativa-nellambito-del-protocollo-di-collaborazione/349102",
-      "summary": "Al convegno “Le città del possibile” un primo momento di confronto tra informazione, innovazione e trasformazione digitale The post Anso e Fondazione Italia Digitale, a Genova la prima iniziativa nell’ambito del protocollo di collaborazione appeared first on CiaoComo .",
-      "published_at": "2026-11-30T08:00:45+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "ge"
-      ],
-      "territory_codes": [
-        "GE"
-      ]
-    },
-    {
-      "title": "Film e proiezioni, cosa vedere al cinema",
-      "url": "https://www.ciaocomo.it/2026/11/30/film-e-proiezioni-cosa-vedere-al-cinema/349105",
-      "summary": "Proiezioni, prime visioni e cineforum in programma nei cinema cittadini: cosa offre il grande schermo a Como e dintorni The post Film e proiezioni, cosa vedere al cinema appeared first on CiaoComo .",
-      "published_at": "2026-11-30T07:00:05+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "La Campi Reali interrompe la striscia a punti: Acqui Terme vince 3-1",
       "url": "https://primacomo.it/sport/la-campi-reali-interrompe-la-striscia-a-punti-acqui-terme-vince-3-1",
       "summary": "Si interrompe ad Acqui Terme la striscia consecutiva di partite a punti per la Campi Reali Cantù, che perde per 3-1 contro la Negrini CTE nel match conclusosi poco fa nel Palazzetto dello Sport di Valenza. I ragazzi di Coach Tommaso Invernici sono bravi a ribaltare un secondo set nel quale hanno rincorso fino al […] Continua la lettura di La Campi Reali interrompe la striscia a punti: Acqui Terme vince 3-1 sul portale Prima Como .",
@@ -315,6 +343,20 @@
       "territory_codes": [
         "CO",
         "RM"
+      ]
+    },
+    {
+      "title": "Como, quattro nuovissime ambulanze della Croce Rossa per il 118",
+      "url": "https://comozero.it/sanita/como-quattro-nuovissime-ambulanze-della-croce-rossa-per-il-118",
+      "summary": "La Croce Rossa Italiana – Comitato di Como amplia la propria dotazione destinata al servizio di emergenza-urgenza 118 con l’impiego di quattro nuovi mezzi, messi a disposizione nell’ambito della convenzione con l’Agenzia Regionale Emergenza Urgenza (AREU). I veicoli saranno distribuiti tra le due sedi operative del Comitato: due alla sede di Como e altrettanti a […] L'articolo Como, quattro nuovissime ambulanze della Croce Rossa per il 118 proviene da ComoZero .",
+      "published_at": "2026-11-30T05:07:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -380,20 +422,6 @@
       "published_at": "2026-11-29T18:48:33+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "L’americano innamorato di Como si candida a sindaco: la curiosa storia del californiano Adam",
-      "url": "https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam",
-      "summary": "Dopo lunghi mesi di riunioni, soffiate e di nomi già bruciati, la corsa alle prossime elezioni amministrative si è accesa in un sola mattinata. Ieri infatti – come raccontato qui e qui – i possibili candidati di centro destra e centro sinistra si sono – in parte – palesati. Questa la realtà politica – come […] L'articolo L’americano innamorato di Como si candida a sindaco: la curiosa storia del californiano Adam proviene da ComoZero .",
-      "published_at": "2026-11-29T16:01:26+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
