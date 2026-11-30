@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T13:35:10.759256+00:00",
+  "generated_at": "2026-11-30T15:18:18.759321+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 1,
-      "inserted": 1,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 9,
+      "inserted": 9,
       "ok": true
     },
     {
@@ -27,6 +27,76 @@
     }
   ],
   "articles": [
+    {
+      "title": "A Como il centrodestra serra i ranghi, Butti: “In 15 giorni il nome del candidato”. Nardone: “Rapinese è il passato”",
+      "url": "https://comozero.it/attualita/a-como-il-centrodestra-serra-i-ranghi-butti-in-15-giorni-il-nome-del-candidato-nardone-rapinese-e-il-passato",
+      "summary": "Il confronto con le categorie economiche, un programma condiviso e l’impegno a presentarsi uniti alle elezioni del 2027. La quarta edizione di Communis, domenica a Lariofiere, ha riunito rappresentanti delle istituzioni, del mondo produttivo e del centrodestra. E su tutto un paio di concetti chiari. Il primo esposto dal segretario cittadino di Fratelli d’Italia Alessandro […] L'articolo A Como il centrodestra serra i ranghi, Butti: “In 15 giorni il nome del candidato”. Nardone: “Rapinese è il passato” proviene da ComoZero .",
+      "published_at": "2026-11-30T14:45:25+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Carabinieri, il generale Stefano Spagnol è il nuovo comandante interregionale ‘Vittorio Veneto’",
+      "url": "https://www.piacenzasera.it/2026/11/carabinieri-il-generale-stefano-spagnol-e-il-nuovo-comandante-interregionale-vittorio-veneto/672877",
+      "summary": "A Padova la cerimonia di avvicendamento al vertice del Comando Interregionale “Vittorio Veneto” tra il Comandante cedente, Generale di Corpo d’Armata Pierangelo Iannotti, e il Comandante subentrante, Generale di Corpo d’Armata Stefano Spagnol The post Carabinieri, il generale Stefano Spagnol è il nuovo comandante interregionale ‘Vittorio Veneto’ appeared first on piacenzasera.it .",
+      "published_at": "2026-11-30T14:33:08+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pd"
+      ],
+      "territory_codes": [
+        "PD"
+      ]
+    },
+    {
+      "title": "Club comaschi, i live della settimana",
+      "url": "https://www.ciaocomo.it/2026/11/30/club-comaschi-i-live-della-settimana/349144",
+      "summary": "Tutto quello che Como e provincia hanno da offrire: tanti i concerti e le serate di musica dal vivo in programma The post Club comaschi, i live della settimana appeared first on CiaoComo .",
+      "published_at": "2026-11-30T14:30:10+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Controlli notturni a Como, 73 mezzi fermati e 38 multati. Giro di vite sui monopattini elettrici: 6 sanzioni",
+      "url": "https://comozero.it/cronaca/controlli-notturni-a-como-73-mezzi-fermati-e-38-multati-giro-di-vite-sui-monopattini-elettrici-6-sanzioni",
+      "summary": "Quattro pattuglie della Polizia Locale in campo dalle 21 alle 3 nell’ambito del progetto regionale SMART. Verifiche anche sui monopattini elettrici e nelle zone della città considerate più sensibili. Trentotto violazioni al Codice della Strada, 73 veicoli controllati e 37 conducenti sottoposti all’alcoltest, con un solo caso di positività. È il bilancio del servizio straordinario […] L'articolo Controlli notturni a Como, 73 mezzi fermati e 38 multati. Giro di vite sui monopattini elettrici: 6 sanzioni proviene da ComoZero .",
+      "published_at": "2026-11-30T14:12:30+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Fuori dalla stanza”, a Como un incontro per prevenire la dispersione scolastica e il ritiro sociale",
+      "url": "https://www.ciaocomo.it/2026/11/30/fuori-dalla-stanza-a-como-un-incontro-per-prevenire-la-dispersione-scolastica-e-il-ritiro-sociale/349173",
+      "summary": "La Fondazione Castellini ospiterà un appuntamento rivolto a genitori, educatori e famiglie per imparare a riconoscere i segnali di disagio delle nuove generazioni The post “Fuori dalla stanza”, a Como un incontro per prevenire la dispersione scolastica e il ritiro sociale appeared first on CiaoComo .",
+      "published_at": "2026-11-30T13:42:58+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, stop ai video in Consiglio comunale e per i giornalisti decide il presidente. Nessi presenta 5 emendamenti: “Libertà di stampa a rischio”",
       "url": "https://comozero.it/politica/1-como-stop-ai-video-in-consiglio-comunale-per-i-giornalisti-decide-il-presidente-e-niente-tagli-ai-video-nessi-presenta-5-emendamenti-liberta-di-stampa-a-rischio",
@@ -380,34 +450,6 @@
       "published_at": "2026-11-29T23:00:40+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, cadavere nel lago: scatta il recupero, indagini sull’identità",
-      "url": "https://comozero.it/cronaca/provincia-di-como-cadavere-nel-lago-scatta-il-recupero-indagini-sullidentita",
-      "summary": "Intervento di soccorso oggi pomeriggio a Carlazzo, lago del Piano per recuperare il corpo di una persona rinvenuta nel lago del Piano segnalata da un passante che ha dato l’allarme. Sul posto carabinieri di Menaggio che hanno chiesto l’ausilio delle squadre Vigili del Fuoco di Menaggio e specialistiche di Como con i soccorritori fluviali arrivati […] L'articolo Provincia di Como, cadavere nel lago: scatta il recupero, indagini sull’identità proviene da ComoZero .",
-      "published_at": "2026-11-29T21:46:36+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Follia di Kolo Muani e perle di Nico Paz e Douvikas: super tris del Como ai danni della Juve",
-      "url": "https://comozero.it/sport/como-juventus-la-cronaca-della-partita-in-diretta-3",
-      "summary": "COMO-JUVENTUS 3-0 Il Como si conferma grande nella notte del Sinigaglia e non sbaglia l’appuntamento contro la Juventus. I lariani, rimasti in superiorità numerica dopo soli 5′ minuti, faticano nel primo tempo, ma la risolvono con Nico Paz e con la doppietta di Douvikas. L’episodio che cambia la storia della gara del lago arriva dopo […] L'articolo Follia di Kolo Muani e perle di Nico Paz e Douvikas: super tris del Como ai danni della Juve proviene da ComoZero .",
-      "published_at": "2026-11-29T19:01:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
