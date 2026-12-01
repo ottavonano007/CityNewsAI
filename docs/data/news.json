@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:09:59.121055+00:00",
+  "generated_at": "2026-12-01T22:03:07.845071+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -350,20 +350,6 @@
       "published_at": "2026-12-01T09:59:50+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, super lavoro per la polizia: arrestato un 20enne per tentato furto di una bici e denunciato un 35enne per porto abusivo di armi",
-      "url": "https://comozero.it/attualita/como-super-lavoro-per-la-polizia-arrestato-un-20enne-per-tentato-furto-di-una-bici-e-denunciato-un-35enne-per-porto-abusivo-di-armi",
-      "summary": "Domenica mattina movimentata per la Squadra Volante della Questura, impegnata in due distinti interventi che hanno portato all’arresto di un ventenne per tentato furto aggravato e alla denuncia di un trentacinquenne per detenzione di droga e porto abusivo di armi. Il primo episodio si è verificato intorno alle 11.30, dopo la segnalazione di un passante […] L'articolo Como, super lavoro per la polizia: arrestato un 20enne per tentato furto di una bici e denunciato un 35enne per porto abusivo di armi proviene da ComoZero .",
-      "published_at": "2026-12-01T09:12:27+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
