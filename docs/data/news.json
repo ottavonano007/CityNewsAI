@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:05:51.240223+00:00",
+  "generated_at": "2026-12-01T20:09:59.121055+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 8,
-      "inserted": 8,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, più di 580mila euro dalle multe in ottobre (100mila solo da auto straniere). Riscuotere tutto? Difficile",
+      "url": "https://comozero.it/attualita/como-piu-di-580mila-euro-dalle-multe-in-ottobre-100mila-euro-solo-da-auto-straniere-riscuotere-tutto-difficile",
+      "summary": "Due documenti della Polizia locale registrano 582.935 euro di sanzioni per violazioni al Codice della strada, tra utenza italiana e veicoli immatricolati all’estero. A questi si aggiungono altri 4.966 euro per infrazioni ai regolamenti comunali. Nel complesso, gli atti sono 8.145 Oltre 8mila atti in un mese, una media di circa 263 al giorno. È […] L'articolo Como, più di 580mila euro dalle multe in ottobre (100mila solo da auto straniere). Riscuotere tutto? Difficile proviene da ComoZero .",
+      "published_at": "2026-12-01T19:14:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, la tassa di soggiorno stanga tutti e di più. E Rapinese annuncia altri rincari per le case vacanza",
       "url": "https://comozero.it/attualita/como-la-tassa-di-soggiorno-stanga-tutti-e-di-piu-e-rapinese-annuncia-altri-rincari-per-le-case-vacanza",
@@ -330,20 +344,6 @@
       ]
     },
     {
-      "title": "La Polizia rintraccia il conducente del Tir che ha investito il motociclista comasco sull’Autolaghi: denunciato",
-      "url": "https://www.ciaocomo.it/2026/12/01/la-polizia-rintraccia-il-conducente-del-tir-che-ha-investito-il-motociclista-comasco-sullautolaghi-denunciato/349274",
-      "summary": "Lo choc di parenti ed amici di Carlo Negretti. Commerciante noto per la sua attività in centro, le modalità dello schianto ancora da ricostruire con precisione. The post La Polizia rintraccia il conducente del Tir che ha investito il motociclista comasco sull’Autolaghi: denunciato appeared first on CiaoComo .",
-      "published_at": "2026-12-01T10:06:42+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Natale nell’OltreLario, cinque appuntamenti tra musica, magia e tradizioni: si parte il 5 dicembre",
       "url": "https://primacomo.it/tempo-libero/eventi/natale-nelloltrelario-cinque-appuntamenti-tra-musica-magia-e-tradizioni-si-parte-il-5-dicembre",
       "summary": "Dal 5 al 20 dicembre 2026 Erba, Albavilla, Magreglio, Proserpio e Lasnigo ospitano una rassegna diffusa dedicata a bambini e famiglie. In programma concerti, spettacoli, laboratori e animazioni: tutti gli eventi sono gratuiti. Cinque Comuni, cinque appuntamenti e un unico filo conduttore: vivere l’atmosfera natalizia riscoprendo i paesi e i loro spazi di comunità. Dal […] Continua la lettura di Natale nell’OltreLario, cinque appuntamenti tra musica, magia e tradizioni: si parte il 5 dicembre sul portale Prima Como .",
@@ -362,20 +362,6 @@
       "url": "https://comozero.it/attualita/como-super-lavoro-per-la-polizia-arrestato-un-20enne-per-tentato-furto-di-una-bici-e-denunciato-un-35enne-per-porto-abusivo-di-armi",
       "summary": "Domenica mattina movimentata per la Squadra Volante della Questura, impegnata in due distinti interventi che hanno portato all’arresto di un ventenne per tentato furto aggravato e alla denuncia di un trentacinquenne per detenzione di droga e porto abusivo di armi. Il primo episodio si è verificato intorno alle 11.30, dopo la segnalazione di un passante […] L'articolo Como, super lavoro per la polizia: arrestato un 20enne per tentato furto di una bici e denunciato un 35enne per porto abusivo di armi proviene da ComoZero .",
       "published_at": "2026-12-01T09:12:27+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, ok a 6,4 milioni di opere pubbliche: 3 campi da beach volley, lavori al Faro Voltiano e nuova pavimentazione a lago",
-      "url": "https://comozero.it/attualita/como-ok-a-64-milioni-di-opere-pubbliche-3-campi-da-beach-volley-lavori-al-faro-voltiano-e-nuova-pavimentazione-a-lago",
-      "summary": "Il consiglio comunale di Como ha approvato ieri sera il terzo aggiornamento 2026 del Programma Triennale dei Lavori Pubblici 2026-2028. Il documento è stato illustrato dall’assessore ai Lavori pubblici, Maurizio Ciabattoni, che ha specificato come il programma originario venga incrementato di 6,4 milioni portandolo dai 12 precedenti a oltre 19. Gli interventi principali: viale Mafalda […] L'articolo Como, ok a 6,4 milioni di opere pubbliche: 3 campi da beach volley, lavori al Faro Voltiano e nuova pavimentazione a lago proviene da ComoZero .",
-      "published_at": "2026-12-01T09:11:15+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
