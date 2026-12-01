@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:30:44.860821+00:00",
+  "generated_at": "2026-12-01T09:51:38.113262+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 8,
-      "inserted": 8,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -28,9 +28,239 @@
   ],
   "articles": [
     {
-      "title": "Il CPAE premia i vincitori del Challenge di regolarità e celebra il 2026 nel pranzo sociale",
+      "title": "Como, super lavoro per la polizia: arrestato un 20enne per tentato furto di una bici e denunciato un 35enne per porto abusivo di armi",
+      "url": "https://comozero.it/attualita/como-super-lavoro-per-la-polizia-arrestato-un-20enne-per-tentato-furto-di-una-bici-e-denunciato-un-35enne-per-porto-abusivo-di-armi",
+      "summary": "Domenica mattina movimentata per la Squadra Volante della Questura, impegnata in due distinti interventi che hanno portato all’arresto di un ventenne per tentato furto aggravato e alla denuncia di un trentacinquenne per detenzione di droga e porto abusivo di armi. Il primo episodio si è verificato intorno alle 11.30, dopo la segnalazione di un passante […] L'articolo Como, super lavoro per la polizia: arrestato un 20enne per tentato furto di una bici e denunciato un 35enne per porto abusivo di armi proviene da ComoZero .",
+      "published_at": "2026-12-01T09:12:27+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, ok a 6,4 milioni di opere pubbliche: 3 campi da beach volley, lavori al Faro Voltiano e nuova pavimentazione a lago",
+      "url": "https://comozero.it/attualita/como-ok-a-64-milioni-di-opere-pubbliche-3-campi-da-beach-volley-lavori-al-faro-voltiano-e-nuova-pavimentazione-a-lago",
+      "summary": "Il consiglio comunale di Como ha approvato ieri sera il terzo aggiornamento 2026 del Programma Triennale dei Lavori Pubblici 2026-2028. Il documento è stato illustrato dall’assessore ai Lavori pubblici, Maurizio Ciabattoni, che ha specificato come il programma originario venga incrementato di 6,4 milioni portandolo dai 12 precedenti a oltre 19. Gli interventi principali: viale Mafalda […] L'articolo Como, ok a 6,4 milioni di opere pubbliche: 3 campi da beach volley, lavori al Faro Voltiano e nuova pavimentazione a lago proviene da ComoZero .",
+      "published_at": "2026-12-01T09:11:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, educare al rispetto e alla parità: a Villa Gallia un convegno sul ruolo della scuola",
+      "url": "https://www.ciaocomo.it/2026/12/01/como-educare-al-rispetto-e-alla-parita-a-villa-gallia-un-convegno-sul-ruolo-della-scuola/349236",
+      "summary": "L'esperienza del CFP Padri Somaschi sulla certificazione di genere e un progetto formativo dedicato al linguaggio e alle relazioni, con il coinvolgimento diretto di ragazze e ragazzi The post Como, educare al rispetto e alla parità: a Villa Gallia un convegno sul ruolo della scuola appeared first on CiaoComo .",
+      "published_at": "2026-12-01T08:45:30+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Ad Erba il Natale fa squadra: 44 realtà del territorio unite per un mese di eventi",
+      "url": "https://primacomo.it/tempo-libero/ad-erba-il-natale-fa-squadra-44-realta-del-territorio-unite-per-un-mese-di-eventi",
+      "summary": "Un Natale fatto di incontri, laboratori, musica e iniziative solidali, ma soprattutto di collaborazione. A Erba la Rete Confluenze mette insieme 44 realtà del Terzo settore per accompagnare il territorio durante le feste con un calendario di appuntamenti che coinvolge famiglie, bambini e cittadini di diverse generazioni. Il programma, presentato il 30 novembre 2026 nella […] Continua la lettura di Ad Erba il Natale fa squadra: 44 realtà del territorio unite per un mese di eventi sul portale Prima Como .",
+      "published_at": "2026-12-01T08:41:08+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“A rincorrere dinosauri”, al Teatro Sociale di Como la disabilità raccontata attraverso il cinema",
+      "url": "https://www.ciaocomo.it/2026/12/01/a-rincorrere-dinosauri-al-teatro-sociale-di-como-la-disabilita-raccontata-attraverso-il-cinema/349122",
+      "summary": "Per la Giornata internazionale delle persone con disabilità, il videomaggio di Mario Bianchi invita a superare stereotipi e pregiudizi, riconoscendo l’unicità di ogni individuo The post “A rincorrere dinosauri”, al Teatro Sociale di Como la disabilità raccontata attraverso il cinema appeared first on CiaoComo .",
+      "published_at": "2026-12-01T08:30:39+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Discoteca senza licenze: multe per 2.300 euro e attività sospesa",
+      "url": "https://primacomo.it/cronaca/fino-mornasco-discoteca-senza-licenze-multe-per-2-300-euro-e-attivita-sospesa",
+      "summary": "Un locale utilizzato come discoteca e night club operava senza le licenze necessarie per il pubblico spettacolo e la somministrazione di alimenti e bevande. È quanto emerso dai controlli della Polizia di Stato in un esercizio pubblico di Fino Mornasco, dove il gestore ha ricevuto quattro sanzioni amministrative per un importo complessivo di circa 2.300 […] Continua la lettura di Discoteca senza licenze: multe per 2.300 euro e attività sospesa sul portale Prima Como .",
+      "published_at": "2026-12-01T08:28:13+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Provincia di Como, la discoteca era aperta ma senza autorizzazione: locale chiuso e multa",
+      "url": "https://comozero.it/attualita/provincia-di-como-la-discoteca-era-aperta-ma-senza-autorizzazione-locale-chiuso-e-multa",
+      "summary": "Era aperta al pubblico nonostante il Comune avesse già respinto per ben due volte le richieste di autorizzazione. Si è conclusa con un provvedimento di cessazione dell’attività e multe per oltre duemila euro l’operazione della Polizia di Stato in una discoteca e night club di Fino Mornasco. Il blitz è scattato nell’ambito dei controlli amministrativi […] L'articolo Provincia di Como, la discoteca era aperta ma senza autorizzazione: locale chiuso e multa proviene da ComoZero .",
+      "published_at": "2026-12-01T08:21:14+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Harlem Globetrotters: il “Rivalry Tour” arriva a Cantù",
+      "url": "https://primacomo.it/attualita/harlem-globetrotters-il-rivalry-tour-arriva-a-cantu",
+      "summary": "Le sfide si fanno più dure per gli Harlem Globetrotters. Con il Rivalry Tour, parte del nuovo tour mondiale 2027, la squadra che ha inventato la cultura del basket arriva a Cantù venerdì 2 aprile 2027 alla Cantù Arena, prima delle otto tappe italiane in programma dal 2 all’11 aprile, da Cantù a Bari. Il […] Continua la lettura di Harlem Globetrotters: il “Rivalry Tour” arriva a Cantù sul portale Prima Como .",
+      "published_at": "2026-12-01T08:19:14+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "ba",
+        "como"
+      ],
+      "territory_codes": [
+        "BA",
+        "CO"
+      ]
+    },
+    {
+      "title": "Congresso nazionale Anpas, medaglia d’oro alla Croce Bianca di Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/congresso-nazionale-anpas-medaglia-doro-alla-croce-bianca-di-piacenza/672987",
+      "summary": "Paolo Rebecchi entra nel consiglio nazionale di Anpas The post Congresso nazionale Anpas, medaglia d’oro alla Croce Bianca di Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-01T07:58:37+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Brogeda, oltre tre chili di cocaina ed eroina nello zaino: arrestato un giovane corriere",
+      "url": "https://www.ciaocomo.it/2026/12/01/brogeda-oltre-tre-chili-di-cocaina-ed-eroina-nello-zaino-arrestato-un-giovane-corriere/349217",
+      "summary": "Viaggiava su un pullman proveniente dal Belgio e diretto a Milano. A insospettire i finanzieri le risposte evasive sul contenuto del bagaglio The post Brogeda, oltre tre chili di cocaina ed eroina nello zaino: arrestato un giovane corriere appeared first on CiaoComo .",
+      "published_at": "2026-12-01T07:39:19+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "Arrestato corriere con 260 ovuli di cocaina ed eroina",
+      "url": "https://primacomo.it/cronaca/arrestato-corriere-con-260-ovuli-di-cocaina-ed-eroina",
+      "summary": "Il personale dell’Agenzia delle Dogane e dei Monopoli in servizio presso il Distaccamento locale di Ponte Chiasso e i militari del Gruppo della Guardia di finanza di Ponte Chiasso hanno arrestato un giovane viaggiatore a bordo di un pullman proveniente dal Belgio e diretto a Milano. All’interno di un piccolo zainetto in possesso del giovane […] Continua la lettura di Arrestato corriere con 260 ovuli di cocaina ed eroina sul portale Prima Como .",
+      "published_at": "2026-12-01T07:35:42+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como",
+        "mi"
+      ],
+      "territory_codes": [
+        "CO",
+        "MI"
+      ]
+    },
+    {
+      "title": "Settimana del Parkinson 2026: il Web Congress chiude sette giorni di ascolto",
+      "url": "https://primacomo.it/sanita/settimana-del-parkinson-2026-il-web-congress-chiude-sette-giorni-di-ascolto",
+      "summary": "Si è conclusa sabato 28 novembre la Settimana del Parkinson 2026, l’iniziativa promossa dalla Fondazione Pezzoli per la Malattia di Parkinson ETS in collaborazione con l’ASST Gaetano Pini-CTO di Milano, che per sei giorni ha trasformato il Centro Parkinson dell’Ospedale CTO in un punto di riferimento per l’informazione, il confronto e il sostegno dedicati a […] Continua la lettura di Settimana del Parkinson 2026: il Web Congress chiude sette giorni di ascolto sul portale Prima Como .",
+      "published_at": "2026-12-01T07:30:33+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como",
+        "mi"
+      ],
+      "territory_codes": [
+        "CO",
+        "MI"
+      ]
+    },
+    {
+      "title": "La ‘Ndrangheta nel Comasco in cinque storie",
+      "url": "https://primacomo.it/attualita/la-ndrangheta-nel-comasco-in-cinque-storie",
+      "summary": "Venerdì 4 dicembre, alle 9.30, presso la Sala convegni Giovanni Zampese della BCC Cantù, via Unità d’Italia 11, si terrà l’incontro “Cinque persone, cinque storie. 50 anni di ’ndrangheta nel Comasco”, sulla presenza e il radicamento della criminalità organizzata nel territorio comasco, promosso dal Comune di Cantù – Consulta Permanente sulla Sicurezza e Legalità, in […] Continua la lettura di La ‘Ndrangheta nel Comasco in cinque storie sul portale Prima Como .",
+      "published_at": "2026-12-01T07:26:44+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Viaggiava dal Belgio a Milano con 260 ovuli di cocaina ed eroina nello zaino: fermato in dogana",
+      "url": "https://comozero.it/attualita/viaggiava-dal-belgio-a-milano-con-260-ovuli-di-cocaina-ed-eroina-nello-zaino-fermato-in-dogana",
+      "summary": "Oltre tre chili di droga nascosti in un piccolo zainetto, pronti per essere ingeriti e superare indisturbati la frontiera. È quanto hanno scoperto nei giorni scorsi i funzionari dell’Agenzia delle Dogane e dei Monopoli (ADM) e i militari della Guardia di finanza al valico di Ponte Chiasso, dove un giovane passeggero è stato arrestato con […] L'articolo Viaggiava dal Belgio a Milano con 260 ovuli di cocaina ed eroina nello zaino: fermato in dogana proviene da ComoZero .",
+      "published_at": "2026-12-01T07:19:13+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "Tir investe e uccide un motociclista, poi prosegue la corsa",
+      "url": "https://primacomo.it/cronaca/tir-investe-e-uccide-un-motociclista-poi-prosegue-la-corsa",
+      "summary": "Dramma nel tardo pomeriggio di lunedì nei pressi del valico di Brogeda dove è morto un motocilista dopo un impatto con un Tir che ha proseguito la corsa Il dramma Alle 18:55 circa, i Vigili del fuoco della sede centrale di via Valleggio sono intervenuti sull’autostrada A9, in direzione del confine di Stato, nei pressi […] Continua la lettura di Tir investe e uccide un motociclista, poi prosegue la corsa sul portale Prima Como .",
+      "published_at": "2026-12-01T07:18:56+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Le parole di Fabregas e la vittoria della destra in Spagna. “Polemica che non ha ragione di esistere”",
+      "url": "https://comozero.it/attualita/le-parole-di-fabregas-e-la-vittoria-della-destra-in-spagna-polemica-che-non-ha-ragione-di-esistere",
+      "summary": "Nelle ultime ore l’allenatore del Como, Cesc Fabregas, è finito al centro di una polemica nata da alcune frasi pronunciate dopo la vittoria di domenica scorsa contro la Juventus. Commentando ai microfoni di Rai Sport la sconfitta della Spagna contro l’Italia in Coppa Davis, il tecnico del lariani si era espresso così: “Con la vittoria […] L'articolo Le parole di Fabregas e la vittoria della destra in Spagna. “Polemica che non ha ragione di esistere” proviene da ComoZero .",
+      "published_at": "2026-12-01T07:01:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Cpae premia i vincitori del Challenge di regolarità e celebra il 2026 nel pranzo sociale",
       "url": "https://www.piacenzasera.it/2026/12/il-cpae-premia-i-vincitori-del-challenge-di-regolarita-e-celebra-il-2026-nel-pranzo-sociale/672983",
-      "summary": "Premiazioni e bilancio di fine stagione per il Club Piacentino Automotoveicoli d’Epoca The post Il CPAE premia i vincitori del Challenge di regolarità e celebra il 2026 nel pranzo sociale appeared first on piacenzasera.it .",
+      "summary": "Premiazioni e bilancio di fine stagione per il Club Piacentino Automotoveicoli d’Epoca The post Cpae premia i vincitori del Challenge di regolarità e celebra il 2026 nel pranzo sociale appeared first on piacenzasera.it .",
       "published_at": "2026-12-01T05:00:33+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
@@ -62,6 +292,20 @@
       "published_at": "2026-11-30T23:49:55+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "L’originale Consorzio de Gli Ambulanti di Forte dei Marmi® a GIUSSANO domenica 6 dicembre",
+      "url": "https://primacomo.it/tempo-libero/loriginale-consorzio-de-gli-ambulanti-di-forte-dei-marmi-a-giussano-domenica-6-dicembre",
+      "summary": "A grandissima richiesta, dopo l’enorme successo dello scorso anno in città, ecco finalmente di nuovo tornare in Brianza, a GIUSSANO, Gli Ambulanti di Forte dei Marmi, le storiche bancarelle del mercato di qualità più famoso e amato d’Italia, quello autentico, originale e inconfondibile, che da anni richiama migliaia di visitatori in tutta la Penisola. Ogni […] Continua la lettura di L’originale Consorzio de Gli Ambulanti di Forte dei Marmi® a GIUSSANO domenica 6 dicembre sul portale Prima Como .",
+      "published_at": "2026-11-30T23:00:40+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
       "territory_ids": [
         "como"
       ],
@@ -210,70 +454,12 @@
       ]
     },
     {
-      "title": "Bicentenario Alessandro Volta, dalla Regione 500mila euro",
-      "url": "https://www.ciaocomo.it/2026/11/30/bicentenario-alessandro-volta-dalla-regione-500mila-euro/349189",
-      "summary": "Como e Pavia al centro del programma di investimenti per il recupero del patrimonio storico e la realizzazione di nuovi allestimenti museali permanenti The post Bicentenario Alessandro Volta, dalla Regione 500mila euro appeared first on CiaoComo .",
-      "published_at": "2026-11-30T16:24:03+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "pv"
-      ],
-      "territory_codes": [
-        "CO",
-        "PV"
-      ]
-    },
-    {
-      "title": "Artigianato, in 10 anni Cna continua a crescere. Crenna “Piacenza dimostra solidità e resilienza”",
-      "url": "https://www.piacenzasera.it/2026/11/artigianato-in-10-anni-cna-continua-a-crescere-crenna-piacenza-dimostra-solidita-e-resilienza/672930",
-      "summary": "In dieci anni 390mila attività e 2,8 milioni di addetti in più in Italia, in provincia di Piacenza crescita più contenuta ma continua The post Artigianato, in 10 anni Cna continua a crescere. Crenna “Piacenza dimostra solidità e resilienza” appeared first on piacenzasera.it .",
-      "published_at": "2026-11-30T16:06:05+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Candelight, il Natale si accende nella Sala Bianca del Teatro Sociale di Como",
-      "url": "https://www.ciaocomo.it/2026/11/30/candelight-il-natale-si-accende-nella-sala-bianca-del-teatro-sociale-di-como/349204",
-      "summary": "Musiche natalizie e 100 candele accese, gli appuntamenti sono in programma il 19 e il 27 dicembre The post Candelight, il Natale si accende nella Sala Bianca del Teatro Sociale di Como appeared first on CiaoComo .",
-      "published_at": "2026-11-30T16:00:20+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Costi triplicati, transenne da 4 anni e mezzo: a Como i 15 gradini più surreali del mondo riapriranno (forse) nel 2028",
       "url": "https://comozero.it/attualita/costi-triplicati-transenne-da-4-anni-e-mezzo-a-como-i-15-gradini-piu-surreali-del-mondo-riapriranno-forse-nel-2028",
       "summary": "C’è una vicenda, a Como, che sta oggettivamente assumendo contorni surreali. E tutto per una scala. Nobile, ma pur sempre una scala. Per la precisione, quella che conduce all’ingresso della scuola media Parini di via Gramsci, 15 scalini transennati e inagibili dal marzo del 2022. Oltre quattro anni e mezzo, un tempo in cui peraltro […] L'articolo Costi triplicati, transenne da 4 anni e mezzo: a Como i 15 gradini più surreali del mondo riapriranno (forse) nel 2028 proviene da ComoZero .",
       "published_at": "2026-11-30T15:37:57+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Radici che uniscono” l’idea Fumagalli per un dono che profuma del lago di Como",
-      "url": "https://www.ciaocomo.it/2026/11/30/radici-che-uniscono-lidea-fumagalli-per-un-dono-che-profuma-del-lago-di-como/349176",
-      "summary": "La Fumagalli Industria Alimentari presenta le confezioni Natale 2026 e il calendario 2027, dedicati al Lago di Como e alle sue eccellenze. The post “Radici che uniscono” l’idea Fumagalli per un dono che profuma del lago di Como appeared first on CiaoComo .",
-      "published_at": "2026-11-30T15:32:52+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -296,108 +482,10 @@
       ]
     },
     {
-      "title": "Como, controlli della Polizia Locale: tantissime violazioni al Codice della Strada e trovato anche un NCC abusivo",
-      "url": "https://www.ciaocomo.it/2026/11/30/como-controlli-della-polizia-locale-38-violazioni-al-codice-della-strada-e-un-ncc-abusivo/349187",
-      "summary": "Sanzionato un conducente che circolava con patente sospesa e veicolo già sottoposto a sequestro. Cinque violazioni anche per il fenomeno dei “buttadentro” in viale Geno The post Como, controlli della Polizia Locale: tantissime violazioni al Codice della Strada e trovato anche un NCC abusivo appeared first on CiaoComo .",
-      "published_at": "2026-11-30T15:11:59+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Niente video in Consiglio: “Il diritto di cronaca non è una concessione, limitazioni inaccettabili”",
       "url": "https://comozero.it/attualita/niente-video-in-consiglio-il-diritto-di-cronaca-non-e-una-concessione-limitazioni-inaccettabili",
       "summary": "Come raccontavamo (qui e qui) questa sera in consiglio comunale a Como sarà discusso il “Regolamento per la disciplina delle riprese audiovisive e pubblicità delle sedute di Consiglio comunale”. Tra i diversi passaggi previsto il divieto di riprese da parte dei cittadini presenti mentre ai giornalisti deve essere concessa autorizzazione preventiva da parte del presidente. […] L'articolo Niente video in Consiglio: “Il diritto di cronaca non è una concessione, limitazioni inaccettabili” proviene da ComoZero .",
       "published_at": "2026-11-30T15:07:06+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A Como il centrodestra serra i ranghi, Butti: “In 15 giorni il nome del candidato”. Nardone: “Rapinese è il passato”",
-      "url": "https://comozero.it/attualita/a-como-il-centrodestra-serra-i-ranghi-butti-in-15-giorni-il-nome-del-candidato-nardone-rapinese-e-il-passato",
-      "summary": "Il confronto con le categorie economiche, un programma condiviso e l’impegno a presentarsi uniti alle elezioni del 2027. La quarta edizione di Communis, domenica a Lariofiere, ha riunito rappresentanti delle istituzioni, del mondo produttivo e del centrodestra. E su tutto un paio di concetti chiari. Il primo esposto dal segretario cittadino di Fratelli d’Italia Alessandro […] L'articolo A Como il centrodestra serra i ranghi, Butti: “In 15 giorni il nome del candidato”. Nardone: “Rapinese è il passato” proviene da ComoZero .",
-      "published_at": "2026-11-30T14:45:25+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Canzoni Bellissime”, in uscita il nuovo album dei Sulutumana",
-      "url": "https://www.ciaocomo.it/2026/11/30/canzoni-bellissime-in-uscita-il-nuovo-album-dei-sulutumana/349182",
-      "summary": "Il racconto in anteprima del nuovo album dei Sulutumana che verrà presentato ufficialmente dal vivo martedì 22 dicembre al Teatro Sociale di Como The post “Canzoni Bellissime”, in uscita il nuovo album dei Sulutumana appeared first on CiaoComo .",
-      "published_at": "2026-11-30T14:30:16+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Controlli notturni a Como, 73 mezzi fermati e 38 multati. Giro di vite sui monopattini elettrici: 6 sanzioni",
-      "url": "https://comozero.it/cronaca/controlli-notturni-a-como-73-mezzi-fermati-e-38-multati-giro-di-vite-sui-monopattini-elettrici-6-sanzioni",
-      "summary": "Quattro pattuglie della Polizia Locale in campo dalle 21 alle 3 nell’ambito del progetto regionale SMART. Verifiche anche sui monopattini elettrici e nelle zone della città considerate più sensibili. Trentotto violazioni al Codice della Strada, 73 veicoli controllati e 37 conducenti sottoposti all’alcoltest, con un solo caso di positività. È il bilancio del servizio straordinario […] L'articolo Controlli notturni a Como, 73 mezzi fermati e 38 multati. Giro di vite sui monopattini elettrici: 6 sanzioni proviene da ComoZero .",
-      "published_at": "2026-11-30T14:12:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, stop ai video in Consiglio comunale e per i giornalisti decide il presidente. Nessi presenta 5 emendamenti: “Libertà di stampa a rischio”",
-      "url": "https://comozero.it/politica/1-como-stop-ai-video-in-consiglio-comunale-per-i-giornalisti-decide-il-presidente-e-niente-tagli-ai-video-nessi-presenta-5-emendamenti-liberta-di-stampa-a-rischio",
-      "summary": "Niente riprese autonome con gli smartphone da parte del pubblico, giornalisti tenuti a una comunicazione preventiva al presidente del Consiglio comunale e possibilità di interrompere le registrazioni ufficiali in caso di disordini in aula. Sono alcuni dei punti più contestati del nuovo regolamento sul tema della registrazione audiovisiva delle sedute consiliari, che approda questa sera, […] L'articolo Como, stop ai video in Consiglio comunale e per i giornalisti decide il presidente. Nessi presenta 5 emendamenti: “Libertà di stampa a rischio” proviene da ComoZero .",
-      "published_at": "2026-11-30T13:02:29+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo",
-      "url": "https://comozero.it/pubbliredazionale/il-cfp-della-provincia-di-como-luigi-grisoni-protagonista-in-lettonia-per-la-settimana-della-cucina-italiana-nel-mondo",
-      "summary": "Tradizione, creatività e valorizzazione delle eccellenze gastronomiche del territorio al centro di due masterclass dedicate al risotto, realizzate a Jelgava da due chef comaschi. Un’iniziativa che rafforza il legame tra formazione, cultura gastronomica e cooperazione europea, culminata in un pranzo di Gala promosso dall’Ambasciata italiana a Riga La cucina italiana e le sue eccellenze arrivano […] L'articolo Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo proviene da ComoZero .",
-      "published_at": "2026-11-30T12:52:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, Audi nel parcheggio blu senza pagare: 11 multe da giugno, Comune pronto a demolirla",
-      "url": "https://comozero.it/attualita/como-audi-sul-parcheggio-senza-pagare-11-multe-da-giugno-comune-pronto-a-demolirla",
-      "summary": "La Polizia Locale di Como ha avviato la procedura per la rimozione e addirittura la demolizione di un’Audi A4 con targa rumena ferma da oltre 60 giorni su un parcheggio a pagamento in viale Innocenzo XI (foto in copertina di repertorio). Il proprietario, residente all’estero e risultato irreperibile, ha ora 60 giorni di tempo per […] L'articolo Como, Audi nel parcheggio blu senza pagare: 11 multe da giugno, Comune pronto a demolirla proviene da ComoZero .",
-      "published_at": "2026-11-30T12:03:39+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -456,20 +544,6 @@
       "url": "https://primacomo.it/sport/la-campi-reali-interrompe-la-striscia-a-punti-acqui-terme-vince-3-1",
       "summary": "Si interrompe ad Acqui Terme la striscia consecutiva di partite a punti per la Campi Reali Cantù, che perde per 3-1 contro la Negrini CTE nel match conclusosi poco fa nel Palazzetto dello Sport di Valenza. I ragazzi di Coach Tommaso Invernici sono bravi a ribaltare un secondo set nel quale hanno rincorso fino al […] Continua la lettura di La Campi Reali interrompe la striscia a punti: Acqui Terme vince 3-1 sul portale Prima Como .",
       "published_at": "2026-11-30T06:27:13+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "L’originale Consorzio de Gli Ambulanti di Forte dei Marmi® a GIUSSANO domenica 6 dicembre",
-      "url": "https://primacomo.it/tempo-libero/loriginale-consorzio-de-gli-ambulanti-di-forte-dei-marmi-a-giussano-domenica-6-dicembre",
-      "summary": "A grandissima richiesta, dopo l’enorme successo dello scorso anno in città, ecco finalmente di nuovo tornare in Brianza, a GIUSSANO, Gli Ambulanti di Forte dei Marmi, le storiche bancarelle del mercato di qualità più famoso e amato d’Italia, quello autentico, originale e inconfondibile, che da anni richiama migliaia di visitatori in tutta la Penisola. Ogni […] Continua la lettura di L’originale Consorzio de Gli Ambulanti di Forte dei Marmi® a GIUSSANO domenica 6 dicembre sul portale Prima Como .",
-      "published_at": "2026-11-29T23:00:40+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
       "territory_ids": [
@@ -671,110 +745,6 @@
       "territory_codes": [
         "CO",
         "RM"
-      ]
-    },
-    {
-      "title": "Settimana del Parkinson 2026: il programma completo degli eventi al CTO di Milano",
-      "url": "https://primacomo.it/sanita/settimana-del-parkinson-2026-il-programma-completo-degli-eventi-al-cto-di-milano",
-      "summary": "Dal 23 al 28 novembre il Centro Parkinson dell’Ospedale CTO di Milano ospiterà la Settimana del Parkinson 2026, promossa dalla Fondazione Pezzoli per la Malattia di Parkinson ETS in collaborazione con l’ASST Gaetano Pini-CTO. Un calendario di appuntamenti gratuiti dedicati a pazienti, caregiver e familiari per approfondire temi che spaziano dalla ricerca all’alimentazione, dal supporto […] Continua la lettura di Settimana del Parkinson 2026: il programma completo degli eventi al CTO di Milano sul portale Prima Como .",
-      "published_at": "2026-11-23T07:00:26+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
-      ]
-    },
-    {
-      "title": "I Carabinieri rendono omaggio alla Virgo Fidelis",
-      "url": "https://primacomo.it/attualita/i-carabinieri-rendono-omaggio-alla-virgo-fidelis",
-      "summary": "Nella chiesa parrocchiale di San Giuseppe a Como, i Carabinieri del Comando Provinciale hanno celebrato la Virgo Fidelis, Patrona dell’Arma, unitamente alla commemorazione dell’85esimo anniversario della battaglia di Culqualber e alla Giornata dell’Orfano. La celebrazione La Messa, officiata da Monsignor Flavio Feroldi, ha visto la partecipazione del Prefetto di Como, del Sindaco del capoluogo e […] Continua la lettura di I Carabinieri rendono omaggio alla Virgo Fidelis sul portale Prima Como .",
-      "published_at": "2026-11-23T06:59:39+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Scatta l’allarme del braccialetto elettronico: 31enne arrestato",
-      "url": "https://primacomo.it/attualita/scatta-lallarme-del-braccialetto-elettronico-31enne-arrestato",
-      "summary": "E’ evaso dagli arresti domiciliari e per un 31enne, “tradito” dal braccialetto elettronico, è scattato l’arresto Il fermo A Cassina Rizzardi, i Carabinieri della Stazione di Fino Mornasco hanno dato esecuzione a un’ordinanza di aggravamento della misura cautelare, emessa dal Giudice per le Indagini Preliminari del Tribunale di Como, nei confronti di un 31enne del […] Continua la lettura di Scatta l’allarme del braccialetto elettronico: 31enne arrestato sul portale Prima Como .",
-      "published_at": "2026-11-23T06:54:14+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
-      "title": "La Campi Reali conquista bottino pieno contro Ciriè",
-      "url": "https://primacomo.it/sport/la-campi-reali-conquista-bottino-pieno-contro-cirie",
-      "summary": "La Campi Reali Cantù torna alla vittoria nel match valido per la sesta giornata di Regular Season del Campionato di Serie A3 Credem Banca contro la BP Termosanitari Ciriè. Una partita combattuta, ma che ha visto i ragazzi di Coach Tommaso Invernici bravi a reagire ad un secondo set negativo. La gara Coach Tommaso Invernici […] Continua la lettura di La Campi Reali conquista bottino pieno contro Ciriè sul portale Prima Como .",
-      "published_at": "2026-11-23T06:48:07+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Non ci si schioda da 0: Cantù perde ancora",
-      "url": "https://primacomo.it/sport/non-ci-si-schioda-da-0-cantu-perde-ancora",
-      "summary": "L’Acqua S.Bernardo Cantù non riesce a superare Scafati nella partita giocata al PalaMangano. I padroni di casa vincono 83-67 nella gara valida per la nona giornata di LBA Serie A SisalClub 2026/2027. La gara Avvio equilibrato, con la tripla di Moraschini a fissare il punteggio sul 5-5 dopo tre minuti. Dopo una fase di stallo […] Continua la lettura di Non ci si schioda da 0: Cantù perde ancora sul portale Prima Como .",
-      "published_at": "2026-11-22T20:53:13+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Filippo Carpani premiato a Londra dalla Royal Aeronautical Society",
-      "url": "https://primacomo.it/attualita/filippo-carpani-premiato-a-londra-dalla-royal-aeronautical-society",
-      "summary": "Ottimi risultati universitari e personali per Filippo Carpani di Pusiano, premiato a Londra dall’importante realtà della Royal Aeronautical Society. Premio speciale Filippo è un pusianese di 24 anni (classe 2002), che frequenta il corso universitario in Ingegneria Aeronautica del Politecnico di Milano. Il giovane, insieme ad altri due studenti, Alessandro Galli e Carlo Farnetani, ha […] Continua la lettura di Filippo Carpani premiato a Londra dalla Royal Aeronautical Society sul portale Prima Como .",
-      "published_at": "2026-11-22T16:00:25+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
-      ]
-    },
-    {
-      "title": "Volontari impegnati nella pulizia del verde",
-      "url": "https://primacomo.it/attualita/volontari-impegnati-nella-pulizia-del-verde",
-      "summary": "Inverigo, i volontari dell’associazione Le Contrade sempre in prima linea per la pulizia e la cura delle aree verdi. L’impegno dei volontari I frequentatori del viale a Santa Maria e del Castello avranno sicuramente notato i lavori di taglio della vegetazione infestante a entrambe le terrazze di Villa Crivelli. E’ un lavoro che è stato […] Continua la lettura di Volontari impegnati nella pulizia del verde sul portale Prima Como .",
-      "published_at": "2026-11-22T13:00:37+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     }
   ]
