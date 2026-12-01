@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:03:07.845071+00:00",
+  "generated_at": "2026-12-01T23:53:13.028009+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, ma che belle le parole della luminare diventata primario: “Grazie ai miei maestri, a tutti, alla grande équipe”. E l’affetto non è un’onda, è uno tsunami",
+      "url": "https://comozero.it/sanita/como-ma-che-belle-le-parole-della-luminare-diventata-primario-grazie-ai-miei-maestri-alla-grande-equipe-e-laffetto-non-e-unonda-e-uno-tsunami",
+      "summary": "Quando lasci una traccia, la lasci sul serio. E’ bello raccontare il segno di una professionista che, evidentemente, oltre il ruolo e la gigantesca competenza ha un profilo umano profondo, riconosciuto. Qualche ora fa davamo conto, dopo una Nota di Asst Lariana, della grande nomina: Ospedale Sant’Anna, Lucia Del Vecchio è il nuovo primario di […] L'articolo Como, ma che belle le parole della luminare diventata primario: “Grazie ai miei maestri, a tutti, alla grande équipe”. E l’affetto non è un’onda, è uno tsunami proviene da ComoZero .",
+      "published_at": "2026-12-01T22:21:47+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, più di 580mila euro dalle multe in ottobre (100mila solo da auto straniere). Riscuotere tutto? Difficile",
       "url": "https://comozero.it/attualita/como-piu-di-580mila-euro-dalle-multe-in-ottobre-100mila-euro-solo-da-auto-straniere-riscuotere-tutto-difficile",
@@ -306,20 +320,6 @@
       "url": "https://comozero.it/attualita/como-scadono-tutti-i-permessi-di-accesso-in-centro-storico-bisogna-rifare-la-domanda-durano-appena-un-anno-e-addio-al-leggendario-pass-dalla-validita-infinita",
       "summary": "In queste ore tutti i titolari di pass per l’accesso, il transito e la sosta (temporanea in strada se privi di posto privato) in centro storico a Como stanno ricevendo una comunicazione dalla polizia locale. Come previsto infatti dall’ordinanza 350 emessa lo scorso 25 agosto ricordano dal comando di viale Innocenzo: “TUTTE le autorizzazioni e […] L'articolo Como, scadono tutti i permessi di accesso in centro storico: bisogna rifare la domanda e durano appena un anno (poi addio al leggendario pass dalla validità infinita) proviene da ComoZero .",
       "published_at": "2026-12-01T12:22:09+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, ecco un nuovo candidato sindaco: è Alessandro Cecconi della lista “Insèma”",
-      "url": "https://comozero.it/attualita/como-ecco-un-nuovo-candidato-sindaco-e-alessandro-cecconi-della-lista-insema",
-      "summary": "Nuovo candidato sindaco, nuova lista civica. Gli ultimi giorni sono stati caratterizzati da diverse notizie di rilievo sulla corsa a Palazzo Cernezzi del prossimo anno. Prima le anticipazioni – ancora tutte da confermare ufficialmente – da centodestra e centrosinistra. Poi la figura dell’outsider e ora un nuovo nome. Stiamo parlando di Alessandro Cecconi, candidato sindaco […] L'articolo Como, ecco un nuovo candidato sindaco: è Alessandro Cecconi della lista “Insèma” proviene da ComoZero .",
-      "published_at": "2026-12-01T10:52:52+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
