@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:21:45.940986+00:00",
+  "generated_at": "2026-12-01T01:55:24.330037+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, il caso video ‘vietati’ esplode in Consiglio: Rapinese attacca: “Penosi” e fa il verso del pavone; Anzaldo ridimensiona; Nessi e la Costituzione: “Teatro dell’assurdo”",
+      "url": "https://comozero.it/politica/como-il-caso-video-vietati-esplode-in-consiglio-anzaldo-ridimensiona-rapinese-attacca-penosi-e-fa-il-verso-del-pavone-nessi-e-la-costituzione-teatro-dellassurdo",
+      "summary": "La questione è stata il metronomo del dibattito politico negli ultimi giorni. Parliamo del caso video in Consiglio comunale: il pubblico non può riprendere, i giornalisti sì ma, in qualche modo, sub judice. Le cronache precedenti l’adunata dell’assemblea sono state queste: Como, nuovo regolamento per le riprese video del consiglio comunale: i cittadini non ci […] L'articolo Como, il caso video ‘vietati’ esplode in Consiglio: Rapinese attacca: “Penosi” e fa il verso del pavone; Anzaldo ridimensiona; Nessi e la Costituzione: “Teatro dell’assurdo” proviene da ComoZero .",
+      "published_at": "2026-11-30T23:49:55+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como e posti residenti, Rapinese: “Se uno lo vuole sotto casa vada a comprarlo su Immobiliare.it”",
       "url": "https://comozero.it/politica/como-e-posti-residenti-rapinese-se-uno-lo-vuole-sotto-casa-vada-a-comprarlo-su-immobiliare-it",
@@ -398,20 +412,6 @@
       "url": "https://comozero.it/attualita/como-audi-sul-parcheggio-senza-pagare-11-multe-da-giugno-comune-pronto-a-demolirla",
       "summary": "La Polizia Locale di Como ha avviato la procedura per la rimozione e addirittura la demolizione di un’Audi A4 con targa rumena ferma da oltre 60 giorni su un parcheggio a pagamento in viale Innocenzo XI (foto in copertina di repertorio). Il proprietario, residente all’estero e risultato irreperibile, ha ora 60 giorni di tempo per […] L'articolo Como, Audi nel parcheggio blu senza pagare: 11 multe da giugno, Comune pronto a demolirla proviene da ComoZero .",
       "published_at": "2026-11-30T12:03:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Premio internazionale di letteratura Città di Como, ecco tutti i vincitori della XIII edizione",
-      "url": "https://comozero.it/cultura-e-spettacolo/premio-internazionale-di-letteratura-citta-di-como-ecco-tutti-i-vincitori-della-xiii-edizione",
-      "summary": "Sono 2.840 le opere in concorso. Vittorio Giacopini conquista la Narrativa edita, Mario Del Pero e Alberto Mingardi vincono ex aequo la Saggistica. Il Premio alla carriera all’immunologo Alberto Mantovani Sono 2.840 le opere arrivate da tutta Italia per la XIII edizione del Premio internazionale di letteratura Città di Como, i cui vincitori sono stati […] L'articolo Premio internazionale di letteratura Città di Como, ecco tutti i vincitori della XIII edizione proviene da ComoZero .",
-      "published_at": "2026-11-30T11:27:57+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
