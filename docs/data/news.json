@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-02T07:33:30.791824+00:00",
+  "generated_at": "2026-12-02T10:42:24.073539+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
+      "parsed": 5,
+      "inserted": 5,
+      "ok": true
+    },
+    {
+      "source": "CiaoComo",
       "parsed": 4,
       "inserted": 4,
       "ok": true
     },
     {
-      "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
-      "ok": true
-    },
-    {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -27,6 +27,162 @@
     }
   ],
   "articles": [
+    {
+      "title": "“Rischio doppioni, valli penalizzate e spese. I dubbi sul ritorno del voto diretto per la Provincia di Como”",
+      "url": "https://comozero.it/punti-di-vista/rischio-doppioni-valli-penalizzate-e-spese-i-dubbi-sul-ritorno-del-voto-diretto-per-la-provincia-di-como",
+      "summary": "Pochi giorni fa davamo conto del probabile ritorno al voto popolare e non più ponderato per le Province, ovviamente inclusa quella di Como. Sul tema, riceviamo e pubblichiamo la riflessione Gabriele Schiavetti, comasco, che, dopo la laurea triennale in Scienze Politiche, sta proseguendo gli studi con la magistrale in Politica, Istituzioni e Mercato con un […] L'articolo “Rischio doppioni, valli penalizzate e spese. I dubbi sul ritorno del voto diretto per la Provincia di Como” proviene da ComoZero .",
+      "published_at": "2026-12-02T09:49:28+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Mercato immobiliare: nasce l’Osservatorio online di Fimaa Piacenza, aperto a tutti i cittadini",
+      "url": "https://www.piacenzasera.it/2026/12/mercato-immobiliare-nasce-losservatorio-online-di-fimaa-piacenza-aperto-a-tutti-i-cittadini/673117",
+      "summary": "Giovedì 3 dicembre la presentazione nella sede di Confcommercio. Una piattaforma digitale interattiva per conoscere i valori degli immobili in 39 zone della città e delle frazioni. The post Mercato immobiliare: nasce l’Osservatorio online di Fimaa Piacenza, aperto a tutti i cittadini appeared first on piacenzasera.it .",
+      "published_at": "2026-12-02T09:38:56+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, il Centro Diurno Disabili compie 50 anni e apre nuovi laboratori con le imprese",
+      "url": "https://comozero.it/attualita/como-il-centro-diurno-disabili-compie-50-anni-e-apre-nuovi-laboratori-con-le-imprese",
+      "summary": "Prepararsi al mondo del lavoro, ma soprattutto conquistare autonomie personali, relazioni sociali e la consapevolezza di sentirsi “capaci”. È questo l’obiettivo di “Nutriamo e Coloriamo il Futuro”, il nuovo progetto promosso dall’Associazione La Nostra Famiglia con il contributo di Fondazione Comasca per rinnovare e potenziare i servizi del Centro Diurno Disabili (ex Centro di Lavoro […] L'articolo Como, il Centro Diurno Disabili compie 50 anni e apre nuovi laboratori con le imprese proviene da ComoZero .",
+      "published_at": "2026-12-02T09:29:51+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, La Nostra Famiglia investe sull’autonomia e sull’inclusione lavorativa dei giovani con disabilità",
+      "url": "https://www.ciaocomo.it/2026/12/02/como-la-nostra-famiglia-investe-sullautonomia-e-sullinclusione-lavorativa-dei-giovani-con-disabilita/349336",
+      "summary": "Nel cinquantesimo anniversario del Centro di Lavoro Guidato nasce il progetto «Nutriamo e Coloriamo il Futuro», con nuovi laboratori e una rete di collaborazione con le imprese del territorio The post Como, La Nostra Famiglia investe sull’autonomia e sull’inclusione lavorativa dei giovani con disabilità appeared first on CiaoComo .",
+      "published_at": "2026-12-02T09:00:11+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Chiama la Polizia per un borsello sparito, ma gli agenti trovano cocaina, contanti e uno sfollagente",
+      "url": "https://primacomo.it/cronaca/chiama-la-polizia-per-un-borsello-sparito-ma-gli-agenti-trovano-cocaina-contanti-e-uno-sfollagente",
+      "summary": "Un episodio singolare: aveva chiesto aiuto per ritrovare un borsello dimenticato nel carrello della spesa, ma l’intervento della Polizia ha preso una piega del tutto inaspettata. Alla fine è stato proprio l’uomo che aveva segnalato la scomparsa a finire nei guai, dopo che gli agenti hanno trovato cocaina, denaro contante e uno sfollagente telescopico. L’episodio […] Continua la lettura di Chiama la Polizia per un borsello sparito, ma gli agenti trovano cocaina, contanti e uno sfollagente sul portale Prima Como .",
+      "published_at": "2026-12-02T08:50:56+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Tenta di rubare una bicicletta davanti al Santuario: incastrato da un passante",
+      "url": "https://primacomo.it/cronaca/como-cerca-di-rubare-una-bicicletta-davanti-al-santuario-incastrato-da-un-passante",
+      "summary": "Ha cercato di tagliare il lucchetto di una bicicletta parcheggiata sotto il colonnato del Santuario del Santissimo Crocifisso, in viale Varese a Como, ma non si è accorto di essere osservato. Un passante ha notato la scena e ha chiamato la Polizia, facendo scattare l’intervento che si è concluso con l’arresto di un ventenne. È […] Continua la lettura di Tenta di rubare una bicicletta davanti al Santuario: incastrato da un passante sul portale Prima Como .",
+      "published_at": "2026-12-02T08:34:33+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "VA"
+      ]
+    },
+    {
+      "title": "“Cavalleria rusticana” e “Pagliacci”, al Teatro Sociale di Como il dittico verista con la regia di Davide Marranchelli",
+      "url": "https://www.ciaocomo.it/2026/12/02/cavalleria-rusticana-e-pagliacci-al-teatro-sociale-di-como-il-dittico-verista-con-la-regia-di-davide-marranchelli/349171",
+      "summary": "Il regista comasco lega i due capolavori di Mascagni e Leoncavallo in un unico percorso drammaturgico, indagando il confine tra verità, finzione teatrale e memoria collettiva The post “Cavalleria rusticana” e “Pagliacci”, al Teatro Sociale di Como il dittico verista con la regia di Davide Marranchelli appeared first on CiaoComo .",
+      "published_at": "2026-12-02T08:30:15+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, ruba al supermercato e poi colpisce con un pugno il vigilante che cerca di fermarla: arrestata",
+      "url": "https://www.ciaocomo.it/2026/12/02/como-ruba-al-supermercato-e-colpisce-con-un-pugno-il-vigilante-arrestata/349329",
+      "summary": "La 35enne aveva nascosto nello zaino generi alimentari per un valore di 74 euro. Bloccata dall’addetto alla sicurezza, è stata fermata dai carabinieri per rapina impropria The post Como, ruba al supermercato e poi colpisce con un pugno il vigilante che cerca di fermarla: arrestata appeared first on CiaoComo .",
+      "published_at": "2026-12-02T08:19:52+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Rapina all’ODStore di Vertemate: 37enne di Fino Mornasco fermato dopo sole 24 ore",
+      "url": "https://primacomo.it/cronaca/rapina-allodstore-di-vertemate-un-37enne-di-fino-mornasco-fermato-dopo-sole-24-ore",
+      "summary": "È bastato un giorno per risalire al presunto autore della rapina messa a segno domenica 29 novembre all’ODStore di Vertemate con Minoprio. Si tratta di un 37enne italiano residente a Fino Mornasco, denunciato a piede libero per rapina aggravata dai Carabinieri della locale Stazione. Il colpo era avvenuto nel pomeriggio di domenica all’interno del negozio. […] Continua la lettura di Rapina all’ODStore di Vertemate: 37enne di Fino Mornasco fermato dopo sole 24 ore sul portale Prima Como .",
+      "published_at": "2026-12-02T08:14:41+00:00",
+      "source_id": "primacomo",
+      "source_name": "Prima Como",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, ruba generi alimentari al supermercato e colpisce il vigilante: arrestata 35enne",
+      "url": "https://comozero.it/attualita/como-ruba-generi-alimentari-al-supermercato-e-colpisce-il-vigilante-arrestata-35enne",
+      "summary": "Nel pomeriggio di ieri, lunedì 1° dicembre, intorno alle 15, i Carabinieri della Stazione di Albate hanno arrestato in flagranza di reato una donna italiana di 35 anni (classe 1991) con l’accusa di rapina impropria. L’intervento è scattato al supermercato “Carrefour” di via Giulio Cesare 13. Secondo la ricostruzione dei militari, la donna aveva preso […] L'articolo Como, ruba generi alimentari al supermercato e colpisce il vigilante: arrestata 35enne proviene da ComoZero .",
+      "published_at": "2026-12-02T08:12:57+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, incendio in un negozio di biciclette elettriche in piazza San Rocco",
+      "url": "https://www.ciaocomo.it/2026/12/02/como-incendio-in-un-negozio-di-biciclette-elettriche-in-piazza-san-rocco/349320",
+      "summary": "Le fiamme si sono sviluppate dalle batterie all’interno dell’attività commerciale. Provvidenziale l’intervento di due squadre dei vigili del fuoco The post Como, incendio in un negozio di biciclette elettriche in piazza San Rocco appeared first on CiaoComo .",
+      "published_at": "2026-12-02T07:30:19+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, a fuoco batterie per biciclette elettriche in un negozio",
       "url": "https://comozero.it/attualita/como-a-fuoco-batterie-per-biciclette-elettriche-in-un-negozio",
@@ -72,7 +228,7 @@
     {
       "title": "Rinasce l’Isola Comacina con il flower designer Vincenzo Dascanio e tre aziende comasche: battuto pure il colosso delle terme",
       "url": "https://comozero.it/attualita/rinace-lisola-comacina-con-il-flower-designer-vincenzo-dascanio-e-tre-aziende-comasche-battuto-pure-il-colosso-delle-terme",
-      "summary": "C’è il vincitore per il rilancio dell’Isola Comacina, che comprende la riqualificazione dell’area, la gestione della locanda e il servizio bar e ristoro. Con la determina di ieri 1° dicembre 2026, la Provincia di Como — per conto della Fondazione Isola Comacina — ha assegnato l’operazione al raggruppamento d’imprese comasche guidato da VD Buonobuono Como […] L'articolo Rinasce l’Isola Comacina con il flower designer Vincenzo Dascanio e tre aziende comasche: battuto pure il colosso delle terme proviene da ComoZero .",
+      "summary": "C’è il vincitore per il rilancio dell’Isola Comacina, che comprende la riqualificazione dell’area, la gestione della locanda e il servizio bar e ristoro (ma il progetto prevede anche interventi sulle case d’artista). Con la determina di ieri 1° dicembre 2026, la Provincia di Como — per conto della Fondazione Isola Comacina — ha assegnato l’operazione al […] L'articolo Rinasce l’Isola Comacina con il flower designer Vincenzo Dascanio e tre aziende comasche: battuto pure il colosso delle terme proviene da ComoZero .",
       "published_at": "2026-12-02T06:19:26+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -188,166 +344,6 @@
       "published_at": "2026-12-01T15:27:48+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Quando il gioco incontra la storia: Escape Room per famiglie al Baradello e nel bunker",
-      "url": "https://www.ciaocomo.it/2026/12/01/gioco/349257",
-      "summary": "A dicembre due appuntamenti organizzati da Slow Lake Como per vivere l'esperienza dell'Escape Room a squadre The post Quando il gioco incontra la storia: Escape Room per famiglie al Baradello e nel bunker appeared first on CiaoComo .",
-      "published_at": "2026-12-01T15:06:57+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, cinque mecenati investono sul futuro della seta: arriva la realtà aumentata",
-      "url": "https://comozero.it/attualita/como-cinque-mecenati-investono-sul-futuro-della-seta-arriva-la-realta-aumentata",
-      "summary": "Realtà aumentata, formazione e inclusione: coinvolti trenta studenti del Setificio per sviluppare nuove tecnologie e rendere il patrimonio museale accessibile anche alle persone con disabilità visive Cinque realtà imprenditoriali e familiari comasche investono nel futuro della seta, sostenendo un progetto che mette insieme formazione, innovazione tecnologica e valorizzazione del patrimonio culturale. Si tratta di Olmetex, […] L'articolo Como, cinque mecenati investono sul futuro della seta: arriva la realtà aumentata proviene da ComoZero .",
-      "published_at": "2026-12-01T15:03:19+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Alla Casa della Musica di Como «Picnic at Hanging Rock» e il concerto «Dialoghi sonori»",
-      "url": "https://www.ciaocomo.it/2026/12/01/alla-casa-della-musica-di-como-picnic-at-hanging-rock-e-il-concerto-dialoghi-sonori/349310",
-      "summary": "Dal film di Peter Weir parte la riflessione di Laura Brambilla e Cecilia Colagiovanni, dell’associazione culturale bolognese Artierranti. Domenica concerto violino pianoforte The post Alla Casa della Musica di Como «Picnic at Hanging Rock» e il concerto «Dialoghi sonori» appeared first on CiaoComo .",
-      "published_at": "2026-12-01T15:00:05+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como-Cremonese, attenzione: cambiano alcune corse dei bus per favorire il deflusso dei tifosi",
-      "url": "https://comozero.it/attualita/como-cremonese-attenzione-cambiano-alcune-corse-dei-bus-per-favorire-il-deflusso-dei-tifosi",
-      "summary": "Asf Autolinee informa che, in occasione della partita di Coppa Italia Como-Cremonese, in programma mercoledì 2 dicembre 2026 alle ore 21.00, saranno introdotte alcune modifiche al servizio per agevolare il deflusso dei tifosi al termine dell’incontro. Linea urbana 1 La corsa n. 100632, in partenza da Ponte Chiasso e diretta a San Fermo, sarà posticipata […] L'articolo Como-Cremonese, attenzione: cambiano alcune corse dei bus per favorire il deflusso dei tifosi proviene da ComoZero .",
-      "published_at": "2026-12-01T14:47:13+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
-      "title": "A pochi chilometri da Como si fa. Da gennaio bus gratis per giovani e anziani",
-      "url": "https://comozero.it/attualita/a-pochi-chilometri-da-como-si-fa-da-gennaio-bus-gratis-per-giovani-e-anziani",
-      "summary": "Trasporto pubblico locale gratuito per i giovani sotto i 25 anni e per gli anziani sopra i 75 anni su tutto il territorio comunale di Varese. È la principale novità del bilancio di previsione 2027-2029 e nel Documento Unico di Programmazione presentati dalla Giunta. La misura scatterà a gennaio 2027 e potrà contare su uno […] L'articolo A pochi chilometri da Como si fa. Da gennaio bus gratis per giovani e anziani proviene da ComoZero .",
-      "published_at": "2026-12-01T14:42:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Como, pullman turistico irregolare: fermato il mezzo e sanzioni per quasi 6mila euro",
-      "url": "https://www.ciaocomo.it/2026/12/01/como-pullman-turistico-irregolare-fermato-il-mezzo-e-sanzioni-per-quasi-6mila-euro/349292",
-      "summary": "Il conducente era privo della Carta di Qualificazione obbligatoria e una delle uscite di sicurezza non funzionava correttamente. I turisti hanno proseguito il viaggio a bordo di un altro autobus The post Como, pullman turistico irregolare: fermato il mezzo e sanzioni per quasi 6mila euro appeared first on CiaoComo .",
-      "published_at": "2026-12-01T14:37:04+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, stoppano il pullman turistico e scoprono una lunga lista di violazioni: stangata pesante per l’autista, 6mila euro",
-      "url": "https://comozero.it/cronaca/como-stop-al-pullman-turistico-e-fioccano-le-violazione-stangata-pesante-per-lautista-6mila-euro",
-      "summary": "Un autobus turistico immatricolato in Bulgaria è stato sottoposto a fermo dopo una serie di irregolarità riscontrate dalla Polizia. Il conducente, un cittadino turco, è stato sanzionato per quasi 6mila euro. I turisti hanno potuto proseguire il viaggio su un secondo mezzo messo a disposizione dall’agenzia di viaggi Il controllo è avvenuto lunedì 30 novembre, […] L'articolo Como, stoppano il pullman turistico e scoprono una lunga lista di violazioni: stangata pesante per l’autista, 6mila euro proviene da ComoZero .",
-      "published_at": "2026-12-01T14:34:25+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
-      "title": "Como, “La città nuova”: il film di Gabriele Gandini indaga l’eredità di Sant’Elia e il rapporto con lo spazio urbano",
-      "url": "https://www.ciaocomo.it/2026/12/01/como-la-citta-nuova-il-film-di-gabriele-gandini-indaga-leredita-di-santelia-e-il-rapporto-con-lo-spazio-urbano/349261",
-      "summary": "Sabato 5 dicembre allo Spazio Canepa dell’Archivio Terragni la proiezione del documentario del giovane artista comasco, che osserva le trasformazioni della città attraverso lo sguardo di chi la abita The post Como, “La città nuova”: il film di Gabriele Gandini indaga l’eredità di Sant’Elia e il rapporto con lo spazio urbano appeared first on CiaoComo .",
-      "published_at": "2026-12-01T14:00:36+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Donatella Cervi giudice del programma tv “Vinci una casa al mare”",
-      "url": "https://www.ciaocomo.it/2026/12/01/donatella-cervi-giudice-del-programma-tv-vinci-una-casa-al-mare/349296",
-      "summary": "L'architetto comasco dovrà giudicare i progetti di ristrutturazione di una vera casa sul litorale calabrese The post Donatella Cervi giudice del programma tv “Vinci una casa al mare” appeared first on CiaoComo .",
-      "published_at": "2026-12-01T13:34:01+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Endless Peaks”, al Teatro Cristallo di Como l’impresa del trail runner Francesco Tomè",
-      "url": "https://www.ciaocomo.it/2026/12/01/endless-peaks-al-teatro-cristallo-di-como-limpresa-del-trail-runner-francesco-tome/349159",
-      "summary": "Ospite della serata organizzata dal CAI Como sarà il protagonista del documentario, autore di una traversata di 2.300 chilometri di corsa dalla Croazia alla Liguria The post “Endless Peaks”, al Teatro Cristallo di Como l’impresa del trail runner Francesco Tomè appeared first on CiaoComo .",
-      "published_at": "2026-12-01T12:30:42+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Lo sguardo degli altri”, al Cinema Astra di Como una serata dedicata alla disabilità",
-      "url": "https://www.ciaocomo.it/2026/12/01/lo-sguardo-degli-altri-al-cinema-astra-di-como-una-serata-dedicata-alla-disabilita/349129",
-      "summary": "LEDHA Como propone la proiezione di “Caravan”, film della regista Zuzana Kirchnerová che affronta il rapporto tra autonomia, libertà individuale e cura The post “Lo sguardo degli altri”, al Cinema Astra di Como una serata dedicata alla disabilità appeared first on CiaoComo .",
-      "published_at": "2026-12-01T10:30:22+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -669,58 +665,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Como, dopo la goleada al Lens una vittoria di misura: il golazo di Milla stende l’AEK Atene, è 1-0",
-      "url": "https://primacomo.it/sport/live-como-aek-atene-le-probabili-formazioni-e-tutti-gli-aggiornamenti-dal-sinigaglia",
-      "summary": "Dopo la goleada di Lens, il Como vince ancora in Champions League. Questa volta, però, deve sudare fino all’ultimo minuto: la squadra di Cesc Fàbregas supera 1-0 l’AEK Atene al “Sinigaglia”, grazie a una prodezza di Luis Milla nella ripresa. Una partita complicata, contro un avversario organizzato e difficile da scardinare, che i lariani riescono […] Continua la lettura di Como, dopo la goleada al Lens una vittoria di misura: il golazo di Milla stende l’AEK Atene, è 1-0 sul portale Prima Como .",
-      "published_at": "2026-11-24T22:00:22+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Donato ecografo portatile al Sant’Anna",
-      "url": "https://primacomo.it/sanita/donato-ecografo-portatile-al-santanna",
-      "summary": "Un nuovo strumento per potenziare la precisione delle cure riabilitative, ridurre il dolore e migliorare il recupero funzionale dei pazienti affetti da esiti di ictus e patologie neurologiche disabilitanti. Il dono È stato donato all’ospedale Sant’Anna un ecografo portatile alla Riabilitazione Generale e Neuromotoria di Asst Lariana, grazie all’associazione A.L.I.Ce. Como OdV (Associazione Lotta all’Ictus […] Continua la lettura di Donato ecografo portatile al Sant’Anna sul portale Prima Como .",
-      "published_at": "2026-11-24T09:45:15+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Rapine, furti e traffico di droga: banda smantellata",
-      "url": "https://primacomo.it/cronaca/rapine-furti-e-traffico-di-droga-banda-smantellata",
-      "summary": "Le Fiamme Gialle del Comando Provinciale di Como, con il supporto dei militari del Comando Provinciale di Milano, Varese, Novara, Lodi e Caserta e di un’unità aerea del Reparto Aeronavale Lombardia, hanno eseguito un’ordinanza di custodia cautelare in carcere emessa dal Giudice per le indagini preliminari di Como nei confronti di 15 persone localizzate nelle […] Continua la lettura di Rapine, furti e traffico di droga: banda smantellata sul portale Prima Como .",
-      "published_at": "2026-11-24T05:48:28+00:00",
-      "source_id": "primacomo",
-      "source_name": "Prima Como",
-      "territory_ids": [
-        "ce",
-        "como",
-        "lo",
-        "mi",
-        "no",
-        "va"
-      ],
-      "territory_codes": [
-        "CE",
-        "CO",
-        "LO",
-        "MI",
-        "NO",
-        "VA"
       ]
     }
   ]
