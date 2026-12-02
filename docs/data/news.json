@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T05:15:20.502809+00:00",
+  "generated_at": "2026-12-02T07:33:30.791824+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,62 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, a fuoco batterie per biciclette elettriche in un negozio",
+      "url": "https://comozero.it/attualita/como-a-fuoco-batterie-per-biciclette-elettriche-in-un-negozio",
+      "summary": "Ieri sera, poco dopo le 23, si è verificato un intervento di soccorso tecnico urgente a Como, all’incrocio tra via Napoleona e piazza San Rocco, a causa dell’incendio di alcune batterie per biciclette elettriche all’interno di un negozio. Sul posto sono intervenute tempestivamente due squadre dei vigili del fuoco del comando di Como, che hanno […] L'articolo Como, a fuoco batterie per biciclette elettriche in un negozio proviene da ComoZero .",
+      "published_at": "2026-12-02T07:21:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Autostrada A1, chiuso per una notte il tratto compreso tra Casalpusterlengo e Piacenza sud",
+      "url": "https://www.piacenzasera.it/2026/12/lavori-autostrada-a1-chiusure-piacenza/673072",
+      "summary": "Lavori in autostrada, come cambia la circolazione The post Autostrada A1, chiuso per una notte il tratto compreso tra Casalpusterlengo e Piacenza sud appeared first on piacenzasera.it .",
+      "published_at": "2026-12-02T06:56:46+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "A Fiorenzuola musica, poesia e spettacolo a sostegno dell’Ematologia piacentina",
+      "url": "https://www.piacenzasera.it/2026/12/solidarieta-ematologia-fiorenzuola/673098",
+      "summary": "Al Teatro Verdi la cultura diventa solidarietà: tra gli obiettivi della raccolta fondi, l’acquisto di un appartamento destinato ad accogliere i familiari dei pazienti sottoposti a trapianto di midollo osseo The post A Fiorenzuola musica, poesia e spettacolo a sostegno dell’Ematologia piacentina appeared first on piacenzasera.it .",
+      "published_at": "2026-12-02T06:54:00+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Rinasce l’Isola Comacina con il flower designer Vincenzo Dascanio e tre aziende comasche: battuto pure il colosso delle terme",
+      "url": "https://comozero.it/attualita/rinace-lisola-comacina-con-il-flower-designer-vincenzo-dascanio-e-tre-aziende-comasche-battuto-pure-il-colosso-delle-terme",
+      "summary": "C’è il vincitore per il rilancio dell’Isola Comacina, che comprende la riqualificazione dell’area, la gestione della locanda e il servizio bar e ristoro. Con la determina di ieri 1° dicembre 2026, la Provincia di Como — per conto della Fondazione Isola Comacina — ha assegnato l’operazione al raggruppamento d’imprese comasche guidato da VD Buonobuono Como […] L'articolo Rinasce l’Isola Comacina con il flower designer Vincenzo Dascanio e tre aziende comasche: battuto pure il colosso delle terme proviene da ComoZero .",
+      "published_at": "2026-12-02T06:19:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, ma che belle le parole della luminare diventata primario: “Grazie ai miei maestri, a tutti, alla grande équipe”. E l’affetto non è un’onda, è uno tsunami",
       "url": "https://comozero.it/sanita/como-ma-che-belle-le-parole-della-luminare-diventata-primario-grazie-ai-miei-maestri-alla-grande-equipe-e-laffetto-non-e-unonda-e-uno-tsunami",
@@ -140,22 +196,6 @@
       ]
     },
     {
-      "title": "Associazione Dimore Storiche Emilia Romagna, Ferrante Paveri Fontana nuovo presidente",
-      "url": "https://www.piacenzasera.it/2026/12/associazione-dimore-storiche-emilia-romagna-ferrante-paveri-fontana-nuovo-presidente/673055",
-      "summary": "Paveri Fontana è proprietario, insieme alla propria famiglia, di dimore storiche vincolate nei territori di Parma e Piacenza The post Associazione Dimore Storiche Emilia Romagna, Ferrante Paveri Fontana nuovo presidente appeared first on piacenzasera.it .",
-      "published_at": "2026-12-01T15:08:04+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pr",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PR",
-        "PC"
-      ]
-    },
-    {
       "title": "Quando il gioco incontra la storia: Escape Room per famiglie al Baradello e nel bunker",
       "url": "https://www.ciaocomo.it/2026/12/01/gioco/349257",
       "summary": "A dicembre due appuntamenti organizzati da Slow Lake Como per vivere l'esperienza dell'Escape Room a squadre The post Quando il gioco incontra la storia: Escape Room per famiglie al Baradello e nel bunker appeared first on CiaoComo .",
@@ -260,20 +300,6 @@
       ]
     },
     {
-      "title": "A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà",
-      "url": "https://comozero.it/pubbliredazionale/a-como-arriva-la-casetta-solidale-tre-giorni-di-mercatino-natalizio-per-aiutare-le-famiglie-in-difficolta",
-      "summary": "Dal 4 al 6 dicembre, in piazza Guido Grimoldi, un appuntamento speciale promosso dalla Nuova Accademia degli Studi, quest’anno con il supporto di Breva70. Il ricavato sarà destinato alla Fondazione G.B. Scalabrini, che offre alloggi temporanei alle famiglie in difficoltà A Natale, anche un piccolo regalo può fare la differenza. È questo lo spirito della Casetta […] L'articolo A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà proviene da ComoZero .",
-      "published_at": "2026-12-01T14:16:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, “La città nuova”: il film di Gabriele Gandini indaga l’eredità di Sant’Elia e il rapporto con lo spazio urbano",
       "url": "https://www.ciaocomo.it/2026/12/01/como-la-citta-nuova-il-film-di-gabriele-gandini-indaga-leredita-di-santelia-e-il-rapporto-con-lo-spazio-urbano/349261",
       "summary": "Sabato 5 dicembre allo Spazio Canepa dell’Archivio Terragni la proiezione del documentario del giovane artista comasco, che osserva le trasformazioni della città attraverso lo sguardo di chi la abita The post Como, “La città nuova”: il film di Gabriele Gandini indaga l’eredità di Sant’Elia e il rapporto con lo spazio urbano appeared first on CiaoComo .",
@@ -308,20 +334,6 @@
       "published_at": "2026-12-01T12:30:42+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, scadono tutti i permessi di accesso in centro storico: bisogna rifare la domanda e durano appena un anno (poi addio al leggendario pass dalla validità infinita)",
-      "url": "https://comozero.it/attualita/como-scadono-tutti-i-permessi-di-accesso-in-centro-storico-bisogna-rifare-la-domanda-durano-appena-un-anno-e-addio-al-leggendario-pass-dalla-validita-infinita",
-      "summary": "In queste ore tutti i titolari di pass per l’accesso, il transito e la sosta (temporanea in strada se privi di posto privato) in centro storico a Como stanno ricevendo una comunicazione dalla polizia locale. Come previsto infatti dall’ordinanza 350 emessa lo scorso 25 agosto ricordano dal comando di viale Innocenzo: “TUTTE le autorizzazioni e […] L'articolo Como, scadono tutti i permessi di accesso in centro storico: bisogna rifare la domanda e durano appena un anno (poi addio al leggendario pass dalla validità infinita) proviene da ComoZero .",
-      "published_at": "2026-12-01T12:22:09+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
