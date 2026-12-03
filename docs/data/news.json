@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:00:44.031383+00:00",
+  "generated_at": "2026-12-03T23:55:00.060239+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "No, l’aria non è buona a Como: polveri e biossido in aumento nel capoluogo, a Cantù ed Erba. In Lombardia non va meglio",
+      "url": "https://comozero.it/ambiente/no-laria-non-e-buona-a-como-polveri-e-biossido-in-aumento-nel-capoluogo-a-cantu-ed-erba-in-lombardia-non-va-meglio",
+      "summary": "L’alta pressione favorisce l’accumulo degli inquinanti al suolo. Le centraline Arpa segnalano una crescita di PM10, PM2,5 dove misurato, e biossido di azoto. Preoccupano soprattutto i valori di riferimento europei dal 2030 e le raccomandazioni dell’Oms. L’analisi di Legambiente Lo smog è tornato a farsi sentire anche in provincia di Como. Da un paio di […] L'articolo No, l’aria non è buona a Como: polveri e biossido in aumento nel capoluogo, a Cantù ed Erba. In Lombardia non va meglio proviene da ComoZero .",
+      "published_at": "2026-12-03T21:17:00+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, torna il grandissimo Natale con le palle: 164 opere in vendita al Krudo, ricavato ai ragazzi del ristorante Da Noi",
       "url": "https://comozero.it/solidarieta-e-sociale/como-torna-il-grandissimo-natale-con-le-palle-164-opere-in-vendita-al-krudo-ricavato-ai-ragazzi-del-ristorante-da-noi",
@@ -281,34 +295,6 @@
       "territory_codes": [
         "CO",
         "MI"
-      ]
-    },
-    {
-      "title": "Como, la Finanza potenzia i controlli sul Lario con la nuova vedetta ibrida",
-      "url": "https://comozero.it/attualita/como-la-finanza-potenzia-i-controlli-sul-lario-con-la-nuova-vedetta-ibrida",
-      "summary": "Si potenzia la flotta lacustre delle Fiamme Gialle con l’ingresso in servizio di una nuova unità navale ad alta tecnologia. È stata infatti consegnata alla Stazione Navale della Guardia di Finanza di Como la vedetta per acque interne “V.A.I. 324”, appartenente alla classe “V.A.I. 300 Hybrid”. Si tratta della seconda imbarcazione a propulsione ibrida destinata […] L'articolo Como, la Finanza potenzia i controlli sul Lario con la nuova vedetta ibrida proviene da ComoZero .",
-      "published_at": "2026-12-03T07:21:11+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, le pagelle: Sanchez distratto, 5. Diao ancora lontano, l’unico 6.5 a Smolcic",
-      "url": "https://comozero.it/attualita/como-le-pagelle-sanchez-distratto-5-diao-ancora-lontano-lunico-6-5-a-smolcic",
-      "summary": "Il Como dice addio alla Coppa Italia in maniera prematura e decisamente impronosticabile alla vigilia e cade per la prima volta in stagione davanti ai propri tifosi. La Cremonese si impone per 2-0 al Sinigaglia grazie alle reti di Fellipe Jack e di Berti e ora attende la vincente della sfida tra Milan e Monza. […] L'articolo Como, le pagelle: Sanchez distratto, 5. Diao ancora lontano, l’unico 6.5 a Smolcic proviene da ComoZero .",
-      "published_at": "2026-12-03T07:21:11+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
