@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:59:08.983835+00:00",
+  "generated_at": "2026-12-03T01:07:00.109652+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -42,9 +42,9 @@
       ]
     },
     {
-      "title": "Fabregas dopo l’addio clamoroso alla Coppa Italia: “Non cambierei nulla delle mie scelte. Felice di quei due…”",
+      "title": "Impresa Cremonese a Como, Fabregas e l’addio clamoroso alla Coppa Italia: “Non cambierei nulla. Felice di quei due…”",
       "url": "https://comozero.it/sport/fabregas-dopo-leliminazione-in-coppa-italia-non-cambierei-nulla-nelle-mie-scelte-porto-a-casa-alcune-cose-positive",
-      "summary": "Al Sinigaglia succede l’impensabile: la Cremonese vince 2-0 e manda a casa il Como in Coppa Italia (qui la cronaca completa). I lariani, con tante modifiche rispetto all’undici tipo, sbagliano l’approccio alla gara e non riescono rovesciare il punteggio una volta andati sotto. I grigiorossi si impongono con merito grazie al gol da metà campo […] L'articolo Fabregas dopo l’addio clamoroso alla Coppa Italia: “Non cambierei nulla delle mie scelte. Felice di quei due…” proviene da ComoZero .",
+      "summary": "Al Sinigaglia succede l’impensabile: la Cremonese vince 2-0 e manda a casa il Como in Coppa Italia (qui la cronaca completa). I lariani, con tante modifiche rispetto all’undici tipo, sbagliano l’approccio alla gara e non riescono rovesciare il punteggio una volta andati sotto. I grigiorossi si impongono con merito grazie al gol da metà campo […] L'articolo Impresa Cremonese a Como, Fabregas e l’addio clamoroso alla Coppa Italia: “Non cambierei nulla. Felice di quei due…” proviene da ComoZero .",
       "published_at": "2026-12-02T22:42:56+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -292,20 +292,6 @@
       "published_at": "2026-12-02T12:23:23+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La Croce Rossa di Como compie 160 anni: una giornata di festa nel cuore della città",
-      "url": "https://www.ciaocomo.it/2026/12/02/la-croce-rossa-di-como-compie-160-anni-una-giornata-di-festa-nel-cuore-della-citta/349380",
-      "summary": "Domenica 6 dicembre in piazza Verdi e via Maestri Comacini stand informativi, attività di prevenzione ed esposizione di ambulanze e reperti storici The post La Croce Rossa di Como compie 160 anni: una giornata di festa nel cuore della città appeared first on CiaoComo .",
-      "published_at": "2026-12-02T12:10:54+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
