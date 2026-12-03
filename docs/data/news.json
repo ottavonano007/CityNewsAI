@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T15:40:38.436134+00:00",
+  "generated_at": "2026-12-03T18:07:18.366724+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,62 @@
     }
   ],
   "articles": [
+    {
+      "title": "Nuoto pinnato: 18 medaglie per la Vittorino al Trofeo Città di Torino",
+      "url": "https://www.piacenzasera.it/2026/12/nuoto-pinnato-18-medaglie-per-la-vittorino-al-trofeo-citta-di-torino/673395",
+      "summary": "Ottima prestazione per gli atleti biancorossi The post Nuoto pinnato: 18 medaglie per la Vittorino al Trofeo Città di Torino appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T16:22:56+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "to"
+      ],
+      "territory_codes": [
+        "TO"
+      ]
+    },
+    {
+      "title": "Como Chef Challenge 2026: vince il talento di Fabio Rigamonti e Giorgio Caimi",
+      "url": "https://www.ciaocomo.it/2026/12/03/como-chef-challenge-2026-vince-il-talento-di-fabio-rigamonti-e-giorgio-caimi/349560",
+      "summary": "All'Hilton Lake Como la bellissima finale della terza edizione del challenge tra chef ideato da Francesco Mariani. La giuria ha premiato i ravioli di coniglio alla brianzola per la cucina tradizionale e il piccione, fois gras del mare e rana pescatrice per la contemporanea The post Como Chef Challenge 2026: vince il talento di Fabio Rigamonti e Giorgio Caimi appeared first on CiaoComo .",
+      "published_at": "2026-12-03T16:00:46+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Domani notte suona Bob Sinclar",
+      "url": "https://www.ciaocomo.it/2026/12/03/la-nightlife-comasca-volta-pagina-e-il-vecchio-charlie-ora-e-aura-al-battesimo-suona-mister-bob-sinclar/349534",
+      "summary": "La discoteca Aura lancia il primo di una serie di grandi nomi che arriveranno a Como: venerdì notte Bob Sinclar in consolle The post La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Domani notte suona Bob Sinclar appeared first on CiaoComo .",
+      "published_at": "2026-12-03T16:00:08+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Sanità piacentina, Tagliaferri (FdI): “Quale programmazione per la rete ospedaliera?”",
+      "url": "https://www.piacenzasera.it/2026/12/sanita-piacentina-tagliaferri-fdi-quale-programmazione-per-la-rete-ospedaliera/673379",
+      "summary": "The post Sanità piacentina, Tagliaferri (FdI): “Quale programmazione per la rete ospedaliera?” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T15:42:25+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Violenza sulle donne, Asst Lariana in campo con punti informativi negli ospedali di San Fermo e Cantù",
       "url": "https://www.ciaocomo.it/2026/12/03/violenza-sulle-donne-asst-lariana-in-campo-con-punti-informativi-negli-ospedali-di-san-fermo-e-cantu/349533",
@@ -55,20 +111,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Contrassegno Unico Disabili, Piacenza entra nella piattaforma “Accesso più semplice alle Ztl”",
-      "url": "https://www.piacenzasera.it/2026/12/certificato-unico-per-la-disabilita-piacenza-entra-nella-piattaforma-accesso-piu-semplice-alle-ztl/673357",
-      "summary": "La banca dati, grazie alla condivisione delle informazioni tra tutte le municipalità aderenti, semplifica gli spostamenti da una località all’altra per le persone con disabilità titolari del contrassegno riconosciuto in tutta Europa The post Contrassegno Unico Disabili, Piacenza entra nella piattaforma “Accesso più semplice alle Ztl” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T15:04:00+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -116,7 +158,7 @@
     {
       "title": "Il Tesoro di Como restituito alla città: domani apre l’esposizione permanente nell’Oratorio delle Orfanelle",
       "url": "https://www.ciaocomo.it/2026/12/03/il-tesoro-di-como-restituito-alla-citta-domani-apre-lesposizione-permanente-nelloratorio-delle-orfanelle/349525",
-      "summary": "Quaranta dei mille solidi d’oro rinvenuti nel 2018, gioielli e reperti archeologici in un percorso immersivo che attraversa quindici secoli di storia. A Palazzo Cernezzi la presentazione ufficiale del nuovo spazio museale The post Il Tesoro di Como restituito alla città: domani apre l’esposizione permanente nell’Oratorio delle Orfanelle appeared first on CiaoComo .",
+      "summary": "Quaranta delle mille monete rinvenute nel 2018, gioielli e reperti archeologici in un percorso immersivo che attraversa quindici secoli di storia. A Palazzo Cernezzi la presentazione ufficiale del nuovo spazio museale The post Il Tesoro di Como restituito alla città: domani apre l’esposizione permanente nell’Oratorio delle Orfanelle appeared first on CiaoComo .",
       "published_at": "2026-12-03T14:20:42+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -125,20 +167,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Piacenza è ‘Comune ciclabile’, consegnata alla città la bandiera Fiab",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-e-comune-ciclabile-consegnata-alla-citta-la-bandiera-fiab/673349",
-      "summary": "The post Piacenza è ‘Comune ciclabile’, consegnata alla città la bandiera Fiab appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T14:17:21+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -170,96 +198,12 @@
       ]
     },
     {
-      "title": "Como, oltre 160 candidati al Touristic Job Day: 15 aziende alla ricerca di personale per la prossima stagione",
-      "url": "https://www.ciaocomo.it/2026/12/03/como-oltre-160-candidati-al-touristic-job-day-15-aziende-alla-ricerca-di-personale-per-la-prossima-stagione/349507",
-      "summary": "L’iniziativa del Centro per l’impiego della Provincia ha coinvolto strutture alberghiere e realtà della ristorazione. Nuovi appuntamenti sul territorio in programma nel 2027 The post Como, oltre 160 candidati al Touristic Job Day: 15 aziende alla ricerca di personale per la prossima stagione appeared first on CiaoComo .",
-      "published_at": "2026-12-03T12:01:50+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Bakery si prepara al doppio appuntamento: sabato anticipo a Terni, mercoledì al PalaBakery con Forlimpopoli",
-      "url": "https://www.piacenzasera.it/2026/12/bakery-si-prepara-al-doppio-appuntamento-sabato-anticipo-a-terni-mercoledi-al-palabakery-con-forlimpopoli/673340",
-      "summary": "Prima palla a due sabato alle diciotto al PalaDiVittorio di Terni The post Bakery si prepara al doppio appuntamento: sabato anticipo a Terni, mercoledì al PalaBakery con Forlimpopoli appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T11:58:39+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "tr"
-      ],
-      "territory_codes": [
-        "TR"
-      ]
-    },
-    {
-      "title": "Ladro goloso ruba superalcolici e dolci per due volte nell’arco di una mattinata, denunciato",
-      "url": "https://www.piacenzasera.it/2026/12/ladro-goloso-ruba-superalcolici-e-dolci-per-due-volte-nellarco-di-una-mattinata-denunciato/673338",
-      "summary": "Nella mattinata del 30 novembre l'uomo, un 47enne italiano residente a Lodi, ha commesso due furti in altrettanti negozi. E' stato denunciato e sottoposto a foglio di via The post Ladro goloso ruba superalcolici e dolci per due volte nell’arco di una mattinata, denunciato appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T11:42:27+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "lo"
-      ],
-      "territory_codes": [
-        "LO"
-      ]
-    },
-    {
-      "title": "Como Acqua e ANCE Como: un’alleanza per territorialità, legalità, qualità, innovazione e sostenibilità nelle opere idriche",
-      "url": "https://www.ciaocomo.it/2026/12/03/como-acqua-e-ance-como-unalleanza-per-territorialita-legalita-qualita-innovazione-e-sostenibilita-nelle-opere-idriche/349503",
-      "summary": "L’accordo triennale prevede l’istituzione di un Tavolo Tecnico Permanente per prevenire le criticità operative, migliorare la programmazione dei cantieri e accelerare i tempi di realizzazione degli interventi The post Como Acqua e ANCE Como: un’alleanza per territorialità, legalità, qualità, innovazione e sostenibilità nelle opere idriche appeared first on CiaoComo .",
-      "published_at": "2026-12-03T11:40:52+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como: 7 feriti",
       "url": "https://comozero.it/attualita/lauto-sbaglia-manovra-e-sfonda-la-vetrina-della-farmacia-in-provincia-di-como",
       "summary": "Paura in pieno centro a Cadorago nella mattinata di oggi. Intorno alle 11.20 un’automobile guidata da una donna di 63 anni è andata fuori controllo, sfondando la vetrina della farmacia di piazza Alcide De Gasperi e travolgendo i locali interni. Il bilancio è di sette persone ferite, tutte trasportate negli ospedali della zona. Secondo le […] L'articolo L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como: 7 feriti proviene da ComoZero .",
       "published_at": "2026-12-03T11:38:53+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Falso addebito sul cellulare e scatta la truffa, anziano derubato di 20mila euro. Tre denunciati",
-      "url": "https://www.piacenzasera.it/2026/12/falso-addebito-sul-cellulare-e-scatta-la-truffa-anziano-derubato-di-20mila-euro-tre-denunciati/673330",
-      "summary": "Falso operatore della Polizia Postale al telefono, tre denunciati per la truffa a un pensionato di Ziano Piacentino The post Falso addebito sul cellulare e scatta la truffa, anziano derubato di 20mila euro. Tre denunciati appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T11:17:11+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como, presentata la Sala del Tesoro: le monete d’oro di via Diaz al Museo archeologico Giovio",
-      "url": "https://www.ciaocomo.it/2026/12/03/como-presentata-la-sala-del-tesoro-le-monete-doro-di-via-diaz-al-museo-archeologico-giovio/349495",
-      "summary": "Dopo le anticipazioni dell’assessore Enrico Colombo ai microfoni di CiaoComo Radio, questa mattina la presentazione alla stampa del nuovo percorso espositivo. La soprintendente Barbara Grassi racconta le circostanze dell’eccezionale scoperta The post Como, presentata la Sala del Tesoro: le monete d’oro di via Diaz al Museo archeologico Giovio appeared first on CiaoComo .",
-      "published_at": "2026-12-03T11:04:16+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
