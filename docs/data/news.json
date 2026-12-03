@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:05:09.562358+00:00",
+  "generated_at": "2026-12-03T22:00:44.031383+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, torna il grandissimo Natale con le palle: 164 opere in vendita al Krudo, ricavato ai ragazzi del ristorante Da Noi",
+      "url": "https://comozero.it/solidarieta-e-sociale/como-torna-il-grandissimo-natale-con-le-palle-164-opere-in-vendita-al-krudo-ricavato-ai-ragazzi-del-ristorante-da-noi",
+      "summary": "La sedicesima edizione dell’iniziativa benefica torna giovedì 10 dicembre in piazza Volta. Quattordici giovani artisti dell’Accademia Aldo Galli affiancheranno i protagonisti storici della manifestazione. Il tema scelto è Alessandro Volta, in vista del bicentenario della sua scomparsa Arte, solidarietà e un pizzico di fortuna. Torna a Como Natale con le palle, l’iniziativa benefica ideata nel […] L'articolo Como, torna il grandissimo Natale con le palle: 164 opere in vendita al Krudo, ricavato ai ragazzi del ristorante Da Noi proviene da ComoZero .",
+      "published_at": "2026-12-03T20:42:27+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "“Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como",
       "url": "https://www.ciaocomo.it/2026/12/03/mi-sono-perso-nelle-parole-secondo-appuntamento-con-marco-ballerini-alla-biblioteca-di-como/349284",
@@ -70,9 +84,9 @@
       ]
     },
     {
-      "title": "La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Domani notte suona Bob Sinclar",
+      "title": "La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Venerdì notte suona Bob Sinclar",
       "url": "https://www.ciaocomo.it/2026/12/03/la-nightlife-comasca-volta-pagina-e-il-vecchio-charlie-ora-e-aura-al-battesimo-suona-mister-bob-sinclar/349534",
-      "summary": "La discoteca Aura lancia il primo di una serie di grandi nomi che arriveranno a Como: venerdì notte Bob Sinclar in consolle The post La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Domani notte suona Bob Sinclar appeared first on CiaoComo .",
+      "summary": "La discoteca Aura lancia il primo di una serie di grandi nomi che arriveranno a Como: venerdì notte Bob Sinclar in consolle The post La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Venerdì notte suona Bob Sinclar appeared first on CiaoComo .",
       "published_at": "2026-12-03T16:00:08+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -288,34 +302,6 @@
       "url": "https://comozero.it/attualita/como-le-pagelle-sanchez-distratto-5-diao-ancora-lontano-lunico-6-5-a-smolcic",
       "summary": "Il Como dice addio alla Coppa Italia in maniera prematura e decisamente impronosticabile alla vigilia e cade per la prima volta in stagione davanti ai propri tifosi. La Cremonese si impone per 2-0 al Sinigaglia grazie alle reti di Fellipe Jack e di Berti e ora attende la vincente della sfida tra Milan e Monza. […] L'articolo Como, le pagelle: Sanchez distratto, 5. Diao ancora lontano, l’unico 6.5 a Smolcic proviene da ComoZero .",
       "published_at": "2026-12-03T07:21:11+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania",
-      "url": "https://comozero.it/pubbliredazionale/villa-del-balbianello-il-5-dicembre-la-magia-de-la-notte-dei-presepi-e-il-calendario-delle-aperture-fino-allepifania",
-      "summary": "La dimora di Lenno accoglie i visitatori sabato 5 dicembre dalle 17.30 alle 20.30 con la musica del violinista Michele Manuli, il percorso tra le lanterne e il brindisi con panettone e vin brûlé. La mostra dei presepi resta visitabile durante le aperture di dicembre e gennaio Una passeggiata illuminata dalle lanterne, musiche natalizie, il […] L'articolo Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania proviene da ComoZero .",
-      "published_at": "2026-12-02T22:58:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "br"
-      ],
-      "territory_codes": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Impresa Cremonese a Como, Fabregas e l’addio clamoroso alla Coppa Italia: “Non cambierei nulla. Felice di quei due…”",
-      "url": "https://comozero.it/sport/fabregas-dopo-leliminazione-in-coppa-italia-non-cambierei-nulla-nelle-mie-scelte-porto-a-casa-alcune-cose-positive",
-      "summary": "Al Sinigaglia succede l’impensabile: la Cremonese vince 2-0 e manda a casa il Como in Coppa Italia (qui la cronaca completa). I lariani, con tante modifiche rispetto all’undici tipo, sbagliano l’approccio alla gara e non riescono rovesciare il punteggio una volta andati sotto. I grigiorossi si impongono con merito grazie al gol da metà campo […] L'articolo Impresa Cremonese a Como, Fabregas e l’addio clamoroso alla Coppa Italia: “Non cambierei nulla. Felice di quei due…” proviene da ComoZero .",
-      "published_at": "2026-12-02T22:42:56+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
