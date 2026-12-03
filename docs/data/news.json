@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:29:56.033591+00:00",
+  "generated_at": "2026-12-03T15:40:38.436134+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
@@ -27,6 +27,148 @@
     }
   ],
   "articles": [
+    {
+      "title": "Violenza sulle donne, Asst Lariana in campo con punti informativi negli ospedali di San Fermo e Cantù",
+      "url": "https://www.ciaocomo.it/2026/12/03/violenza-sulle-donne-asst-lariana-in-campo-con-punti-informativi-negli-ospedali-di-san-fermo-e-cantu/349533",
+      "summary": "Assistenti sociali, volontarie dei centri antiviolenza, istituzioni e forze dell’ordine insieme per far conoscere i servizi di ascolto, sostegno e protezione attivi sul territorio comasco The post Violenza sulle donne, Asst Lariana in campo con punti informativi negli ospedali di San Fermo e Cantù appeared first on CiaoComo .",
+      "published_at": "2026-12-03T15:15:48+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "fm"
+      ],
+      "territory_codes": [
+        "CO",
+        "FM"
+      ]
+    },
+    {
+      "title": "Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale”",
+      "url": "https://comozero.it/attualita/como-apre-la-grande-mostra-delle-monete-ma-non-il-sabato-e-la-domenica-niente-accordo-con-il-personale",
+      "summary": "Grande inaugurazione questa mattina per la mostra delle monete d’oro ritrovate nel 2018 nell’ex teatro Cressoni e da domani visitabile dai cittadini, nell’Oratorio delle Orfanelle all’interno del complesso. Un’esposizione affascinante e dal forte richiamo che però, ad alcuni non sarà sfuggito, presenta un aspetto singolare. Leggendo infatti la comunicazione su prezzi, orari e biglietti salta […] L'articolo Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale” proviene da ComoZero .",
+      "published_at": "2026-12-03T15:10:24+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Contrassegno Unico Disabili, Piacenza entra nella piattaforma “Accesso più semplice alle Ztl”",
+      "url": "https://www.piacenzasera.it/2026/12/certificato-unico-per-la-disabilita-piacenza-entra-nella-piattaforma-accesso-piu-semplice-alle-ztl/673357",
+      "summary": "La banca dati, grazie alla condivisione delle informazioni tra tutte le municipalità aderenti, semplifica gli spostamenti da una località all’altra per le persone con disabilità titolari del contrassegno riconosciuto in tutta Europa The post Contrassegno Unico Disabili, Piacenza entra nella piattaforma “Accesso più semplice alle Ztl” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T15:04:00+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Il caso del Faro, Rizzi replica a Rapinese: “I ritardi negli interventi non sono colpa di Brunate, l’accesso non è mai stato negato”",
+      "url": "https://comozero.it/attualita/il-caso-del-faro-rizzi-replica-a-rapinese-i-ritardi-negli-interventi-non-sono-colpa-di-brunate-laccesso-non-e-mai-stato-negato",
+      "summary": "Dapprima la notizia dei giorni scorsi alla fine del lungo contenzioso: La battaglia per il Faro Voltiano, Como vince al Tar. I giudici bocciano duramente le pretese di Brunate. Poi sono arrivate le parole del sindaco di Como, Alessandro Rapinese, in Consiglio comunale, che ha definito la decisione dei giudici amministrativi “umiliante” per il Comune […] L'articolo Il caso del Faro, Rizzi replica a Rapinese: “I ritardi negli interventi non sono colpa di Brunate, l’accesso non è mai stato negato” proviene da ComoZero .",
+      "published_at": "2026-12-03T15:00:20+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Una prima assoluta: l’Istituto comprensivo Como Centro e il patto per l’uso del digitale (momenti senza schermi inclusi)",
+      "url": "https://comozero.it/attualita/una-prima-assoluta-listituto-comprensivo-como-centro-e-il-patto-per-luso-del-digitale-momenti-senza-schermi-inclusi",
+      "summary": "L’Istituto Comprensivo Como Centro Città è il primo Istituto Comprensivo di Como e provincia a firmare il Patto Digitale di Comunità, un accordo educativo condiviso tra scuola, famiglie e studenti per un uso responsabile e consapevole del digitale. La firma è avvenuta giovedì, 26 novembre, nell’Aula Rusca del plesso Parini, in via Gramsci 6, alla […] L'articolo Una prima assoluta: l’Istituto comprensivo Como Centro e il patto per l’uso del digitale (momenti senza schermi inclusi) proviene da ComoZero .",
+      "published_at": "2026-12-03T15:00:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como",
+      "url": "https://www.ciaocomo.it/2026/12/03/mi-sono-perso-nelle-parole-secondo-appuntamento-con-marco-ballerini-alla-biblioteca-di-como/349284",
+      "summary": "Sabato 5 dicembre alla Biblioteca Paolo Borsellino un monologo dedicato alla ricchezza del vocabolario e alla capacità delle parole di suscitare emozioni e riflessioni The post “Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-03T14:30:00+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il Tesoro di Como restituito alla città: domani apre l’esposizione permanente nell’Oratorio delle Orfanelle",
+      "url": "https://www.ciaocomo.it/2026/12/03/il-tesoro-di-como-restituito-alla-citta-domani-apre-lesposizione-permanente-nelloratorio-delle-orfanelle/349525",
+      "summary": "Quaranta dei mille solidi d’oro rinvenuti nel 2018, gioielli e reperti archeologici in un percorso immersivo che attraversa quindici secoli di storia. A Palazzo Cernezzi la presentazione ufficiale del nuovo spazio museale The post Il Tesoro di Como restituito alla città: domani apre l’esposizione permanente nell’Oratorio delle Orfanelle appeared first on CiaoComo .",
+      "published_at": "2026-12-03T14:20:42+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Piacenza è ‘Comune ciclabile’, consegnata alla città la bandiera Fiab",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-e-comune-ciclabile-consegnata-alla-citta-la-bandiera-fiab/673349",
+      "summary": "The post Piacenza è ‘Comune ciclabile’, consegnata alla città la bandiera Fiab appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T14:17:21+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, due appuntamenti al Seminario Vescovile per la Giornata delle vocazioni e la vigilia dell’Immacolata",
+      "url": "https://www.ciaocomo.it/2026/12/03/como-due-appuntamenti-al-seminario-vescovile-per-la-giornata-delle-vocazioni-e-la-vigilia-dellimmacolata/349513",
+      "summary": "Sono 24 i giovani impegnati nel percorso di formazione sacerdotale, ai quali sarà dedicata la giornata di domenica 6 dicembre. Lunedì 7 il tradizionale canto dell’Inno Akathistos, anche in diretta streaming The post Como, due appuntamenti al Seminario Vescovile per la Giornata delle vocazioni e la vigilia dell’Immacolata appeared first on CiaoComo .",
+      "published_at": "2026-12-03T13:30:02+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, un capolavoro lungo 4 anni, il Cinema Astra festeggia il compleanno: serata speciale con film a sorpresa a ingresso gratuito",
+      "url": "https://comozero.it/cultura-e-spettacolo/un-capolavoro-lungo-4-anni-il-cinema-sstra-festeggia-il-compleanno-serata-speciale-con-film-a-sorpresa-a-ingresso-gratuito",
+      "summary": "Mercoledì 9 dicembre ingresso gratuito, inaugurazione di un nuovo spazio espositivo e raccolta di prodotti per le famiglie in difficoltà Quattro anni dalla riapertura e, soprattutto, la conclusione di un lungo percorso di ristrutturazione. Il Cinema Astra di Como festeggia mercoledì 9 dicembre il suo quarto compleanno con una serata speciale aperta al pubblico, tra […] L'articolo Como, un capolavoro lungo 4 anni, il Cinema Astra festeggia il compleanno: serata speciale con film a sorpresa a ingresso gratuito proviene da ComoZero .",
+      "published_at": "2026-12-03T12:19:33+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, oltre 160 candidati al Touristic Job Day: 15 aziende alla ricerca di personale per la prossima stagione",
       "url": "https://www.ciaocomo.it/2026/12/03/como-oltre-160-candidati-al-touristic-job-day-15-aziende-alla-ricerca-di-personale-per-la-prossima-stagione/349507",
@@ -84,9 +226,9 @@
       ]
     },
     {
-      "title": "L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como",
+      "title": "L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como: 7 feriti",
       "url": "https://comozero.it/attualita/lauto-sbaglia-manovra-e-sfonda-la-vetrina-della-farmacia-in-provincia-di-como",
-      "summary": "Paura in pieno centro a Cadorago nella mattinata di oggi. Intorno alle 11.20 un’automobile ha perso il controllo, sfondando la vetrina della farmacia di piazza Alcide De Gasperi e travolgendo i locali interni. Il bilancio è di sette persone ferite, tutte trasportate negli ospedali della zona. Secondo le prime ricostruzioni, all’origine dell’incidente ci sarebbe una […] L'articolo L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como proviene da ComoZero .",
+      "summary": "Paura in pieno centro a Cadorago nella mattinata di oggi. Intorno alle 11.20 un’automobile guidata da una donna di 63 anni è andata fuori controllo, sfondando la vetrina della farmacia di piazza Alcide De Gasperi e travolgendo i locali interni. Il bilancio è di sette persone ferite, tutte trasportate negli ospedali della zona. Secondo le […] L'articolo L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como: 7 feriti proviene da ComoZero .",
       "published_at": "2026-12-03T11:38:53+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -126,56 +268,12 @@
       ]
     },
     {
-      "title": "“Metti in moto la solidarietà”, al Centro Gotico iniziativa benefica per la Croce Rossa",
-      "url": "https://www.piacenzasera.it/2026/12/metti-in-moto-la-solidarieta-al-centro-gotico-iniziativa-benefica-per-la-cri/673315",
-      "summary": "Grazie al confezionamento di pacchi dono sarà possibile fare un'offerta per aiutare la Croce Rossa di Piacenza ad acquistare una nuova ambulanza The post “Metti in moto la solidarietà”, al Centro Gotico iniziativa benefica per la Croce Rossa appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T10:41:15+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Il Tesoro di Como si svela, ecco la mostra sulle monete d’oro all’Oratorio delle Orfanelle VIDEO",
       "url": "https://comozero.it/attualita/il-tesoro-di-como-si-svela-ecco-cosa-si-potra-ammirare-nelloratorio-delle-orfanelle-video",
       "summary": "Dopo una lunga attesa – sono passati 8 anni- eccolo il tesoro di Como. Le monete di valore inestimabile trovate durante gli scavi all’ex cineteatro Cressoni, sono pronte per essere ammirate da tutti. La mostra sulle d’oro del Tesoro di Como brillano nelle teche della nuova sala espositiva del Museo archeologico Paolo Giovio, nell’ex chiesa […] L'articolo Il Tesoro di Como si svela, ecco la mostra sulle monete d’oro all’Oratorio delle Orfanelle VIDEO proviene da ComoZero .",
       "published_at": "2026-12-03T10:36:05+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Prevenzione oncologica, ATS Insubria e AIL insieme per distribuire 12mila calendari dello screening",
-      "url": "https://www.ciaocomo.it/2026/12/03/prevenzione-oncologica-ats-insubria-e-ail-insieme-per-distribuire-12mila-calendari-dello-screening/349491",
-      "summary": "L’iniziativa coinvolgerà le province di Como e Varese in occasione della manifestazione “Stelle di Natale AIL”, in programma dal 4 all’8 dicembre The post Prevenzione oncologica, ATS Insubria e AIL insieme per distribuire 12mila calendari dello screening appeared first on CiaoComo .",
-      "published_at": "2026-12-03T10:15:45+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Pro Loco, oltre 41mila euro da Regione Lombardia per 33 associazioni della provincia di Como",
-      "url": "https://www.ciaocomo.it/2026/12/03/pro-loco-oltre-41mila-euro-da-regione-lombardia-per-33-associazioni-della-provincia-di-como/349484",
-      "summary": "Contributi a fondo perduto di 1.243,96 euro per ciascun beneficiario, senza obbligo di rendicontazione. Le risorse saranno liquidate entro 90 giorni The post Pro Loco, oltre 41mila euro da Regione Lombardia per 33 associazioni della provincia di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-03T09:45:55+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -195,36 +293,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue",
-      "url": "https://www.ciaocomo.it/2026/12/03/stelle-di-natale-ail-nove-banchetti-nel-comasco-per-sostenere-la-lotta-ai-tumori-del-sangue/349244",
-      "summary": "Dal 4 al 6 dicembre i volontari distribuiranno piante e stelle di cioccolato. I fondi raccolti sul territorio finanzieranno direttamente i progetti di cura e assistenza degli ospedali Valduce e Sant’Anna The post Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue appeared first on CiaoComo .",
-      "published_at": "2026-12-03T09:00:23+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La polizia scopre 83 chili di hashish in auto e nel camion: due arresti per spaccio",
-      "url": "https://www.piacenzasera.it/2026/12/la-polizia-scopre-83-chili-di-hashish-in-auto-e-nel-camion-due-arresti-per-spaccio/673286",
-      "summary": "Gli agenti della Squadra mobile della polizia di Bologna hanno sequestrato 83 chili di hashish in un'area industriale alle porte di Piacenza The post La polizia scopre 83 chili di hashish in auto e nel camion: due arresti per spaccio appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T08:44:36+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "bo",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "BO",
-        "PC"
       ]
     },
     {
@@ -328,70 +396,12 @@
       ]
     },
     {
-      "title": "Se ami il tuo gatto è arrivato il momento del microchip (obbligatorio): due giorni con sconto a Como e Varese, come prenotare",
-      "url": "https://comozero.it/attualita/se-ami-il-tuo-gatto-e-arrivato-il-momento-del-microchip-obbligatorio-due-giorni-con-sconto-a-como-e-varese-come-prenotare",
-      "summary": "ATS Insubria organizza due appuntamenti a prezzo calmierato per identificare e registrare i gatti di proprietà. Il primo è venerdì 4 dicembre a Varese, il secondo mercoledì 16 dicembre a Como Identificare il proprio gatto con il microchip è un modo per aumentare le possibilità di ritrovarlo in caso di smarrimento, ma anche un obbligo […] L'articolo Se ami il tuo gatto è arrivato il momento del microchip (obbligatorio): due giorni con sconto a Como e Varese, come prenotare proviene da ComoZero .",
-      "published_at": "2026-12-02T20:46:50+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "L’azienda comasca è Visionaria, grandissimo riconoscimento per l’imprenditore Stefano Croci",
-      "url": "https://comozero.it/attualita/lazienda-comasca-e-visionaria-grandissimo-riconoscimento-per-limprenditore-stefano-croci",
-      "summary": "Il premio celebra le imprese italiane che si distinguono per innovazione, risultati economici e capacità strategica.L’imporenditore: «La vera visione è comprendere il presente e trasformarlo in qualcosa di concreto» Téchne S.r.l. (Téchne Valves) ha ricevuto il Premio Visionari d’Impresa 2026, riconoscimento assegnato alle realtà imprenditoriali italiane che si distinguono per capacità di innovazione, performance economiche […] L'articolo L’azienda comasca è Visionaria, grandissimo riconoscimento per l’imprenditore Stefano Croci proviene da ComoZero .",
-      "published_at": "2026-12-02T19:56:46+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Incredibile al Sinigaglia: la Cremonese elimina il Como dalla Coppa Italia",
       "url": "https://primacomo.it/sport/live-como-cremonese-le-ufficiali-smolcic-dossena-e-lahdo-dal-1-diao-centravanti",
       "summary": "Il Como di Cesc Fàbregas ospita la Cremonese allo stadio “Giuseppe Sinigaglia”, in occasione degli ottavi di finale di Coppa Italia. I biancoblù, reduci dal successo per 3-0 contro la Juventus, cercano il pass per i quarti di finale, dove affronterebbero la vincente di Milan-Monza. Calcio d’inizio alle 21. Di seguito tutti gli aggiornamenti LIVE […] Continua la lettura di Incredibile al Sinigaglia: la Cremonese elimina il Como dalla Coppa Italia sul portale Prima Como .",
       "published_at": "2026-12-02T19:15:08+00:00",
       "source_id": "primacomo",
       "source_name": "Prima Como",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Disastro Como in Coppa Italia: la Cremonese vince 2-0 al Sinigaglia ed elimina i lariani",
-      "url": "https://comozero.it/sport/como-cremonese-la-cronaca-in-diretta-della-gara-di-coppa-italia",
-      "summary": "COMO-CREMONESE 0-2 Il percorso del Como in Coppa Italia dura solo 90 minuti. Al Sinigaglia la Cremonese compie l’impresa ed elimina clamorosamente i lariani grazie alle reti di Fellipe Jack e di Berti. Nella gelida serata del lago, i ragazzi di Fabregas non riescono a riscaldare l’atmosfera e mostrano la loro versione peggiore. Il tecnico […] L'articolo Disastro Como in Coppa Italia: la Cremonese vince 2-0 al Sinigaglia ed elimina i lariani proviene da ComoZero .",
-      "published_at": "2026-12-02T19:14:12+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como-Cremonese, scatta la protesta della Curva: settore vuoto e silenzio nel primo tempo",
-      "url": "https://comozero.it/attualita/como-cremonese-scatta-la-protesta-della-curva-settore-vuoto-e-silenzio-nel-primo-tempo",
-      "summary": "Clima teso sugli spalti dello stadio Sinigaglia alla vigilia della sfida di Coppa Italia tra Como e Cremonese, in programma questa sera con calcio d’inizio alle 21. Il tifo organizzato lariano ha infatti annunciato una formale protesta che cambierà il volto del match almeno per i primi quarantacinque minuti di gioco. Attraverso una nota ufficiale […] L'articolo Como-Cremonese, scatta la protesta della Curva: settore vuoto e silenzio nel primo tempo proviene da ComoZero .",
-      "published_at": "2026-12-02T17:18:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
