@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T18:07:18.366724+00:00",
+  "generated_at": "2026-12-03T20:05:09.562358+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 1,
+      "inserted": 1,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "“Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como",
+      "url": "https://www.ciaocomo.it/2026/12/03/mi-sono-perso-nelle-parole-secondo-appuntamento-con-marco-ballerini-alla-biblioteca-di-como/349284",
+      "summary": "Sabato 5 dicembre alla Biblioteca Paolo Borsellino un monologo dedicato alla ricchezza del vocabolario e alla capacità delle parole di suscitare emozioni e riflessioni The post “Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Nuoto pinnato: 18 medaglie per la Vittorino al Trofeo Città di Torino",
       "url": "https://www.piacenzasera.it/2026/12/nuoto-pinnato-18-medaglie-per-la-vittorino-al-trofeo-citta-di-torino/673395",
@@ -67,20 +81,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Sanità piacentina, Tagliaferri (FdI): “Quale programmazione per la rete ospedaliera?”",
-      "url": "https://www.piacenzasera.it/2026/12/sanita-piacentina-tagliaferri-fdi-quale-programmazione-per-la-rete-ospedaliera/673379",
-      "summary": "The post Sanità piacentina, Tagliaferri (FdI): “Quale programmazione per la rete ospedaliera?” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T15:42:25+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -134,20 +134,6 @@
       "published_at": "2026-12-03T15:00:10+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como",
-      "url": "https://www.ciaocomo.it/2026/12/03/mi-sono-perso-nelle-parole-secondo-appuntamento-con-marco-ballerini-alla-biblioteca-di-como/349284",
-      "summary": "Sabato 5 dicembre alla Biblioteca Paolo Borsellino un monologo dedicato alla ricchezza del vocabolario e alla capacità delle parole di suscitare emozioni e riflessioni The post “Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-03T14:30:00+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
