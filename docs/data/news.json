@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T06:30:19.760975+00:00",
+  "generated_at": "2026-12-03T09:52:52.402637+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -27,6 +27,238 @@
     }
   ],
   "articles": [
+    {
+      "title": "Dal Comune contributi solo a chi va alle sue iniziative: “Inaccettabile, mortificati valori educativi e sociali”",
+      "url": "https://comozero.it/politica/dal-comune-contributi-solo-a-chi-va-alle-sue-iniziative-inaccettabile-mortificati-valori-educativi-e-sociali",
+      "summary": "Dopo Fratelli d’Italia, anche il Pd va all’attacco sull’assegnazione dei contributi alle società sportive da parte del Comune. “L’avviso pubblico del Comune di Como per la concessione dei contributi sportivi per il 2026 certifica una visione miope e profondamente sbagliata dello sport – scrivono in una nota Francesco Finizio, referente sport PD Como, e Stefano […] L'articolo Dal Comune contributi solo a chi va alle sue iniziative: “Inaccettabile, mortificati valori educativi e sociali” proviene da ComoZero .",
+      "published_at": "2026-12-03T09:05:47+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue",
+      "url": "https://www.ciaocomo.it/2026/12/03/stelle-di-natale-ail-nove-banchetti-nel-comasco-per-sostenere-la-lotta-ai-tumori-del-sangue/349244",
+      "summary": "Dal 4 al 6 dicembre i volontari distribuiranno piante e stelle di cioccolato. I fondi raccolti sul territorio finanzieranno direttamente i progetti di cura e assistenza degli ospedali Valduce e Sant’Anna The post Stelle di Natale AIL, nove banchetti nel Comasco per sostenere la lotta ai tumori del sangue appeared first on CiaoComo .",
+      "published_at": "2026-12-03T09:00:23+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La polizia scopre 83 chili di hashish in auto e nel camion: due arresti per spaccio",
+      "url": "https://www.piacenzasera.it/2026/12/la-polizia-scopre-83-chili-di-hashish-in-auto-e-nel-camion-due-arresti-per-spaccio/673286",
+      "summary": "Gli agenti della Squadra mobile della polizia di Bologna hanno sequestrato 83 chili di hashish in un'area industriale alle porte di Piacenza The post La polizia scopre 83 chili di hashish in auto e nel camion: due arresti per spaccio appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T08:44:36+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "bo",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "BO",
+        "PC"
+      ]
+    },
+    {
+      "title": "Trenord, nuovo orario invernale: potenziati i collegamenti serali Milano-Como-Chiasso, stop alla Como-Lecco fino al 2029",
+      "url": "https://www.ciaocomo.it/2026/12/03/trenord-nuovo-orario-invernale-potenziati-i-collegamenti-serali-milano-como-chiasso-stop-alla-como-lecco-fino-al-2029/349468",
+      "summary": "The post Trenord, nuovo orario invernale: potenziati i collegamenti serali Milano-Como-Chiasso, stop alla Como-Lecco fino al 2029 appeared first on CiaoComo .",
+      "published_at": "2026-12-03T08:20:50+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "lc",
+        "mi"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC",
+        "MI"
+      ]
+    },
+    {
+      "title": "Provincia di Como, rientra a casa e trova tre ladre: il proprietario le blocca",
+      "url": "https://comozero.it/attualita/provincia-di-como-rientra-a-casa-e-trova-tre-ladre-bloccate-dal-proprietario",
+      "summary": "Tentato furto in abitazione sventato sul nascere nella serata di ieri, mercoledì 2 dicembre, a San Bartolomeo Val Cavargna. L’episodio si è concluso con l’arresto in flagranza di reato di tre donne, tutte disoccupate e già note alle forze dell’ordine: si tratta di una 65enne originaria dell’ex Jugoslavia residente a Senag, di una 36enne italiana […] L'articolo Provincia di Como, rientra a casa e trova tre ladre: il proprietario le blocca proviene da ComoZero .",
+      "published_at": "2026-12-03T08:11:29+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, turismo a caccia di personale: in 160 al Centro per l’impiego per incontrare 15 aziende",
+      "url": "https://comozero.it/attualita/como-turismo-a-caccia-di-personale-in-160-al-centro-per-limpiego-per-incontrare-15-aziende",
+      "summary": "Oltre 160 aspiranti lavoratori a colloquio diretto con 15 aziende del territorio. È il bilancio del Touristic Job Day, l’ultimo appuntamento del 2026 dedicato all’incontro tra domanda e offerta di lavoro, andato in scena nella mattinata di mercoledì 2 dicembre presso il Centro per l’impiego della Provincia di Como. Strutture alberghiere e realtà della ristorazione […] L'articolo Como, turismo a caccia di personale: in 160 al Centro per l’impiego per incontrare 15 aziende proviene da ComoZero .",
+      "published_at": "2026-12-03T08:06:11+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, censimento della popolazione: fino al 6 dicembre per compilare il questionario online",
+      "url": "https://www.ciaocomo.it/2026/12/03/como-censimento-della-popolazione-fino-al-6-dicembre-per-compilare-il-questionario-online/349464",
+      "summary": "Proseguono le interviste a domicilio dei rilevatori comunali. La partecipazione all’indagine è obbligatoria per tutte le famiglie selezionate dall’Istat The post Como, censimento della popolazione: fino al 6 dicembre per compilare il questionario online appeared first on CiaoComo .",
+      "published_at": "2026-12-03T08:00:20+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Ottanta anni di pallavolo, la festa Fipav a Piacenza a Palazzo Farnese",
+      "url": "https://www.piacenzasera.it/2026/12/ottanta-anni-di-pallavolo-la-festa-a-piacenza-a-palazzo-farnese/673277",
+      "summary": "Ottant’anni di Federazione, settantacinque anni di Comitato Territoriale: il 4 dicembre a Palazzo Farnese festa dalla Fipav (nella foto un'assemblea Fipav) The post Ottanta anni di pallavolo, la festa Fipav a Piacenza a Palazzo Farnese appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T07:53:21+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Multimediale, 3D e riorganizzato: Como, così cambia il tempio simbolo di Volta. Incarico di 92mila euro",
+      "url": "https://comozero.it/attualita/multimediale-3d-e-riorganizzato-como-cosi-cambia-il-tempio-simbolo-di-volta-incarico-di-92mila-euro",
+      "summary": "Alla vigilia del bicentenario di Alessandro Volta, il Comune di Como riorganizza il monumento simbolo dedicato al grande scienziato comasco: il Tempio Voltiano. Con un incarico di circa 92mila euro, la missione di modernizzare e rendere più multimediale la struttura è stata affidata alla società DotDotDot di Milano. A oggi, secondo l’amministrazione, il Tempio, uno […] L'articolo Multimediale, 3D e riorganizzato: Como, così cambia il tempio simbolo di Volta. Incarico di 92mila euro proviene da ComoZero .",
+      "published_at": "2026-12-03T07:47:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "mi"
+      ],
+      "territory_codes": [
+        "CO",
+        "MI"
+      ]
+    },
+    {
+      "title": "Como, la Finanza potenzia i controlli sul Lario con la nuova vedetta ibrida",
+      "url": "https://comozero.it/attualita/como-la-finanza-potenzia-i-controlli-sul-lario-con-la-nuova-vedetta-ibrida",
+      "summary": "Si potenzia la flotta lacustre delle Fiamme Gialle con l’ingresso in servizio di una nuova unità navale ad alta tecnologia. È stata infatti consegnata alla Stazione Navale della Guardia di Finanza di Como la vedetta per acque interne “V.A.I. 324”, appartenente alla classe “V.A.I. 300 Hybrid”. Si tratta della seconda imbarcazione a propulsione ibrida destinata […] L'articolo Como, la Finanza potenzia i controlli sul Lario con la nuova vedetta ibrida proviene da ComoZero .",
+      "published_at": "2026-12-03T07:21:11+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, le pagelle: Sanchez distratto, 5. Diao ancora lontano, l’unico 6.5 a Smolcic",
+      "url": "https://comozero.it/attualita/como-le-pagelle-sanchez-distratto-5-diao-ancora-lontano-lunico-6-5-a-smolcic",
+      "summary": "Il Como dice addio alla Coppa Italia in maniera prematura e decisamente impronosticabile alla vigilia e cade per la prima volta in stagione davanti ai propri tifosi. La Cremonese si impone per 2-0 al Sinigaglia grazie alle reti di Fellipe Jack e di Berti e ora attende la vincente della sfida tra Milan e Monza. […] L'articolo Como, le pagelle: Sanchez distratto, 5. Diao ancora lontano, l’unico 6.5 a Smolcic proviene da ComoZero .",
+      "published_at": "2026-12-03T07:21:11+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Primi nomi per il Piacenza Jazz Fest: arrivano Nduduzo Makhathini e Ravi Coltrane",
+      "url": "https://www.piacenzasera.it/2026/12/primi-nomi-per-il-piacenza-jazz-fest-arrivano-nduduzo-makhathini-e-ravi-coltrane/673275",
+      "summary": "Due appuntamenti di respiro internazionale per il Piacenza Jazz Fest, con l'apertura della prevendita dei biglietti The post Primi nomi per il Piacenza Jazz Fest: arrivano Nduduzo Makhathini e Ravi Coltrane appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T07:00:42+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Riqualificazione circolo ‘Non ti scordar di me’, ok dalla Giunta all’investimento di 250mila euro",
+      "url": "https://www.piacenzasera.it/2026/12/circolo-non-ti-scordar-di-me-riqualificazione-piacenza/673231",
+      "summary": "I lavori interesseranno la storica sede del circolo in via Cornegliana 82 a Piacenza: approvato il progetto in Giunta The post Riqualificazione circolo ‘Non ti scordar di me’, ok dalla Giunta all’investimento di 250mila euro appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T06:41:35+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "La magia del Natale in piazza a Perino: appuntamento in piazza il 12 dicembre",
+      "url": "https://www.piacenzasera.it/2026/12/673267/673267",
+      "summary": "L'iniziativa si inserisce nel progetto «Ponti tra generazioni», sostenuto dal bando YouthBank della Fondazione di Piacenza e Vigevano The post La magia del Natale in piazza a Perino: appuntamento in piazza il 12 dicembre appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T06:00:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "I Pinetti della Ricerca arrivano al Mercato del Riuso di via Roma",
+      "url": "https://www.piacenzasera.it/2026/12/i-pinetti-della-ricerca-arrivano-al-mercato-del-riuso-di-via-roma/673245",
+      "summary": "Con questa donazione è possibile sostenere l'attività della fondazione La Ricerca ETS The post I Pinetti della Ricerca arrivano al Mercato del Riuso di via Roma appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T06:00:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "rm"
+      ],
+      "territory_codes": [
+        "RM"
+      ]
+    },
+    {
+      "title": "Piacenza, Comune d’Europa. Venerdì al Carmine i progetti che rigenerano il territorio",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-comune-deuropa-venerdi-al-carmine-i-progetti-che-rigenerano-il-territorio/673138",
+      "summary": "The post Piacenza, Comune d’Europa. Venerdì al Carmine i progetti che rigenerano il territorio appeared first on piacenzasera.it .",
+      "published_at": "2026-12-03T06:00:15+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania",
       "url": "https://comozero.it/pubbliredazionale/villa-del-balbianello-il-5-dicembre-la-magia-de-la-notte-dei-presepi-e-il-calendario-delle-aperture-fino-allepifania",
@@ -72,20 +304,6 @@
       ]
     },
     {
-      "title": "Como, passo falso: sterile in attacco e fragile in contropiede, la Cremonese ringrazia e vince 0-2 al Sinigaglia",
-      "url": "https://www.ciaocomo.it/2026/12/02/como-cremonese-in-un-sinigaglia-gelido-segui-con-noi-gli-aggiornamenti-dallo-stadio/349420",
-      "summary": "Due reti nella ripresa: prima l'ex Felipe, poi Berti. Gli azzurri ci provano anche con Douvikas e Paz nel finale, ma non si rendono mai insidiosi. Gli ospiti soffrono un pò, ma alla fine si qualificano per i quarti. The post Como, passo falso: sterile in attacco e fragile in contropiede, la Cremonese ringrazia e vince 0-2 al Sinigaglia appeared first on CiaoComo .",
-      "published_at": "2026-12-02T19:58:55+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "L’azienda comasca è Visionaria, grandissimo riconoscimento per l’imprenditore Stefano Croci",
       "url": "https://comozero.it/attualita/lazienda-comasca-e-visionaria-grandissimo-riconoscimento-per-limprenditore-stefano-croci",
       "summary": "Il premio celebra le imprese italiane che si distinguono per innovazione, risultati economici e capacità strategica.L’imporenditore: «La vera visione è comprendere il presente e trasformarlo in qualcosa di concreto» Téchne S.r.l. (Téchne Valves) ha ricevuto il Premio Visionari d’Impresa 2026, riconoscimento assegnato alle realtà imprenditoriali italiane che si distinguono per capacità di innovazione, performance economiche […] L'articolo L’azienda comasca è Visionaria, grandissimo riconoscimento per l’imprenditore Stefano Croci proviene da ComoZero .",
@@ -128,68 +346,12 @@
       ]
     },
     {
-      "title": "“Cavalleria rusticana” e “Pagliacci”, al Teatro Sociale di Como il dittico verista con la regia di Davide Marranchelli",
-      "url": "https://www.ciaocomo.it/2026/12/02/cavalleria-rusticana-e-pagliacci-al-teatro-sociale-di-como-il-dittico-verista-con-la-regia-di-davide-marranchelli/349171",
-      "summary": "Il regista comasco lega i due capolavori di Mascagni e Leoncavallo in un unico percorso drammaturgico, indagando il confine tra verità, finzione teatrale e memoria collettiva The post “Cavalleria rusticana” e “Pagliacci”, al Teatro Sociale di Como il dittico verista con la regia di Davide Marranchelli appeared first on CiaoComo .",
-      "published_at": "2026-12-02T18:00:15+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como-Cremonese, scatta la protesta della Curva: settore vuoto e silenzio nel primo tempo",
       "url": "https://comozero.it/attualita/como-cremonese-scatta-la-protesta-della-curva-settore-vuoto-e-silenzio-nel-primo-tempo",
       "summary": "Clima teso sugli spalti dello stadio Sinigaglia alla vigilia della sfida di Coppa Italia tra Como e Cremonese, in programma questa sera con calcio d’inizio alle 21. Il tifo organizzato lariano ha infatti annunciato una formale protesta che cambierà il volto del match almeno per i primi quarantacinque minuti di gioco. Attraverso una nota ufficiale […] L'articolo Como-Cremonese, scatta la protesta della Curva: settore vuoto e silenzio nel primo tempo proviene da ComoZero .",
       "published_at": "2026-12-02T17:18:59+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Università Cattolica, a Laura Marcuccio il premio di laurea in memoria di Cesare Betti",
-      "url": "https://www.piacenzasera.it/2026/12/universita-cattolica-a-laura-marcuccio-il-premio-di-laurea-in-memoria-di-cesare-betti/673249",
-      "summary": "Laureata in Global Business Management nel campus di Piacenza con 110 e lode, nella sua tesi di laurea ha analizzato il ruolo del supporto istituzionale nell’internazionalizzazione delle piccole e medie imprese piacentine The post Università Cattolica, a Laura Marcuccio il premio di laurea in memoria di Cesare Betti appeared first on piacenzasera.it .",
-      "published_at": "2026-12-02T17:10:05+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "L’auto prende fuoco dopo l’incidente, conducente salvato da due poliziotti",
-      "url": "https://www.piacenzasera.it/2026/12/auto-in-fiamme-piacenza-salvato-polizia/673237",
-      "summary": "Due agenti delle Volanti salvano un uomo da un'auto in fiamme dopo un incidente a Piacenza in via XXI Aprile The post L’auto prende fuoco dopo l’incidente, conducente salvato da due poliziotti appeared first on piacenzasera.it .",
-      "published_at": "2026-12-02T16:08:56+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Terzo obiettivo della stagione azzurra, stasera nel gelo del Sinigaglia la Coppa Italia:”Massima concentrazione”",
-      "url": "https://www.ciaocomo.it/2026/12/02/terzo-obiettivo-della-stagione-azzurra-stasera-nel-gelo-del-sinigaglia-la-coppa-italiamassima-concentrazione/349407",
-      "summary": "Alle 21 arriva la Cremonese, spinta in B dal Como a maggio. Il tecnico spagnolo probabilmente utilizzerà chi finora ha giocato di meno per avere buone risposte anche da loro. Aggiornamenti sui nostro canali social. The post Terzo obiettivo della stagione azzurra, stasera nel gelo del Sinigaglia la Coppa Italia:”Massima concentrazione” appeared first on CiaoComo .",
-      "published_at": "2026-12-02T15:49:13+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -212,126 +374,10 @@
       ]
     },
     {
-      "title": "Microchip per i gatti, due giornate a prezzo calmierato promosse da ATS Insubria",
-      "url": "https://www.ciaocomo.it/2026/12/02/microchip-per-i-gatti-due-giornate-a-prezzo-calmierato-promosse-da-ats-insubria/349401",
-      "summary": "Gli appuntamenti sono in programma il 4 dicembre a Varese e il 16 dicembre a Como. L’identificazione è obbligatoria in Lombardia per tutti i gatti nati o acquisiti dal 1° gennaio 2020 The post Microchip per i gatti, due giornate a prezzo calmierato promosse da ATS Insubria appeared first on CiaoComo .",
-      "published_at": "2026-12-02T15:19:05+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Como, “La città nuova”: il film di Gabriele Gandini indaga l’eredità di Sant’Elia e il rapporto con lo spazio urbano",
-      "url": "https://www.ciaocomo.it/2026/12/02/como-la-citta-nuova-il-film-di-gabriele-gandini-indaga-leredita-di-santelia-e-il-rapporto-con-lo-spazio-urbano/349261",
-      "summary": "Sabato 5 dicembre allo Spazio Canepa dell’Archivio Terragni la proiezione del documentario del giovane artista comasco, che osserva le trasformazioni della città attraverso lo sguardo di chi la abita The post Como, “La città nuova”: il film di Gabriele Gandini indaga l’eredità di Sant’Elia e il rapporto con lo spazio urbano appeared first on CiaoComo .",
-      "published_at": "2026-12-02T14:00:36+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date",
       "url": "https://comozero.it/pubbliredazionale/il-battello-di-babbo-natale-torna-sul-lago-di-como-crociere-giochi-e-sorprese-per-i-bambini-ecco-tutte-le-date",
       "summary": "A dicembre la magia delle feste torna a navigare sul Lario: a bordo della motonave Orione, animazione, laboratori, tante sorprese e una golosa merenda. Viaggio gratuito per i bambini fino a 11 anni. Torna per la sua quinta edizione il Battello di Babbo Natale, l’iniziativa di Navigazione Laghi che regala alle famiglie un’esperienza speciale tra […] L'articolo Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date proviene da ComoZero .",
       "published_at": "2026-12-02T13:56:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Via di Lora, finalmente si asfalta: lavori tra la Statale per Lecco e via Majocchi (attenzione alla fermata del bus)",
-      "url": "https://comozero.it/attualita/via-di-lora-finalmente-si-asfalta-lavori-tra-la-statale-per-lecco-e-via-majocchi-attenzione-alla-fermata-del-bus",
-      "summary": "Quattro giorni di lavori e modifiche alla viabilità a Lora. Da oggi, mercoledì 2 dicembre, fino a sabato 5 dicembre, via di Lora sarà chiusa al traffico nel tratto compreso tra via Statale per Lecco e via G. Majocchi per consentire gli interventi di fresatura e asfaltatura della carreggiata Il divieto di transito sarà in […] L'articolo Via di Lora, finalmente si asfalta: lavori tra la Statale per Lecco e via Majocchi (attenzione alla fermata del bus) proviene da ComoZero .",
-      "published_at": "2026-12-02T13:46:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "lc"
-      ],
-      "territory_codes": [
-        "LC"
-      ]
-    },
-    {
-      "title": "Como, 200mila euro per le nuove torrette elettriche: 116 giorni di cantiere ma il mercato delle mercerie non si ferma",
-      "url": "https://comozero.it/attualita/como-200mila-euro-per-le-nuove-torrette-elettriche-116-giorni-di-cantiere-ma-il-mercato-delle-mercerie-non-si-ferma",
-      "summary": "Approvato il progetto esecutivo per le torrette a scomparsa tra viale Battisti e viale Varese. I lavori dureranno 116 giorni e si svolgeranno a giorni alterni per non intralciare gli ambulanti Via libera dalla Giunta comunale di Como al progetto definitivo per sistemare le colonnine elettriche a scomparsa a servizio del “Mercato Mercerie”. L’intervento, approvato […] L'articolo Como, 200mila euro per le nuove torrette elettriche: 116 giorni di cantiere ma il mercato delle mercerie non si ferma proviene da ComoZero .",
-      "published_at": "2026-12-02T12:40:42+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Como, il Cosia è saturo di detriti: 181mila euro per liberare la foce e dragare i fondali. Verifiche per eventuali ordigni bellici",
-      "url": "https://comozero.it/attualita/como-il-cosia-e-saturo-di-detriti-181mila-euro-per-liberare-la-foce-e-dragare-i-fondali-verifiche-per-eventuali-ordigni-bellici",
-      "summary": "Via libera della Giunta del sindaco Rapinese al progetto per intervenire davanti ai Giardini a Lago, tra il Monumento ai Caduti e il Tempio Voltiano. I sedimenti saranno rimossi e riposizionati nel lago, se le analisi ne confermeranno la compatibilità. Prevista anche una verifica per escludere la presenza di ordigni bellici La foce del torrente […] L'articolo Como, il Cosia è saturo di detriti: 181mila euro per liberare la foce e dragare i fondali. Verifiche per eventuali ordigni bellici proviene da ComoZero .",
-      "published_at": "2026-12-02T12:23:23+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Elezioni 2027. Azione: “Como città in cui vivere, non solo da visitare”. Convegno sabato",
-      "url": "https://comozero.it/attualita/elezioni-2027-azione-como-citta-in-cui-vivere-non-solo-da-visitare-convegno-sabato",
-      "summary": "Sabato 5 dicembre, a partire dalle 16.30, Azione organizza a Villa Gallia l’evento “Sfide e prospettive: in Azione per il futuro di Como”. Ecco come viene presentato in una Nota: Azione è fortemente convinta che Como necessiti di una svolta radicale. Una città dalle straordinarie potenzialità, che tuttavia fatica a rispondere alle esigenze quotidiane di […] L'articolo Elezioni 2027. Azione: “Como città in cui vivere, non solo da visitare”. Convegno sabato proviene da ComoZero .",
-      "published_at": "2026-12-02T12:02:04+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Controlli nei boschi in provincia di Como: in un’auto con targa falsa cocaina e conducente senza patente",
-      "url": "https://comozero.it/attualita/controlli-nei-boschi-in-provincia-di-como-in-unauto-con-targa-falsa-cocaina-e-conducente-senza-patente",
-      "summary": "Nella serata di ieri, martedì 1° dicembre, lungo via per Gaggino, i Carabinieri della Sezione Radiomobile della Compagnia di Como hanno intercettato e fermato una Smart Fortwo che procedeva ai margini dell’area boschiva. L’intervento rientra nell’ambito dei servizi straordinari predisposti dall’Arma per contrastare lo spaccio di stupefacenti e i reati predatori. A bordo della vettura […] L'articolo Controlli nei boschi in provincia di Como: in un’auto con targa falsa cocaina e conducente senza patente proviene da ComoZero .",
-      "published_at": "2026-12-02T10:25:56+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Rischio doppioni, valli penalizzate e spese. I dubbi sul ritorno del voto diretto per la Provincia di Como”",
-      "url": "https://comozero.it/punti-di-vista/rischio-doppioni-valli-penalizzate-e-spese-i-dubbi-sul-ritorno-del-voto-diretto-per-la-provincia-di-como",
-      "summary": "Pochi giorni fa davamo conto del probabile ritorno al voto popolare e non più ponderato per le Province, ovviamente inclusa quella di Como. Sul tema, riceviamo e pubblichiamo la riflessione Gabriele Schiavetti, comasco, che, dopo la laurea triennale in Scienze Politiche, sta proseguendo gli studi con la magistrale in Politica, Istituzioni e Mercato con un […] L'articolo “Rischio doppioni, valli penalizzate e spese. I dubbi sul ritorno del voto diretto per la Provincia di Como” proviene da ComoZero .",
-      "published_at": "2026-12-02T09:49:28+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
