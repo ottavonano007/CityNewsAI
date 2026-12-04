@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:08:48.535573+00:00",
+  "generated_at": "2026-12-04T12:14:46.852104+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 8,
+      "inserted": 8,
       "ok": true
     },
     {
@@ -28,6 +28,76 @@
   ],
   "articles": [
     {
+      "title": "Natale in provincia, le iniziative sul territorio fino all’8 dicembre",
+      "url": "https://www.ciaocomo.it/2026/12/04/natale-in-provincia-le-iniziative-sul-territorio-fino-all8-dicembre/349374",
+      "summary": "Piste del ghiaccio da tutte le parti, eventi collaterali sul territorio comasco. Leggete qui il dettaglio aggiornato The post Natale in provincia, le iniziative sul territorio fino all’8 dicembre appeared first on CiaoComo .",
+      "published_at": "2026-12-04T12:00:58+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, da questa mattina il Tesoro è visibile al pubblico: le prime immagini dall’Oratorio delle Orfanelle",
+      "url": "https://www.ciaocomo.it/2026/12/04/como-da-questa-mattina-il-tesoro-e-visibile-al-pubblico-le-prime-immagini-dalloratorio-delle-orfanelle/349615",
+      "summary": "A oltre otto anni dall’eccezionale ritrovamento archeologico di via Diaz, le monete d’oro e i preziosi reperti hanno una sede espositiva permanente nel complesso del Museo Giovio The post Como, da questa mattina il Tesoro è visibile al pubblico: le prime immagini dall’Oratorio delle Orfanelle appeared first on CiaoComo .",
+      "published_at": "2026-12-04T11:40:47+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Gas Sales in campo domenica a Cuneo, sfida numero cinque",
+      "url": "https://www.piacenzasera.it/2026/12/gas-sales-in-campo-domenica-a-cuneo-sfida-numero-cinque/673520",
+      "summary": "The post Gas Sales in campo domenica a Cuneo, sfida numero cinque appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T11:31:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "cn"
+      ],
+      "territory_codes": [
+        "CN"
+      ]
+    },
+    {
+      "title": "Elezioni Comunali 2027, nasce la lista civica Inséma: Alessandro Cecconi candidato sindaco di Como",
+      "url": "https://www.ciaocomo.it/2026/12/04/elezioni-comunali-2027-nasce-la-lista-civica-insema-alessandro-cecconi-candidato-sindaco-di-como/349613",
+      "summary": "Il ricercatore universitario di 32 anni propone un progetto indipendente da partiti e coalizioni. «Abitare a Como sta diventando sempre di più un lusso. Una città in cui le persone non possono permettersi di vivere è una città che non ha futuro» The post Elezioni Comunali 2027, nasce la lista civica Inséma: Alessandro Cecconi candidato sindaco di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-04T11:12:46+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Anche i vigili del fuoco di Piacenza in sciopero il 19 dicembre “Chiediamo risposte al Governo”",
+      "url": "https://www.piacenzasera.it/2026/12/santa-barbara-anche-i-vigili-del-fuoco-di-piacenza-in-sciopero-il-19-dicembre/673509",
+      "summary": "E' la loro festa, ma i vigili del fuoco di Piacenza proclamano una giornata di sciopero per il 19 dicembre: \"Al Governo chiediamo risposte concrete\" The post Anche i vigili del fuoco di Piacenza in sciopero il 19 dicembre “Chiediamo risposte al Governo” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T10:47:16+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
       "title": "Como, raccolta rifiuti regolare l’8 dicembre",
       "url": "https://comozero.it/attualita/como-raccolta-rifiuti-regolare-l8-dicembre",
       "summary": "Aprica garantisce la continuità del servizio di raccolta rifiuti in occasione dell’8 dicembre. Le variazioni riguardano soltanto gli sportelli al pubblico e il centro di raccolta. L’8 dicembre la raccolta sul territorio è regolarmente confermata. Nella stessa giornata il centro di raccolta sarà chiuso al pubblico, mentre lo sportello di via Einaudi resterà chiuso anche […] L'articolo Como, raccolta rifiuti regolare l’8 dicembre proviene da ComoZero .",
@@ -42,6 +112,20 @@
       ]
     },
     {
+      "title": "Legge sul clima, Vignali (Fi) “Per Piacenza solo vincoli, briciole contro il dissesto”",
+      "url": "https://www.piacenzasera.it/2026/12/legge-sul-clima-vignali-fi-per-piacenz-solo-vincoli-briciole-contro-il-dissesto/673501",
+      "summary": "Lo afferma il capogruppo di Forza Italia nell’Assemblea legislativa dell’Emilia-Romagna e segretario regionale del partito, Pietro Vignali The post Legge sul clima, Vignali (Fi) “Per Piacenza solo vincoli, briciole contro il dissesto” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T10:33:03+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
       "title": "Como, i Vigili del Fuoco celebrano Santa Barbara: quasi 7mila interventi nel 2026",
       "url": "https://www.ciaocomo.it/2026/12/04/como-i-vigili-del-fuoco-celebrano-santa-barbara-quasi-7mila-interventi-nel-2026/349605",
       "summary": "Il comandante Pugliano: «L’obiettivo è migliorare il sistema di soccorso, per renderlo più efficiente, più vicino alle persone e più veloce possibile». Nell’omelia di monsignor Salvadori il valore del coraggio e della prontezza The post Como, i Vigili del Fuoco celebrano Santa Barbara: quasi 7mila interventi nel 2026 appeared first on CiaoComo .",
@@ -53,20 +137,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Scontro tra due auto a Farini, impegnati elisoccorso e vigili del fuoco",
-      "url": "https://www.piacenzasera.it/2026/12/scontro-tra-due-auto-a-farini-impegnati-elisoccorso-e-vigili-del-fuoco/673499",
-      "summary": "Due incidenti stradali in provincia: a Farini intervento dell'elisoccorso giunto da Parma The post Scontro tra due auto a Farini, impegnati elisoccorso e vigili del fuoco appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T10:23:11+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pr"
-      ],
-      "territory_codes": [
-        "PR"
       ]
     },
     {
@@ -126,20 +196,6 @@
       ]
     },
     {
-      "title": "Immacolata, messa in Cattedrale e l’omaggio alla Madonna dei vigili del fuoco",
-      "url": "https://www.piacenzasera.it/2026/12/immacolata-messa-in-cattedrale-e-lomaggio-alla-madonna-dei-vigili-del-fuoco/673479",
-      "summary": "il Vescovo benedirà la corona di fiori che i Vigili del Fuoco di Piacenza collocheranno, come tradizione, nelle mani della statua della Madonna The post Immacolata, messa in Cattedrale e l’omaggio alla Madonna dei vigili del fuoco appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T07:56:27+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata",
       "url": "https://comozero.it/attualita/provincia-di-como-bloccato-nel-parcheggio-del-supermercato-con-400-euro-di-spesa-non-pagata",
       "summary": "Nel pomeriggio di ieri, giovedì 3 dicembre, i Carabinieri della Stazione di Fino Mornasco hanno arrestato in flagranza di reato un uomo italiano di 48 anni con l’accusa di furto aggravato. Secondo quanto ricostruito, avrebbe prelevato merce dagli scaffali per un valore complessivo di circa 400 euro, superando la barriera casse senza pagare. Il tentativo […] L'articolo Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata proviene da ComoZero .",
@@ -184,20 +240,6 @@
       ]
     },
     {
-      "title": "Festival della canzone dialettale piacentina, trionfa Erminio Antelmi",
-      "url": "https://www.piacenzasera.it/2026/12/festival-della-canzone-dialettale-piacentina-trionfa-erminio-antelmi/673451",
-      "summary": "Antelmi ha conquistato il primo posto sia nelle categoria “Inediti” che in “Grandi successi” The post Festival della canzone dialettale piacentina, trionfa Erminio Antelmi appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T06:00:59+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "No, l’aria non è buona a Como: polveri e biossido in aumento nel capoluogo, a Cantù ed Erba. In Lombardia non va meglio",
       "url": "https://comozero.it/ambiente/no-laria-non-e-buona-a-como-polveri-e-biossido-in-aumento-nel-capoluogo-a-cantu-ed-erba-in-lombardia-non-va-meglio",
       "summary": "L’alta pressione favorisce l’accumulo degli inquinanti al suolo. Le centraline Arpa segnalano una crescita di PM10, PM2,5 dove misurato, e biossido di azoto. Preoccupano soprattutto i valori di riferimento europei dal 2030 e le raccomandazioni dell’Oms. L’analisi di Legambiente Lo smog è tornato a farsi sentire anche in provincia di Como. Da un paio di […] L'articolo No, l’aria non è buona a Como: polveri e biossido in aumento nel capoluogo, a Cantù ed Erba. In Lombardia non va meglio proviene da ComoZero .",
@@ -218,20 +260,6 @@
       "published_at": "2026-12-03T20:42:27+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como",
-      "url": "https://www.ciaocomo.it/2026/12/03/mi-sono-perso-nelle-parole-secondo-appuntamento-con-marco-ballerini-alla-biblioteca-di-como/349284",
-      "summary": "Sabato 5 dicembre alla Biblioteca Paolo Borsellino un monologo dedicato alla ricchezza del vocabolario e alla capacità delle parole di suscitare emozioni e riflessioni The post “Mi sono perso nelle parole”, secondo appuntamento con Marco Ballerini alla biblioteca di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-03T18:00:00+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
