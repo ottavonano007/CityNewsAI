@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T17:13:54.181413+00:00",
+  "generated_at": "2026-12-04T18:10:06.198220+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 8,
-      "inserted": 8,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 11,
-      "inserted": 11,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -27,6 +27,36 @@
     }
   ],
   "articles": [
+    {
+      "title": "Imi Orton si allarga: 4200 metri quadrati in più per lo stabilimento di Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/imi-orton-si-allarga-4200-metri-quadrati-in-piu-per-lo-stabilimento-di-piacenza/673638",
+      "summary": "Imi Orton ha inaugurato l'ampliamento dello stabilimento di Piacenza The post Imi Orton si allarga: 4200 metri quadrati in più per lo stabilimento di Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T17:33:24+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como verso le elezioni, Elisabetta Patelli fa un passo indietro: “Non intendo essere un elemento di divisione nella coalizione di centrosinsitra”",
+      "url": "https://comozero.it/attualita/como-verso-le-elezioni-elisabetta-patelli-fa-un-passo-indietro-non-intendo-essere-un-elemento-di-divisione-nella-coalizione-di-centrosinsitra",
+      "summary": "Mentre si attendono i passi decisivi di centrodestra e centrosinistra (con il Pd che ha già indicato Giuseppe Cosenza come candidato sindaco) in tema di candidati alle prossime elezioni amministrative e nel giorno della presentazione della lista civica Inséma, arriva invece il passo indietro di Elisabetta Patelli, nome storico dell’ambientalismo comasco sin dalla nascita dei […] L'articolo Como verso le elezioni, Elisabetta Patelli fa un passo indietro: “Non intendo essere un elemento di divisione nella coalizione di centrosinsitra” proviene da ComoZero .",
+      "published_at": "2026-12-04T17:25:28+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
     {
       "title": "Ztl e scuole del centro storico, protesta dei genitori a Como: “Pass già pagati fino a luglio 2027 revocati in anticipo”",
       "url": "https://comozero.it/attualita/ztl-e-scuole-del-centro-storico-protesta-dei-genitori-a-como-pass-gia-pagati-fino-a-luglio-2027-revocati-in-anticipo",
@@ -144,48 +174,6 @@
       "url": "https://www.piacenzasera.it/2026/12/case-quanto-valgono-a-piacenza-in-un-portale-il-mercato-di-39-zone-con-le-quotazioni/673574",
       "summary": "L'Osservatorio FIMAA fotografa il mercato immobiliare, dal centro storico alle frazioni. L'obiettivo è estendere le rilevazioni alla provincia e agli immobili commerciali. Secondo idealista prezzi ancora in crescita nel 2027 The post Case, quanto valgono a Piacenza? In un portale il mercato di 39 zone con le quotazioni appeared first on piacenzasera.it .",
       "published_at": "2026-12-04T15:05:16+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Süppéra d’Argint sezione giovani, vince Pietro Biella del Raineri Marcora",
-      "url": "https://www.piacenzasera.it/2026/12/suppera-dargint-sezione-giovani-vince-pietro-biella-del-raineri-marcora/673575",
-      "summary": "The post Süppéra d’Argint sezione giovani, vince Pietro Biella del Raineri Marcora appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T15:04:45+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "bi"
-      ],
-      "territory_codes": [
-        "BI"
-      ]
-    },
-    {
-      "title": "Un’avventura lunga quattro anni al Rifugio Prato Grande: il racconto di Giacomo Bandini",
-      "url": "https://www.piacenzasera.it/2026/12/non-bastano-poche-righe-per-raccontare-4-anni-del-rifugio-prato-grande-il-racconto-di-giacomo-bandini/673565",
-      "summary": "Dopo mesi di apertura, e quattro anni di avventura, ultime ore di apertura per il Rifugio Prato Grande The post Un’avventura lunga quattro anni al Rifugio Prato Grande: il racconto di Giacomo Bandini appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T14:57:54+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "po"
-      ],
-      "territory_codes": [
-        "PO"
-      ]
-    },
-    {
-      "title": "Mia Vera vice campionessa d’Italia per il Karate Piacenza Farnesiana",
-      "url": "https://www.piacenzasera.it/2026/12/mia-vera-vice-campionessa-ditalia-per-il-karate-piacenza-farnesiana/673563",
-      "summary": "Prossimo impegno agonistico è la Coppa del Mondo WKF (federazione olimpica) dal 10 al 13 dicembre a Jesolo The post Mia Vera vice campionessa d’Italia per il Karate Piacenza Farnesiana appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T14:51:45+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
