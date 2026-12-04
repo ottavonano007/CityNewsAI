@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-04T09:22:07.673882+00:00",
+  "generated_at": "2026-12-04T11:08:48.535573+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 10,
+      "inserted": 10,
       "ok": true
     },
     {
@@ -27,6 +27,76 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, raccolta rifiuti regolare l’8 dicembre",
+      "url": "https://comozero.it/attualita/como-raccolta-rifiuti-regolare-l8-dicembre",
+      "summary": "Aprica garantisce la continuità del servizio di raccolta rifiuti in occasione dell’8 dicembre. Le variazioni riguardano soltanto gli sportelli al pubblico e il centro di raccolta. L’8 dicembre la raccolta sul territorio è regolarmente confermata. Nella stessa giornata il centro di raccolta sarà chiuso al pubblico, mentre lo sportello di via Einaudi resterà chiuso anche […] L'articolo Como, raccolta rifiuti regolare l’8 dicembre proviene da ComoZero .",
+      "published_at": "2026-12-04T10:33:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, i Vigili del Fuoco celebrano Santa Barbara: quasi 7mila interventi nel 2026",
+      "url": "https://www.ciaocomo.it/2026/12/04/como-i-vigili-del-fuoco-celebrano-santa-barbara-quasi-7mila-interventi-nel-2026/349605",
+      "summary": "Il comandante Pugliano: «L’obiettivo è migliorare il sistema di soccorso, per renderlo più efficiente, più vicino alle persone e più veloce possibile». Nell’omelia di monsignor Salvadori il valore del coraggio e della prontezza The post Como, i Vigili del Fuoco celebrano Santa Barbara: quasi 7mila interventi nel 2026 appeared first on CiaoComo .",
+      "published_at": "2026-12-04T10:30:42+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Scontro tra due auto a Farini, impegnati elisoccorso e vigili del fuoco",
+      "url": "https://www.piacenzasera.it/2026/12/scontro-tra-due-auto-a-farini-impegnati-elisoccorso-e-vigili-del-fuoco/673499",
+      "summary": "Due incidenti stradali in provincia: a Farini intervento dell'elisoccorso giunto da Parma The post Scontro tra due auto a Farini, impegnati elisoccorso e vigili del fuoco appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T10:23:11+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pr"
+      ],
+      "territory_codes": [
+        "PR"
+      ]
+    },
+    {
+      "title": "“Como… che incanto!” cosa fare e vedere nel ponte dell’Immacolata",
+      "url": "https://www.ciaocomo.it/2026/12/04/como-che-incanto-cosa-fare-e-vedere-nel-ponte-dellimmacolata/349366",
+      "summary": "Pista del ghiaccio, mercatini, luci, musica e teatro: il programma dettagliato da sabato 5 a martedì 8 dicembre The post “Como… che incanto!” cosa fare e vedere nel ponte dell’Immacolata appeared first on CiaoComo .",
+      "published_at": "2026-12-04T10:00:58+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Gli Hornytoorinchos al Joshua Blues Club, una notte di rock demenziale a bordo del “Disgustibus”",
+      "url": "https://www.ciaocomo.it/2026/12/04/gli-hornytoorinchos-al-joshua-blues-club-una-notte-di-rock-demenziale-a-bordo-del-disgustibus/349599",
+      "summary": "La band comasca questa sera sul palco di Albate con i brani del nuovo album e gli storici «insuccessi». Ad aprire il concerto, tre realtà della scena musicale lariana The post Gli Hornytoorinchos al Joshua Blues Club, una notte di rock demenziale a bordo del “Disgustibus” appeared first on CiaoComo .",
+      "published_at": "2026-12-04T10:00:42+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "“Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como",
       "url": "https://www.ciaocomo.it/2026/12/04/around-air-la-leggenda-in-musica-di-san-francesco-dassisi-risuona-sul-lago-di-como/349364",
@@ -170,34 +240,6 @@
       ]
     },
     {
-      "title": "Como Chef Challenge 2026: vince il talento di Fabio Rigamonti e Giorgio Caimi",
-      "url": "https://www.ciaocomo.it/2026/12/03/como-chef-challenge-2026-vince-il-talento-di-fabio-rigamonti-e-giorgio-caimi/349560",
-      "summary": "All'Hilton Lake Como la bellissima finale della terza edizione del challenge tra chef ideato da Francesco Mariani. La giuria ha premiato i ravioli di coniglio alla brianzola per la cucina tradizionale e il piccione, fois gras del mare e rana pescatrice per la contemporanea The post Como Chef Challenge 2026: vince il talento di Fabio Rigamonti e Giorgio Caimi appeared first on CiaoComo .",
-      "published_at": "2026-12-03T16:00:46+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Venerdì notte suona Bob Sinclar",
-      "url": "https://www.ciaocomo.it/2026/12/03/la-nightlife-comasca-volta-pagina-e-il-vecchio-charlie-ora-e-aura-al-battesimo-suona-mister-bob-sinclar/349534",
-      "summary": "La discoteca Aura lancia il primo di una serie di grandi nomi che arriveranno a Como: venerdì notte Bob Sinclar in consolle The post La nightlife comasca volta pagina e il vecchio Charlie ora è Aura. Venerdì notte suona Bob Sinclar appeared first on CiaoComo .",
-      "published_at": "2026-12-03T16:00:08+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale”",
       "url": "https://comozero.it/attualita/como-apre-la-grande-mostra-delle-monete-ma-non-il-sabato-e-la-domenica-niente-accordo-con-il-personale",
       "summary": "Grande inaugurazione questa mattina per la mostra delle monete d’oro ritrovate nel 2018 nell’ex teatro Cressoni e da domani visitabile dai cittadini, nell’Oratorio delle Orfanelle all’interno del complesso. Un’esposizione affascinante e dal forte richiamo che però, ad alcuni non sarà sfuggito, presenta un aspetto singolare. Leggendo infatti la comunicazione su prezzi, orari e biglietti salta […] L'articolo Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale” proviene da ComoZero .",
@@ -244,48 +286,6 @@
       "url": "https://comozero.it/cultura-e-spettacolo/un-capolavoro-lungo-4-anni-il-cinema-sstra-festeggia-il-compleanno-serata-speciale-con-film-a-sorpresa-a-ingresso-gratuito",
       "summary": "Mercoledì 9 dicembre ingresso gratuito, inaugurazione di un nuovo spazio espositivo e raccolta di prodotti per le famiglie in difficoltà Quattro anni dalla riapertura e, soprattutto, la conclusione di un lungo percorso di ristrutturazione. Il Cinema Astra di Como festeggia mercoledì 9 dicembre il suo quarto compleanno con una serata speciale aperta al pubblico, tra […] L'articolo Como, un capolavoro lungo 4 anni, il Cinema Astra festeggia il compleanno: serata speciale con film a sorpresa a ingresso gratuito proviene da ComoZero .",
       "published_at": "2026-12-03T12:19:33+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como: 7 feriti",
-      "url": "https://comozero.it/attualita/lauto-sbaglia-manovra-e-sfonda-la-vetrina-della-farmacia-in-provincia-di-como",
-      "summary": "Paura in pieno centro a Cadorago nella mattinata di oggi. Intorno alle 11.20 un’automobile guidata da una donna di 63 anni è andata fuori controllo, sfondando la vetrina della farmacia di piazza Alcide De Gasperi e travolgendo i locali interni. Il bilancio è di sette persone ferite, tutte trasportate negli ospedali della zona. Secondo le […] L'articolo L’auto sbaglia manovra e sfonda la vetrina della farmacia in provincia di Como: 7 feriti proviene da ComoZero .",
-      "published_at": "2026-12-03T11:38:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il Tesoro di Como si svela, ecco la mostra sulle monete d’oro all’Oratorio delle Orfanelle VIDEO",
-      "url": "https://comozero.it/attualita/il-tesoro-di-como-si-svela-ecco-cosa-si-potra-ammirare-nelloratorio-delle-orfanelle-video",
-      "summary": "Dopo una lunga attesa – sono passati 8 anni- eccolo il tesoro di Como. Le monete di valore inestimabile trovate durante gli scavi all’ex cineteatro Cressoni, sono pronte per essere ammirate da tutti. La mostra sulle d’oro del Tesoro di Como brillano nelle teche della nuova sala espositiva del Museo archeologico Paolo Giovio, nell’ex chiesa […] L'articolo Il Tesoro di Como si svela, ecco la mostra sulle monete d’oro all’Oratorio delle Orfanelle VIDEO proviene da ComoZero .",
-      "published_at": "2026-12-03T10:36:05+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dal Comune contributi solo a chi va alle sue iniziative: “Inaccettabile, mortificati valori educativi e sociali”",
-      "url": "https://comozero.it/politica/dal-comune-contributi-solo-a-chi-va-alle-sue-iniziative-inaccettabile-mortificati-valori-educativi-e-sociali",
-      "summary": "Dopo Fratelli d’Italia, anche il Pd va all’attacco sull’assegnazione dei contributi alle società sportive da parte del Comune. “L’avviso pubblico del Comune di Como per la concessione dei contributi sportivi per il 2026 certifica una visione miope e profondamente sbagliata dello sport – scrivono in una nota Francesco Finizio, referente sport PD Como, e Stefano […] L'articolo Dal Comune contributi solo a chi va alle sue iniziative: “Inaccettabile, mortificati valori educativi e sociali” proviene da ComoZero .",
-      "published_at": "2026-12-03T09:05:47+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
