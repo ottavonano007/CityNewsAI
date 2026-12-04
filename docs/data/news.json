@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T18:10:06.198220+00:00",
+  "generated_at": "2026-12-04T19:17:36.137218+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,38 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, la nota ufficiale del centrosinistra che candida Giuseppe Cosenza a sindaco: “Incarna il nostro progetto”",
+      "url": "https://comozero.it/politica/como-la-nota-ufficiale-del-centrosinistra-che-candida-giuseppe-cosenza-a-sindaco-incarna-il-nostro-progetto",
+      "summary": "Dopo la nostra anticipazione, è arrivato il comunicato ufficiale della coalizione di centrosinistra che ufficializza la candidatura a sindaco di Como di Giuseppe Cosenza. Lo pubblichiamo integralmente di seguito. Care e cari cittadini di Como, la coalizione di centrosinistra annuncia con convinzione ed entusiasmo la scelta unitaria e unanime di Giuseppe Cosenza quale candidato Sindaco […] L'articolo Como, la nota ufficiale del centrosinistra che candida Giuseppe Cosenza a sindaco: “Incarna il nostro progetto” proviene da ComoZero .",
+      "published_at": "2026-12-04T18:57:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza",
+      "url": "https://comozero.it/politica/la-coalizione-di-centrosinistra-ha-il-candidato-sindaco-per-como-e-giuseppe-cosenza",
+      "summary": "Ora è ufficiale: Giuseppe Cosenza sarà il candidato sindaco del centrosinistra. La decisione è arrivata oggi alla riunione di coalizione, ed è stata ufficializzata con questa nota. Come noto, le candidature formalmente presentate erano tre: oltre a Cosenza, sostenuto in prima linea da Dem, Svolta Civica e Azione, c’erano quelle di Elisabetta Patelli (sostenuta da […] L'articolo La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza proviene da ComoZero .",
+      "published_at": "2026-12-04T18:17:39+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
     {
       "title": "Imi Orton si allarga: 4200 metri quadrati in più per lo stabilimento di Piacenza",
       "url": "https://www.piacenzasera.it/2026/12/imi-orton-si-allarga-4200-metri-quadrati-in-piu-per-lo-stabilimento-di-piacenza/673638",
@@ -167,20 +199,6 @@
       ],
       "territory_codes": [
         "CR"
-      ]
-    },
-    {
-      "title": "Case, quanto valgono a Piacenza? In un portale il mercato di 39 zone con le quotazioni",
-      "url": "https://www.piacenzasera.it/2026/12/case-quanto-valgono-a-piacenza-in-un-portale-il-mercato-di-39-zone-con-le-quotazioni/673574",
-      "summary": "L'Osservatorio FIMAA fotografa il mercato immobiliare, dal centro storico alle frazioni. L'obiettivo è estendere le rilevazioni alla provincia e agli immobili commerciali. Secondo idealista prezzi ancora in crescita nel 2027 The post Case, quanto valgono a Piacenza? In un portale il mercato di 39 zone con le quotazioni appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T15:05:16+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -349,36 +367,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, violento frontale: un ferito in codice rosso portato in elicottero al Sant’Anna",
-      "url": "https://comozero.it/attualita/provincia-di-como-violento-frontale-un-ferito-in-codice-rosso-portato-in-elicottero-al-santanna",
-      "summary": "Violento incidente stradale nella serata di giovedì 3 dicembre 2026 a Dongo, lungo via Statale. Stando a una prima ricostruzione, due automobili si sono scontrate frontalmente. Nell’urto, particolarmente violento, è rimasta coinvolta anche una terza vettura parcheggiata lungo la carreggiata. Nell’impatto sono rimasti feriti due uomini, di 30 e 40 anni. L’intervento dei soccorsi e […] L'articolo Provincia di Como, violento frontale: un ferito in codice rosso portato in elicottero al Sant’Anna proviene da ComoZero .",
-      "published_at": "2026-12-04T07:42:16+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, il ‘giustiziere delle strisce blu’ torna a colpire: questa volta arriva Pollon Combinaguai",
-      "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-torna-a-colpire-questa-volta-arriva-pollon-combinaguai",
-      "summary": "Prima fu la citazione latina seguita, qualche giorno dopo, dai Rolling Stones e dalla loro “Paint it black” rivisitata e accompagnata dalla celebre Linea di Osvaldo Cavandoli per finire con tempera bianca e pennello lasciati a disposizione della prossima amministrazione comunale. Ora è invece il turno di Pollon Combinaguai, amatissimo personaggio dei cartoni animati degli […] L'articolo Como, il ‘giustiziere delle strisce blu’ torna a colpire: questa volta arriva Pollon Combinaguai proviene da ComoZero .",
-      "published_at": "2026-12-04T07:10:34+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "lt"
-      ],
-      "territory_codes": [
-        "CO",
-        "LT"
       ]
     },
     {
