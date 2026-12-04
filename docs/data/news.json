@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:35:39.153023+00:00",
+  "generated_at": "2026-12-04T15:19:26.604013+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 8,
-      "inserted": 8,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
@@ -27,6 +27,90 @@
     }
   ],
   "articles": [
+    {
+      "title": "Mia Vera vice campionessa d’Italia per il Karate Piacenza Farnesiana",
+      "url": "https://www.piacenzasera.it/2026/12/mia-vera-vice-campionessa-ditalia-per-il-karate-piacenza-farnesiana/673563",
+      "summary": "Prossimo impegno agonistico è la Coppa del Mondo WKF (federazione olimpica) dal 10 al 13 dicembre a Jesolo The post Mia Vera vice campionessa d’Italia per il Karate Piacenza Farnesiana appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T14:51:45+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Giuliano Collina, l’ultimo atto artistico al Sociale: in mostra tre grandi bandiere di carta",
+      "url": "https://www.ciaocomo.it/2026/12/04/giuliano-collina-lultimo-atto-artistico-al-sociale-in-mostra-tre-grandi-bandiere-di-carta/349626",
+      "summary": "A un anno dalla scomparsa dell'artista comasco, il Teatro Sociale di Como presenta fino al 6 gennaio 2027 Tre bandiere, un’ultima storia, l'esposizione a ingresso libero dedicata alle sue ultime tre opere inedite su carta lavorata a mano. Un omaggio corale della città e dei palchettisti al maestro, in memoria del suo legame con il teatro The post Giuliano Collina, l’ultimo atto artistico al Sociale: in mostra tre grandi bandiere di carta appeared first on CiaoComo .",
+      "published_at": "2026-12-04T14:30:30+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, si celebra Santa Barbara, patrona dei Vigili del Fuoco",
+      "url": "https://comozero.it/attualita/como-si-celebra-santa-barbara-patrona-dei-vigili-del-fuoco",
+      "summary": "Oggi, venerdì 4 dicembre, il Comando dei Vigili del Fuoco di Como ha celebrato la ricorrenza di Santa Barbara, patrona del Corpo Nazionale. La giornata si è aperta con la Santa Messa officiata presso la parrocchia di San Giuseppe dal Vicario Generale della Diocesi di Como, Mons. Ivan Salvadori. Al termine della funzione religiosa, le […] L'articolo Como, si celebra Santa Barbara, patrona dei Vigili del Fuoco proviene da ComoZero .",
+      "published_at": "2026-12-04T14:08:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Provincia di Como, chiusa per 7 giorni una sala scommesse",
+      "url": "https://comozero.it/attualita/provincia-di-como-chiusa-per-7-giorni-una-sala-scommesse",
+      "summary": "La Divisione Polizia Amministrativa e di Sicurezza della Questura di Como ha effettuato diverse ispezioni in una sala scommesse situata nel comune di Villa Guardia. Gli accertamenti hanno permesso di riscontrare plurime violazioni della normativa. In particolare, è emerso che, in più occasioni, l’attività di gioco veniva svolta in assenza del titolare della licenza o […] L'articolo Provincia di Como, chiusa per 7 giorni una sala scommesse proviene da ComoZero .",
+      "published_at": "2026-12-04T13:44:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como e le elezioni del 2027, debutta la lista civica “Inséma”: “Vivere in città deve tornare una possibilità, non un lusso”",
+      "url": "https://comozero.it/attualita/como-e-le-elezioni-del-2027-debutta-la-lista-civica-insema-vivere-in-citta-deve-tornare-una-possibilita-non-un-lusso",
+      "summary": "Nasce ufficialmente oggi Inséma, la nuova formazione civica indipendente che punta alle prossime amministrative del 2027. Il nome – che in dialetto comasco significa “insieme” – vuole sintetizzare l’identità di un progetto aperto e trasversale, slegato dai partiti e dalle coalizioni tradizionali, che candida alla carica di sindaco il trentaduenne Alessandro Cecconi. Nata in meno […] L'articolo Como e le elezioni del 2027, debutta la lista civica “Inséma”: “Vivere in città deve tornare una possibilità, non un lusso” proviene da ComoZero .",
+      "published_at": "2026-12-04T13:42:06+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Turismo, Como e il suo territorio si preparano al ponte dell’Immacolata: attese positive per ricettività e commercio",
+      "url": "https://www.ciaocomo.it/2026/12/04/turismo-como-e-il-suo-territorio-si-preparano-al-ponte-dellimmacolata-attese-positive-per-ricettivita-e-commercio/349622",
+      "summary": "La Lombardia verso i 61,7 milioni di pernottamenti nel 2026. Per CNA Lombardia Nord-Ovest il lungo fine settimana rappresenta un’importante opportunità anche per le attività commerciali lariane The post Turismo, Como e il suo territorio si preparano al ponte dell’Immacolata: attese positive per ricettività e commercio appeared first on CiaoComo .",
+      "published_at": "2026-12-04T13:41:49+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Ancora trasferta per i Lyons, a caccia di punti a Padova contro Petrarca",
       "url": "https://www.piacenzasera.it/2026/12/ancora-trasferta-per-i-lyons-a-caccia-di-punti-a-padova-contro-petrarca/673551",
@@ -112,20 +196,6 @@
       ]
     },
     {
-      "title": "Gas Sales in campo domenica a Cuneo, sfida numero cinque",
-      "url": "https://www.piacenzasera.it/2026/12/gas-sales-in-campo-domenica-a-cuneo-sfida-numero-cinque/673520",
-      "summary": "The post Gas Sales in campo domenica a Cuneo, sfida numero cinque appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T11:31:18+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "cn"
-      ],
-      "territory_codes": [
-        "CN"
-      ]
-    },
-    {
       "title": "Elezioni Comunali 2027, nasce la lista civica Inséma: Alessandro Cecconi candidato sindaco di Como",
       "url": "https://www.ciaocomo.it/2026/12/04/elezioni-comunali-2027-nasce-la-lista-civica-insema-alessandro-cecconi-candidato-sindaco-di-como/349613",
       "summary": "Il ricercatore universitario di 32 anni propone un progetto indipendente da partiti e coalizioni. «Abitare a Como sta diventando sempre di più un lusso. Una città in cui le persone non possono permettersi di vivere è una città che non ha futuro» The post Elezioni Comunali 2027, nasce la lista civica Inséma: Alessandro Cecconi candidato sindaco di Como appeared first on CiaoComo .",
@@ -168,48 +238,6 @@
       ]
     },
     {
-      "title": "“Como… che incanto!” cosa fare e vedere nel ponte dell’Immacolata",
-      "url": "https://www.ciaocomo.it/2026/12/04/como-che-incanto-cosa-fare-e-vedere-nel-ponte-dellimmacolata/349366",
-      "summary": "Pista del ghiaccio, mercatini, luci, musica e teatro: il programma dettagliato da sabato 5 a martedì 8 dicembre The post “Como… che incanto!” cosa fare e vedere nel ponte dell’Immacolata appeared first on CiaoComo .",
-      "published_at": "2026-12-04T10:00:58+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Gli Hornytoorinchos al Joshua Blues Club, una notte di rock demenziale a bordo del “Disgustibus”",
-      "url": "https://www.ciaocomo.it/2026/12/04/gli-hornytoorinchos-al-joshua-blues-club-una-notte-di-rock-demenziale-a-bordo-del-disgustibus/349599",
-      "summary": "La band comasca questa sera sul palco di Albate con i brani del nuovo album e gli storici «insuccessi». Ad aprire il concerto, tre realtà della scena musicale lariana The post Gli Hornytoorinchos al Joshua Blues Club, una notte di rock demenziale a bordo del “Disgustibus” appeared first on CiaoComo .",
-      "published_at": "2026-12-04T10:00:42+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como",
-      "url": "https://www.ciaocomo.it/2026/12/04/around-air-la-leggenda-in-musica-di-san-francesco-dassisi-risuona-sul-lago-di-como/349364",
-      "summary": "A Moltrasio e Menaggio due concerti per celebrare gli ottocento anni dalla morte del Patrono d’Italia, con oltre trenta inni nazionali e canti popolari riuniti in un messaggio universale di pace e fratellanza The post “Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-04T08:30:20+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata",
       "url": "https://comozero.it/attualita/provincia-di-como-bloccato-nel-parcheggio-del-supermercato-con-400-euro-di-spesa-non-pagata",
       "summary": "Nel pomeriggio di ieri, giovedì 3 dicembre, i Carabinieri della Stazione di Fino Mornasco hanno arrestato in flagranza di reato un uomo italiano di 48 anni con l’accusa di furto aggravato. Secondo quanto ricostruito, avrebbe prelevato merce dagli scaffali per un valore complessivo di circa 400 euro, superando la barriera casse senza pagare. Il tentativo […] L'articolo Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata proviene da ComoZero .",
@@ -241,7 +269,7 @@
       "title": "Como, il ‘giustiziere delle strisce blu’ torna a colpire: questa volta arriva Pollon Combinaguai",
       "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-torna-a-colpire-questa-volta-arriva-pollon-combinaguai",
       "summary": "Prima fu la citazione latina seguita, qualche giorno dopo, dai Rolling Stones e dalla loro “Paint it black” rivisitata e accompagnata dalla celebre Linea di Osvaldo Cavandoli per finire con tempera bianca e pennello lasciati a disposizione della prossima amministrazione comunale. Ora è invece il turno di Pollon Combinaguai, amatissimo personaggio dei cartoni animati degli […] L'articolo Como, il ‘giustiziere delle strisce blu’ torna a colpire: questa volta arriva Pollon Combinaguai proviene da ComoZero .",
-      "published_at": "2026-12-04T07:23:34+00:00",
+      "published_at": "2026-12-04T07:10:34+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -286,48 +314,6 @@
       "url": "https://comozero.it/attualita/como-apre-la-grande-mostra-delle-monete-ma-non-il-sabato-e-la-domenica-niente-accordo-con-il-personale",
       "summary": "Grande inaugurazione questa mattina per la mostra delle monete d’oro ritrovate nel 2018 nell’ex teatro Cressoni e da domani visitabile dai cittadini, nell’Oratorio delle Orfanelle all’interno del complesso. Un’esposizione affascinante e dal forte richiamo che però, ad alcuni non sarà sfuggito, presenta un aspetto singolare. Leggendo infatti la comunicazione su prezzi, orari e biglietti salta […] L'articolo Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale” proviene da ComoZero .",
       "published_at": "2026-12-03T15:10:24+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il caso del Faro, Rizzi replica a Rapinese: “I ritardi negli interventi non sono colpa di Brunate, l’accesso non è mai stato negato”",
-      "url": "https://comozero.it/attualita/il-caso-del-faro-rizzi-replica-a-rapinese-i-ritardi-negli-interventi-non-sono-colpa-di-brunate-laccesso-non-e-mai-stato-negato",
-      "summary": "Dapprima la notizia dei giorni scorsi alla fine del lungo contenzioso: La battaglia per il Faro Voltiano, Como vince al Tar. I giudici bocciano duramente le pretese di Brunate. Poi sono arrivate le parole del sindaco di Como, Alessandro Rapinese, in Consiglio comunale, che ha definito la decisione dei giudici amministrativi “umiliante” per il Comune […] L'articolo Il caso del Faro, Rizzi replica a Rapinese: “I ritardi negli interventi non sono colpa di Brunate, l’accesso non è mai stato negato” proviene da ComoZero .",
-      "published_at": "2026-12-03T15:00:20+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Una prima assoluta: l’Istituto comprensivo Como Centro e il patto per l’uso del digitale (momenti senza schermi inclusi)",
-      "url": "https://comozero.it/attualita/una-prima-assoluta-listituto-comprensivo-como-centro-e-il-patto-per-luso-del-digitale-momenti-senza-schermi-inclusi",
-      "summary": "L’Istituto Comprensivo Como Centro Città è il primo Istituto Comprensivo di Como e provincia a firmare il Patto Digitale di Comunità, un accordo educativo condiviso tra scuola, famiglie e studenti per un uso responsabile e consapevole del digitale. La firma è avvenuta giovedì, 26 novembre, nell’Aula Rusca del plesso Parini, in via Gramsci 6, alla […] L'articolo Una prima assoluta: l’Istituto comprensivo Como Centro e il patto per l’uso del digitale (momenti senza schermi inclusi) proviene da ComoZero .",
-      "published_at": "2026-12-03T15:00:10+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, un capolavoro lungo 4 anni, il Cinema Astra festeggia il compleanno: serata speciale con film a sorpresa a ingresso gratuito",
-      "url": "https://comozero.it/cultura-e-spettacolo/un-capolavoro-lungo-4-anni-il-cinema-sstra-festeggia-il-compleanno-serata-speciale-con-film-a-sorpresa-a-ingresso-gratuito",
-      "summary": "Mercoledì 9 dicembre ingresso gratuito, inaugurazione di un nuovo spazio espositivo e raccolta di prodotti per le famiglie in difficoltà Quattro anni dalla riapertura e, soprattutto, la conclusione di un lungo percorso di ristrutturazione. Il Cinema Astra di Como festeggia mercoledì 9 dicembre il suo quarto compleanno con una serata speciale aperta al pubblico, tra […] L'articolo Como, un capolavoro lungo 4 anni, il Cinema Astra festeggia il compleanno: serata speciale con film a sorpresa a ingresso gratuito proviene da ComoZero .",
-      "published_at": "2026-12-03T12:19:33+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
