@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:11:05.585631+00:00",
+  "generated_at": "2026-12-04T07:35:15.869890+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,36 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, il ‘giustiziere delle strisce blu’ torna a colpire: questa volta arriva Pollon Combinaguai",
+      "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-torna-a-colpire-questa-volta-arriva-pollon-combinaguai",
+      "summary": "Prima fu la citazione latina seguita, qualche giorno dopo, dai Rolling Stones e dalla loro “Paint it black” rivisitata e accompagnata dalla celebre Linea di Osvaldo Cavandoli per finire con tempera bianca e pennello lasciati a disposizione della prossima amministrazione comunale. Ora è invece il turno di Pollon Combinaguai, amatissimo personaggio dei cartoni animati degli […] L'articolo Como, il ‘giustiziere delle strisce blu’ torna a colpire: questa volta arriva Pollon Combinaguai proviene da ComoZero .",
+      "published_at": "2026-12-04T07:23:34+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "lt"
+      ],
+      "territory_codes": [
+        "CO",
+        "LT"
+      ]
+    },
+    {
+      "title": "Festival della canzone dialettale piacentina, trionfa Erminio Antelmi",
+      "url": "https://www.piacenzasera.it/2026/12/festival-della-canzone-dialettale-piacentina-trionfa-erminio-antelmi/673451",
+      "summary": "Antelmi ha conquistato il primo posto sia nelle categoria “Inediti” che in “Grandi successi” The post Festival della canzone dialettale piacentina, trionfa Erminio Antelmi appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T06:00:59+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "No, l’aria non è buona a Como: polveri e biossido in aumento nel capoluogo, a Cantù ed Erba. In Lombardia non va meglio",
       "url": "https://comozero.it/ambiente/no-laria-non-e-buona-a-como-polveri-e-biossido-in-aumento-nel-capoluogo-a-cantu-ed-erba-in-lombardia-non-va-meglio",
@@ -67,20 +97,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Nuoto pinnato: 18 medaglie per la Vittorino al Trofeo Città di Torino",
-      "url": "https://www.piacenzasera.it/2026/12/nuoto-pinnato-18-medaglie-per-la-vittorino-al-trofeo-citta-di-torino/673395",
-      "summary": "Ottima prestazione per gli atleti biancorossi The post Nuoto pinnato: 18 medaglie per la Vittorino al Trofeo Città di Torino appeared first on piacenzasera.it .",
-      "published_at": "2026-12-03T16:22:56+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "to"
-      ],
-      "territory_codes": [
-        "TO"
       ]
     },
     {
@@ -184,20 +200,6 @@
       ]
     },
     {
-      "title": "Como, due appuntamenti al Seminario Vescovile per la Giornata delle vocazioni e la vigilia dell’Immacolata",
-      "url": "https://www.ciaocomo.it/2026/12/03/como-due-appuntamenti-al-seminario-vescovile-per-la-giornata-delle-vocazioni-e-la-vigilia-dellimmacolata/349513",
-      "summary": "Sono 24 i giovani impegnati nel percorso di formazione sacerdotale, ai quali sarà dedicata la giornata di domenica 6 dicembre. Lunedì 7 il tradizionale canto dell’Inno Akathistos, anche in diretta streaming The post Como, due appuntamenti al Seminario Vescovile per la Giornata delle vocazioni e la vigilia dell’Immacolata appeared first on CiaoComo .",
-      "published_at": "2026-12-03T13:30:02+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, un capolavoro lungo 4 anni, il Cinema Astra festeggia il compleanno: serata speciale con film a sorpresa a ingresso gratuito",
       "url": "https://comozero.it/cultura-e-spettacolo/un-capolavoro-lungo-4-anni-il-cinema-sstra-festeggia-il-compleanno-serata-speciale-con-film-a-sorpresa-a-ingresso-gratuito",
       "summary": "Mercoledì 9 dicembre ingresso gratuito, inaugurazione di un nuovo spazio espositivo e raccolta di prodotti per le famiglie in difficoltà Quattro anni dalla riapertura e, soprattutto, la conclusione di un lungo percorso di ristrutturazione. Il Cinema Astra di Como festeggia mercoledì 9 dicembre il suo quarto compleanno con una serata speciale aperta al pubblico, tra […] L'articolo Como, un capolavoro lungo 4 anni, il Cinema Astra festeggia il compleanno: serata speciale con film a sorpresa a ingresso gratuito proviene da ComoZero .",
@@ -279,22 +281,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Multimediale, 3D e riorganizzato: Como, così cambia il tempio simbolo di Volta. Incarico di 92mila euro",
-      "url": "https://comozero.it/attualita/multimediale-3d-e-riorganizzato-como-cosi-cambia-il-tempio-simbolo-di-volta-incarico-di-92mila-euro",
-      "summary": "Alla vigilia del bicentenario di Alessandro Volta, il Comune di Como riorganizza il monumento simbolo dedicato al grande scienziato comasco: il Tempio Voltiano. Con un incarico di circa 92mila euro, la missione di modernizzare e rendere più multimediale la struttura è stata affidata alla società DotDotDot di Milano. A oggi, secondo l’amministrazione, il Tempio, uno […] L'articolo Multimediale, 3D e riorganizzato: Como, così cambia il tempio simbolo di Volta. Incarico di 92mila euro proviene da ComoZero .",
-      "published_at": "2026-12-03T07:47:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
       ]
     },
     {
