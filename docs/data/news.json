@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T07:35:15.869890+00:00",
+  "generated_at": "2026-12-04T09:22:07.673882+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 1,
-      "inserted": 1,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
@@ -27,6 +27,76 @@
     }
   ],
   "articles": [
+    {
+      "title": "“Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como",
+      "url": "https://www.ciaocomo.it/2026/12/04/around-air-la-leggenda-in-musica-di-san-francesco-dassisi-risuona-sul-lago-di-como/349364",
+      "summary": "A Moltrasio e Menaggio due concerti per celebrare gli ottocento anni dalla morte del Patrono d’Italia, con oltre trenta inni nazionali e canti popolari riuniti in un messaggio universale di pace e fratellanza The post “Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-04T08:30:20+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, smartphone e social: l’Istituto Comprensivo Como Centro Città firma il primo Patto Digitale di Comunità della provincia",
+      "url": "https://www.ciaocomo.it/2026/12/04/como-smartphone-e-social-listituto-comprensivo-como-centro-citta-firma-il-primo-patto-digitale-di-comunita-della-provincia/349585",
+      "summary": "Scuola, studenti e famiglie sottoscrivono un accordo educativo condiviso. La dirigente Pappalardo: «Volevamo che non fosse un divieto, ma un’alleanza» The post Como, smartphone e social: l’Istituto Comprensivo Como Centro Città firma il primo Patto Digitale di Comunità della provincia appeared first on CiaoComo .",
+      "published_at": "2026-12-04T08:19:44+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Immacolata, messa in Cattedrale e l’omaggio alla Madonna dei vigili del fuoco",
+      "url": "https://www.piacenzasera.it/2026/12/immacolata-messa-in-cattedrale-e-lomaggio-alla-madonna-dei-vigili-del-fuoco/673479",
+      "summary": "il Vescovo benedirà la corona di fiori che i Vigili del Fuoco di Piacenza collocheranno, come tradizione, nelle mani della statua della Madonna The post Immacolata, messa in Cattedrale e l’omaggio alla Madonna dei vigili del fuoco appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T07:56:27+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata",
+      "url": "https://comozero.it/attualita/provincia-di-como-bloccato-nel-parcheggio-del-supermercato-con-400-euro-di-spesa-non-pagata",
+      "summary": "Nel pomeriggio di ieri, giovedì 3 dicembre, i Carabinieri della Stazione di Fino Mornasco hanno arrestato in flagranza di reato un uomo italiano di 48 anni con l’accusa di furto aggravato. Secondo quanto ricostruito, avrebbe prelevato merce dagli scaffali per un valore complessivo di circa 400 euro, superando la barriera casse senza pagare. Il tentativo […] L'articolo Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata proviene da ComoZero .",
+      "published_at": "2026-12-04T07:53:37+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Provincia di Como, violento frontale: un ferito in codice rosso portato in elicottero al Sant’Anna",
+      "url": "https://comozero.it/attualita/provincia-di-como-violento-frontale-un-ferito-in-codice-rosso-portato-in-elicottero-al-santanna",
+      "summary": "Violento incidente stradale nella serata di giovedì 3 dicembre 2026 a Dongo, lungo via Statale. Stando a una prima ricostruzione, due automobili si sono scontrate frontalmente. Nell’urto, particolarmente violento, è rimasta coinvolta anche una terza vettura parcheggiata lungo la carreggiata. Nell’impatto sono rimasti feriti due uomini, di 30 e 40 anni. L’intervento dei soccorsi e […] L'articolo Provincia di Como, violento frontale: un ferito in codice rosso portato in elicottero al Sant’Anna proviene da ComoZero .",
+      "published_at": "2026-12-04T07:42:16+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, il ‘giustiziere delle strisce blu’ torna a colpire: questa volta arriva Pollon Combinaguai",
       "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-torna-a-colpire-questa-volta-arriva-pollon-combinaguai",
@@ -128,22 +198,6 @@
       ]
     },
     {
-      "title": "Violenza sulle donne, Asst Lariana in campo con punti informativi negli ospedali di San Fermo e Cantù",
-      "url": "https://www.ciaocomo.it/2026/12/03/violenza-sulle-donne-asst-lariana-in-campo-con-punti-informativi-negli-ospedali-di-san-fermo-e-cantu/349533",
-      "summary": "Assistenti sociali, volontarie dei centri antiviolenza, istituzioni e forze dell’ordine insieme per far conoscere i servizi di ascolto, sostegno e protezione attivi sul territorio comasco The post Violenza sulle donne, Asst Lariana in campo con punti informativi negli ospedali di San Fermo e Cantù appeared first on CiaoComo .",
-      "published_at": "2026-12-03T15:15:48+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
       "title": "Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale”",
       "url": "https://comozero.it/attualita/como-apre-la-grande-mostra-delle-monete-ma-non-il-sabato-e-la-domenica-niente-accordo-con-il-personale",
       "summary": "Grande inaugurazione questa mattina per la mostra delle monete d’oro ritrovate nel 2018 nell’ex teatro Cressoni e da domani visitabile dai cittadini, nell’Oratorio delle Orfanelle all’interno del complesso. Un’esposizione affascinante e dal forte richiamo che però, ad alcuni non sarà sfuggito, presenta un aspetto singolare. Leggendo infatti la comunicazione su prezzi, orari e biglietti salta […] L'articolo Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale” proviene da ComoZero .",
@@ -178,20 +232,6 @@
       "published_at": "2026-12-03T15:00:10+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il Tesoro di Como restituito alla città: domani apre l’esposizione permanente nell’Oratorio delle Orfanelle",
-      "url": "https://www.ciaocomo.it/2026/12/03/il-tesoro-di-como-restituito-alla-citta-domani-apre-lesposizione-permanente-nelloratorio-delle-orfanelle/349525",
-      "summary": "Quaranta delle mille monete rinvenute nel 2018, gioielli e reperti archeologici in un percorso immersivo che attraversa quindici secoli di storia. A Palazzo Cernezzi la presentazione ufficiale del nuovo spazio museale The post Il Tesoro di Como restituito alla città: domani apre l’esposizione permanente nell’Oratorio delle Orfanelle appeared first on CiaoComo .",
-      "published_at": "2026-12-03T14:20:42+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -246,34 +286,6 @@
       "url": "https://comozero.it/politica/dal-comune-contributi-solo-a-chi-va-alle-sue-iniziative-inaccettabile-mortificati-valori-educativi-e-sociali",
       "summary": "Dopo Fratelli d’Italia, anche il Pd va all’attacco sull’assegnazione dei contributi alle società sportive da parte del Comune. “L’avviso pubblico del Comune di Como per la concessione dei contributi sportivi per il 2026 certifica una visione miope e profondamente sbagliata dello sport – scrivono in una nota Francesco Finizio, referente sport PD Como, e Stefano […] L'articolo Dal Comune contributi solo a chi va alle sue iniziative: “Inaccettabile, mortificati valori educativi e sociali” proviene da ComoZero .",
       "published_at": "2026-12-03T09:05:47+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, rientra a casa e trova tre ladre: il proprietario le blocca",
-      "url": "https://comozero.it/attualita/provincia-di-como-rientra-a-casa-e-trova-tre-ladre-bloccate-dal-proprietario",
-      "summary": "Tentato furto in abitazione sventato sul nascere nella serata di ieri, mercoledì 2 dicembre, a San Bartolomeo Val Cavargna. L’episodio si è concluso con l’arresto in flagranza di reato di tre donne, tutte disoccupate e già note alle forze dell’ordine: si tratta di una 65enne originaria dell’ex Jugoslavia residente a Senag, di una 36enne italiana […] L'articolo Provincia di Como, rientra a casa e trova tre ladre: il proprietario le blocca proviene da ComoZero .",
-      "published_at": "2026-12-03T08:11:29+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, turismo a caccia di personale: in 160 al Centro per l’impiego per incontrare 15 aziende",
-      "url": "https://comozero.it/attualita/como-turismo-a-caccia-di-personale-in-160-al-centro-per-limpiego-per-incontrare-15-aziende",
-      "summary": "Oltre 160 aspiranti lavoratori a colloquio diretto con 15 aziende del territorio. È il bilancio del Touristic Job Day, l’ultimo appuntamento del 2026 dedicato all’incontro tra domanda e offerta di lavoro, andato in scena nella mattinata di mercoledì 2 dicembre presso il Centro per l’impiego della Provincia di Como. Strutture alberghiere e realtà della ristorazione […] L'articolo Como, turismo a caccia di personale: in 160 al Centro per l’impiego per incontrare 15 aziende proviene da ComoZero .",
-      "published_at": "2026-12-03T08:06:11+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
