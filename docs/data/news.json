@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T15:19:26.604013+00:00",
+  "generated_at": "2026-12-04T17:13:54.181413+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 8,
+      "inserted": 8,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 10,
-      "inserted": 10,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -27,6 +27,160 @@
     }
   ],
   "articles": [
+    {
+      "title": "Ztl e scuole del centro storico, protesta dei genitori a Como: “Pass già pagati fino a luglio 2027 revocati in anticipo”",
+      "url": "https://comozero.it/attualita/ztl-e-scuole-del-centro-storico-protesta-dei-genitori-a-como-pass-gia-pagati-fino-a-luglio-2027-revocati-in-anticipo",
+      "summary": "Scoppia il caso dei pass ZTL per l’accompagnamento scolastico nel centro storico di Como. A sollevare la questione è l’avvocato Teresa Minniti, nella veste di membro eletto del Consiglio di Istituto e nell’ambito della sua attività civica (è vicepresidente dell’associazione Nova Como), che ha inviato una segnalazione formale agli uffici del Comune di Como per […] L'articolo Ztl e scuole del centro storico, protesta dei genitori a Como: “Pass già pagati fino a luglio 2027 revocati in anticipo” proviene da ComoZero .",
+      "published_at": "2026-12-04T17:10:48+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Supermercato alla Veggioletta, il centrodestra “Perchè l’amministrazione non ha fatto nulla?”",
+      "url": "https://www.piacenzasera.it/2026/12/supermercato-alla-veggioletta-il-centrodestra-perche-lamministrazione-non-ha-fatto-nulla/673618",
+      "summary": "I consiglieri di centrodestra del Comune di Piacenza intervengono sul tema della realizzazione di una nuova struttura di vendita commerciale alla Veggioletta The post Supermercato alla Veggioletta, il centrodestra “Perchè l’amministrazione non ha fatto nulla?” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T16:45:06+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, in Duomo il grande Concerto di Natale: la musica intramontabile delle feste",
+      "url": "https://comozero.it/attualita/como-in-duomo-il-grande-concerto-di-natale-la-musica-intramontabile-delle-feste",
+      "summary": "A pochi giorni dal Natale, la grande musica sinfonica e corale torna in Duomo a Como con uno degli eventi culturali più apprezzati, divenuto simbolo delle festività: il Grande Concerto di Natale. L’appuntamento è per mercoledì 16 dicembre, alle 21.15, nella splendida cornice della Cattedrale, da sempre luogo simbolo di spiritualità, arte e incontro. Come […] L'articolo Como, in Duomo il grande Concerto di Natale: la musica intramontabile delle feste proviene da ComoZero .",
+      "published_at": "2026-12-04T16:40:44+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Forza Italia raduna i vertici locali e nazionali. Il ministro Tajani premia 4 grandi realtà comasche: ecco chi sono",
+      "url": "https://comozero.it/politica/forza-italia-raduna-i-vertici-locali-e-nazionali-il-ministro-tajani-premia-4-grandi-realta-comasche-ecco-chi-sono",
+      "summary": "Gran raduno comasco, sabato 5 dicembre, per i vertici locali e nazionali di Forza Italia. Il vicepresidente del consiglio e ministro degli Esteri Antonio Tajani sarà domani mattina a Villa Gallia a partire dalle 10 intervenendo all’incontro con gli amministratori e i dirigenti provinciali promosso dal partito e dal segretario Sergio Gaddi insieme alla vicepresidente […] L'articolo Forza Italia raduna i vertici locali e nazionali. Il ministro Tajani premia 4 grandi realtà comasche: ecco chi sono proviene da ComoZero .",
+      "published_at": "2026-12-04T16:40:00+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Marchio De.C.O. per la “Picula ad cavall” del Pastificio Groppi",
+      "url": "https://www.piacenzasera.it/2026/12/marchio-de-c-o-per-la-picula-ad-cavall-del-pastificio-groppi/673602",
+      "summary": "Nel corso degli anni, la Denominazione Comunale è stata riconosciuta ad altre quattro eccellenze della cucina piacentina: i Turtlitt ad Sant'Antoni nel 2007 e, dal 2010, gli Anvein, la Piccula ad Cavall e i Pissarei e fasö The post Marchio De.C.O. per la “Picula ad cavall” del Pastificio Groppi appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T15:57:02+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Piacenza Comune d’Europa, il ministro Foti “Non molleremo su Pac e fondi di coesione”",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-comune-deuropa-il-ministro-foti-non-molleremo-su-pac-e-fondi-di-coesione/673597",
+      "summary": "Il convegno è stato organizzato dal Comune di Piacenza con Regione Emilia Romagna e il patrocinio degli Ordini professionali di Architetti e Ingegneri, nonché del Collegio dei Geometri The post Piacenza Comune d’Europa, il ministro Foti “Non molleremo su Pac e fondi di coesione” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T15:53:27+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como e la mostra delle monete chiusa nel week end. I sindacati: “Nessuno ci ha mai convocati per parlare dell’orario”",
+      "url": "https://comozero.it/attualita/como-e-la-mostra-delle-monete-chiusa-nel-week-end-i-sindacati-nessuno-ci-ha-mai-convocati-per-parlare-dellorario",
+      "summary": "Solo pochi giorni fa, in occasione dell’inaugurazione della mostra delle monete d’oro, allestita nella nuova sala espositiva del Museo archeologico Paolo Giovio, nell’ex chiesa delle Orfanelle, era emerso un particolare curioso. Ovvero che l’orario di apertura al pubblico era fissato dal mercoledì al venerdì dalle ore 10 alle ore 18. Nessuna apertura nelle giornate di […] L'articolo Como e la mostra delle monete chiusa nel week end. I sindacati: “Nessuno ci ha mai convocati per parlare dell’orario” proviene da ComoZero .",
+      "published_at": "2026-12-04T15:15:38+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Per la Canottieri Ongina big match casalingo contro Sant’Anna Tomcar",
+      "url": "https://www.piacenzasera.it/2026/12/per-la-canottieri-ongina-big-match-casalingo-contro-santanna-tomcar/673577",
+      "summary": "Domani alle 18 a Monticelli i gialloneri di Gabriele Bruni - in testa con Albisola e fin qui imbattuti - sfidano i torinesi, terzi a braccetto con Cremona a -2 The post Per la Canottieri Ongina big match casalingo contro Sant’Anna Tomcar appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T15:07:31+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "cr"
+      ],
+      "territory_codes": [
+        "CR"
+      ]
+    },
+    {
+      "title": "Case, quanto valgono a Piacenza? In un portale il mercato di 39 zone con le quotazioni",
+      "url": "https://www.piacenzasera.it/2026/12/case-quanto-valgono-a-piacenza-in-un-portale-il-mercato-di-39-zone-con-le-quotazioni/673574",
+      "summary": "L'Osservatorio FIMAA fotografa il mercato immobiliare, dal centro storico alle frazioni. L'obiettivo è estendere le rilevazioni alla provincia e agli immobili commerciali. Secondo idealista prezzi ancora in crescita nel 2027 The post Case, quanto valgono a Piacenza? In un portale il mercato di 39 zone con le quotazioni appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T15:05:16+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Süppéra d’Argint sezione giovani, vince Pietro Biella del Raineri Marcora",
+      "url": "https://www.piacenzasera.it/2026/12/suppera-dargint-sezione-giovani-vince-pietro-biella-del-raineri-marcora/673575",
+      "summary": "The post Süppéra d’Argint sezione giovani, vince Pietro Biella del Raineri Marcora appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T15:04:45+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "bi"
+      ],
+      "territory_codes": [
+        "BI"
+      ]
+    },
+    {
+      "title": "Un’avventura lunga quattro anni al Rifugio Prato Grande: il racconto di Giacomo Bandini",
+      "url": "https://www.piacenzasera.it/2026/12/non-bastano-poche-righe-per-raccontare-4-anni-del-rifugio-prato-grande-il-racconto-di-giacomo-bandini/673565",
+      "summary": "Dopo mesi di apertura, e quattro anni di avventura, ultime ore di apertura per il Rifugio Prato Grande The post Un’avventura lunga quattro anni al Rifugio Prato Grande: il racconto di Giacomo Bandini appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T14:57:54+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "po"
+      ],
+      "territory_codes": [
+        "PO"
+      ]
+    },
     {
       "title": "Mia Vera vice campionessa d’Italia per il Karate Piacenza Farnesiana",
       "url": "https://www.piacenzasera.it/2026/12/mia-vera-vice-campionessa-ditalia-per-il-karate-piacenza-farnesiana/673563",
@@ -109,48 +263,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Ancora trasferta per i Lyons, a caccia di punti a Padova contro Petrarca",
-      "url": "https://www.piacenzasera.it/2026/12/ancora-trasferta-per-i-lyons-a-caccia-di-punti-a-padova-contro-petrarca/673551",
-      "summary": "The post Ancora trasferta per i Lyons, a caccia di punti a Padova contro Petrarca appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T13:20:18+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pd"
-      ],
-      "territory_codes": [
-        "PD"
-      ]
-    },
-    {
-      "title": "Superamento Pm10, anche a Piacenza scattano le limitazioni al traffico",
-      "url": "https://www.piacenzasera.it/2026/12/superamento-pm10-anche-a-piacenza-scattano-le-limitazioni-al-traffico/673549",
-      "summary": "Nelle giornate di sabato 5, domenica 6 e lunedì 7 dicembre, pertanto, dalle 8.30 alle 18.30 sarà in vigore il divieto di circolazione anche per i diesel euro 5 The post Superamento Pm10, anche a Piacenza scattano le limitazioni al traffico appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T13:15:56+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Suppera d’argint, aperte le iscrizioni alla 33esima edizione. Ecco i giovani premiati",
-      "url": "https://www.piacenzasera.it/2026/12/suppera-dargint-aperte-le-iscrizioni-alla-33esima-edizione-ecco-i-giovani-premiati/673545",
-      "summary": "La 33esima edizione sarà dedicata alla memoria del presidente della Banca di Piacenza Giuseppe Nenna The post Suppera d’argint, aperte le iscrizioni alla 33esima edizione. Ecco i giovani premiati appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T13:02:47+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -279,48 +391,6 @@
       "territory_codes": [
         "CO",
         "LT"
-      ]
-    },
-    {
-      "title": "No, l’aria non è buona a Como: polveri e biossido in aumento nel capoluogo, a Cantù ed Erba. In Lombardia non va meglio",
-      "url": "https://comozero.it/ambiente/no-laria-non-e-buona-a-como-polveri-e-biossido-in-aumento-nel-capoluogo-a-cantu-ed-erba-in-lombardia-non-va-meglio",
-      "summary": "L’alta pressione favorisce l’accumulo degli inquinanti al suolo. Le centraline Arpa segnalano una crescita di PM10, PM2,5 dove misurato, e biossido di azoto. Preoccupano soprattutto i valori di riferimento europei dal 2030 e le raccomandazioni dell’Oms. L’analisi di Legambiente Lo smog è tornato a farsi sentire anche in provincia di Como. Da un paio di […] L'articolo No, l’aria non è buona a Como: polveri e biossido in aumento nel capoluogo, a Cantù ed Erba. In Lombardia non va meglio proviene da ComoZero .",
-      "published_at": "2026-12-03T21:17:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, torna il grandissimo Natale con le palle: 164 opere in vendita al Krudo, ricavato ai ragazzi del ristorante Da Noi",
-      "url": "https://comozero.it/solidarieta-e-sociale/como-torna-il-grandissimo-natale-con-le-palle-164-opere-in-vendita-al-krudo-ricavato-ai-ragazzi-del-ristorante-da-noi",
-      "summary": "La sedicesima edizione dell’iniziativa benefica torna giovedì 10 dicembre in piazza Volta. Quattordici giovani artisti dell’Accademia Aldo Galli affiancheranno i protagonisti storici della manifestazione. Il tema scelto è Alessandro Volta, in vista del bicentenario della sua scomparsa Arte, solidarietà e un pizzico di fortuna. Torna a Como Natale con le palle, l’iniziativa benefica ideata nel […] L'articolo Como, torna il grandissimo Natale con le palle: 164 opere in vendita al Krudo, ricavato ai ragazzi del ristorante Da Noi proviene da ComoZero .",
-      "published_at": "2026-12-03T20:42:27+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale”",
-      "url": "https://comozero.it/attualita/como-apre-la-grande-mostra-delle-monete-ma-non-il-sabato-e-la-domenica-niente-accordo-con-il-personale",
-      "summary": "Grande inaugurazione questa mattina per la mostra delle monete d’oro ritrovate nel 2018 nell’ex teatro Cressoni e da domani visitabile dai cittadini, nell’Oratorio delle Orfanelle all’interno del complesso. Un’esposizione affascinante e dal forte richiamo che però, ad alcuni non sarà sfuggito, presenta un aspetto singolare. Leggendo infatti la comunicazione su prezzi, orari e biglietti salta […] L'articolo Como, apre la grande mostra delle monete ma non il sabato e la domenica: “Niente accordo con il personale” proviene da ComoZero .",
-      "published_at": "2026-12-03T15:10:24+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
