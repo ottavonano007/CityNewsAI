@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T12:14:46.852104+00:00",
+  "generated_at": "2026-12-04T13:35:39.153023+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,62 @@
     }
   ],
   "articles": [
+    {
+      "title": "Ancora trasferta per i Lyons, a caccia di punti a Padova contro Petrarca",
+      "url": "https://www.piacenzasera.it/2026/12/ancora-trasferta-per-i-lyons-a-caccia-di-punti-a-padova-contro-petrarca/673551",
+      "summary": "The post Ancora trasferta per i Lyons, a caccia di punti a Padova contro Petrarca appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T13:20:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pd"
+      ],
+      "territory_codes": [
+        "PD"
+      ]
+    },
+    {
+      "title": "Superamento Pm10, anche a Piacenza scattano le limitazioni al traffico",
+      "url": "https://www.piacenzasera.it/2026/12/superamento-pm10-anche-a-piacenza-scattano-le-limitazioni-al-traffico/673549",
+      "summary": "Nelle giornate di sabato 5, domenica 6 e lunedì 7 dicembre, pertanto, dalle 8.30 alle 18.30 sarà in vigore il divieto di circolazione anche per i diesel euro 5 The post Superamento Pm10, anche a Piacenza scattano le limitazioni al traffico appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T13:15:56+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Suppera d’argint, aperte le iscrizioni alla 33esima edizione. Ecco i giovani premiati",
+      "url": "https://www.piacenzasera.it/2026/12/suppera-dargint-aperte-le-iscrizioni-alla-33esima-edizione-ecco-i-giovani-premiati/673545",
+      "summary": "La 33esima edizione sarà dedicata alla memoria del presidente della Banca di Piacenza Giuseppe Nenna The post Suppera d’argint, aperte le iscrizioni alla 33esima edizione. Ecco i giovani premiati appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T13:02:47+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Concorso AsLiCo, oltre 300 giovani cantanti lirici in gara: finale dell’Epifania al Teatro Sociale di Como",
+      "url": "https://www.ciaocomo.it/2026/12/04/concorso-aslico-oltre-300-giovani-cantanti-lirici-in-gara-finale-dellepifania-al-teatro-sociale-di-como/349480",
+      "summary": "Al via le preselezioni in cinque città europee, con candidati provenienti da tutto il mondo. Dal 15 dicembre disponibili i biglietti gratuiti per assistere alla finale, con una giuria internazionale presieduta da Dominique Meyer The post Concorso AsLiCo, oltre 300 giovani cantanti lirici in gara: finale dell’Epifania al Teatro Sociale di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-04T13:00:02+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Natale in provincia, le iniziative sul territorio fino all’8 dicembre",
       "url": "https://www.ciaocomo.it/2026/12/04/natale-in-provincia-le-iniziative-sul-territorio-fino-all8-dicembre/349374",
@@ -84,20 +140,6 @@
       ]
     },
     {
-      "title": "Anche i vigili del fuoco di Piacenza in sciopero il 19 dicembre “Chiediamo risposte al Governo”",
-      "url": "https://www.piacenzasera.it/2026/12/santa-barbara-anche-i-vigili-del-fuoco-di-piacenza-in-sciopero-il-19-dicembre/673509",
-      "summary": "E' la loro festa, ma i vigili del fuoco di Piacenza proclamano una giornata di sciopero per il 19 dicembre: \"Al Governo chiediamo risposte concrete\" The post Anche i vigili del fuoco di Piacenza in sciopero il 19 dicembre “Chiediamo risposte al Governo” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T10:47:16+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, raccolta rifiuti regolare l’8 dicembre",
       "url": "https://comozero.it/attualita/como-raccolta-rifiuti-regolare-l8-dicembre",
       "summary": "Aprica garantisce la continuità del servizio di raccolta rifiuti in occasione dell’8 dicembre. Le variazioni riguardano soltanto gli sportelli al pubblico e il centro di raccolta. L’8 dicembre la raccolta sul territorio è regolarmente confermata. Nella stessa giornata il centro di raccolta sarà chiuso al pubblico, mentre lo sportello di via Einaudi resterà chiuso anche […] L'articolo Como, raccolta rifiuti regolare l’8 dicembre proviene da ComoZero .",
@@ -109,20 +151,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Legge sul clima, Vignali (Fi) “Per Piacenza solo vincoli, briciole contro il dissesto”",
-      "url": "https://www.piacenzasera.it/2026/12/legge-sul-clima-vignali-fi-per-piacenz-solo-vincoli-briciole-contro-il-dissesto/673501",
-      "summary": "Lo afferma il capogruppo di Forza Italia nell’Assemblea legislativa dell’Emilia-Romagna e segretario regionale del partito, Pietro Vignali The post Legge sul clima, Vignali (Fi) “Per Piacenza solo vincoli, briciole contro il dissesto” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T10:33:03+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -172,20 +200,6 @@
       "url": "https://www.ciaocomo.it/2026/12/04/around-air-la-leggenda-in-musica-di-san-francesco-dassisi-risuona-sul-lago-di-como/349364",
       "summary": "A Moltrasio e Menaggio due concerti per celebrare gli ottocento anni dalla morte del Patrono d’Italia, con oltre trenta inni nazionali e canti popolari riuniti in un messaggio universale di pace e fratellanza The post “Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como appeared first on CiaoComo .",
       "published_at": "2026-12-04T08:30:20+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, smartphone e social: l’Istituto Comprensivo Como Centro Città firma il primo Patto Digitale di Comunità della provincia",
-      "url": "https://www.ciaocomo.it/2026/12/04/como-smartphone-e-social-listituto-comprensivo-como-centro-citta-firma-il-primo-patto-digitale-di-comunita-della-provincia/349585",
-      "summary": "Scuola, studenti e famiglie sottoscrivono un accordo educativo condiviso. La dirigente Pappalardo: «Volevamo che non fosse un divieto, ma un’alleanza» The post Como, smartphone e social: l’Istituto Comprensivo Como Centro Città firma il primo Patto Digitale di Comunità della provincia appeared first on CiaoComo .",
-      "published_at": "2026-12-04T08:19:44+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
