@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T22:53:46.713142+00:00",
+  "generated_at": "2026-12-05T23:52:18.756027+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Un milione di lampadine accendono il Natale nel borgo a pochi chilometri da Como: e attenzione al drago",
+      "url": "https://comozero.it/attualita/un-milione-di-lampadine-accendono-il-natale-nel-borgo-a-pochi-chilometri-da-como-e-attenzione-al-drago",
+      "summary": "Un’esplosione di luce che sfida il buio dell’inverno e trasforma un intero paese in un palcoscenico a cielo aperto. Da sabato 5 dicembre fino al 6 gennaio, il borgo di Leggiuno torna a essere il cuore pulsante della meraviglia natalizia sul Lago Maggiore grazie al ritorno delle celebri Lucine di Natale. Un evento capace di […] L'articolo Un milione di lampadine accendono il Natale nel borgo a pochi chilometri da Como: e attenzione al drago proviene da ComoZero .",
+      "published_at": "2026-12-05T22:03:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, altro che saluto veloce: Bongiasca prende il microfono e tira bordate a dirigenti e Soprintendenza",
       "url": "https://comozero.it/politica/como-altro-che-saluto-veloce-bongiasca-prende-il-microfono-e-tira-bordate-a-dirigenti-e-soprintendenza",
@@ -212,20 +226,6 @@
       ]
     },
     {
-      "title": "Gas Sales in trasferta a Cuneo, ecco come è andata nei match precedenti",
-      "url": "https://www.piacenzasera.it/2026/12/gas-sales-in-trasferta-a-cuneo-ecco-come-e-andata-nei-match-precedenti/673716",
-      "summary": "Nona giornata, biancorossi impegnati a Cuneo contro Sant'Anna, alla seconda stagione consecutiva di SuperLega The post Gas Sales in trasferta a Cuneo, ecco come è andata nei match precedenti appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T13:30:43+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "cn"
-      ],
-      "territory_codes": [
-        "CN"
-      ]
-    },
-    {
       "title": "Primo tempo horror, clamoroso capitombolo del Como a Monza",
       "url": "https://comozero.it/sport/monza-como-la-cronaca-della-partita-in-diretta-2",
       "summary": "MONZA-COMO 2-0 Secondo passo falso nel giro di tre giorni per il Como che perde anche il derby contro il Monza. I biancorossi dominano la gara per oltre 70 minuti e si impongono con pieno merito grazie alle reti di Varela e Mangas. Il primo tempo dei lariani è semplicemente disastroso. I ragazzi di Fabregas […] L'articolo Primo tempo horror, clamoroso capitombolo del Como a Monza proviene da ComoZero .",
@@ -377,22 +377,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza",
-      "url": "https://comozero.it/politica/la-coalizione-di-centrosinistra-ha-il-candidato-sindaco-per-como-e-giuseppe-cosenza",
-      "summary": "Ora è ufficiale: Giuseppe Cosenza sarà il candidato sindaco del centrosinistra. La decisione è arrivata oggi alla riunione di coalizione, ed è stata ufficializzata con questa nota. Come noto, le candidature formalmente presentate erano tre: oltre a Cosenza, sostenuto in prima linea da Dem, Svolta Civica e Azione, c’erano quelle di Elisabetta Patelli (sostenuta da […] L'articolo La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza proviene da ComoZero .",
-      "published_at": "2026-12-05T04:17:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
