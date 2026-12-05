@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T17:55:16.634006+00:00",
+  "generated_at": "2026-12-05T19:02:01.335066+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "La pagella peggiore di sempre del Como: Couto e Ramon da 4.5, abbondano i 5, si salva Diao",
+      "url": "https://comozero.it/sport/la-pagella-peggiore-di-sempre-del-como-couto-e-ramon-da-4-5-abbondano-i-5-si-salva-diao",
+      "summary": "Brutto stop per il Como che non si rialza dopo la sconfitta con la Cremonese e cade anche contro il Monza. Varela e Mangas puniscono una squadra troppo passiva e prevedibile e condannano i lariani alla seconda sconfitta nel giro di pochi giorni. Ecco le pagelle dei giocatori biancoblu. Butez 6: risponde presente sulla sforbiciata […] L'articolo La pagella peggiore di sempre del Como: Couto e Ramon da 4.5, abbondano i 5, si salva Diao proviene da ComoZero .",
+      "published_at": "2026-12-05T18:09:55+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Nulla da fare per i Lyons a Padova, sconfitti 29 a 12",
       "url": "https://www.piacenzasera.it/2026/12/nulla-da-fare-per-i-lyons-a-padova-sconfitti-29-a-12/673743",
@@ -184,20 +198,6 @@
       ]
     },
     {
-      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
-      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
-      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
-      "published_at": "2026-12-05T13:03:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza",
       "url": "https://www.ciaocomo.it/2026/12/05/como-vespertini-la-pittura-di-bruno-bordoli-indaga-il-mistero-della-luce-e-della-coscienza/349637",
       "summary": "Alla galleria Il Salotto, le opere dell’artista originario di Porlezza dialogano con la letteratura di Luigi Picchi in un nuovo volume della collezione di libri d’artista “8x8\" The post Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza appeared first on CiaoComo .",
@@ -209,20 +209,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Al Municipale presentati i kit gara Gas Sales per la Coppa Cev",
-      "url": "https://www.piacenzasera.it/2026/12/al-municipale-presentati-i-kit-gara-gas-sales-per-la-coppa-cev/673714",
-      "summary": "Gas Sales Bluenergy Volley Piacenza svela ufficialmente i nuovi kit gara Home e Away che accompagneranno la squadra nella CEV Volleyball Cup The post Al Municipale presentati i kit gara Gas Sales per la Coppa Cev appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T13:00:06+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -244,6 +230,20 @@
       "url": "https://comozero.it/attualita/como-la-polizia-locale-multa-la-giovane-violinista-straniera-i-cittadini-si-offrono-di-pagare-ma-non-possono",
       "summary": "Episodio movimentato questa mattina in via Vittorio Emanuele, centro storico di Como. Due auto della Polizia locale sono intervenute per un’artista di strada, nello specifico una violinista, che suonava in una zona della città murata dove non è previsto uno degli appositi spazi decisi dalla giunta. L’artista, una ragazza danese, colta alla sprovvista e probabilmente […] L'articolo Como, la polizia locale multa la giovane violinista straniera: i cittadini si offrono di pagare ma non possono proviene da ComoZero .",
       "published_at": "2026-12-05T12:30:37+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
+      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
+      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
+      "published_at": "2026-12-05T12:29:18+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -379,20 +379,6 @@
       ],
       "territory_codes": [
         "BR"
-      ]
-    },
-    {
-      "title": "Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date",
-      "url": "https://comozero.it/pubbliredazionale/il-battello-di-babbo-natale-torna-sul-lago-di-como-crociere-giochi-e-sorprese-per-i-bambini-ecco-tutte-le-date",
-      "summary": "A dicembre la magia delle feste torna a navigare sul Lario: a bordo della motonave Orione, animazione, laboratori, tante sorprese e una golosa merenda. Viaggio gratuito per i bambini fino a 11 anni. Torna per la sua quinta edizione il Battello di Babbo Natale, l’iniziativa di Navigazione Laghi che regala alle famiglie un’esperienza speciale tra […] L'articolo Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date proviene da ComoZero .",
-      "published_at": "2026-12-04T23:09:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
