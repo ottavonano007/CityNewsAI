@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:19:08.930010+00:00",
+  "generated_at": "2026-12-05T15:55:33.300376+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 15,
+      "inserted": 15,
       "ok": true
     },
     {
@@ -28,9 +28,93 @@
   ],
   "articles": [
     {
+      "title": "Lista Per Piacenza “Uscire dalla maggioranza scelta solo di Gnocchi, decisione funzionale al centrodestra”",
+      "url": "https://www.piacenzasera.it/2026/12/lista-per-piacenza-uscire-dalla-maggioranza-scelta-solo-di-gnocchi-decisione-funzionale-al-centrodestra/673727",
+      "summary": "The post Lista Per Piacenza “Uscire dalla maggioranza scelta solo di Gnocchi, decisione funzionale al centrodestra” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T15:31:44+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Monza – Como (2-0) Parziale s.t., segui con noi gli aggiornamenti dallo stadio Brianteo",
+      "url": "https://www.ciaocomo.it/2026/12/05/monza-como-0-0-segui-con-noi-gli-aggiornamenti-dallo-stadio-brianteo/349675",
+      "summary": "Azzurri in campo con pochi tifosi al seguito per la limitazione decisa dal Ministero. Le scelte di Fabregas: Butez tra i pali, esterni Couto e Valle. Davanti Paz e Douvikas. The post Monza – Como (2-0) Parziale s.t., segui con noi gli aggiornamenti dallo stadio Brianteo appeared first on CiaoComo .",
+      "published_at": "2026-12-05T14:07:55+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, calcinacci da un edificio in via Indipendenza: colpita una passante e intervento dei vigili del fuoco",
+      "url": "https://www.ciaocomo.it/2026/12/05/como-cadono-calcinacci-da-un-edificio-in-via-indipendenza-colpita-una-passante/349671",
+      "summary": "Sul posto i Vigili e la Polizia Locale. Bloccato in via precauzionale il passaggio nel tratto di strada interessato dal distacco The post Como, calcinacci da un edificio in via Indipendenza: colpita una passante e intervento dei vigili del fuoco appeared first on CiaoComo .",
+      "published_at": "2026-12-05T13:45:25+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dal Viminale alla provincia di Como: arrivano 200mila euro per la videosorveglianza in 4 comuni",
+      "url": "https://comozero.it/attualita/dal-viminale-alla-provincia-di-como-arrivano-200mila-euro-per-la-videosorveglianza-in-4-comuni",
+      "summary": "Ammontano a quasi 200mila euro i fondi assegnati in provincia di Como dal bando del Viminale per la videosorveglianza. Risorse che andranno a sostenere la realizzazione dei progetti presentati dai comuni di Cassina Rizzardi, Limido Comasco, Brenna e Merone per rafforzare il controllo dei luoghi più sensibili per la sicurezza dei cittadini. In tutta la […] L'articolo Dal Viminale alla provincia di Como: arrivano 200mila euro per la videosorveglianza in 4 comuni proviene da ComoZero .",
+      "published_at": "2026-12-05T13:44:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, in centro storico si stacca un pezzo d’intonaco e colpisce una donna",
+      "url": "https://comozero.it/attualita/como-in-centro-storico-si-stacca-un-pezzo-dintonaco-e-colpisce-una-donna",
+      "summary": "Attimi di apprensione questa mattina nel cuore della città murata. Intorno alle 11.20 un frammento di intonaco si è staccato dalla facciata di un edificio al civico 36 di via Indipendenza, colpendo una donna che stava transitando proprio in quel momento. Allertati dalla polizia locale, sul posto sono intervenuti rapidamente i vigili del fuoco del […] L'articolo Como, in centro storico si stacca un pezzo d’intonaco e colpisce una donna proviene da ComoZero .",
+      "published_at": "2026-12-05T13:37:34+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Gas Sales in trasferta a Cuneo, ecco come è andata nei match precedenti",
+      "url": "https://www.piacenzasera.it/2026/12/gas-sales-in-trasferta-a-cuneo-ecco-come-e-andata-nei-match-precedenti/673716",
+      "summary": "Nona giornata, biancorossi impegnati a Cuneo contro Sant'Anna, alla seconda stagione consecutiva di SuperLega The post Gas Sales in trasferta a Cuneo, ecco come è andata nei match precedenti appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T13:30:43+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "cn"
+      ],
+      "territory_codes": [
+        "CN"
+      ]
+    },
+    {
       "title": "MONZA-COMO La cronaca della partita in diretta",
       "url": "https://comozero.it/sport/monza-como-la-cronaca-della-partita-in-diretta-2",
-      "summary": "MONZA-COMO Monza (3-4-2-1): Thiam; Kouadio, Ziólkowski, Lucchesi; Birindelli, Colombo, Pessina, Ricardo Mangas; Mota, Robinson; Gustavo Varela. Allenatore: Ivan Juric Como (4-2-3-1): Butez; Yan Couto, Ramón, Chalobah, Valle; Perrone, Ricci; da Cunha, Paz, Caqueret; Douvikas. Allenatore: Cesc Fabregas Arbitro: Edoardo Mazzoni Il Como vuole riscattare la brutta eliminazione in Coppa Italia subita in settimana dalla Cremonese e […] L'articolo MONZA-COMO La cronaca della partita in diretta proviene da ComoZero .",
+      "summary": "MONZA-COMO 2-0 Marcatori: Varela 29 pt. Mangas 11 st. Monza (3-4-2-1): Thiam; Kouadio, Ziólkowski, Lucchesi; Birindelli, Colombo, Pessina, Ricardo Mangas; Mota, Robinson; Gustavo Varela. Allenatore: Ivan Juric A disposizione: Tornqvist, Strajnar, Goglichidze, Maye, Foe Ondoa, Cutrone, Zeballos, Bakoune, Touré, Colpani, Carboni, Mout, Folorunsho. Como (4-2-3-1): Butez; Yan Couto, Ramón, Chalobah, Valle; Perrone, Ricci; da Cunha, […] L'articolo MONZA-COMO La cronaca della partita in diretta proviene da ComoZero .",
       "published_at": "2026-12-05T13:12:21+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -70,6 +154,34 @@
       ]
     },
     {
+      "title": "Al Municipale presentati i kit gara Gas Sales per la Coppa Cev",
+      "url": "https://www.piacenzasera.it/2026/12/al-municipale-presentati-i-kit-gara-gas-sales-per-la-coppa-cev/673714",
+      "summary": "Gas Sales Bluenergy Volley Piacenza svela ufficialmente i nuovi kit gara Home e Away che accompagneranno la squadra nella CEV Volleyball Cup The post Al Municipale presentati i kit gara Gas Sales per la Coppa Cev appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T13:00:06+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Al via le visite di prevenzione urologica con Lilt Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/al-via-le-visite-di-prevenzione-urologica-con-lilt-piacenza/673710",
+      "summary": "Giovedì 10 e 17 dicembre in via Lanza 55 visite specialistiche con il dottor Giorgio Gatti. Prenotazioni aperte The post Al via le visite di prevenzione urologica con Lilt Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
       "title": "Como, nuovo stadio e parcheggio interrato da 416 posti: l’architetto comasco rilancia ancora",
       "url": "https://comozero.it/attualita/como-nuovo-stadio-e-parcheggio-interrato-da-416-posti-larchitetto-comasco-rilancia-ancora",
       "summary": "Due i temi tra i più gettonati a Como. Il primo, quello dei parcheggi è un classico cittadino che si ripropone ciclicamente e inesorabilmente. Il secondo, ovvero il nuovo stadio Sinigaglia è invece il tema caldo degli ultimi mesi. C’è chi, ragionando su questi due binari ha voluto immaginare un punto di incontro. Ecco il […] L'articolo Como, nuovo stadio e parcheggio interrato da 416 posti: l’architetto comasco rilancia ancora proviene da ComoZero .",
@@ -100,7 +212,7 @@
     {
       "title": "Como, la polizia locale multa la giovane violinista straniera: i cittadini si offrono di pagare ma non possono",
       "url": "https://comozero.it/attualita/como-la-polizia-locale-multa-la-giovane-violinista-straniera-i-cittadini-si-offrono-di-pagare-ma-non-possono",
-      "summary": "Episodio movimentato questa mattina in via Luini, centro storico di Como. Due auto della Polizia locale sono intervenute per un’artista di strada, nello specifico una violinista, che suonava in una zona della città murata dove non è previsto uno degli appositi spazi decisi dalla giunta. L’artista, una ragazza danese, colta alla sprovvista e probabilmente non […] L'articolo Como, la polizia locale multa la giovane violinista straniera: i cittadini si offrono di pagare ma non possono proviene da ComoZero .",
+      "summary": "Episodio movimentato questa mattina in via Vittorio Emanuele, centro storico di Como. Due auto della Polizia locale sono intervenute per un’artista di strada, nello specifico una violinista, che suonava in una zona della città murata dove non è previsto uno degli appositi spazi decisi dalla giunta. L’artista, una ragazza danese, colta alla sprovvista e probabilmente […] L'articolo Como, la polizia locale multa la giovane violinista straniera: i cittadini si offrono di pagare ma non possono proviene da ComoZero .",
       "published_at": "2026-12-05T12:30:37+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -154,20 +266,6 @@
       ]
     },
     {
-      "title": "Hive Team del Respighi conquista il primo premio nazionale “Storie di alternanza e competenze”",
-      "url": "https://www.piacenzasera.it/2026/12/hive-team-del-respighi-conquista-il-primo-premio-nazionale-storie-di-alternanza-e-competenze/673695",
-      "summary": "La cerimonia di premiazione si è svolta giovedì 26 novembre a Verona, nell’ambito di JOB&Orienta, il salone nazionale dedicato all’orientamento, alla formazione e al lavoro The post Hive Team del Respighi conquista il primo premio nazionale “Storie di alternanza e competenze” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T11:25:31+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "vr"
-      ],
-      "territory_codes": [
-        "VR"
-      ]
-    },
-    {
       "title": "Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale",
       "url": "https://www.ciaocomo.it/2026/12/05/da-vivaldi-ai-coldplay-davide-alogna-e-i-musicisti-della-scala-in-concerto-al-teatro-sociale/349510",
       "summary": "La serata dell’8 dicembre celebra i 50 anni del Lions Club Como Lariano, con una raccolta fondi per contribuire alla donazione di un cane guida a una persona non vedente The post Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale appeared first on CiaoComo .",
@@ -179,48 +277,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Sconta una condanna di 10 mesi: dal carcere accompagnato al Cpr di Milano",
-      "url": "https://www.piacenzasera.it/2026/12/sconta-una-condanna-di-10-mesi-dal-carcere-accompagnato-al-cpr-di-milano/673685",
-      "summary": "L'uomo originario della Sierra Leone, privo di documenti, risultava gravato da numerosi precedenti penali e di polizia The post Sconta una condanna di 10 mesi: dal carcere accompagnato al Cpr di Milano appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T09:55:37+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "mi"
-      ],
-      "territory_codes": [
-        "MI"
-      ]
-    },
-    {
-      "title": "Bancarelle di Natale in piazza Duomo e via Roma Street Market, le modifiche alla viabilità",
-      "url": "https://www.piacenzasera.it/2026/12/673681/673681",
-      "summary": "Cosa cambia domenica 6 dicembre intorno a piazza Duomo e in via Roma The post Bancarelle di Natale in piazza Duomo e via Roma Street Market, le modifiche alla viabilità appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T09:34:33+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "rm"
-      ],
-      "territory_codes": [
-        "RM"
-      ]
-    },
-    {
-      "title": "Emergency in piazza con “Un panettone fatto per bene” a sostegno di Gaza",
-      "url": "https://www.piacenzasera.it/2026/12/emergency-in-piazza-con-un-panettone-fatto-per-bene-a-sostegno-di-gaza/673635",
-      "summary": "Gli appuntamenti con i volontari nel piacentino The post Emergency in piazza con “Un panettone fatto per bene” a sostegno di Gaza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T07:30:54+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -335,36 +391,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia",
-      "url": "https://comozero.it/pubbliredazionale/como-da-clerici-auto-il-colosso-cinese-changan-con-deepal-s05-librida-plug-in-che-promette-1-060-km-di-autonomia",
-      "summary": "L’idea è semplice: vivere l’auto come un’elettrica nella vita di tutti i giorni, ma senza ansia da autonomia quando si parte per un weekend fuori porta. Per anni, infatti, la scelta è sembrata obbligata: auto elettrica per la città, termica per i viaggi. Ora però, l’ibrido plug-in prova a unire le due cose e Changan […] L'articolo Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia proviene da ComoZero .",
-      "published_at": "2026-12-04T23:06:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il centrosinistra rompe gli indugi per le elezioni amministrative:”Giuseppe Cosenza il nostro candidato”",
-      "url": "https://www.ciaocomo.it/2026/12/04/il-centrosinistra-rompe-gli-indugi-per-le-elezioni-amministrativegiuseppe-cosenza-il-nostro-candidato/349656",
-      "summary": "La nota ufficiale della coalizione:\"Una decisione maturata all’interno di un percorso di ascolto e confronto condiviso tra tutte le forze politiche e civiche dell'alleanza, con l'obiettivo comune di offrire a Como una proposta credibile\" The post Il centrosinistra rompe gli indugi per le elezioni amministrative:”Giuseppe Cosenza il nostro candidato” appeared first on CiaoComo .",
-      "published_at": "2026-12-04T19:10:59+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
