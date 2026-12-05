@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T07:31:30.905868+00:00",
+  "generated_at": "2026-12-05T09:01:55.771416+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "Emergency in piazza con “Un panettone fatto per bene” a sostegno di Gaza",
+      "url": "https://www.piacenzasera.it/2026/12/emergency-in-piazza-con-un-panettone-fatto-per-bene-a-sostegno-di-gaza/673635",
+      "summary": "Gli appuntamenti con i volontari nel piacentino The post Emergency in piazza con “Un panettone fatto per bene” a sostegno di Gaza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T07:30:54+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "In fuga per il caro alloggi, anche Piacenza meta dei milanesi. Nel 2027 quotazioni in crescita",
+      "url": "https://www.piacenzasera.it/2026/12/in-fuga-per-il-caro-alloggi-anche-piacenza-meta-dei-milanesi-nel-2027-quotazioni-in-crescita/673599",
+      "summary": "Le prospettive del mercato immobiliare piacentino, in relazione con le dinamiche delle grandi aree metropolitane The post In fuga per il caro alloggi, anche Piacenza meta dei milanesi. Nel 2027 quotazioni in crescita appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T07:30:47+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "I Castelli piacentini nel libro Strenna (anche in digitale) della Banca di Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/i-castelli-piacentini-nel-libro-strenna-anche-in-digitale-della-banca-di-piacenza/673615",
+      "summary": "Il volume curato da Valeria Poli e Marco Stucchi presentato alle autorità alla Sala Panini del PalabancaEventi The post I Castelli piacentini nel libro Strenna (anche in digitale) della Banca di Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T07:30:15+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Tra peana, ‘siamo bravissimi’ e annunci bizzarri, a Rapinese arriva la telefonata sgradita. E finisce male",
       "url": "https://comozero.it/attualita/tra-peana-siamo-bravissimi-e-annunci-bizzarri-a-rapinese-arriva-la-telefonata-sgradita-e-finisce-male",
@@ -70,6 +112,92 @@
       ]
     },
     {
+      "title": "La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza",
+      "url": "https://comozero.it/politica/la-coalizione-di-centrosinistra-ha-il-candidato-sindaco-per-como-e-giuseppe-cosenza",
+      "summary": "Ora è ufficiale: Giuseppe Cosenza sarà il candidato sindaco del centrosinistra. La decisione è arrivata oggi alla riunione di coalizione, ed è stata ufficializzata con questa nota. Come noto, le candidature formalmente presentate erano tre: oltre a Cosenza, sostenuto in prima linea da Dem, Svolta Civica e Azione, c’erano quelle di Elisabetta Patelli (sostenuta da […] L'articolo La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza proviene da ComoZero .",
+      "published_at": "2026-12-05T04:17:39+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania",
+      "url": "https://comozero.it/pubbliredazionale/villa-del-balbianello-il-5-dicembre-la-magia-de-la-notte-dei-presepi-e-il-calendario-delle-aperture-fino-allepifania",
+      "summary": "La dimora di Lenno accoglie i visitatori sabato 5 dicembre dalle 17.30 alle 20.30 con la musica del violinista Michele Manuli, il percorso tra le lanterne e il brindisi con panettone e vin brûlé. La mostra dei presepi resta visitabile durante le aperture di dicembre e gennaio Una passeggiata illuminata dalle lanterne, musiche natalizie, il […] L'articolo Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania proviene da ComoZero .",
+      "published_at": "2026-12-04T23:19:30+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "br"
+      ],
+      "territory_codes": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date",
+      "url": "https://comozero.it/pubbliredazionale/il-battello-di-babbo-natale-torna-sul-lago-di-como-crociere-giochi-e-sorprese-per-i-bambini-ecco-tutte-le-date",
+      "summary": "A dicembre la magia delle feste torna a navigare sul Lario: a bordo della motonave Orione, animazione, laboratori, tante sorprese e una golosa merenda. Viaggio gratuito per i bambini fino a 11 anni. Torna per la sua quinta edizione il Battello di Babbo Natale, l’iniziativa di Navigazione Laghi che regala alle famiglie un’esperienza speciale tra […] L'articolo Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date proviene da ComoZero .",
+      "published_at": "2026-12-04T23:09:38+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà",
+      "url": "https://comozero.it/pubbliredazionale/a-como-arriva-la-casetta-solidale-tre-giorni-di-mercatino-natalizio-per-aiutare-le-famiglie-in-difficolta",
+      "summary": "Dal 4 al 6 dicembre, in piazza Guido Grimoldi, un appuntamento speciale promosso dalla Nuova Accademia degli Studi, quest’anno con il supporto di Breva70. Il ricavato sarà destinato alla Fondazione G.B. Scalabrini, che offre alloggi temporanei alle famiglie in difficoltà A Natale, anche un piccolo regalo può fare la differenza. È questo lo spirito della Casetta […] L'articolo A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà proviene da ComoZero .",
+      "published_at": "2026-12-04T23:08:28+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo",
+      "url": "https://comozero.it/pubbliredazionale/il-cfp-della-provincia-di-como-luigi-grisoni-protagonista-in-lettonia-per-la-settimana-della-cucina-italiana-nel-mondo",
+      "summary": "Tradizione, creatività e valorizzazione delle eccellenze gastronomiche del territorio al centro di due masterclass dedicate al risotto, realizzate a Jelgava da due chef comaschi. Un’iniziativa che rafforza il legame tra formazione, cultura gastronomica e cooperazione europea, culminata in un pranzo di Gala promosso dall’Ambasciata italiana a Riga La cucina italiana e le sue eccellenze arrivano […] L'articolo Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo proviene da ComoZero .",
+      "published_at": "2026-12-04T23:07:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia",
+      "url": "https://comozero.it/pubbliredazionale/como-da-clerici-auto-il-colosso-cinese-changan-con-deepal-s05-librida-plug-in-che-promette-1-060-km-di-autonomia",
+      "summary": "L’idea è semplice: vivere l’auto come un’elettrica nella vita di tutti i giorni, ma senza ansia da autonomia quando si parte per un weekend fuori porta. Per anni, infatti, la scelta è sembrata obbligata: auto elettrica per la città, termica per i viaggi. Ora però, l’ibrido plug-in prova a unire le due cose e Changan […] L'articolo Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia proviene da ComoZero .",
+      "published_at": "2026-12-04T23:06:35+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza",
       "url": "https://www.piacenzasera.it/2026/12/gas-sales-insieme-a-fipav-80-anni-di-storia-della-pallavolo-a-piacenza/673671",
       "summary": "L'iniziativa, organizzata dal Comitato Territoriale FIPAV Piacenza guidato da Elisa Ghezzi, rientra nel calendario nazionale delle celebrazioni volute dalla Federazione The post Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza appeared first on piacenzasera.it .",
@@ -98,6 +226,22 @@
       ]
     },
     {
+      "title": "Il centrosinistra rompe gli indugi per le elezioni amministrative:”Giuseppe Cosenza il nostro candidato”",
+      "url": "https://www.ciaocomo.it/2026/12/04/il-centrosinistra-rompe-gli-indugi-per-le-elezioni-amministrativegiuseppe-cosenza-il-nostro-candidato/349656",
+      "summary": "La nota ufficiale della coalizione:\"Una decisione maturata all’interno di un percorso di ascolto e confronto condiviso tra tutte le forze politiche e civiche dell'alleanza, con l'obiettivo comune di offrire a Como una proposta credibile\" The post Il centrosinistra rompe gli indugi per le elezioni amministrative:”Giuseppe Cosenza il nostro candidato” appeared first on CiaoComo .",
+      "published_at": "2026-12-04T19:10:59+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
       "title": "Como, la nota ufficiale del centrosinistra che candida Giuseppe Cosenza a sindaco: “Incarna il nostro progetto”",
       "url": "https://comozero.it/politica/como-la-nota-ufficiale-del-centrosinistra-che-candida-giuseppe-cosenza-a-sindaco-incarna-il-nostro-progetto",
       "summary": "Dopo la nostra anticipazione, è arrivato il comunicato ufficiale della coalizione di centrosinistra che ufficializza la candidatura a sindaco di Como di Giuseppe Cosenza. Lo pubblichiamo integralmente di seguito. Care e cari cittadini di Como, la coalizione di centrosinistra annuncia con convinzione ed entusiasmo la scelta unitaria e unanime di Giuseppe Cosenza quale candidato Sindaco […] L'articolo Como, la nota ufficiale del centrosinistra che candida Giuseppe Cosenza a sindaco: “Incarna il nostro progetto” proviene da ComoZero .",
@@ -111,36 +255,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza",
-      "url": "https://comozero.it/politica/la-coalizione-di-centrosinistra-ha-il-candidato-sindaco-per-como-e-giuseppe-cosenza",
-      "summary": "Ora è ufficiale: Giuseppe Cosenza sarà il candidato sindaco del centrosinistra. La decisione è arrivata oggi alla riunione di coalizione, ed è stata ufficializzata con questa nota. Come noto, le candidature formalmente presentate erano tre: oltre a Cosenza, sostenuto in prima linea da Dem, Svolta Civica e Azione, c’erano quelle di Elisabetta Patelli (sostenuta da […] L'articolo La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza proviene da ComoZero .",
-      "published_at": "2026-12-04T18:17:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Imi Orton si allarga: 4200 metri quadrati in più per lo stabilimento di Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/imi-orton-si-allarga-4200-metri-quadrati-in-piu-per-lo-stabilimento-di-piacenza/673638",
-      "summary": "Imi Orton ha inaugurato l'ampliamento dello stabilimento di Piacenza The post Imi Orton si allarga: 4200 metri quadrati in più per lo stabilimento di Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T17:33:24+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -174,20 +288,6 @@
       ]
     },
     {
-      "title": "Supermercato alla Veggioletta, il centrodestra “Perchè l’amministrazione non ha fatto nulla?”",
-      "url": "https://www.piacenzasera.it/2026/12/supermercato-alla-veggioletta-il-centrodestra-perche-lamministrazione-non-ha-fatto-nulla/673618",
-      "summary": "I consiglieri di centrodestra del Comune di Piacenza intervengono sul tema della realizzazione di una nuova struttura di vendita commerciale alla Veggioletta The post Supermercato alla Veggioletta, il centrodestra “Perchè l’amministrazione non ha fatto nulla?” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T16:45:06+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, in Duomo il grande Concerto di Natale: la musica intramontabile delle feste",
       "url": "https://comozero.it/attualita/como-in-duomo-il-grande-concerto-di-natale-la-musica-intramontabile-delle-feste",
       "summary": "A pochi giorni dal Natale, la grande musica sinfonica e corale torna in Duomo a Como con uno degli eventi culturali più apprezzati, divenuto simbolo delle festività: il Grande Concerto di Natale. L’appuntamento è per mercoledì 16 dicembre, alle 21.15, nella splendida cornice della Cattedrale, da sempre luogo simbolo di spiritualità, arte e incontro. Come […] L'articolo Como, in Duomo il grande Concerto di Natale: la musica intramontabile delle feste proviene da ComoZero .",
@@ -216,96 +316,12 @@
       ]
     },
     {
-      "title": "Marchio De.C.O. per la “Picula ad cavall” del Pastificio Groppi",
-      "url": "https://www.piacenzasera.it/2026/12/marchio-de-c-o-per-la-picula-ad-cavall-del-pastificio-groppi/673602",
-      "summary": "Nel corso degli anni, la Denominazione Comunale è stata riconosciuta ad altre quattro eccellenze della cucina piacentina: i Turtlitt ad Sant'Antoni nel 2007 e, dal 2010, gli Anvein, la Piccula ad Cavall e i Pissarei e fasö The post Marchio De.C.O. per la “Picula ad cavall” del Pastificio Groppi appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T15:57:02+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Piacenza Comune d’Europa, il ministro Foti “Non molleremo su Pac e fondi di coesione”",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-comune-deuropa-il-ministro-foti-non-molleremo-su-pac-e-fondi-di-coesione/673597",
-      "summary": "Il convegno è stato organizzato dal Comune di Piacenza con Regione Emilia Romagna e il patrocinio degli Ordini professionali di Architetti e Ingegneri, nonché del Collegio dei Geometri The post Piacenza Comune d’Europa, il ministro Foti “Non molleremo su Pac e fondi di coesione” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T15:53:27+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como e la mostra delle monete chiusa nel week end. I sindacati: “Nessuno ci ha mai convocati per parlare dell’orario”",
-      "url": "https://comozero.it/attualita/como-e-la-mostra-delle-monete-chiusa-nel-week-end-i-sindacati-nessuno-ci-ha-mai-convocati-per-parlare-dellorario",
-      "summary": "Solo pochi giorni fa, in occasione dell’inaugurazione della mostra delle monete d’oro, allestita nella nuova sala espositiva del Museo archeologico Paolo Giovio, nell’ex chiesa delle Orfanelle, era emerso un particolare curioso. Ovvero che l’orario di apertura al pubblico era fissato dal mercoledì al venerdì dalle ore 10 alle ore 18. Nessuna apertura nelle giornate di […] L'articolo Como e la mostra delle monete chiusa nel week end. I sindacati: “Nessuno ci ha mai convocati per parlare dell’orario” proviene da ComoZero .",
-      "published_at": "2026-12-04T15:15:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Giuliano Collina, l’ultimo atto artistico al Sociale: in mostra tre grandi bandiere di carta",
       "url": "https://www.ciaocomo.it/2026/12/04/giuliano-collina-lultimo-atto-artistico-al-sociale-in-mostra-tre-grandi-bandiere-di-carta/349626",
       "summary": "A un anno dalla scomparsa dell'artista comasco, il Teatro Sociale di Como presenta fino al 6 gennaio 2027 Tre bandiere, un’ultima storia, l'esposizione a ingresso libero dedicata alle sue ultime tre opere inedite su carta lavorata a mano. Un omaggio corale della città e dei palchettisti al maestro, in memoria del suo legame con il teatro The post Giuliano Collina, l’ultimo atto artistico al Sociale: in mostra tre grandi bandiere di carta appeared first on CiaoComo .",
       "published_at": "2026-12-04T14:30:30+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, si celebra Santa Barbara, patrona dei Vigili del Fuoco",
-      "url": "https://comozero.it/attualita/como-si-celebra-santa-barbara-patrona-dei-vigili-del-fuoco",
-      "summary": "Oggi, venerdì 4 dicembre, il Comando dei Vigili del Fuoco di Como ha celebrato la ricorrenza di Santa Barbara, patrona del Corpo Nazionale. La giornata si è aperta con la Santa Messa officiata presso la parrocchia di San Giuseppe dal Vicario Generale della Diocesi di Como, Mons. Ivan Salvadori. Al termine della funzione religiosa, le […] L'articolo Como, si celebra Santa Barbara, patrona dei Vigili del Fuoco proviene da ComoZero .",
-      "published_at": "2026-12-04T14:08:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, chiusa per 7 giorni una sala scommesse",
-      "url": "https://comozero.it/attualita/provincia-di-como-chiusa-per-7-giorni-una-sala-scommesse",
-      "summary": "La Divisione Polizia Amministrativa e di Sicurezza della Questura di Como ha effettuato diverse ispezioni in una sala scommesse situata nel comune di Villa Guardia. Gli accertamenti hanno permesso di riscontrare plurime violazioni della normativa. In particolare, è emerso che, in più occasioni, l’attività di gioco veniva svolta in assenza del titolare della licenza o […] L'articolo Provincia di Como, chiusa per 7 giorni una sala scommesse proviene da ComoZero .",
-      "published_at": "2026-12-04T13:44:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como e le elezioni del 2027, debutta la lista civica “Inséma”: “Vivere in città deve tornare una possibilità, non un lusso”",
-      "url": "https://comozero.it/attualita/como-e-le-elezioni-del-2027-debutta-la-lista-civica-insema-vivere-in-citta-deve-tornare-una-possibilita-non-un-lusso",
-      "summary": "Nasce ufficialmente oggi Inséma, la nuova formazione civica indipendente che punta alle prossime amministrative del 2027. Il nome – che in dialetto comasco significa “insieme” – vuole sintetizzare l’identità di un progetto aperto e trasversale, slegato dai partiti e dalle coalizioni tradizionali, che candida alla carica di sindaco il trentaduenne Alessandro Cecconi. Nata in meno […] L'articolo Como e le elezioni del 2027, debutta la lista civica “Inséma”: “Vivere in città deve tornare una possibilità, non un lusso” proviene da ComoZero .",
-      "published_at": "2026-12-04T13:42:06+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
@@ -362,48 +378,6 @@
       "published_at": "2026-12-04T11:40:47+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como",
-      "url": "https://www.ciaocomo.it/2026/12/04/around-air-la-leggenda-in-musica-di-san-francesco-dassisi-risuona-sul-lago-di-como/349364",
-      "summary": "A Moltrasio e Menaggio due concerti per celebrare gli ottocento anni dalla morte del Patrono d’Italia, con oltre trenta inni nazionali e canti popolari riuniti in un messaggio universale di pace e fratellanza The post “Around Air”, la leggenda in musica di San Francesco d’Assisi risuona sul Lago di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-04T11:30:20+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Elezioni Comunali 2027, nasce la lista civica Inséma: Alessandro Cecconi candidato sindaco di Como",
-      "url": "https://www.ciaocomo.it/2026/12/04/elezioni-comunali-2027-nasce-la-lista-civica-insema-alessandro-cecconi-candidato-sindaco-di-como/349613",
-      "summary": "Il ricercatore universitario di 32 anni propone un progetto indipendente da partiti e coalizioni. «Abitare a Como sta diventando sempre di più un lusso. Una città in cui le persone non possono permettersi di vivere è una città che non ha futuro» The post Elezioni Comunali 2027, nasce la lista civica Inséma: Alessandro Cecconi candidato sindaco di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-04T11:12:46+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, raccolta rifiuti regolare l’8 dicembre",
-      "url": "https://comozero.it/attualita/como-raccolta-rifiuti-regolare-l8-dicembre",
-      "summary": "Aprica garantisce la continuità del servizio di raccolta rifiuti in occasione dell’8 dicembre. Le variazioni riguardano soltanto gli sportelli al pubblico e il centro di raccolta. L’8 dicembre la raccolta sul territorio è regolarmente confermata. Nella stessa giornata il centro di raccolta sarà chiuso al pubblico, mentre lo sportello di via Einaudi resterà chiuso anche […] L'articolo Como, raccolta rifiuti regolare l’8 dicembre proviene da ComoZero .",
-      "published_at": "2026-12-04T10:33:04+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
