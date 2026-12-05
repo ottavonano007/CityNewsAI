@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:03:22.020267+00:00",
+  "generated_at": "2026-12-05T11:59:24.796493+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, domenica la Half Marathon con quasi 2mila runners: attenzione alle modifiche alla viabilità",
+      "url": "https://www.ciaocomo.it/2026/12/05/como-domenica-la-half-marathon-con-quasi-2mila-runners-attenzione-alle-modifiche-alla-viabilita/349631",
+      "summary": "Partenza e arrivo a Villa Olmo, con un percorso lungo la sponda occidentale del Lario. La Polizia Locale ha disposto limitazioni alla circolazione e divieti di sosta The post Como, domenica la Half Marathon con quasi 2mila runners: attenzione alle modifiche alla viabilità appeared first on CiaoComo .",
+      "published_at": "2026-12-05T11:40:27+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Hive Team del Respighi conquista il primo premio nazionale “Storie di alternanza e competenze”",
+      "url": "https://www.piacenzasera.it/2026/12/hive-team-del-respighi-conquista-il-primo-premio-nazionale-storie-di-alternanza-e-competenze/673695",
+      "summary": "La cerimonia di premiazione si è svolta giovedì 26 novembre a Verona, nell’ambito di JOB&Orienta, il salone nazionale dedicato all’orientamento, alla formazione e al lavoro The post Hive Team del Respighi conquista il primo premio nazionale “Storie di alternanza e competenze” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T11:25:31+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "vr"
+      ],
+      "territory_codes": [
+        "VR"
+      ]
+    },
+    {
+      "title": "Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale",
+      "url": "https://www.ciaocomo.it/2026/12/05/da-vivaldi-ai-coldplay-davide-alogna-e-i-musicisti-della-scala-in-concerto-al-teatro-sociale/349510",
+      "summary": "La serata dell’8 dicembre celebra i 50 anni del Lions Club Como Lariano, con una raccolta fondi per contribuire alla donazione di un cane guida a una persona non vedente The post Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale appeared first on CiaoComo .",
+      "published_at": "2026-12-05T11:00:53+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Sconta una condanna di 10 mesi: dal carcere accompagnato al Cpr di Milano",
       "url": "https://www.piacenzasera.it/2026/12/sconta-una-condanna-di-10-mesi-dal-carcere-accompagnato-al-cpr-di-milano/673685",
@@ -74,20 +116,6 @@
       "url": "https://www.piacenzasera.it/2026/12/in-fuga-per-il-caro-alloggi-anche-piacenza-meta-dei-milanesi-nel-2027-quotazioni-in-crescita/673599",
       "summary": "Le prospettive del mercato immobiliare piacentino, in relazione con le dinamiche delle grandi aree metropolitane The post In fuga per il caro alloggi, anche Piacenza meta dei milanesi. Nel 2027 quotazioni in crescita appeared first on piacenzasera.it .",
       "published_at": "2026-12-05T07:30:47+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "I Castelli piacentini nel libro Strenna (anche in digitale) della Banca di Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/i-castelli-piacentini-nel-libro-strenna-anche-in-digitale-della-banca-di-piacenza/673615",
-      "summary": "Il volume curato da Valeria Poli e Marco Stucchi presentato alle autorità alla Sala Panini del PalabancaEventi The post I Castelli piacentini nel libro Strenna (anche in digitale) della Banca di Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T07:30:15+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -334,20 +362,6 @@
       "url": "https://www.ciaocomo.it/2026/12/04/turismo-como-e-il-suo-territorio-si-preparano-al-ponte-dellimmacolata-attese-positive-per-ricettivita-e-commercio/349622",
       "summary": "La Lombardia verso i 61,7 milioni di pernottamenti nel 2026. Per CNA Lombardia Nord-Ovest il lungo fine settimana rappresenta un’importante opportunità anche per le attività commerciali lariane The post Turismo, Como e il suo territorio si preparano al ponte dell’Immacolata: attese positive per ricettività e commercio appeared first on CiaoComo .",
       "published_at": "2026-12-04T13:41:49+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Concorso AsLiCo, oltre 300 giovani cantanti lirici in gara: finale dell’Epifania al Teatro Sociale di Como",
-      "url": "https://www.ciaocomo.it/2026/12/04/concorso-aslico-oltre-300-giovani-cantanti-lirici-in-gara-finale-dellepifania-al-teatro-sociale-di-como/349480",
-      "summary": "Al via le preselezioni in cinque città europee, con candidati provenienti da tutto il mondo. Dal 15 dicembre disponibili i biglietti gratuiti per assistere alla finale, con una giuria internazionale presieduta da Dominique Meyer The post Concorso AsLiCo, oltre 300 giovani cantanti lirici in gara: finale dell’Epifania al Teatro Sociale di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-04T13:00:02+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
