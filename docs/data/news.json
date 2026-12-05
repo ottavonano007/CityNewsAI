@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:03:25.140420+00:00",
+  "generated_at": "2026-12-05T11:03:22.020267+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Sconta una condanna di 10 mesi: dal carcere accompagnato al Cpr di Milano",
+      "url": "https://www.piacenzasera.it/2026/12/sconta-una-condanna-di-10-mesi-dal-carcere-accompagnato-al-cpr-di-milano/673685",
+      "summary": "L'uomo originario della Sierra Leone, privo di documenti, risultava gravato da numerosi precedenti penali e di polizia The post Sconta una condanna di 10 mesi: dal carcere accompagnato al Cpr di Milano appeared first on piacenzasera.it .",
+      "published_at": "2026-12-05T09:55:37+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
     {
       "title": "Bancarelle di Natale in piazza Duomo e via Roma Street Market, le modifiche alla viabilità",
       "url": "https://www.piacenzasera.it/2026/12/673681/673681",
@@ -209,20 +223,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/gas-sales-insieme-a-fipav-80-anni-di-storia-della-pallavolo-a-piacenza/673671",
-      "summary": "L'iniziativa, organizzata dal Comitato Territoriale FIPAV Piacenza guidato da Elisa Ghezzi, rientra nel calendario nazionale delle celebrazioni volute dalla Federazione The post Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-04T23:06:20+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
