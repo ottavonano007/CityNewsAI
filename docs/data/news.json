@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:57:33.440760+00:00",
+  "generated_at": "2026-12-05T21:55:36.708986+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
@@ -67,6 +67,20 @@
       ],
       "territory_codes": [
         "PD"
+      ]
+    },
+    {
+      "title": "Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…”",
+      "url": "https://www.ciaocomo.it/2026/12/05/mea-culpa-fabregassconfitta-dellallenatore-mi-prendo-tutte-le-colpe-monza-piu-affamato-di-noi/349707",
+      "summary": "Cesc non nasconde errori e scelte errate. Ma invita a ripartire subito:\"Ora pensiamo al Batis che arriva subito e poi al Bologna sabato prossimo: tranquillità e niente drammi\" The post Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…” appeared first on CiaoComo .",
+      "published_at": "2026-12-05T16:58:28+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "bo"
+      ],
+      "territory_codes": [
+        "BO"
       ]
     },
     {
