@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:02:27.212447+00:00",
+  "generated_at": "2026-12-05T20:57:33.440760+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, altro che saluto veloce: Bongiasca prende il microfono e tira bordate a dirigenti e Soprintendenza",
+      "url": "https://comozero.it/politica/como-altro-che-saluto-veloce-bongiasca-prende-il-microfono-e-tira-bordate-a-dirigenti-e-soprintendenza",
+      "summary": "Sì, è vero, l’evento a Villa Gallia con tutti big locali e nazionali di Forza Italia si è ovviamente preso la scena (si era tutti lì per quello, d’altronde). Ma, per una volta, i classici saluti istituzionali non sono stati solo un’infilata di cordialità e banalità. Tutt’altro. A introdurre la giornata forzista, infatti, è stato […] L'articolo Como, altro che saluto veloce: Bongiasca prende il microfono e tira bordate a dirigenti e Soprintendenza proviene da ComoZero .",
+      "published_at": "2026-12-05T19:42:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "La pagella peggiore di sempre del Como: Couto e Ramon da 4.5, abbondano i 5, si salva Diao",
       "url": "https://comozero.it/sport/la-pagella-peggiore-di-sempre-del-como-couto-e-ramon-da-4-5-abbondano-i-5-si-salva-diao",
@@ -365,20 +379,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania",
-      "url": "https://comozero.it/pubbliredazionale/villa-del-balbianello-il-5-dicembre-la-magia-de-la-notte-dei-presepi-e-il-calendario-delle-aperture-fino-allepifania",
-      "summary": "La dimora di Lenno accoglie i visitatori sabato 5 dicembre dalle 17.30 alle 20.30 con la musica del violinista Michele Manuli, il percorso tra le lanterne e il brindisi con panettone e vin brûlé. La mostra dei presepi resta visitabile durante le aperture di dicembre e gennaio Una passeggiata illuminata dalle lanterne, musiche natalizie, il […] L'articolo Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania proviene da ComoZero .",
-      "published_at": "2026-12-04T23:19:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "br"
-      ],
-      "territory_codes": [
-        "BR"
       ]
     },
     {
