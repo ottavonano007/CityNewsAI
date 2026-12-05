@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T23:02:35.098805+00:00",
+  "generated_at": "2026-12-05T00:01:52.014846+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/gas-sales-insieme-a-fipav-80-anni-di-storia-della-pallavolo-a-piacenza/673671",
+      "summary": "L'iniziativa, organizzata dal Comitato Territoriale FIPAV Piacenza guidato da Elisa Ghezzi, rientra nel calendario nazionale delle celebrazioni volute dalla Federazione The post Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-04T23:06:20+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Scontro tra auto e trattore alla Moretta, grave un settantenne",
       "url": "https://www.piacenzasera.it/2026/12/scontro-tra-auto-e-trattore-alla-moretta-grave-un-settantenne/673662",
