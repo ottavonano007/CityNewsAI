@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:17:16.165768+00:00",
+  "generated_at": "2026-12-05T06:16:13.470112+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -27,6 +27,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "Tra peana, ‘siamo bravissimi’ e annunci bizzarri, a Rapinese arriva la telefonata sgradita. E finisce male",
+      "url": "https://comozero.it/attualita/tra-peana-siamo-bravissimi-e-annunci-bizzarri-a-rapinese-arriva-la-telefonata-sgradita-e-finisce-male",
+      "summary": "Momento memorabile quello andato in scena venerdì 4 dicembre su YouTube dove il sindaco di Como Alessandro Rapinese – dopo aver abbandonato di botto l’appuntamento storico su Etv, evidentemente troppo giornalistico – propone il suo RapiNews show. Ovvero, una sostanziale e ininterrotta autocelebrazione tra frizzi, lazzi e annunci di varia natura (l’ultimo, ieri, è stato […] L'articolo Tra peana, ‘siamo bravissimi’ e annunci bizzarri, a Rapinese arriva la telefonata sgradita. E finisce male proviene da ComoZero .",
+      "published_at": "2026-12-05T05:17:13+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, multe record per la tassa di soggiorno che si allunga e non risparmia nessuno: “Legittimità dubbia”",
+      "url": "https://comozero.it/politica/como-multe-record-per-la-tassa-di-soggiorno-che-si-allunga-e-non-risparmia-nessuno-legittimita-dubbia",
+      "summary": "Il Pd torna all’attacco sul nuovo regolamento riguardante la tassa di soggiorno a Como (qui le novità). Di seguito la nota integrale La recente approvazione da parte del Consiglio Comunale di Como di alcune modifiche del Regolamento dell’Imposta di Soggiorno appare di dubbia legittimità“. La normativa nazionale prevede infatti che i Comuni possano approvare il […] L'articolo Como, multe record per la tassa di soggiorno che si allunga e non risparmia nessuno: “Legittimità dubbia” proviene da ComoZero .",
+      "published_at": "2026-12-05T05:01:29+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La tradizione di Natale che si rinnova: il grande concerto gratuito in Duomo. Il programma",
+      "url": "https://comozero.it/cultura-e-spettacolo/la-tradizione-di-natale-che-si-rinnova-il-grande-concerto-gratuito-in-duomo-il-programma",
+      "summary": "A pochi giorni dal Natale, la grande musica sinfonica e corale torna in Duomo a Como con uno degli eventi culturali più apprezzati, divenuto simbolo delle festività: il Grande Concerto di Natale. L’appuntamento è per mercoledì 16 dicembre, alle 21.15, nella splendida cornice della Cattedrale, da sempre luogo simbolo di spiritualità, arte e incontro. Come […] L'articolo La tradizione di Natale che si rinnova: il grande concerto gratuito in Duomo. Il programma proviene da ComoZero .",
+      "published_at": "2026-12-05T04:41:37+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza",
       "url": "https://www.piacenzasera.it/2026/12/gas-sales-insieme-a-fipav-80-anni-di-storia-della-pallavolo-a-piacenza/673671",
@@ -362,20 +404,6 @@
       "published_at": "2026-12-04T10:30:42+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata",
-      "url": "https://comozero.it/attualita/provincia-di-como-bloccato-nel-parcheggio-del-supermercato-con-400-euro-di-spesa-non-pagata",
-      "summary": "Nel pomeriggio di ieri, giovedì 3 dicembre, i Carabinieri della Stazione di Fino Mornasco hanno arrestato in flagranza di reato un uomo italiano di 48 anni con l’accusa di furto aggravato. Secondo quanto ricostruito, avrebbe prelevato merce dagli scaffali per un valore complessivo di circa 400 euro, superando la barriera casse senza pagare. Il tentativo […] L'articolo Provincia di Como, bloccato nel parcheggio del supermercato con 400 euro di spesa non pagata proviene da ComoZero .",
-      "published_at": "2026-12-04T07:53:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
