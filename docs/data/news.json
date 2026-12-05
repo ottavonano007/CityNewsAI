@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:13:40.878839+00:00",
+  "generated_at": "2026-12-05T14:19:08.930010+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -48,6 +48,20 @@
       "published_at": "2026-12-05T13:03:18+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza",
+      "url": "https://www.ciaocomo.it/2026/12/05/como-vespertini-la-pittura-di-bruno-bordoli-indaga-il-mistero-della-luce-e-della-coscienza/349637",
+      "summary": "Alla galleria Il Salotto, le opere dell’artista originario di Porlezza dialogano con la letteratura di Luigi Picchi in un nuovo volume della collezione di libri d’artista “8x8\" The post Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza appeared first on CiaoComo .",
+      "published_at": "2026-12-05T13:00:21+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -351,20 +365,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Giuliano Collina, l’ultimo atto artistico al Sociale: in mostra tre grandi bandiere di carta",
-      "url": "https://www.ciaocomo.it/2026/12/04/giuliano-collina-lultimo-atto-artistico-al-sociale-in-mostra-tre-grandi-bandiere-di-carta/349626",
-      "summary": "A un anno dalla scomparsa dell'artista comasco, il Teatro Sociale di Como presenta fino al 6 gennaio 2027 Tre bandiere, un’ultima storia, l'esposizione a ingresso libero dedicata alle sue ultime tre opere inedite su carta lavorata a mano. Un omaggio corale della città e dei palchettisti al maestro, in memoria del suo legame con il teatro The post Giuliano Collina, l’ultimo atto artistico al Sociale: in mostra tre grandi bandiere di carta appeared first on CiaoComo .",
-      "published_at": "2026-12-04T14:30:30+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
