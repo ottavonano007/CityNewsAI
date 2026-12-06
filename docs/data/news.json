@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T10:59:36.330797+00:00",
+  "generated_at": "2026-12-06T11:57:04.790817+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "“Dissesto, quattro opere piacentine nella proposta MASE. Per Cadeo concretizzare la progettazione”",
+      "url": "https://www.piacenzasera.it/2026/12/dissesto-quattro-opere-piacentine-nella-proposta-mase-per-cadeo-concretizzare-la-progettazione/673821",
+      "summary": "Il consigliere regionale Giancarlo Tagliaferri (FdI) interviene sulla programmazione degli interventi di mitigazione del rischio idrogeologico nella provincia di Piacenza, con particolare riferimento alla messa in sicurezza dei torrenti Chiavenna e Chero The post “Dissesto, quattro opere piacentine nella proposta MASE. Per Cadeo concretizzare la progettazione” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T11:30:43+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "L’Italia Chef Piacenza si impone su Santarcangelo e mantiene la vetta della classifica",
+      "url": "https://www.piacenzasera.it/2026/12/litalia-chef-piacenza-si-impone-su-santarcangelo-e-mantiene-la-vetta-della-classifica/673818",
+      "summary": "Vittoria dei piacentini, che la spuntano in un match molto equilibrato The post L’Italia Chef Piacenza si impone su Santarcangelo e mantiene la vetta della classifica appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T11:19:51+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "La Pallavolo San Giorgio torna al successo, piegato il Carpe Diem Firenze (3-2)",
       "url": "https://www.piacenzasera.it/2026/12/la-pallavolo-san-giorgio-ritorna-al-successo-piegato-il-carpe-diem-firenze-3-2/673804",
@@ -69,48 +97,6 @@
       ],
       "territory_codes": [
         "PC"
-      ]
-    },
-    {
-      "title": "Colombo e “Il suicidio della pace”, tra illusioni di ieri e interrogativi di oggi",
-      "url": "https://www.piacenzasera.it/2026/12/colombo-e-il-suicidio-della-pace-tra-illusioni-di-ieri-e-interrogativi-di-oggi/673778",
-      "summary": "Docente di relazioni internazionali all'università di Milano, Colombo è stato ospite in Fondazione dell'Associazione Cittàcomune The post Colombo e “Il suicidio della pace”, tra illusioni di ieri e interrogativi di oggi appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T09:19:25+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "mi"
-      ],
-      "territory_codes": [
-        "MI"
-      ]
-    },
-    {
-      "title": "Serie B, trasferta amara a Biella per la Gas Sales Bluenergy",
-      "url": "https://www.piacenzasera.it/2026/12/serie-b-trasferta-amara-a-biella-per-la-gas-sales-bluenergy/673776",
-      "summary": "Una sfida dal coefficiente di difficoltà elevato per i giovani piacentini, chiamati a confrontarsi con una squadra esperta e ben organizzata The post Serie B, trasferta amara a Biella per la Gas Sales Bluenergy appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T09:11:40+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "bi"
-      ],
-      "territory_codes": [
-        "BI"
-      ]
-    },
-    {
-      "title": "La Bakery si sblocca dopo l’intervallo e vince con l’Esseti Terni (68-72)",
-      "url": "https://www.piacenzasera.it/2026/12/la-bakery-si-sblocca-dopo-lintervallo-e-vince-con-lesseti-terni-68-72/673772",
-      "summary": "Per i biancorossi un successo di peso, contro una formazione che in questa stagione non aveva mai perso in casa The post La Bakery si sblocca dopo l’intervallo e vince con l’Esseti Terni (68-72) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T08:59:17+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "tr"
-      ],
-      "territory_codes": [
-        "TR"
       ]
     },
     {
