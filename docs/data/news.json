@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:57:04.790817+00:00",
+  "generated_at": "2026-12-06T13:08:50.063858+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,36 @@
     }
   ],
   "articles": [
+    {
+      "title": "Dopo 21 anni parte il cantiere per la maxi variante che rivoluziona la viabilità: lavori da 10 milioni in provincia di Como",
+      "url": "https://comozero.it/attualita/dopo-21-anni-parte-il-cantiere-per-la-maxi-variante-che-rivoluziona-la-viabilita-lavori-da-10-milioni-in-provincia-di-como",
+      "summary": "Dopo vent’anni di attesa, passaggi amministrativi, progettazioni e rinvii, la Variante di Olgiate Comasco si prepara finalmente a diventare realtà. Giovedì 10 dicembre, alle ore 11, è in programma la consegna dei lavori per la realizzazione del primo lotto della nuova infrastruttura viabilistica. Un appuntamento che segna un passaggio concreto per un’opera attesa dal territorio […] L'articolo Dopo 21 anni parte il cantiere per la maxi variante che rivoluziona la viabilità: lavori da 10 milioni in provincia di Como proviene da ComoZero .",
+      "published_at": "2026-12-06T12:19:32+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Inaugurata la pista di pattinaggio su ghiaccio ed è subito un successone nella valle del Lago di Como",
+      "url": "https://comozero.it/attualita/inaugurata-la-pista-di-pattinaggio-su-ghiaccio-ed-e-subito-un-successone-nella-valle-del-lago-di-como",
+      "summary": "Il Natale a Centro Valle Intelvi quest’anno passa anche dal ghiaccio. È stata inaugurata ieri dal sindaco Mario Pozzi la pista di pattinaggio allestita in via Roma, nell’area del Tennis, un progetto promosso e sostenuto dal Comune per arricchire il calendario delle iniziative natalizie e offrire un’occasione di svago a residenti e visitatori. La struttura […] L'articolo Inaugurata la pista di pattinaggio su ghiaccio ed è subito un successone nella valle del Lago di Como proviene da ComoZero .",
+      "published_at": "2026-12-06T11:53:47+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "rm"
+      ],
+      "territory_codes": [
+        "CO",
+        "RM"
+      ]
+    },
     {
       "title": "“Dissesto, quattro opere piacentine nella proposta MASE. Per Cadeo concretizzare la progettazione”",
       "url": "https://www.piacenzasera.it/2026/12/dissesto-quattro-opere-piacentine-nella-proposta-mase-per-cadeo-concretizzare-la-progettazione/673821",
@@ -116,6 +146,90 @@
       ]
     },
     {
+      "title": "Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia",
+      "url": "https://comozero.it/pubbliredazionale/como-da-clerici-auto-il-colosso-cinese-changan-con-deepal-s05-librida-plug-in-che-promette-1-060-km-di-autonomia",
+      "summary": "L’idea è semplice: vivere l’auto come un’elettrica nella vita di tutti i giorni, ma senza ansia da autonomia quando si parte per un weekend fuori porta. Per anni, infatti, la scelta è sembrata obbligata: auto elettrica per la città, termica per i viaggi. Ora però, l’ibrido plug-in prova a unire le due cose e Changan […] L'articolo Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia proviene da ComoZero .",
+      "published_at": "2026-12-05T23:19:35+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo",
+      "url": "https://comozero.it/pubbliredazionale/il-cfp-della-provincia-di-como-luigi-grisoni-protagonista-in-lettonia-per-la-settimana-della-cucina-italiana-nel-mondo",
+      "summary": "Tradizione, creatività e valorizzazione delle eccellenze gastronomiche del territorio al centro di due masterclass dedicate al risotto, realizzate a Jelgava da due chef comaschi. Un’iniziativa che rafforza il legame tra formazione, cultura gastronomica e cooperazione europea, culminata in un pranzo di Gala promosso dall’Ambasciata italiana a Riga La cucina italiana e le sue eccellenze arrivano […] L'articolo Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo proviene da ComoZero .",
+      "published_at": "2026-12-05T23:15:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà",
+      "url": "https://comozero.it/pubbliredazionale/a-como-arriva-la-casetta-solidale-tre-giorni-di-mercatino-natalizio-per-aiutare-le-famiglie-in-difficolta",
+      "summary": "Dal 4 al 6 dicembre, in piazza Guido Grimoldi, un appuntamento speciale promosso dalla Nuova Accademia degli Studi, quest’anno con il supporto di Breva70. Il ricavato sarà destinato alla Fondazione G.B. Scalabrini, che offre alloggi temporanei alle famiglie in difficoltà A Natale, anche un piccolo regalo può fare la differenza. È questo lo spirito della Casetta […] L'articolo A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà proviene da ComoZero .",
+      "published_at": "2026-12-05T23:09:28+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania",
+      "url": "https://comozero.it/pubbliredazionale/villa-del-balbianello-il-5-dicembre-la-magia-de-la-notte-dei-presepi-e-il-calendario-delle-aperture-fino-allepifania",
+      "summary": "La dimora di Lenno accoglie i visitatori sabato 5 dicembre dalle 17.30 alle 20.30 con la musica del violinista Michele Manuli, il percorso tra le lanterne e il brindisi con panettone e vin brûlé. La mostra dei presepi resta visitabile durante le aperture di dicembre e gennaio Una passeggiata illuminata dalle lanterne, musiche natalizie, il […] L'articolo Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania proviene da ComoZero .",
+      "published_at": "2026-12-05T23:07:30+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "br"
+      ],
+      "territory_codes": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date",
+      "url": "https://comozero.it/pubbliredazionale/il-battello-di-babbo-natale-torna-sul-lago-di-como-crociere-giochi-e-sorprese-per-i-bambini-ecco-tutte-le-date",
+      "summary": "A dicembre la magia delle feste torna a navigare sul Lario: a bordo della motonave Orione, animazione, laboratori, tante sorprese e una golosa merenda. Viaggio gratuito per i bambini fino a 11 anni. Torna per la sua quinta edizione il Battello di Babbo Natale, l’iniziativa di Navigazione Laghi che regala alle famiglie un’esperienza speciale tra […] L'articolo Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date proviene da ComoZero .",
+      "published_at": "2026-12-05T23:03:38+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
+      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
+      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
+      "published_at": "2026-12-05T23:01:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "Un milione di lampadine accendono il Natale nel borgo a pochi chilometri da Como: e attenzione al drago",
       "url": "https://comozero.it/attualita/un-milione-di-lampadine-accendono-il-natale-nel-borgo-a-pochi-chilometri-da-como-e-attenzione-al-drago",
       "summary": "Un’esplosione di luce che sfida il buio dell’inverno e trasforma un intero paese in un palcoscenico a cielo aperto. Da sabato 5 dicembre fino al 6 gennaio, il borgo di Leggiuno torna a essere il cuore pulsante della meraviglia natalizia sul Lago Maggiore grazie al ritorno delle celebri Lucine di Natale. Un evento capace di […] L'articolo Un milione di lampadine accendono il Natale nel borgo a pochi chilometri da Como: e attenzione al drago proviene da ComoZero .",
@@ -188,20 +302,6 @@
       ]
     },
     {
-      "title": "La folla, Tajani e il ghigno di Gaddi: a Como Forza Italia punta al 10% (e oggi c’era aria di candidato civico)",
-      "url": "https://comozero.it/politica/la-folla-tajani-e-il-ghigno-di-gaddi-a-como-forza-italia-punta-al-10-e-oggi-cera-del-gelpi-nellaria-secondo-noi",
-      "summary": "Ci sono poche cose piuttosto semplici da dire sul convegno organizzato oggi da Forza Italia a Como, Villa Gallia, una settimana dopo la precedente riunione della corrente che a sorpresa ha lanciato Patrizio Tambini come possibile candidato sindaco. La prova di forza di Sergio Gaddi e i big nazionali Il primo aspetto riguarda la classica […] L'articolo La folla, Tajani e il ghigno di Gaddi: a Como Forza Italia punta al 10% (e oggi c’era aria di candidato civico) proviene da ComoZero .",
-      "published_at": "2026-12-05T15:36:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale",
       "url": "https://www.ciaocomo.it/2026/12/05/da-vivaldi-ai-coldplay-davide-alogna-e-i-musicisti-della-scala-in-concerto-al-teatro-sociale/349510",
       "summary": "La serata dell’8 dicembre celebra i 50 anni del Lions Club Como Lariano, con una raccolta fondi per contribuire alla donazione di un cane guida a una persona non vedente The post Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale appeared first on CiaoComo .",
@@ -244,124 +344,12 @@
       ]
     },
     {
-      "title": "Dal Viminale alla provincia di Como: arrivano 200mila euro per la videosorveglianza in 4 comuni",
-      "url": "https://comozero.it/attualita/dal-viminale-alla-provincia-di-como-arrivano-200mila-euro-per-la-videosorveglianza-in-4-comuni",
-      "summary": "Ammontano a quasi 200mila euro i fondi assegnati in provincia di Como dal bando del Viminale per la videosorveglianza. Risorse che andranno a sostenere la realizzazione dei progetti presentati dai comuni di Cassina Rizzardi, Limido Comasco, Brenna e Merone per rafforzare il controllo dei luoghi più sensibili per la sicurezza dei cittadini. In tutta la […] L'articolo Dal Viminale alla provincia di Como: arrivano 200mila euro per la videosorveglianza in 4 comuni proviene da ComoZero .",
-      "published_at": "2026-12-05T13:44:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, in centro storico si stacca un pezzo d’intonaco e colpisce una donna",
-      "url": "https://comozero.it/attualita/como-in-centro-storico-si-stacca-un-pezzo-dintonaco-e-colpisce-una-donna",
-      "summary": "Attimi di apprensione questa mattina nel cuore della città murata. Intorno alle 11.20 un frammento di intonaco si è staccato dalla facciata di un edificio al civico 36 di via Indipendenza, colpendo una donna che stava transitando proprio in quel momento. Allertati dalla polizia locale, sul posto sono intervenuti rapidamente i vigili del fuoco del […] L'articolo Como, in centro storico si stacca un pezzo d’intonaco e colpisce una donna proviene da ComoZero .",
-      "published_at": "2026-12-05T13:37:34+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Primo tempo horror, clamoroso capitombolo del Como a Monza",
-      "url": "https://comozero.it/sport/monza-como-la-cronaca-della-partita-in-diretta-2",
-      "summary": "MONZA-COMO 2-0 Secondo passo falso nel giro di tre giorni per il Como che perde anche il derby contro il Monza. I biancorossi dominano la gara per oltre 70 minuti e si impongono con pieno merito grazie alle reti di Varela e Mangas. Il primo tempo dei lariani è semplicemente disastroso. I ragazzi di Fabregas […] L'articolo Primo tempo horror, clamoroso capitombolo del Como a Monza proviene da ComoZero .",
-      "published_at": "2026-12-05T13:12:21+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza",
       "url": "https://www.ciaocomo.it/2026/12/05/como-vespertini-la-pittura-di-bruno-bordoli-indaga-il-mistero-della-luce-e-della-coscienza/349637",
       "summary": "Alla galleria Il Salotto, le opere dell’artista originario di Porlezza dialogano con la letteratura di Luigi Picchi in un nuovo volume della collezione di libri d’artista “8x8\" The post Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza appeared first on CiaoComo .",
       "published_at": "2026-12-05T13:00:21+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Blitz sul cantiere in Valle: al setaccio tre aziende, 8.500 euro di multe e 3 denunce",
-      "url": "https://comozero.it/attualita/blitz-sul-cantiere-in-valle-al-setaccio-tre-aziende-8-500-euro-di-multe-e-3-denunce",
-      "summary": "Proseguono i controlli sulla sicurezza nei cantieri edili della provincia di Como. Giovedì 3 dicembre i Carabinieri della stazione di Centro Valle Intelvi, insieme ai militari del Nucleo ispettorato del lavoro e ai funzionari dell’Ispettorato territoriale del lavoro di Como, hanno svolto un’ispezione in un cantiere della zona. Al termine delle verifiche sono scattate tre […] L'articolo Blitz sul cantiere in Valle: al setaccio tre aziende, 8.500 euro di multe e 3 denunce proviene da ComoZero .",
-      "published_at": "2026-12-05T12:42:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, la polizia locale multa la giovane violinista straniera: i cittadini si offrono di pagare ma non possono",
-      "url": "https://comozero.it/attualita/como-la-polizia-locale-multa-la-giovane-violinista-straniera-i-cittadini-si-offrono-di-pagare-ma-non-possono",
-      "summary": "Episodio movimentato questa mattina in via Vittorio Emanuele, centro storico di Como. Due auto della Polizia locale sono intervenute per un’artista di strada, nello specifico una violinista, che suonava in una zona della città murata dove non è previsto uno degli appositi spazi decisi dalla giunta. L’artista, una ragazza danese, colta alla sprovvista e probabilmente […] L'articolo Como, la polizia locale multa la giovane violinista straniera: i cittadini si offrono di pagare ma non possono proviene da ComoZero .",
-      "published_at": "2026-12-05T12:30:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
-      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
-      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
-      "published_at": "2026-12-05T12:29:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, nuovo stadio e parcheggio interrato da 416 posti: l’architetto comasco rilancia ancora",
-      "url": "https://comozero.it/attualita/como-nuovo-stadio-e-parcheggio-interrato-da-416-posti-larchitetto-comasco-rilancia-ancora",
-      "summary": "Due i temi tra i più gettonati a Como. Il primo, quello dei parcheggi è un classico cittadino che si ripropone ciclicamente e inesorabilmente. Il secondo, ovvero il nuovo stadio Sinigaglia è invece il tema caldo degli ultimi mesi. C’è chi, ragionando su questi due binari ha voluto immaginare un punto di incontro. Ecco il […] L'articolo Como, nuovo stadio e parcheggio interrato da 416 posti: l’architetto comasco rilancia ancora proviene da ComoZero .",
-      "published_at": "2026-12-05T12:29:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Tra peana, ‘siamo bravissimi’ e annunci bizzarri, a Rapinese arriva la telefonata sgradita. E finisce male",
-      "url": "https://comozero.it/attualita/tra-peana-siamo-bravissimi-e-annunci-bizzarri-a-rapinese-arriva-la-telefonata-sgradita-e-finisce-male",
-      "summary": "Momento memorabile quello andato in scena venerdì 4 dicembre su YouTube dove il sindaco di Como Alessandro Rapinese – dopo aver abbandonato di botto l’appuntamento storico su Etv, evidentemente troppo giornalistico – propone il suo RapiNews show. Ovvero, una sostanziale e ininterrotta autocelebrazione tra frizzi, lazzi e annunci di varia natura (l’ultimo, ieri, è stato […] L'articolo Tra peana, ‘siamo bravissimi’ e annunci bizzarri, a Rapinese arriva la telefonata sgradita. E finisce male proviene da ComoZero .",
-      "published_at": "2026-12-05T05:17:13+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
