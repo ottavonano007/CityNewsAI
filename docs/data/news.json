@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-06T13:08:50.063858+00:00",
+  "generated_at": "2026-12-06T21:16:48.712193+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -27,6 +27,160 @@
     }
   ],
   "articles": [
+    {
+      "title": "Bus gratis per sciare sulle montagne del Lago di Como grazie alla forza di cinque Comuni",
+      "url": "https://comozero.it/attualita/bus-gratis-per-sciare-sulle-montagne-del-lago-di-como-grazie-alla-forza-di-cinque-comuni",
+      "summary": "[Foto di copertina: archivio] Da Ballabio a Barzio, passando per Cremeno, Cassina e Moggio: navetta attiva tutti i giorni dal 26 dicembre 2026 al 7 marzo 2027. Orari e fermate sono ancora in via di definizione ma arrivano presto Raggiungere le piste da sci senza prendere l’auto, alleggerire il traffico e permettere anche ai più […] L'articolo Bus gratis per sciare sulle montagne del Lago di Como grazie alla forza di cinque Comuni proviene da ComoZero .",
+      "published_at": "2026-12-06T19:31:16+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Cade e si ferisce con il coltello che aveva nello zaino: trasportato a Parma in elicottero",
+      "url": "https://www.piacenzasera.it/2026/12/cade-e-si-ferisce-con-il-coltello-che-aveva-nello-zaino-trasportato-a-parma-in-elicottero/673906",
+      "summary": "The post Cade e si ferisce con il coltello che aveva nello zaino: trasportato a Parma in elicottero appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T18:50:36+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pr"
+      ],
+      "territory_codes": [
+        "PR"
+      ]
+    },
+    {
+      "title": "La Gas Sales Bluenergy prosegue la corsa: 3-0 a Cuneo",
+      "url": "https://www.piacenzasera.it/2026/12/ostacolo-cuneo-per-la-gas-sales-bluenergy-diretta-dalle-18/673796",
+      "summary": "Secondo successo nel giro di pochi giorni per i biancorossi The post La Gas Sales Bluenergy prosegue la corsa: 3-0 a Cuneo appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T18:23:32+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "cn"
+      ],
+      "territory_codes": [
+        "CN"
+      ]
+    },
+    {
+      "title": "I ‘fantastici 4’ premiati alla Sala Bianca del Teatro Sociale: chi sono i ragazzi orgoglio (e futuro) della città",
+      "url": "https://comozero.it/attualita/i-fantastici-4-premiati-alla-sala-bianca-del-teatro-sociale-chi-sono-i-ragazzi-orgoglio-e-futuro-della-citta",
+      "summary": "Sabato 5 dicembre, nella Sala Bianca del Teatro Sociale di Como, il Lions Club Como Host ha premiato quattro studenti eccellenti del Conservatorio di Como e dell’Università degli Studi dell’Insubria. L’iniziativa, giunta alla sua 32ª edizione è stata promossa dal Club con continuità nel corso degli anni e intende riconoscere e valorizzare il contributo degli […] L'articolo I ‘fantastici 4’ premiati alla Sala Bianca del Teatro Sociale: chi sono i ragazzi orgoglio (e futuro) della città proviene da ComoZero .",
+      "published_at": "2026-12-06T18:22:35+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Vittoria convincente (ma senza entusiasmare): questo Piacenza è sempre più maturo COMMENTO",
+      "url": "https://www.piacenzasera.it/2026/12/vittoria-convincente-ma-senza-entusiasmare-questo-piacenza-e-sempre-piu-maturo-commento/673893",
+      "summary": "The post Vittoria convincente (ma senza entusiasmare): questo Piacenza è sempre più maturo COMMENTO appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T16:56:25+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "La Milano-Meda può restare gratuita: “Si può fare, servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia”",
+      "url": "https://comozero.it/attualita/la-milano-meda-puo-restare-gratuita-si-puo-fare-servono-70-milioni-che-ci-sono-e-il-conto-lo-paghi-lo-stato-non-la-lombardia",
+      "summary": "L’ex ministro e attuale segretario politico del Partito Popolare del Nord contesta l’ipotesi di far ricadere su Serravalle il mancato incasso dei pedaggi. «Servono circa 70 milioni all’anno: deve intervenire il governo» La Milano-Meda deve restare gratuita, ma il costo dell’operazione non può essere scaricato sulla Regione Lombardia né su Serravalle. È la posizione di […] L'articolo La Milano-Meda può restare gratuita: “Si può fare, servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia” proviene da ComoZero .",
+      "published_at": "2026-12-06T16:19:25+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "Doppietta di Raffini, il Piacenza supera la Pavonese e resta in vetta",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-in-campo-al-garilli-con-la-pavonese-diretta-dalle-14-30/673791",
+      "summary": "Quinto successo consecutivo per i biancorossi, che confermano l'ottimo momento di forma The post Doppietta di Raffini, il Piacenza supera la Pavonese e resta in vetta appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T15:31:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Croce Rossa Como, compleanno storico festeggiato in mezzo alla gente in piazza Verdi: volontari, mezzi e uno sguardo al futuro",
+      "url": "https://www.ciaocomo.it/2026/12/06/croce-rossa-como-un-compleanno-storico-festeggiato-in-mezzo-alla-gente-in-piazza-verdi-volontari-mezzi-e-uno-sguardo-al-futuro/349722",
+      "summary": "160 anni di attività al servizio della popolazione: i primi mezzi e quelli di oggi. Un rinnovato impegno per i prossimi anni. Le parole dei protagonisti a CiaoComo. The post Croce Rossa Como, compleanno storico festeggiato in mezzo alla gente in piazza Verdi: volontari, mezzi e uno sguardo al futuro appeared first on CiaoComo .",
+      "published_at": "2026-12-06T15:21:05+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Padovani e Iozzia i più veloci nella “mezza” di Como: oltre 2.000 al via in una mattinata gelida. Artusi e Bergamini nella 5K",
+      "url": "https://www.ciaocomo.it/2026/12/06/padovani-e-iozzia-i-piu-veloci-nella-mezza-di-como-oltre-2-000-al-via-in-una-mattinata-gelida/349734",
+      "summary": "Loro i dominatori della gara partita da Villa Olmo nella gelida domenica. Artusi e Bergamini nella gara veloce. Ottima come al solito l'organizzazione di Aries Como. The post Padovani e Iozzia i più veloci nella “mezza” di Como: oltre 2.000 al via in una mattinata gelida. Artusi e Bergamini nella 5K appeared first on CiaoComo .",
+      "published_at": "2026-12-06T12:52:06+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Vigili del fuoco di Como, sciopero il 19 dicembre: “Esclusi dai fondi per le Forze di polizia”",
+      "url": "https://comozero.it/attualita/vigili-del-fuoco-di-como-sciopero-il-19-dicembre-esclusi-dai-fondi-per-le-forze-di-polizia",
+      "summary": "Anche i pompieri comaschi aderiranno alla mobilitazione nazionale proclamata dai sindacati. L’astensione dal lavoro sarà dalle 10 alle 14 per il personale operativo turnista e durerà per l’intera giornata per gli altri dipendenti. Al centro della protesta le risorse previste dalla manovra di bilancio 2027 Anche i vigili del fuoco di Como incroceranno le braccia […] L'articolo Vigili del fuoco di Como, sciopero il 19 dicembre: “Esclusi dai fondi per le Forze di polizia” proviene da ComoZero .",
+      "published_at": "2026-12-06T12:38:00+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale, quattro paesini gioiello del Lago di Como fanno squadra: mercatini, musica e arte fino al 19 dicembre",
+      "url": "https://comozero.it/attualita/natale-quattro-paesini-gioiello-del-lago-di-como-fanno-squadra-mercatini-musica-e-arte-fino-al-19-dicembre",
+      "summary": "Nesso, Faggeto Lario, Blevio e Pognana Lario uniscono le forze per un calendario condiviso di iniziative natalizie. In programma villaggi di Natale, bancarelle, concerti, mostre, laboratori e appuntamenti per le famiglie lungo la Strada Regia Quattro Comuni, un unico calendario e un Natale da vivere attraversando i borghi affacciati sul Lago di Como. Dal 6 […] L'articolo Natale, quattro paesini gioiello del Lago di Como fanno squadra: mercatini, musica e arte fino al 19 dicembre proviene da ComoZero .",
+      "published_at": "2026-12-06T12:27:09+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Dopo 21 anni parte il cantiere per la maxi variante che rivoluziona la viabilità: lavori da 10 milioni in provincia di Como",
       "url": "https://comozero.it/attualita/dopo-21-anni-parte-il-cantiere-per-la-maxi-variante-che-rivoluziona-la-viabilita-lavori-da-10-milioni-in-provincia-di-como",
@@ -55,78 +209,6 @@
       "territory_codes": [
         "CO",
         "RM"
-      ]
-    },
-    {
-      "title": "“Dissesto, quattro opere piacentine nella proposta MASE. Per Cadeo concretizzare la progettazione”",
-      "url": "https://www.piacenzasera.it/2026/12/dissesto-quattro-opere-piacentine-nella-proposta-mase-per-cadeo-concretizzare-la-progettazione/673821",
-      "summary": "Il consigliere regionale Giancarlo Tagliaferri (FdI) interviene sulla programmazione degli interventi di mitigazione del rischio idrogeologico nella provincia di Piacenza, con particolare riferimento alla messa in sicurezza dei torrenti Chiavenna e Chero The post “Dissesto, quattro opere piacentine nella proposta MASE. Per Cadeo concretizzare la progettazione” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T11:30:43+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "L’Italia Chef Piacenza si impone su Santarcangelo e mantiene la vetta della classifica",
-      "url": "https://www.piacenzasera.it/2026/12/litalia-chef-piacenza-si-impone-su-santarcangelo-e-mantiene-la-vetta-della-classifica/673818",
-      "summary": "Vittoria dei piacentini, che la spuntano in un match molto equilibrato The post L’Italia Chef Piacenza si impone su Santarcangelo e mantiene la vetta della classifica appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T11:19:51+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "La Pallavolo San Giorgio torna al successo, piegato il Carpe Diem Firenze (3-2)",
-      "url": "https://www.piacenzasera.it/2026/12/la-pallavolo-san-giorgio-ritorna-al-successo-piegato-il-carpe-diem-firenze-3-2/673804",
-      "summary": "Le piacentine ritornano in vetta alla classifica con un punto di vantaggio su Perugia The post La Pallavolo San Giorgio torna al successo, piegato il Carpe Diem Firenze (3-2) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T10:17:32+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "fi",
-        "pg"
-      ],
-      "territory_codes": [
-        "FI",
-        "PG"
-      ]
-    },
-    {
-      "title": "Ostacolo Cuneo per la Gas Sales Bluenergy DIRETTA dalle 18",
-      "url": "https://www.piacenzasera.it/2026/12/ostacolo-cuneo-per-la-gas-sales-bluenergy-diretta-dalle-18/673796",
-      "summary": "Nona giornata, biancorossi impegnati contro Sant'Anna, alla seconda stagione consecutiva di SuperLega The post Ostacolo Cuneo per la Gas Sales Bluenergy DIRETTA dalle 18 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T09:47:32+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "cn"
-      ],
-      "territory_codes": [
-        "CN"
-      ]
-    },
-    {
-      "title": "Serie D, il Piacenza ospita al Garilli la Pavonese DIRETTA dalle 14.30",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-in-campo-al-garilli-con-la-pavonese-diretta-dalle-14-30/673791",
-      "summary": "Biancorossi a caccia del quinto successo consecutivo per confermare la vetta The post Serie D, il Piacenza ospita al Garilli la Pavonese DIRETTA dalle 14.30 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T09:39:18+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -202,76 +284,6 @@
       ]
     },
     {
-      "title": "Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date",
-      "url": "https://comozero.it/pubbliredazionale/il-battello-di-babbo-natale-torna-sul-lago-di-como-crociere-giochi-e-sorprese-per-i-bambini-ecco-tutte-le-date",
-      "summary": "A dicembre la magia delle feste torna a navigare sul Lario: a bordo della motonave Orione, animazione, laboratori, tante sorprese e una golosa merenda. Viaggio gratuito per i bambini fino a 11 anni. Torna per la sua quinta edizione il Battello di Babbo Natale, l’iniziativa di Navigazione Laghi che regala alle famiglie un’esperienza speciale tra […] L'articolo Il Battello di Babbo Natale torna sul Lago di Como: crociere, giochi e sorprese per i bambini. Ecco tutte le date proviene da ComoZero .",
-      "published_at": "2026-12-05T23:03:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
-      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
-      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
-      "published_at": "2026-12-05T23:01:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Un milione di lampadine accendono il Natale nel borgo a pochi chilometri da Como: e attenzione al drago",
-      "url": "https://comozero.it/attualita/un-milione-di-lampadine-accendono-il-natale-nel-borgo-a-pochi-chilometri-da-como-e-attenzione-al-drago",
-      "summary": "Un’esplosione di luce che sfida il buio dell’inverno e trasforma un intero paese in un palcoscenico a cielo aperto. Da sabato 5 dicembre fino al 6 gennaio, il borgo di Leggiuno torna a essere il cuore pulsante della meraviglia natalizia sul Lago Maggiore grazie al ritorno delle celebri Lucine di Natale. Un evento capace di […] L'articolo Un milione di lampadine accendono il Natale nel borgo a pochi chilometri da Como: e attenzione al drago proviene da ComoZero .",
-      "published_at": "2026-12-05T22:03:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, altro che saluto veloce: Bongiasca prende il microfono e tira bordate a dirigenti e Soprintendenza",
-      "url": "https://comozero.it/politica/como-altro-che-saluto-veloce-bongiasca-prende-il-microfono-e-tira-bordate-a-dirigenti-e-soprintendenza",
-      "summary": "Sì, è vero, l’evento a Villa Gallia con tutti big locali e nazionali di Forza Italia si è ovviamente preso la scena (si era tutti lì per quello, d’altronde). Ma, per una volta, i classici saluti istituzionali non sono stati solo un’infilata di cordialità e banalità. Tutt’altro. A introdurre la giornata forzista, infatti, è stato […] L'articolo Como, altro che saluto veloce: Bongiasca prende il microfono e tira bordate a dirigenti e Soprintendenza proviene da ComoZero .",
-      "published_at": "2026-12-05T19:42:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La pagella peggiore di sempre del Como: Couto e Ramon da 4.5, abbondano i 5, si salva Diao",
-      "url": "https://comozero.it/sport/la-pagella-peggiore-di-sempre-del-como-couto-e-ramon-da-4-5-abbondano-i-5-si-salva-diao",
-      "summary": "Brutto stop per il Como che non si rialza dopo la sconfitta con la Cremonese e cade anche contro il Monza. Varela e Mangas puniscono una squadra troppo passiva e prevedibile e condannano i lariani alla seconda sconfitta nel giro di pochi giorni. Ecco le pagelle dei giocatori biancoblu. Butez 6: risponde presente sulla sforbiciata […] L'articolo La pagella peggiore di sempre del Como: Couto e Ramon da 4.5, abbondano i 5, si salva Diao proviene da ComoZero .",
-      "published_at": "2026-12-05T18:09:55+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…”",
       "url": "https://www.ciaocomo.it/2026/12/05/mea-culpa-fabregassconfitta-dellallenatore-mi-prendo-tutte-le-colpe-monza-piu-affamato-di-noi/349707",
       "summary": "Cesc non nasconde errori e scelte errate. Ma invita a ripartire subito:\"Ora pensiamo al Batis che arriva subito e poi al Bologna sabato prossimo: tranquillità e niente drammi\" The post Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…” appeared first on CiaoComo .",
@@ -286,68 +298,10 @@
       ]
     },
     {
-      "title": "Fabregas: “Colpa mia, mi prendo tutte le responsabilità della sconfitta. Il mercato? Parlare ora è brutto”",
-      "url": "https://comozero.it/sport/fabregas-colpa-mia-mi-prendo-tutte-le-responsabilita-della-sconfitta-il-mercato-parlare-ora-e-brutto",
-      "summary": "Monza-Como poteva essere la partita del riscatto dopo l’eliminazione in Coppa Italia, ma così non è stato. I lariani giocano male e vengono puniti da un ottimo Monza trascinato da Varela e Mangas. Nella giornata in cui la Roma ha perso la sua prima gara in campionato, il Como non riesce ad accorciare sulla testa […] L'articolo Fabregas: “Colpa mia, mi prendo tutte le responsabilità della sconfitta. Il mercato? Parlare ora è brutto” proviene da ComoZero .",
-      "published_at": "2026-12-05T16:55:47+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "rm"
-      ],
-      "territory_codes": [
-        "CO",
-        "RM"
-      ]
-    },
-    {
       "title": "Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale",
       "url": "https://www.ciaocomo.it/2026/12/05/da-vivaldi-ai-coldplay-davide-alogna-e-i-musicisti-della-scala-in-concerto-al-teatro-sociale/349510",
       "summary": "La serata dell’8 dicembre celebra i 50 anni del Lions Club Como Lariano, con una raccolta fondi per contribuire alla donazione di un cane guida a una persona non vedente The post Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale appeared first on CiaoComo .",
       "published_at": "2026-12-05T15:00:53+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Giornata no per il Como, la reazione finale non basta e il derby va al Monza (2-0): seconda sconfitta di fila",
-      "url": "https://www.ciaocomo.it/2026/12/05/monza-como-0-0-segui-con-noi-gli-aggiornamenti-dallo-stadio-brianteo/349675",
-      "summary": "Azzurri poco brillanti, reazione solo nel finale con Chalobah e Baturina: non basta. I padroni di casa a segno con Varela e Mangas. La cronaca della gara. The post Giornata no per il Como, la reazione finale non basta e il derby va al Monza (2-0): seconda sconfitta di fila appeared first on CiaoComo .",
-      "published_at": "2026-12-05T14:07:55+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, calcinacci da un edificio in via Indipendenza: colpita una passante e intervento dei vigili del fuoco",
-      "url": "https://www.ciaocomo.it/2026/12/05/como-cadono-calcinacci-da-un-edificio-in-via-indipendenza-colpita-una-passante/349671",
-      "summary": "Sul posto i Vigili e la Polizia Locale. Bloccato in via precauzionale il passaggio nel tratto di strada interessato dal distacco The post Como, calcinacci da un edificio in via Indipendenza: colpita una passante e intervento dei vigili del fuoco appeared first on CiaoComo .",
-      "published_at": "2026-12-05T13:45:25+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza",
-      "url": "https://www.ciaocomo.it/2026/12/05/como-vespertini-la-pittura-di-bruno-bordoli-indaga-il-mistero-della-luce-e-della-coscienza/349637",
-      "summary": "Alla galleria Il Salotto, le opere dell’artista originario di Porlezza dialogano con la letteratura di Luigi Picchi in un nuovo volume della collezione di libri d’artista “8x8\" The post Como, «Vespertini»: la pittura di Bruno Bordoli indaga il mistero della luce e della coscienza appeared first on CiaoComo .",
-      "published_at": "2026-12-05T13:00:21+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
