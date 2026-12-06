@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-06T10:00:21.571161+00:00",
+  "generated_at": "2026-12-06T10:59:36.330797+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
-      "ok": true
-    },
-    {
-      "source": "CiaoComo",
       "parsed": 6,
       "inserted": 6,
       "ok": true
     },
     {
+      "source": "CiaoComo",
+      "parsed": 5,
+      "inserted": 5,
+      "ok": true
+    },
+    {
       "source": "ComoZero",
-      "parsed": 15,
-      "inserted": 15,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -28,9 +28,39 @@
   ],
   "articles": [
     {
-      "title": "Piacenza in campo al Garilli con la Pavonese DIRETTA dalle 14.30",
+      "title": "La Pallavolo San Giorgio torna al successo, piegato il Carpe Diem Firenze (3-2)",
+      "url": "https://www.piacenzasera.it/2026/12/la-pallavolo-san-giorgio-ritorna-al-successo-piegato-il-carpe-diem-firenze-3-2/673804",
+      "summary": "Le piacentine ritornano in vetta alla classifica con un punto di vantaggio su Perugia The post La Pallavolo San Giorgio torna al successo, piegato il Carpe Diem Firenze (3-2) appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T10:17:32+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "fi",
+        "pg"
+      ],
+      "territory_codes": [
+        "FI",
+        "PG"
+      ]
+    },
+    {
+      "title": "Ostacolo Cuneo per la Gas Sales Bluenergy DIRETTA dalle 18",
+      "url": "https://www.piacenzasera.it/2026/12/ostacolo-cuneo-per-la-gas-sales-bluenergy-diretta-dalle-18/673796",
+      "summary": "Nona giornata, biancorossi impegnati contro Sant'Anna, alla seconda stagione consecutiva di SuperLega The post Ostacolo Cuneo per la Gas Sales Bluenergy DIRETTA dalle 18 appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T09:47:32+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "cn"
+      ],
+      "territory_codes": [
+        "CN"
+      ]
+    },
+    {
+      "title": "Serie D, il Piacenza ospita al Garilli la Pavonese DIRETTA dalle 14.30",
       "url": "https://www.piacenzasera.it/2026/12/piacenza-in-campo-al-garilli-con-la-pavonese-diretta-dalle-14-30/673791",
-      "summary": "The post Piacenza in campo al Garilli con la Pavonese DIRETTA dalle 14.30 appeared first on piacenzasera.it .",
+      "summary": "Biancorossi a caccia del quinto successo consecutivo per confermare la vetta The post Serie D, il Piacenza ospita al Garilli la Pavonese DIRETTA dalle 14.30 appeared first on piacenzasera.it .",
       "published_at": "2026-12-06T09:39:18+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
@@ -340,38 +370,10 @@
       ]
     },
     {
-      "title": "Tajani incontra Como e guarda al futuro della città:”Siamo in salute, troveremo il migliore candidato possibile per vincere”",
-      "url": "https://www.ciaocomo.it/2026/12/05/tajani-incontra-como-e-guarda-al-futuro-della-cittasiamo-in-salute-troveremo-il-migliore-candidato-possibile-per-vincere/349667",
-      "summary": "Il Ministro degli Esteri stamane in città: parole di grande distensione per il futuro del centrodestra lariano. Accolto da Gaddi ed altri vertici di Forza Italia. The post Tajani incontra Como e guarda al futuro della città:”Siamo in salute, troveremo il migliore candidato possibile per vincere” appeared first on CiaoComo .",
-      "published_at": "2026-12-05T12:00:34+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Tra peana, ‘siamo bravissimi’ e annunci bizzarri, a Rapinese arriva la telefonata sgradita. E finisce male",
       "url": "https://comozero.it/attualita/tra-peana-siamo-bravissimi-e-annunci-bizzarri-a-rapinese-arriva-la-telefonata-sgradita-e-finisce-male",
       "summary": "Momento memorabile quello andato in scena venerdì 4 dicembre su YouTube dove il sindaco di Como Alessandro Rapinese – dopo aver abbandonato di botto l’appuntamento storico su Etv, evidentemente troppo giornalistico – propone il suo RapiNews show. Ovvero, una sostanziale e ininterrotta autocelebrazione tra frizzi, lazzi e annunci di varia natura (l’ultimo, ieri, è stato […] L'articolo Tra peana, ‘siamo bravissimi’ e annunci bizzarri, a Rapinese arriva la telefonata sgradita. E finisce male proviene da ComoZero .",
       "published_at": "2026-12-05T05:17:13+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, multe record per la tassa di soggiorno che si allunga e non risparmia nessuno: “Legittimità dubbia”",
-      "url": "https://comozero.it/politica/como-multe-record-per-la-tassa-di-soggiorno-che-si-allunga-e-non-risparmia-nessuno-legittimita-dubbia",
-      "summary": "Il Pd torna all’attacco sul nuovo regolamento riguardante la tassa di soggiorno a Como (qui le novità). Di seguito la nota integrale La recente approvazione da parte del Consiglio Comunale di Como di alcune modifiche del Regolamento dell’Imposta di Soggiorno appare di dubbia legittimità“. La normativa nazionale prevede infatti che i Comuni possano approvare il […] L'articolo Como, multe record per la tassa di soggiorno che si allunga e non risparmia nessuno: “Legittimità dubbia” proviene da ComoZero .",
-      "published_at": "2026-12-05T05:01:29+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
