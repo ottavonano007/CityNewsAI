@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:22:11.789210+00:00",
+  "generated_at": "2026-12-06T09:00:07.875960+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "La Bakery si sblocca dopo l’intervallo e vince con l’Esseti Terni (68-72)",
+      "url": "https://www.piacenzasera.it/2026/12/la-bakery-si-sblocca-dopo-lintervallo-e-vince-con-lesseti-terni-68-72/673772",
+      "summary": "The post La Bakery si sblocca dopo l’intervallo e vince con l’Esseti Terni (68-72) appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T08:59:17+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "tr"
+      ],
+      "territory_codes": [
+        "TR"
+      ]
+    },
     {
       "title": "Un milione di lampadine accendono il Natale nel borgo a pochi chilometri da Como: e attenzione al drago",
       "url": "https://comozero.it/attualita/un-milione-di-lampadine-accendono-il-natale-nel-borgo-a-pochi-chilometri-da-como-e-attenzione-al-drago",
@@ -139,20 +153,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Lista Per Piacenza “Uscire dalla maggioranza scelta solo di Gnocchi, decisione funzionale al centrodestra”",
-      "url": "https://www.piacenzasera.it/2026/12/lista-per-piacenza-uscire-dalla-maggioranza-scelta-solo-di-gnocchi-decisione-funzionale-al-centrodestra/673727",
-      "summary": "The post Lista Per Piacenza “Uscire dalla maggioranza scelta solo di Gnocchi, decisione funzionale al centrodestra” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T15:31:44+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -314,20 +314,6 @@
       "url": "https://www.ciaocomo.it/2026/12/05/tajani-incontra-como-e-guarda-al-futuro-della-cittasiamo-in-salute-troveremo-il-migliore-candidato-possibile-per-vincere/349667",
       "summary": "Il Ministro degli Esteri stamane in città: parole di grande distensione per il futuro del centrodestra lariano. Accolto da Gaddi ed altri vertici di Forza Italia. The post Tajani incontra Como e guarda al futuro della città:”Siamo in salute, troveremo il migliore candidato possibile per vincere” appeared first on CiaoComo .",
       "published_at": "2026-12-05T12:00:34+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, domenica la Half Marathon con quasi 2mila runners: attenzione alle modifiche alla viabilità",
-      "url": "https://www.ciaocomo.it/2026/12/05/como-domenica-la-half-marathon-con-quasi-2mila-runners-attenzione-alle-modifiche-alla-viabilita/349631",
-      "summary": "Partenza e arrivo a Villa Olmo, con un percorso lungo la sponda occidentale del Lario. La Polizia Locale ha disposto limitazioni alla circolazione e divieti di sosta The post Como, domenica la Half Marathon con quasi 2mila runners: attenzione alle modifiche alla viabilità appeared first on CiaoComo .",
-      "published_at": "2026-12-05T11:40:27+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
