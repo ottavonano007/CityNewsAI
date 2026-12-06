@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T09:00:07.875960+00:00",
+  "generated_at": "2026-12-06T10:00:21.571161+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -28,9 +28,51 @@
   ],
   "articles": [
     {
+      "title": "Piacenza in campo al Garilli con la Pavonese DIRETTA dalle 14.30",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-in-campo-al-garilli-con-la-pavonese-diretta-dalle-14-30/673791",
+      "summary": "The post Piacenza in campo al Garilli con la Pavonese DIRETTA dalle 14.30 appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T09:39:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Colombo e “Il suicidio della pace”, tra illusioni di ieri e interrogativi di oggi",
+      "url": "https://www.piacenzasera.it/2026/12/colombo-e-il-suicidio-della-pace-tra-illusioni-di-ieri-e-interrogativi-di-oggi/673778",
+      "summary": "Docente di relazioni internazionali all'università di Milano, Colombo è stato ospite in Fondazione dell'Associazione Cittàcomune The post Colombo e “Il suicidio della pace”, tra illusioni di ieri e interrogativi di oggi appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T09:19:25+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "Serie B, trasferta amara a Biella per la Gas Sales Bluenergy",
+      "url": "https://www.piacenzasera.it/2026/12/serie-b-trasferta-amara-a-biella-per-la-gas-sales-bluenergy/673776",
+      "summary": "Una sfida dal coefficiente di difficoltà elevato per i giovani piacentini, chiamati a confrontarsi con una squadra esperta e ben organizzata The post Serie B, trasferta amara a Biella per la Gas Sales Bluenergy appeared first on piacenzasera.it .",
+      "published_at": "2026-12-06T09:11:40+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "bi"
+      ],
+      "territory_codes": [
+        "BI"
+      ]
+    },
+    {
       "title": "La Bakery si sblocca dopo l’intervallo e vince con l’Esseti Terni (68-72)",
       "url": "https://www.piacenzasera.it/2026/12/la-bakery-si-sblocca-dopo-lintervallo-e-vince-con-lesseti-terni-68-72/673772",
-      "summary": "The post La Bakery si sblocca dopo l’intervallo e vince con l’Esseti Terni (68-72) appeared first on piacenzasera.it .",
+      "summary": "Per i biancorossi un successo di peso, contro una formazione che in questa stagione non aveva mai perso in casa The post La Bakery si sblocca dopo l’intervallo e vince con l’Esseti Terni (68-72) appeared first on piacenzasera.it .",
       "published_at": "2026-12-06T08:59:17+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
@@ -39,6 +81,22 @@
       ],
       "territory_codes": [
         "TR"
+      ]
+    },
+    {
+      "title": "Paura prima dell’alba, auto si ribalta con tre persone a bordo: scatta il soccorso in provincia di Como",
+      "url": "https://comozero.it/cronaca/paura-prima-dellalba-auto-si-ribalta-con-tre-persone-a-bordo-scatta-il-soccorso-in-provincia-di-como",
+      "summary": "Incidente poco prima delle 5 di questa mattina a Olgiate Comasco. Per cause ancora in fase di accertamento, un’auto si è ribaltata in via Trieste. I feriti segnalati sono tre. Sul posto vigili del fuoco, 118 e forze dell’ordine. L'articolo Paura prima dell’alba, auto si ribalta con tre persone a bordo: scatta il soccorso in provincia di Como proviene da ComoZero .",
+      "published_at": "2026-12-06T08:44:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "ts"
+      ],
+      "territory_codes": [
+        "CO",
+        "TS"
       ]
     },
     {
@@ -84,20 +142,6 @@
       ]
     },
     {
-      "title": "Nulla da fare per i Lyons a Padova, sconfitti 29 a 12",
-      "url": "https://www.piacenzasera.it/2026/12/nulla-da-fare-per-i-lyons-a-padova-sconfitti-29-a-12/673743",
-      "summary": "Trasferta negativa per i Leoni, che nella ripresa hanno cercato in tutti i modi di riaprire i giochi The post Nulla da fare per i Lyons a Padova, sconfitti 29 a 12 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T17:00:04+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pd"
-      ],
-      "territory_codes": [
-        "PD"
-      ]
-    },
-    {
       "title": "Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…”",
       "url": "https://www.ciaocomo.it/2026/12/05/mea-culpa-fabregassconfitta-dellallenatore-mi-prendo-tutte-le-colpe-monza-piu-affamato-di-noi/349707",
       "summary": "Cesc non nasconde errori e scelte errate. Ma invita a ripartire subito:\"Ora pensiamo al Batis che arriva subito e poi al Bologna sabato prossimo: tranquillità e niente drammi\" The post Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…” appeared first on CiaoComo .",
@@ -125,20 +169,6 @@
       "territory_codes": [
         "CO",
         "RM"
-      ]
-    },
-    {
-      "title": "Ciclista di 75 anni investito a Pontedellolio, trasportato a Parma in gravi condizioni",
-      "url": "https://www.piacenzasera.it/2026/12/ciclista-investito-a-pontedellolio-interviene-lelisoccorso/673725",
-      "summary": "Nel pomeriggio di sabato a Riva di Pontedellolio, intervento dell'eliambulanza The post Ciclista di 75 anni investito a Pontedellolio, trasportato a Parma in gravi condizioni appeared first on piacenzasera.it .",
-      "published_at": "2026-12-05T15:55:38+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pr"
-      ],
-      "territory_codes": [
-        "PR"
       ]
     },
     {
@@ -342,20 +372,6 @@
       "url": "https://comozero.it/politica/como-multe-record-per-la-tassa-di-soggiorno-che-si-allunga-e-non-risparmia-nessuno-legittimita-dubbia",
       "summary": "Il Pd torna all’attacco sul nuovo regolamento riguardante la tassa di soggiorno a Como (qui le novità). Di seguito la nota integrale La recente approvazione da parte del Consiglio Comunale di Como di alcune modifiche del Regolamento dell’Imposta di Soggiorno appare di dubbia legittimità“. La normativa nazionale prevede infatti che i Comuni possano approvare il […] L'articolo Como, multe record per la tassa di soggiorno che si allunga e non risparmia nessuno: “Legittimità dubbia” proviene da ComoZero .",
       "published_at": "2026-12-05T05:01:29+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La tradizione di Natale che si rinnova: il grande concerto gratuito in Duomo. Il programma",
-      "url": "https://comozero.it/cultura-e-spettacolo/la-tradizione-di-natale-che-si-rinnova-il-grande-concerto-gratuito-in-duomo-il-programma",
-      "summary": "A pochi giorni dal Natale, la grande musica sinfonica e corale torna in Duomo a Como con uno degli eventi culturali più apprezzati, divenuto simbolo delle festività: il Grande Concerto di Natale. L’appuntamento è per mercoledì 16 dicembre, alle 21.15, nella splendida cornice della Cattedrale, da sempre luogo simbolo di spiritualità, arte e incontro. Come […] L'articolo La tradizione di Natale che si rinnova: il grande concerto gratuito in Duomo. Il programma proviene da ComoZero .",
-      "published_at": "2026-12-05T04:41:37+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
