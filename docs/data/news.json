@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:16:48.712193+00:00",
+  "generated_at": "2026-12-07T02:36:09.615387+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, il Tesoro inestimabile è in mostra ma il Museo Giovio resta chiuso e la Bocciofila sacrificata. A che punto siamo",
+      "url": "https://comozero.it/attualita/como-il-tesoro-inestimabile-e-in-mostra-ma-il-museo-giovio-resta-chiuso-e-la-bocciofila-sacrificata-a-che-punto-siamo",
+      "summary": "“L’inaugurazione di questa nuova esposizione permanente rappresenta un momento di alto valore culturale e identitario per la nostra comunità, restituendoci una testimonianza storica di grande ricchezza. Grazie a questo allestimento, cittadini, studiosi e visitatori avranno l’opportunità di ammirare da vicino una selezione di reperti archeologici e numismatici di eccezionale interesse storico, insieme a preziosi manufatti […] L'articolo Como, il Tesoro inestimabile è in mostra ma il Museo Giovio resta chiuso e la Bocciofila sacrificata. A che punto siamo proviene da ComoZero .",
+      "published_at": "2026-12-06T21:38:30+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Bus gratis per sciare sulle montagne del Lago di Como grazie alla forza di cinque Comuni",
       "url": "https://comozero.it/attualita/bus-gratis-per-sciare-sulle-montagne-del-lago-di-como-grazie-alla-forza-di-cinque-comuni",
@@ -98,9 +112,9 @@
       ]
     },
     {
-      "title": "La Milano-Meda può restare gratuita: “Si può fare, servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia”",
+      "title": "La Milano-Meda può restare gratuita: “Servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia”",
       "url": "https://comozero.it/attualita/la-milano-meda-puo-restare-gratuita-si-puo-fare-servono-70-milioni-che-ci-sono-e-il-conto-lo-paghi-lo-stato-non-la-lombardia",
-      "summary": "L’ex ministro e attuale segretario politico del Partito Popolare del Nord contesta l’ipotesi di far ricadere su Serravalle il mancato incasso dei pedaggi. «Servono circa 70 milioni all’anno: deve intervenire il governo» La Milano-Meda deve restare gratuita, ma il costo dell’operazione non può essere scaricato sulla Regione Lombardia né su Serravalle. È la posizione di […] L'articolo La Milano-Meda può restare gratuita: “Si può fare, servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia” proviene da ComoZero .",
+      "summary": "L’ex ministro e attuale segretario politico del Partito Popolare del Nord contesta l’ipotesi di far ricadere su Serravalle il mancato incasso dei pedaggi. «Servono circa 70 milioni all’anno: deve intervenire il governo» La Milano-Meda deve restare gratuita, ma il costo dell’operazione non può essere scaricato sulla Regione Lombardia né su Serravalle. È la posizione di […] L'articolo La Milano-Meda può restare gratuita: “Servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia” proviene da ComoZero .",
       "published_at": "2026-12-06T16:19:25+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -267,20 +281,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania",
-      "url": "https://comozero.it/pubbliredazionale/villa-del-balbianello-il-5-dicembre-la-magia-de-la-notte-dei-presepi-e-il-calendario-delle-aperture-fino-allepifania",
-      "summary": "La dimora di Lenno accoglie i visitatori sabato 5 dicembre dalle 17.30 alle 20.30 con la musica del violinista Michele Manuli, il percorso tra le lanterne e il brindisi con panettone e vin brûlé. La mostra dei presepi resta visitabile durante le aperture di dicembre e gennaio Una passeggiata illuminata dalle lanterne, musiche natalizie, il […] L'articolo Villa del Balbianello, il 5 dicembre la magia de “La Notte dei Presepi” e il calendario delle aperture fino all’Epifania proviene da ComoZero .",
-      "published_at": "2026-12-05T23:07:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "br"
-      ],
-      "territory_codes": [
-        "BR"
       ]
     },
     {
