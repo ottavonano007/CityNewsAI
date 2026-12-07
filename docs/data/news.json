@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:36:09.615387+00:00",
+  "generated_at": "2026-12-07T13:18:04.742551+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,250 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, le nuove regole per la tassa di soggiorno punto per punto: chi paga e chi no. Occhio alle multe fino a 500 euro",
+      "url": "https://comozero.it/attualita/imposta-soggiorno-como-nuovo-regolamento-esenzioni-sanzioni",
+      "summary": "Sette pernottamenti consecutivi al massimo, esenzione per i minori di 14 anni e per diverse categorie di ospiti. Ma il regolamento riguarda anche gli affitti brevi e introduce obblighi precisi per gestori e piattaforme online, con sanzioni che possono arrivare a 500 euro. Ecco come funziona l’imposta di soggiorno a Como. Con 19 voti a […] L'articolo Como, le nuove regole per la tassa di soggiorno punto per punto: chi paga e chi no. Occhio alle multe fino a 500 euro proviene da ComoZero .",
+      "published_at": "2026-12-07T13:10:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Rapinese, affondo su Cosenza: “È l’uomo del ponte, un signore di una certa età. Con lui il Pd mangia se stesso”",
+      "url": "https://comozero.it/politica/rapinese-affondo-su-cosenza-e-luomo-del-ponte-un-signore-di-una-certa-eta-con-lui-il-pd-mangia-se-stesso",
+      "summary": "Una manciata di ore dopo l’ufficializzazione del centrosinistra della candidatura a sindaco di Como di Giuseppe Cosenza, ex dirigente all’Urbanistica in Provincia e a Palazzo Cernezzi con la giunta Lucini, il primo cittadino Alessandro Rapinese ha subito affondato i colpi nei suoi confronti. Ospite di CiaoComo, il sindaco ha esordito citando sindaco e assessori dell’ex […] L'articolo Rapinese, affondo su Cosenza: “È l’uomo del ponte, un signore di una certa età. Con lui il Pd mangia se stesso” proviene da ComoZero .",
+      "published_at": "2026-12-07T12:39:54+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "Musica nei club, cosa succede in settimana",
+      "url": "https://www.ciaocomo.it/2026/12/07/musica-nei-club-cosa-succede-in-settimana/349754",
+      "summary": "Tutto quello che Como e provincia hanno da offrire: tanti i concerti e le serate di musica dal vivo in programma The post Musica nei club, cosa succede in settimana appeared first on CiaoComo .",
+      "published_at": "2026-12-07T12:30:31+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo",
+      "url": "https://comozero.it/attualita/lo-sappiamo-che-vi-piace-tantissimo-ecco-il-calendario-2027-di-comozero-firmato-dal-grande-carlo-pozzoni-e-un-regalo-dove-trovarlo",
+      "summary": "Dal fascino del Lago di Como agli scorci dei laghi minori, un viaggio fotografico attraverso i luoghi più suggestivi del nostro territorio. Anche quest’anno ComoZero regala ai suoi lettori il tradizionale calendario con le fotografie d’autore di Carlo Pozzoni. Ci sono luoghi che abbiamo davanti agli occhi ogni giorno, eppure riescono ancora a sorprenderci. Basta […] L'articolo Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo proviene da ComoZero .",
+      "published_at": "2026-12-07T12:07:37+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, controlli su taxi e NCC: conducente contromano in viale Battisti, ritirata la patente",
+      "url": "https://www.ciaocomo.it/2026/12/07/como-controlli-su-taxi-e-ncc-conducente-contromano-in-viale-battisti-ritirata-la-patente/349800",
+      "summary": "Undici veicoli sottoposti a verifica nel fine settimana dalla Polizia locale. Per un’altra vettura disposto il ritiro della carta di circolazione e lo stop di un mese The post Como, controlli su taxi e NCC: conducente contromano in viale Battisti, ritirata la patente appeared first on CiaoComo .",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Volley Academy Piacenza, DM Idrosanitaria festeggia. Sap Sicurezza lotta ma non basta",
+      "url": "https://www.piacenzasera.it/2026/12/volley-academy-piacenza-dm-idrosanitaria-festeggia-sap-sicurezza-lotta-ma-non-basta/673977",
+      "summary": "Ecco i risultati delle squadre VAP relativi alla ottava giornata dei campionati femminili di Serie B1 e Serie C The post Volley Academy Piacenza, DM Idrosanitaria festeggia. Sap Sicurezza lotta ma non basta appeared first on piacenzasera.it .",
+      "published_at": "2026-12-07T11:35:46+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Esami del sangue prenotati online, grazie a “Zerocoda” 500 prelievi in più alla settimana",
+      "url": "https://www.piacenzasera.it/2026/12/esami-del-sangue-prenotati-online-grazie-a-zerocoda-500-prelievi-in-piu-alla-settimana/673974",
+      "summary": "A un mese dall'avvio della nuova organizzazione dei punti prelievo degli ospedali di Piacenza, Fiorenzuola e Castel San Giovanni The post Esami del sangue prenotati online, grazie a “Zerocoda” 500 prelievi in più alla settimana appeared first on piacenzasera.it .",
+      "published_at": "2026-12-07T11:21:16+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Rapporto Cittadinanzattiva sui rifiuti, a Piacenza nel 2026 Tari in lieve calo: l’unica in Regione",
+      "url": "https://www.piacenzasera.it/2026/12/rapporto-cittadinanzattiva-sui-rifiuti-a-piacenza-nel-2026-tari-in-lieve-calo-lunica-in-regione/673972",
+      "summary": "A Piacenza l'importo della Tari scende dello 0,6% rispetto al 2025, secondo i dati elaborati da Cittadinanzattiva, mentre nel resto della regione si registrano aumenti The post Rapporto Cittadinanzattiva sui rifiuti, a Piacenza nel 2026 Tari in lieve calo: l’unica in Regione appeared first on piacenzasera.it .",
+      "published_at": "2026-12-07T11:13:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Lavori lungo l’A1 Milano-Napoli, deviazione obbligatoria sulla Complanare di Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/lavori-lungo-la1-milano-napoli-deviazione-obbligatoria-sulla-complanare-di-piacenza/673952",
+      "summary": "Dalle 21 di giovedì 10 alle 5 di venerdì 11 dicembre The post Lavori lungo l’A1 Milano-Napoli, deviazione obbligatoria sulla Complanare di Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-07T10:51:14+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mi",
+        "na",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "MI",
+        "NA",
+        "PC"
+      ]
+    },
+    {
+      "title": "Piercarlo Roscio candidato sindaco a Como per Vannacci e Futuro Nazionale: “Nessun inciucio, andiamo da soli”",
+      "url": "https://comozero.it/politica/piercarlo-roscio-candidato-sindaco-a-como-per-vannacci-e-futuro-nazionale-nessun-inciucio-andiamo-da-soli",
+      "summary": "Non si può dire che non l’avessimo anticipato: era il 2 settembre quando parlavamo di Piercarlo Roscio candidato sindaco a Como per Vannacci e Futuro Nazionale. Ora arriva la conferma: l’ingegnere comasco, 60 anni, nome da sempre legato alla destra locale e già in lizza per la fascia con la Fiamma Tricolore nel 2007, sarà […] L'articolo Piercarlo Roscio candidato sindaco a Como per Vannacci e Futuro Nazionale: “Nessun inciucio, andiamo da soli” proviene da ComoZero .",
+      "published_at": "2026-12-07T10:09:14+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, stretta sull’immigrazione irregolare: 21 rimpatri e 6 trasferimenti ai Cpr in 2 mesi",
+      "url": "https://comozero.it/attualita/como-stretta-sullimmigrazione-irregolare-21-rimpatri-e-6-trasferimenti-ai-cpr-in-2-mesi",
+      "summary": "Contrasto all’immigrazione irregolare: nell’ultimo bimestre, i controlli hanno portato all’accompagnamento alla frontiera di 21 cittadini stranieri irregolari e al trasferimento di altre 6 persone nei Centri di Permanenza per i Rimpatri (Cpr). L’attenzione degli investigatori e degli operatori si è concentrata soprattutto su persone senza titolo di soggiorno e con precedenti penali o di polizia, […] L'articolo Como, stretta sull’immigrazione irregolare: 21 rimpatri e 6 trasferimenti ai Cpr in 2 mesi proviene da ComoZero .",
+      "published_at": "2026-12-07T09:01:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, immigrazione irregolare: 21 rimpatri e 6 accompagnamenti ai Cpr negli ultimi due mesi. Molteni:”Grande lavoro”",
+      "url": "https://www.ciaocomo.it/2026/12/07/como-immigrazione-irregolare-21-rimpatri-e-6-accompagnamenti-ai-cpr-negli-ultimi-due-mesi/349764",
+      "summary": "I controlli della Polizia si sono concentrati in particolare sui cittadini stranieri privi di un regolare titolo di soggiorno e con precedenti penali. Le parole del Sottosegretario del MInistero. The post Como, immigrazione irregolare: 21 rimpatri e 6 accompagnamenti ai Cpr negli ultimi due mesi. Molteni:”Grande lavoro” appeared first on CiaoComo .",
+      "published_at": "2026-12-07T09:00:48+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Meteo Como e provincia: settimana tra sole, gelate notturne e zero piogge fino a domenica",
+      "url": "https://www.ciaocomo.it/2026/12/07/meteo-como-provincia-previsioni-settimana-dicembre/349760",
+      "summary": "The post Meteo Como e provincia: settimana tra sole, gelate notturne e zero piogge fino a domenica appeared first on CiaoComo .",
+      "published_at": "2026-12-07T08:59:06+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A due passi da Como, il Natale si vive in accappatoio: tra piscine calde, rituali spettacolari e un Capodanno da sogno",
+      "url": "https://comozero.it/pubbliredazionale/a-due-passi-da-como-il-natale-si-vive-in-accappatoio-tra-piscine-calde-rituali-spettacolari-e-un-capodanno-da-sogno",
+      "summary": "A Monticello The Entertainment SPA le feste si accendono di emozioni: dalla nuova Banja Russa ai rituali sensoriali, tra massaggi avvolgenti, golose pause e un Capodanno fuori dagli schemi. Dimenticate il freddo, il traffico e la corsa ai regali. Immaginate di immergervi nell’acqua calda, circondati dal vapore e dal profumo delle essenze naturali. Nessuna fretta, […] L'articolo A due passi da Como, il Natale si vive in accappatoio: tra piscine calde, rituali spettacolari e un Capodanno da sogno proviene da ComoZero .",
+      "published_at": "2026-12-07T08:56:02+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Cinema di dicembre, cosa vedere sul grande schermo",
+      "url": "https://www.ciaocomo.it/2026/12/07/cinema-di-dicembre-cosa-vedere-sul-grande-schermo/349752",
+      "summary": "Proiezioni, prime visioni e cineforum in programma nei cinema cittadini: cosa offre il grande schermo a Como e dintorni The post Cinema di dicembre, cosa vedere sul grande schermo appeared first on CiaoComo .",
+      "published_at": "2026-12-07T08:30:03+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Ritardi, reclami e penali: l’appalto del Comune di Como ai privati per i servizi postali finisce prima del tempo",
+      "url": "https://comozero.it/attualita/ritardi-reclami-e-penali-lappalto-del-comune-di-como-ai-privati-per-i-servizi-postali-finisce-prima-del-tempo",
+      "summary": "Un contratto da oltre 24mila euro per la consegna della posta e degli atti giudiziari del Comune si è trasformato in un percorso ad ostacoli fatto di ritardi, mancate risposte e, alla fine, si è erenato con la risoluzione anticipata del contratto. L’affidamento del servizio risaliva all’11 maggio 2026, quando il Comune ha affidato a […] L'articolo Ritardi, reclami e penali: l’appalto del Comune di Como ai privati per i servizi postali finisce prima del tempo proviene da ComoZero .",
+      "published_at": "2026-12-07T07:49:51+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Feste sicure, scoperti 24mila addobbi irregolari: 51mila euro di multa per due negozi a pochi chilometri da Como",
+      "url": "https://comozero.it/attualita/feste-insicure-24mila-addobbi-irregolari-51mila-euro-di-multa-per-due-negozi-a-pochi-chilometri-da-como",
+      "summary": "Controlli della Guardia di Finanza sulle merci in vendita in vista delle feste, con un focus particolare su decorazioni natalizie e giocattoli per bambini. I militari della Compagnia di Saronno hanno passato al setaccio diversi esercizi commerciali, scoprendo irregolarità in due punti vendita di una nota catena, situati rispettivamente a Cislago e Tradate. Sugli scaffali […] L'articolo Feste sicure, scoperti 24mila addobbi irregolari: 51mila euro di multa per due negozi a pochi chilometri da Como proviene da ComoZero .",
+      "published_at": "2026-12-07T07:29:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, il Tesoro inestimabile è in mostra ma il Museo Giovio resta chiuso e la Bocciofila sacrificata. A che punto siamo",
       "url": "https://comozero.it/attualita/como-il-tesoro-inestimabile-e-in-mostra-ma-il-museo-giovio-resta-chiuso-e-la-bocciofila-sacrificata-a-che-punto-siamo",
@@ -56,34 +300,6 @@
       ]
     },
     {
-      "title": "Cade e si ferisce con il coltello che aveva nello zaino: trasportato a Parma in elicottero",
-      "url": "https://www.piacenzasera.it/2026/12/cade-e-si-ferisce-con-il-coltello-che-aveva-nello-zaino-trasportato-a-parma-in-elicottero/673906",
-      "summary": "The post Cade e si ferisce con il coltello che aveva nello zaino: trasportato a Parma in elicottero appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T18:50:36+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pr"
-      ],
-      "territory_codes": [
-        "PR"
-      ]
-    },
-    {
-      "title": "La Gas Sales Bluenergy prosegue la corsa: 3-0 a Cuneo",
-      "url": "https://www.piacenzasera.it/2026/12/ostacolo-cuneo-per-la-gas-sales-bluenergy-diretta-dalle-18/673796",
-      "summary": "Secondo successo nel giro di pochi giorni per i biancorossi The post La Gas Sales Bluenergy prosegue la corsa: 3-0 a Cuneo appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T18:23:32+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "cn"
-      ],
-      "territory_codes": [
-        "CN"
-      ]
-    },
-    {
       "title": "I ‘fantastici 4’ premiati alla Sala Bianca del Teatro Sociale: chi sono i ragazzi orgoglio (e futuro) della città",
       "url": "https://comozero.it/attualita/i-fantastici-4-premiati-alla-sala-bianca-del-teatro-sociale-chi-sono-i-ragazzi-orgoglio-e-futuro-della-citta",
       "summary": "Sabato 5 dicembre, nella Sala Bianca del Teatro Sociale di Como, il Lions Club Como Host ha premiato quattro studenti eccellenti del Conservatorio di Como e dell’Università degli Studi dell’Insubria. L’iniziativa, giunta alla sua 32ª edizione è stata promossa dal Club con continuità nel corso degli anni e intende riconoscere e valorizzare il contributo degli […] L'articolo I ‘fantastici 4’ premiati alla Sala Bianca del Teatro Sociale: chi sono i ragazzi orgoglio (e futuro) della città proviene da ComoZero .",
@@ -98,20 +314,6 @@
       ]
     },
     {
-      "title": "Vittoria convincente (ma senza entusiasmare): questo Piacenza è sempre più maturo COMMENTO",
-      "url": "https://www.piacenzasera.it/2026/12/vittoria-convincente-ma-senza-entusiasmare-questo-piacenza-e-sempre-piu-maturo-commento/673893",
-      "summary": "The post Vittoria convincente (ma senza entusiasmare): questo Piacenza è sempre più maturo COMMENTO appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T16:56:25+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "La Milano-Meda può restare gratuita: “Servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia”",
       "url": "https://comozero.it/attualita/la-milano-meda-puo-restare-gratuita-si-puo-fare-servono-70-milioni-che-ci-sono-e-il-conto-lo-paghi-lo-stato-non-la-lombardia",
       "summary": "L’ex ministro e attuale segretario politico del Partito Popolare del Nord contesta l’ipotesi di far ricadere su Serravalle il mancato incasso dei pedaggi. «Servono circa 70 milioni all’anno: deve intervenire il governo» La Milano-Meda deve restare gratuita, ma il costo dell’operazione non può essere scaricato sulla Regione Lombardia né su Serravalle. È la posizione di […] L'articolo La Milano-Meda può restare gratuita: “Servono 70 milioni che ci sono. E il conto lo paghi lo Stato, non la Lombardia” proviene da ComoZero .",
@@ -123,192 +325,6 @@
       ],
       "territory_codes": [
         "MI"
-      ]
-    },
-    {
-      "title": "Doppietta di Raffini, il Piacenza supera la Pavonese e resta in vetta",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-in-campo-al-garilli-con-la-pavonese-diretta-dalle-14-30/673791",
-      "summary": "Quinto successo consecutivo per i biancorossi, che confermano l'ottimo momento di forma The post Doppietta di Raffini, il Piacenza supera la Pavonese e resta in vetta appeared first on piacenzasera.it .",
-      "published_at": "2026-12-06T15:31:18+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Croce Rossa Como, compleanno storico festeggiato in mezzo alla gente in piazza Verdi: volontari, mezzi e uno sguardo al futuro",
-      "url": "https://www.ciaocomo.it/2026/12/06/croce-rossa-como-un-compleanno-storico-festeggiato-in-mezzo-alla-gente-in-piazza-verdi-volontari-mezzi-e-uno-sguardo-al-futuro/349722",
-      "summary": "160 anni di attività al servizio della popolazione: i primi mezzi e quelli di oggi. Un rinnovato impegno per i prossimi anni. Le parole dei protagonisti a CiaoComo. The post Croce Rossa Como, compleanno storico festeggiato in mezzo alla gente in piazza Verdi: volontari, mezzi e uno sguardo al futuro appeared first on CiaoComo .",
-      "published_at": "2026-12-06T15:21:05+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Padovani e Iozzia i più veloci nella “mezza” di Como: oltre 2.000 al via in una mattinata gelida. Artusi e Bergamini nella 5K",
-      "url": "https://www.ciaocomo.it/2026/12/06/padovani-e-iozzia-i-piu-veloci-nella-mezza-di-como-oltre-2-000-al-via-in-una-mattinata-gelida/349734",
-      "summary": "Loro i dominatori della gara partita da Villa Olmo nella gelida domenica. Artusi e Bergamini nella gara veloce. Ottima come al solito l'organizzazione di Aries Como. The post Padovani e Iozzia i più veloci nella “mezza” di Como: oltre 2.000 al via in una mattinata gelida. Artusi e Bergamini nella 5K appeared first on CiaoComo .",
-      "published_at": "2026-12-06T12:52:06+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Vigili del fuoco di Como, sciopero il 19 dicembre: “Esclusi dai fondi per le Forze di polizia”",
-      "url": "https://comozero.it/attualita/vigili-del-fuoco-di-como-sciopero-il-19-dicembre-esclusi-dai-fondi-per-le-forze-di-polizia",
-      "summary": "Anche i pompieri comaschi aderiranno alla mobilitazione nazionale proclamata dai sindacati. L’astensione dal lavoro sarà dalle 10 alle 14 per il personale operativo turnista e durerà per l’intera giornata per gli altri dipendenti. Al centro della protesta le risorse previste dalla manovra di bilancio 2027 Anche i vigili del fuoco di Como incroceranno le braccia […] L'articolo Vigili del fuoco di Como, sciopero il 19 dicembre: “Esclusi dai fondi per le Forze di polizia” proviene da ComoZero .",
-      "published_at": "2026-12-06T12:38:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale, quattro paesini gioiello del Lago di Como fanno squadra: mercatini, musica e arte fino al 19 dicembre",
-      "url": "https://comozero.it/attualita/natale-quattro-paesini-gioiello-del-lago-di-como-fanno-squadra-mercatini-musica-e-arte-fino-al-19-dicembre",
-      "summary": "Nesso, Faggeto Lario, Blevio e Pognana Lario uniscono le forze per un calendario condiviso di iniziative natalizie. In programma villaggi di Natale, bancarelle, concerti, mostre, laboratori e appuntamenti per le famiglie lungo la Strada Regia Quattro Comuni, un unico calendario e un Natale da vivere attraversando i borghi affacciati sul Lago di Como. Dal 6 […] L'articolo Natale, quattro paesini gioiello del Lago di Como fanno squadra: mercatini, musica e arte fino al 19 dicembre proviene da ComoZero .",
-      "published_at": "2026-12-06T12:27:09+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dopo 21 anni parte il cantiere per la maxi variante che rivoluziona la viabilità: lavori da 10 milioni in provincia di Como",
-      "url": "https://comozero.it/attualita/dopo-21-anni-parte-il-cantiere-per-la-maxi-variante-che-rivoluziona-la-viabilita-lavori-da-10-milioni-in-provincia-di-como",
-      "summary": "Dopo vent’anni di attesa, passaggi amministrativi, progettazioni e rinvii, la Variante di Olgiate Comasco si prepara finalmente a diventare realtà. Giovedì 10 dicembre, alle ore 11, è in programma la consegna dei lavori per la realizzazione del primo lotto della nuova infrastruttura viabilistica. Un appuntamento che segna un passaggio concreto per un’opera attesa dal territorio […] L'articolo Dopo 21 anni parte il cantiere per la maxi variante che rivoluziona la viabilità: lavori da 10 milioni in provincia di Como proviene da ComoZero .",
-      "published_at": "2026-12-06T12:19:32+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Inaugurata la pista di pattinaggio su ghiaccio ed è subito un successone nella valle del Lago di Como",
-      "url": "https://comozero.it/attualita/inaugurata-la-pista-di-pattinaggio-su-ghiaccio-ed-e-subito-un-successone-nella-valle-del-lago-di-como",
-      "summary": "Il Natale a Centro Valle Intelvi quest’anno passa anche dal ghiaccio. È stata inaugurata ieri dal sindaco Mario Pozzi la pista di pattinaggio allestita in via Roma, nell’area del Tennis, un progetto promosso e sostenuto dal Comune per arricchire il calendario delle iniziative natalizie e offrire un’occasione di svago a residenti e visitatori. La struttura […] L'articolo Inaugurata la pista di pattinaggio su ghiaccio ed è subito un successone nella valle del Lago di Como proviene da ComoZero .",
-      "published_at": "2026-12-06T11:53:47+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "rm"
-      ],
-      "territory_codes": [
-        "CO",
-        "RM"
-      ]
-    },
-    {
-      "title": "Paura prima dell’alba, auto si ribalta con tre persone a bordo: scatta il soccorso in provincia di Como",
-      "url": "https://comozero.it/cronaca/paura-prima-dellalba-auto-si-ribalta-con-tre-persone-a-bordo-scatta-il-soccorso-in-provincia-di-como",
-      "summary": "Incidente poco prima delle 5 di questa mattina a Olgiate Comasco. Per cause ancora in fase di accertamento, un’auto si è ribaltata in via Trieste. I feriti segnalati sono tre. Sul posto vigili del fuoco, 118 e forze dell’ordine. L'articolo Paura prima dell’alba, auto si ribalta con tre persone a bordo: scatta il soccorso in provincia di Como proviene da ComoZero .",
-      "published_at": "2026-12-06T08:44:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "ts"
-      ],
-      "territory_codes": [
-        "CO",
-        "TS"
-      ]
-    },
-    {
-      "title": "Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia",
-      "url": "https://comozero.it/pubbliredazionale/como-da-clerici-auto-il-colosso-cinese-changan-con-deepal-s05-librida-plug-in-che-promette-1-060-km-di-autonomia",
-      "summary": "L’idea è semplice: vivere l’auto come un’elettrica nella vita di tutti i giorni, ma senza ansia da autonomia quando si parte per un weekend fuori porta. Per anni, infatti, la scelta è sembrata obbligata: auto elettrica per la città, termica per i viaggi. Ora però, l’ibrido plug-in prova a unire le due cose e Changan […] L'articolo Como, da Clerici Auto il colosso cinese Changan con Deepal S05: l’ibrida plug-in che promette 1.060 km di autonomia proviene da ComoZero .",
-      "published_at": "2026-12-05T23:19:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo",
-      "url": "https://comozero.it/pubbliredazionale/il-cfp-della-provincia-di-como-luigi-grisoni-protagonista-in-lettonia-per-la-settimana-della-cucina-italiana-nel-mondo",
-      "summary": "Tradizione, creatività e valorizzazione delle eccellenze gastronomiche del territorio al centro di due masterclass dedicate al risotto, realizzate a Jelgava da due chef comaschi. Un’iniziativa che rafforza il legame tra formazione, cultura gastronomica e cooperazione europea, culminata in un pranzo di Gala promosso dall’Ambasciata italiana a Riga La cucina italiana e le sue eccellenze arrivano […] L'articolo Il CFP della Provincia di Como “Luigi Grisoni” protagonista in Lettonia per la Settimana della Cucina Italiana nel Mondo proviene da ComoZero .",
-      "published_at": "2026-12-05T23:15:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà",
-      "url": "https://comozero.it/pubbliredazionale/a-como-arriva-la-casetta-solidale-tre-giorni-di-mercatino-natalizio-per-aiutare-le-famiglie-in-difficolta",
-      "summary": "Dal 4 al 6 dicembre, in piazza Guido Grimoldi, un appuntamento speciale promosso dalla Nuova Accademia degli Studi, quest’anno con il supporto di Breva70. Il ricavato sarà destinato alla Fondazione G.B. Scalabrini, che offre alloggi temporanei alle famiglie in difficoltà A Natale, anche un piccolo regalo può fare la differenza. È questo lo spirito della Casetta […] L'articolo A Como arriva la Casetta Solidale: tre giorni di mercatino natalizio per aiutare le famiglie in difficoltà proviene da ComoZero .",
-      "published_at": "2026-12-05T23:09:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…”",
-      "url": "https://www.ciaocomo.it/2026/12/05/mea-culpa-fabregassconfitta-dellallenatore-mi-prendo-tutte-le-colpe-monza-piu-affamato-di-noi/349707",
-      "summary": "Cesc non nasconde errori e scelte errate. Ma invita a ripartire subito:\"Ora pensiamo al Batis che arriva subito e poi al Bologna sabato prossimo: tranquillità e niente drammi\" The post Mea-culpa Fabregas:”Sconfitta dell’allenatore, mi prendo tutte le colpe: Monza più affamato di noi…” appeared first on CiaoComo .",
-      "published_at": "2026-12-05T16:58:28+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "bo"
-      ],
-      "territory_codes": [
-        "BO"
-      ]
-    },
-    {
-      "title": "Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale",
-      "url": "https://www.ciaocomo.it/2026/12/05/da-vivaldi-ai-coldplay-davide-alogna-e-i-musicisti-della-scala-in-concerto-al-teatro-sociale/349510",
-      "summary": "La serata dell’8 dicembre celebra i 50 anni del Lions Club Como Lariano, con una raccolta fondi per contribuire alla donazione di un cane guida a una persona non vedente The post Da Vivaldi ai Coldplay, Davide Alogna e I Musicisti della Scala in concerto al Teatro Sociale appeared first on CiaoComo .",
-      "published_at": "2026-12-05T15:00:53+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
