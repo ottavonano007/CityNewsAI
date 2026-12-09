@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-09T01:51:16.920777+00:00",
+  "generated_at": "2026-12-09T14:49:05.672671+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -28,278 +28,332 @@
   ],
   "articles": [
     {
+      "title": "Cjarlins Muzane e Piacenza in campo: senza reti il primo tempo (0-0) DIRETTA",
+      "url": "https://www.piacenzasera.it/2026/12/oggi-piace-in-coppa-contro-il-cjarlins-muzane-in-palio-la-semifinale-di-coppa/674194",
+      "summary": "Si gioca in gara unica, in caso di parità al termine dei tempi regolamentari si procederà direttamente ai calci di rigore The post Cjarlins Muzane e Piacenza in campo: senza reti il primo tempo (0-0) DIRETTA appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T14:20:37+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Start up, imprenditoria giovanile e intelligenza artificiale, incontro all’Hub Rete Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/start-up-imprenditoria-giovanile-e-intelligenza-artificiale-incontro-allhub-rete-piacenza/674261",
+      "summary": "Un evento gratuito, rivolto alla fascia tra i 16 e i 35 anni, rivolto alla fascia tra i 16 e i 35 anni The post Start up, imprenditoria giovanile e intelligenza artificiale, incontro all’Hub Rete Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T14:16:50+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Smog, confermate a Piacenza le misure emergenziali con il blocco esteso ai Diesel Euro 5",
+      "url": "https://www.piacenzasera.it/2026/12/smog-confermate-a-piacenza-le-misure-emergenziali-con-il-blocco-esteso-ai-diesel-euro-5/674257",
+      "summary": "Resterà in atto il divieto di circolazione esteso ai mezzi Diesel di categoria Euro 5 The post Smog, confermate a Piacenza le misure emergenziali con il blocco esteso ai Diesel Euro 5 appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T14:05:58+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Guerra al piccione del Comune in provincia di Como: vietato dar da mangiare, multe fino a 500 euro (e altre regole)",
+      "url": "https://comozero.it/attualita/guerra-al-piccione-nel-comune-in-provincia-di-como-vietato-dar-da-mangiare-multe-fino-a-500-euro-e-altre-regole",
+      "summary": "[Immagine di Copertina con parziali interventi AI] Il Comune invita proprietari e amministratori condominiali a mettere in sicurezza tetti, sottotetti e cornicioni per impedire la nidificazione. Previste anche pulizie e disinfestazioni (sempre a carico dei proprietari) Stop al cibo per i piccioni e interventi sugli edifici per limitare la nidificazione. Il Comune di Mariano Comense […] L'articolo Guerra al piccione del Comune in provincia di Como: vietato dar da mangiare, multe fino a 500 euro (e altre regole) proviene da ComoZero .",
+      "published_at": "2026-12-09T14:02:46+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Vini & Vinili Lake Como Slow Edition: la prima fiera del vino naturale a 33 giri",
+      "url": "https://www.ciaocomo.it/2026/12/09/vini-vinili-lake-como-slow-edition-la-prima-fiera-del-vino-naturale-a-33-giri/349912",
+      "summary": "Strade Blu Live, nuovo appuntamento con \"Vini & Vinili Lake Como Slow Edition\" domenica 13 dicembre The post Vini & Vinili Lake Como Slow Edition: la prima fiera del vino naturale a 33 giri appeared first on CiaoComo .",
+      "published_at": "2026-12-09T13:56:19+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "City Tour a Piacenza nel segno di Santa Lucia",
+      "url": "https://www.piacenzasera.it/2026/12/city-tour-a-piacenza-nel-segno-di-santa-lucia/674256",
+      "summary": "Il 13 dicembre a Piacenza, con partenza alle 15 The post City Tour a Piacenza nel segno di Santa Lucia appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T13:30:02+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Gli hotel lombardi diventano spazi d’arte: accordo tra Regione e Federalberghi per valorizzare i giovani talenti",
+      "url": "https://www.ciaocomo.it/2026/12/09/gli-hotel-lombardi-diventano-spazi-darte-accordo-tra-regione-e-federalberghi-per-valorizzare-i-giovani-talenti/349921",
+      "summary": "Il protocollo triennale punta a promuovere il turismo culturale anche nei piccoli Comuni. Nel Comasco sono già diverse le strutture ricettive impegnate in iniziative artistiche e culturali The post Gli hotel lombardi diventano spazi d’arte: accordo tra Regione e Federalberghi per valorizzare i giovani talenti appeared first on CiaoComo .",
+      "published_at": "2026-12-09T13:23:11+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Disabilità, 18,5 milioni per l’autonomia: una nuova opportunità per le reti del Comasco",
+      "url": "https://comozero.it/attualita/disabilita-185-milioni-per-lautonomia-una-nuova-opportunita-per-le-reti-del-comasco",
+      "summary": "Un bando congiunto di Fondazione Cariplo e Regione Lombardia punta su co-housing, lavoro e inclusione. Contributi fino a 1,5 milioni di euro per progetti che coinvolgano enti pubblici e Terzo settore, con particolare attenzione ai divari delle aree interne Costruire percorsi concreti di vita indipendente per le persone con disabilità, superando la frammentazione degli interventi […] L'articolo Disabilità, 18,5 milioni per l’autonomia: una nuova opportunità per le reti del Comasco proviene da ComoZero .",
+      "published_at": "2026-12-09T11:56:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La protesta Coldiretti a Bruxelles contro la proteina “artificiale”, anche da Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/la-protesta-coldiretti-a-bruxelles-contro-la-proteina-artificiale-anche-da-piacenza/674237",
+      "summary": "Sarà presente una nutrita delegazione di Coldiretti Piacenza con tanti giovani agricoltori, guidati dal direttore Roberto Gallizioli The post La protesta Coldiretti a Bruxelles contro la proteina “artificiale”, anche da Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T11:47:12+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, La Stecca accende il Natale in piazza Duomo: regali, dolci e una splendida causa da sostenere",
+      "url": "https://comozero.it/solidarieta-e-sociale/como-la-stecca-accende-il-natale-in-piazza-duomo-regali-dolci-e-una-splendida-causa-da-sostenere",
+      "summary": "Un filo può diventare una coperta, un piccolo dono, la pagina di un libro da esplorare con le dita. Cambiano le forme, resta il gesto: dedicare tempo e cura a qualcuno che ancora non conosciamo. Fedele al suo motto “Ul ben par ul ben”, sabato 12 e domenica 13 dicembre, dalle 10 alle 18.30, La […] L'articolo Como, La Stecca accende il Natale in piazza Duomo: regali, dolci e una splendida causa da sostenere proviene da ComoZero .",
+      "published_at": "2026-12-09T11:44:58+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Novedrate, la magia della neve nella XXXIII Mostra Presepi e Diorami",
+      "url": "https://www.ciaocomo.it/2026/12/09/novedrate-la-magia-della-neve-nella-xxxiii-mostra-presepi-e-diorami/349903",
+      "summary": "A Villa Casana un percorso espositivo dedicato alla Natività nei paesaggi innevati, che riprende e sviluppa un progetto artistico presentato dieci anni fa al convegno internazionale di Bergamo The post Novedrate, la magia della neve nella XXXIII Mostra Presepi e Diorami appeared first on CiaoComo .",
+      "published_at": "2026-12-09T11:41:24+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "bg"
+      ],
+      "territory_codes": [
+        "BG"
+      ]
+    },
+    {
+      "title": "Matrimoni e unioni civili in a Como: il Comune cerca ville storiche e hotel (gratis)",
+      "url": "https://comozero.it/attualita/matrimoni-e-unioni-civili-in-a-como-il-comune-cerca-ville-storiche-e-hotel-gratis",
+      "summary": "Il Comune di Como apre le porte a matrimoni e unioni civili fuori dalla Casa comunale e lancia un avviso esplorativo per trovare strutture ricettive, edifici e ville di indubbia rilevanza storica, architettonica, ambientale o artistica sul territorio cittadino. La formula scelta da Palazzo Cernezzi — con determina n. 3312 del 7 dicembre 2026, dopo […] L'articolo Matrimoni e unioni civili in a Como: il Comune cerca ville storiche e hotel (gratis) proviene da ComoZero .",
+      "published_at": "2026-12-09T11:20:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, furia Gaddi sull’albero di Natale proiettato: “Auguri woke e stile da tovaglietta di Wish. Capolavoro umiliato”",
+      "url": "https://comozero.it/attualita/como-furia-gaddi-sullalbero-di-natale-proiettato-auguri-woke-e-stile-da-tovaglietta-di-wish-capolavoro-umiliato",
+      "summary": "“Come ti umilio un capolavoro di architettura”. La polemica di Natale a Como è servita ed è firmata Sergio Gaddi. Il coordinatore provinciale e consigliere regionale di Forza Italia, che è anche critico d’arte, stronca pesantemente la proiezione dell’albero stilizzato e tricolore sulla facciata della Casa del Fascio, capolavoro razionalista di Giuseppe Terragni. L’attacco su […] L'articolo Como, furia Gaddi sull’albero di Natale proiettato: “Auguri woke e stile da tovaglietta di Wish. Capolavoro umiliato” proviene da ComoZero .",
+      "published_at": "2026-12-09T10:44:00+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Cinema, social e patriarcato: a Como un incontro sulla rappresentazione delle donne",
+      "url": "https://www.ciaocomo.it/2026/12/09/cinema-social-e-patriarcato-a-como-un-incontro-sulla-rappresentazione-delle-donne/349885",
+      "summary": "Alla Cascina Massee di Albate un appuntamento promosso dal Coordinamento Donne Democratiche di Como per indagare il ruolo delle immagini nella costruzione degli stereotipi di genere The post Cinema, social e patriarcato: a Como un incontro sulla rappresentazione delle donne appeared first on CiaoComo .",
+      "published_at": "2026-12-09T10:30:18+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo",
+      "url": "https://comozero.it/attualita/lo-sappiamo-che-vi-piace-tantissimo-ecco-il-calendario-2027-di-comozero-firmato-dal-grande-carlo-pozzoni-e-un-regalo-dove-trovarlo",
+      "summary": "Dal fascino del Lago di Como agli scorci dei laghi minori, un viaggio fotografico attraverso i luoghi più suggestivi del nostro territorio. Anche quest’anno ComoZero regala ai suoi lettori il tradizionale calendario con le fotografie d’autore di Carlo Pozzoni. Ci sono luoghi che abbiamo davanti agli occhi ogni giorno, eppure riescono ancora a sorprenderci. Basta […] L'articolo Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo proviene da ComoZero .",
+      "published_at": "2026-12-09T10:07:37+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, altri 11 cestini “intelligenti” ad energia solare per l’emergenza rifiuti da passeggio",
+      "url": "https://comozero.it/attualita/como-altri-11-cestini-intelligenti-ad-energia-solare-per-lemergenza-rifiuti-da-passeggio",
+      "summary": "Il Comune di Como corre ai ripari contro il fenomeno dei cestini strabordanti, una criticità sempre più evidente negli ultimi anni a causa dell’aumento dei flussi turistici e dei conseguenti “rifiuti da passeggio”, soprattutto nella città murata e nelle aree a maggiore vocazione ricettiva. I nuovi dispositivi, modello Citysolarbin da 240 litri, saranno forniti e […] L'articolo Como, altri 11 cestini “intelligenti” ad energia solare per l’emergenza rifiuti da passeggio proviene da ComoZero .",
+      "published_at": "2026-12-09T10:01:46+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il suono di uno Stradivari alla Casa della Musica di Como, in concerto Mihail Ion e Tommaso Ronchi",
+      "url": "https://www.ciaocomo.it/2026/12/09/il-suono-di-uno-stradivari-alla-casa-della-musica-di-como-in-concerto-mihail-ion-e-tommaso-ronchi/349848",
+      "summary": "Due giovani talenti della musica da camera per un appuntamento dedicato alle grandi sonate di Brahms e Franck e al virtuosismo del compositore armeno Baghdasaryan The post Il suono di uno Stradivari alla Casa della Musica di Como, in concerto Mihail Ion e Tommaso Ronchi appeared first on CiaoComo .",
+      "published_at": "2026-12-09T10:00:10+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Migrazioni e comunità accoglienti, alla Villa del Grumello il confronto europeo sul ruolo del Terzo settore",
+      "url": "https://www.ciaocomo.it/2026/12/09/migrazioni-e-comunita-accoglienti-alla-villa-del-grumello-il-confronto-europeo-sul-ruolo-del-terzo-settore/349822",
+      "summary": "Due appuntamenti aperti alla cittadinanza per coinvolgere le realtà del territorio comasco e ricordare l’impegno di Marta Pezzati The post Migrazioni e comunità accoglienti, alla Villa del Grumello il confronto europeo sul ruolo del Terzo settore appeared first on CiaoComo .",
+      "published_at": "2026-12-09T09:30:14+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dai quartieri più periferici alla passeggiata, sempre al lavoro i volontari di “Per Como Pulita”",
+      "url": "https://comozero.it/attualita/dai-quartieri-piu-periferici-alla-passeggiata-sempre-al-lavoro-i-volontari-di-per-como-pulita-2",
+      "summary": "Il lavoro instancabile per ripulire e abbellire la città di Como, messo in campo dai volontari dell’Associazione “Per Como Pulita” ha “colpito” anche in questo fine settimana. Ad essere ripuliti, sistemati, riverniciati e aggiustati sono stati il Centro civico di piazza Martignoni, angoli di Camnago Volta, la passeggiata di Villa Geno e diversi altri punti. […] L'articolo Dai quartieri più periferici alla passeggiata, sempre al lavoro i volontari di “Per Como Pulita” proviene da ComoZero .",
+      "published_at": "2026-12-09T08:40:41+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dal cappone ripieno ai pizzoccheri: Natale e Capodanno da gustare al Crotto Civiglio con musica dal vivo",
+      "url": "https://comozero.it/pubbliredazionale/dal-cappone-ripieno-ai-pizzoccheri-natale-e-capodanno-da-gustare-al-crotto-civiglio-con-musica-dal-vivo",
+      "summary": "Salire verso Civiglio, lasciandosi alle spalle il ritmo frenetico della città, significa ritrovare quel senso di calore, quiete e tradizione che rende davvero speciali le feste. A due passi da Como, ma immerso nel verde e nel silenzio, il Crotto Civiglio rinnova infatti anche per il 2026 il suo invito per Natale e Capodanno, firmando […] L'articolo Dal cappone ripieno ai pizzoccheri: Natale e Capodanno da gustare al Crotto Civiglio con musica dal vivo proviene da ComoZero .",
+      "published_at": "2026-12-08T23:37:16+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
+      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
+      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
+      "published_at": "2026-12-08T23:07:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A due passi da Como, il Natale si vive in accappatoio: tra piscine calde, rituali spettacolari e un Capodanno da sogno",
+      "url": "https://comozero.it/pubbliredazionale/a-due-passi-da-como-il-natale-si-vive-in-accappatoio-tra-piscine-calde-rituali-spettacolari-e-un-capodanno-da-sogno",
+      "summary": "A Monticello The Entertainment SPA le feste si accendono di emozioni: dalla nuova Banja Russa ai rituali sensoriali, tra massaggi avvolgenti, golose pause e un Capodanno fuori dagli schemi. Dimenticate il freddo, il traffico e la corsa ai regali. Immaginate di immergervi nell’acqua calda, circondati dal vapore e dal profumo delle essenze naturali. Nessuna fretta, […] L'articolo A due passi da Como, il Natale si vive in accappatoio: tra piscine calde, rituali spettacolari e un Capodanno da sogno proviene da ComoZero .",
+      "published_at": "2026-12-08T23:03:02+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La cucina brilla nel cuore di Como: serata stellata con Giacomo Devoto al Méditerranée",
+      "url": "https://comozero.it/pubbliredazionale/la-cucina-brilla-nel-cuore-di-como-serata-stellata-con-giacomo-devoto-al-mediterranee",
+      "summary": "L’atmosfera delle feste si accende di alta cucina nel cuore del centro storico comasco. Dopo il successo degli appuntamenti precedenti, lunedì 21 dicembre alle ore 21, il ristorante Méditerranée di piazza Volta torna ad aprire le porte all’eccellenza gastronomica ospitando nuovamente lo chef Giacomo Devoto per un evento speciale, “Natale Stellato”. Protagonista della serata sarà, […] L'articolo La cucina brilla nel cuore di Como: serata stellata con Giacomo Devoto al Méditerranée proviene da ComoZero .",
+      "published_at": "2026-12-08T23:01:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "Como, la storica società di basket contro Rapinese: “Non ci definiamo più ‘squadra della vostra città’, ecco perché”",
       "url": "https://comozero.it/attualita/como-la-storica-societa-di-basket-contro-rapinese-non-ci-definiamo-piu-squadra-della-vostra-citta-ecco-perche",
       "summary": "Clamorosa decisione della storica società di pallacanestro Basket Como 1956. Al culmine di anni di tensioni con il sindaco Alessandro Rapinese – ultima in ordine di tempo la diserzione della Festa dello Sport organizzata dal Comune di Como lo scorso sabato 21 novembre al Teatro Sociale – oggi il presidente Luciano Mastrapasqua ha tolto la […] L'articolo Como, la storica società di basket contro Rapinese: “Non ci definiamo più ‘squadra della vostra città’, ecco perché” proviene da ComoZero .",
       "published_at": "2026-12-08T21:52:32+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "L’analisi choc del Circolo Brandt: “53 milioni di euro non arriveranno ai pensionati comaschi”",
-      "url": "https://comozero.it/punti-di-vista/lanalisi-choc-del-circolo-brandt-53-milioni-di-euro-non-arriveranno-ai-pensionati-comaschi",
-      "summary": "[Immagine di copertina parzialmente modificata con AIl Il Circolo Willy Brandt di Como non è solo quello che un tempo si sarebbe detto un pensatoio. E’, viceversa, un’entità politica cittadina attiva e appassionata che unisce a una profonda riflessione sul capoluogo, il Paese e le sorti generali delle politiche internazionali e europee un’attenta osservazione pratica […] L'articolo L’analisi choc del Circolo Brandt: “53 milioni di euro non arriveranno ai pensionati comaschi” proviene da ComoZero .",
-      "published_at": "2026-12-08T21:09:13+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il libro di Mussolini presentato a Como: l’evento è sparito da Eventbride",
-      "url": "https://comozero.it/attualita/il-libro-di-mussolini-presentato-a-como-levento-e-sparito-da-eventbride",
-      "summary": "Non vi sono comunicazioni ufficiali che risultino, almeno al momento. Quello che è certo è che dopo l’ampia discussione di questi giorni l’evento, almeno su Eventbride, risulta sparito. Ci riferiamo alla presentazione, programmata per l’11 dicembre alle 17.30 in Viblioteca a Como del libro del pronipote di Benito Mussolini, Caio Mussolini: ““Mussolini e il Fascismo. […] L'articolo Il libro di Mussolini presentato a Como: l’evento è sparito da Eventbride proviene da ComoZero .",
-      "published_at": "2026-12-08T19:39:19+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dopo Bob Sinclar arriva DJ Ralf all’Aura. Como ritrova la voglia di ballare",
-      "url": "https://www.ciaocomo.it/2026/12/08/dopo-bob-sinclar-arriva-dj-ralf-allaura-como-ritrova-la-voglia-di-ballare/349840",
-      "summary": "Sabato 12 dicembre l’Aura Lake Como ospita DJ Ralf, protagonista della house italiana. Prevendite aperte The post Dopo Bob Sinclar arriva DJ Ralf all’Aura. Como ritrova la voglia di ballare appeared first on CiaoComo .",
-      "published_at": "2026-12-08T18:00:45+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Profanato il santuario affacciato sul lago: urna manomessa e reliquie sparse a terra. Rubati oggetti sacri",
-      "url": "https://comozero.it/cronaca/profanato-il-santuario-affacciato-sul-lago-urna-manomessa-e-reliquie-sparse-a-terra-rubati-oggetti-sacri",
-      "summary": "[Immagine: santuariosanfirolamo.org] Un grave episodio ha sconvolto il santuario di Somasca a Vercurago in provincia di Lecco, dove sono state profanate le reliquie di San Girolamo Emiliani. La scoperta nell’edificio sacro, affacciato sul lago di Garlate, è avvenuta nella mattinata di oggi, martedì 8 dicembre, quando i padri somaschi hanno aperto la chiesa come racconta […] L'articolo Profanato il santuario affacciato sul lago: urna manomessa e reliquie sparse a terra. Rubati oggetti sacri proviene da ComoZero .",
-      "published_at": "2026-12-08T17:41:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "lc"
-      ],
-      "territory_codes": [
-        "LC"
-      ]
-    },
-    {
-      "title": "Como, l’Anpi contro il libro di Mussolini in Biblioteca: “Ma la cultura fascista non si affronta con la censura”",
-      "url": "https://comozero.it/punti-di-vista/como-lanpi-contro-il-libro-di-mussolini-in-biblioteca-ma-la-cultura-fascista-non-si-affronta-con-la-censura",
-      "summary": "Venerdì 11 dicembre, alla biblioteca comunale di Como, il pronipote di Benito Mussolini, Caio Mussolini, presenterà il suo libro “Mussolini e il Fascismo. L’altra storia” edito dalla casa editrice Passaggio al Bosco. L’Anpi ha subito protestato, appellando al Comune affinché riveda la scelta di concedere la sala e bollando l’evento come un “tentativo reiterato di […] L'articolo Como, l’Anpi contro il libro di Mussolini in Biblioteca: “Ma la cultura fascista non si affronta con la censura” proviene da ComoZero .",
-      "published_at": "2026-12-08T17:11:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Bosov “Il Piacenza è diventato una questione di cuore. Il sogno? Fare come il Como”",
-      "url": "https://www.piacenzasera.it/2026/12/bosov-il-piacenza-e-diventato-una-questione-di-cuore-il-sogno-fare-come-il-como/674123",
-      "summary": "Il nuovo socio biancorosso intervistato dal canale Youtube del giornalista Gianluca Di Marzio. Un progetto che guarda in primis alla Serie C, ma anche a settore giovanile, strutture e radicamento in città: \"Vogliamo costruire qualcosa di solido, passo dopo passo\" The post Bosov “Il Piacenza è diventato una questione di cuore. Il sogno? Fare come il Como” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-08T17:07:28+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "como",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "CO",
-        "PC"
-      ]
-    },
-    {
-      "title": "Sul Lago di Como capolavori da tutta Italia: imperdibile la mostra “I Grandi Maestri del Presepio”",
-      "url": "https://comozero.it/cultura-e-spettacolo/sul-lago-di-capolavori-da-tutta-italia-imperdibile-la-mostra-i-grandi-maestri-del-presepio",
-      "summary": "Dal 6 dicembre 2026 al 24 gennaio 2027, la splendida dimora barocca di Tremezzina ospita la quinta edizione della mostra “I Grandi Maestri del Presepio”. Un viaggio tra arte, storia, tradizione e meraviglia, alla scoperta delle straordinarie opere della famiglia Heide. Ingresso gratuito Ci sono luoghi capaci di sorprendere fin dal primo istante. Palazzo Brentano, […] L'articolo Sul Lago di Como capolavori da tutta Italia: imperdibile la mostra “I Grandi Maestri del Presepio” proviene da ComoZero .",
-      "published_at": "2026-12-08T16:58:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como Classica, Alexander Hülshoff suona Bach alla Pinacoteca Civica",
-      "url": "https://www.ciaocomo.it/2026/12/08/comoclassica-alexander-hulshoff-suona-bach-alla-pinacoteca-civica/349414",
-      "summary": "Sei Suite per violoncello solo di Johann Sebastian Bach suonate al violoncello di Giambattista Guadagnini, liutaio italiano del Settecento The post Como Classica, Alexander Hülshoff suona Bach alla Pinacoteca Civica appeared first on CiaoComo .",
-      "published_at": "2026-12-08T16:30:44+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Ztl aperta alle auto ibride” La sentenza del Consiglio di Stato avrà effetti anche a Piacenza?",
-      "url": "https://www.piacenzasera.it/2026/12/ztl-aperta-alle-auto-elettriche-e-ibride-la-sentenza-del-consiglio-di-stato-avra-effetti-anche-a-piacenza/674103",
-      "summary": "A Piacenza, dove l'ingresso nella Ztl finora è stato consentito alle auto elettriche ma non a quelle ibride, che succederà? The post “Ztl aperta alle auto ibride” La sentenza del Consiglio di Stato avrà effetti anche a Piacenza? appeared first on piacenzasera.it .",
-      "published_at": "2026-12-08T15:28:44+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Piacenza sul campo del Cjarlins Muzane, in palio la semifinale di Coppa",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-sul-campo-del-cjarlins-muzane-in-palio-la-semifinale-di-coppa/674098",
-      "summary": "I biancorossi affrontano la capolista del Girone C: si gioca in gara unica, in caso di parità al termine dei tempi regolamentari si procederà direttamente ai calci di rigore The post Piacenza sul campo del Cjarlins Muzane, in palio la semifinale di Coppa appeared first on piacenzasera.it .",
-      "published_at": "2026-12-08T14:36:30+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "“Como, l’app mi ha fatto pagare una cifra sbagliata e ho preso una multa da 101 euro. E non siamo i soli…”",
-      "url": "https://comozero.it/attualita/como-lapp-mi-ha-fatto-pagare-una-cifra-sbagliata-e-ho-preso-una-multa-da-101-euro-e-non-siamo-i-soli",
-      "summary": "Una multa di 101,40 euro per un errore nel pagamento della sosta. Ma, almeno secondo la lettrice che ci ha segnalato la vicenda con tanto di screenshot, il tutto dovuto a un’indicazione della geolocalizzazione GPS dell’applicazione EasyPark. Di seguito la testimonianza. In data 08/12/2026, alle ore 08:07, abbiamo effettuato il pagamento della sosta tramite l’applicazione […] L'articolo “Como, l’app mi ha fatto pagare una cifra sbagliata e ho preso una multa da 101 euro. E non siamo i soli…” proviene da ComoZero .",
-      "published_at": "2026-12-08T13:40:04+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A pochi chilometri da Como il “Grinch” colpisce in pieno centro: rubati addobbi natalizi",
-      "url": "https://comozero.it/attualita/a-pochi-chilometri-da-como-il-grinch-colpisce-in-pieno-centro-rubati-addobbi-natalizi",
-      "summary": "Impossibile non ribattezzarlo il “Grinch di Monza” per la sua ostinazione contro gli addobbi allestiti nel cuore della città. A incastrarlo sono state le immagini della videosorveglianza, che già nei giorni scorsi avevano permesso alla polizia locale di dare un volto all’autore dei furti notturni di luminarie e rami di abete davanti ai negozi del […] L'articolo A pochi chilometri da Como il “Grinch” colpisce in pieno centro: rubati addobbi natalizi proviene da ComoZero .",
-      "published_at": "2026-12-08T13:36:16+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Festa dell’Astra, il cinema comasco celebra quattro anni dalla riapertura con due serate speciali",
-      "url": "https://www.ciaocomo.it/2026/12/08/festa-dellastra-il-cinema-comasco-celebra-quattro-anni-dalla-riapertura-con-due-serate-speciali/349802",
-      "summary": "Conclusi gli interventi di ristrutturazione e ammodernamento della sala, i festeggiamenti saranno anche l’occasione per inaugurare un nuovo spazio espositivo e promuovere iniziative di solidarietà The post Festa dell’Astra, il cinema comasco celebra quattro anni dalla riapertura con due serate speciali appeared first on CiaoComo .",
-      "published_at": "2026-12-08T12:30:30+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, l’attacco del senatore: “Risorse per due mostre sul Razionalismo scippate dall’amministrazione Rapinese per un lavatoio”",
-      "url": "https://comozero.it/attualita/como-lattacco-del-senatore-risorse-per-due-mostre-sul-razionalismo-scippate-dallamministrazione-rapinese-per-un-lavatoio",
-      "summary": "Lettera di fuoco del senatore leghista Claudio Borghi Aquilini con destinatario il sindaco Alessandro Rapinese. Parole pesantissime che tirano in ballo dei lavori previsti dall’Amministrazione per il lavatoio di via Alciato, oggi in degrado. Decisione presa e risorse messe a disposizione, che proprio non tornano secondo il senatore. Ecco il suo attacco: Leggo con sconcerto […] L'articolo Como, l’attacco del senatore: “Risorse per due mostre sul Razionalismo scippate dall’amministrazione Rapinese per un lavatoio” proviene da ComoZero .",
-      "published_at": "2026-12-08T10:04:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, in fiamme il tetto di un agriturismo",
-      "url": "https://comozero.it/attualita/provincia-di-como-in-fiamme-il-tetto-di-un-agriturismo",
-      "summary": "Notte di superlavoro per i Vigili del Fuoco del comando di Como, impegnati a domare un incendio divampato sul tetto di un agriturismo nella frazione di Lissiga. L’allarme è scattato intorno alle 00:45. Sul posto sono confluite sei squadre provenienti dai distaccamenti di Centro Valle Intelvi, Dongo, Menaggio e dalla sede centrale di Como. Le […] L'articolo Provincia di Como, in fiamme il tetto di un agriturismo proviene da ComoZero .",
-      "published_at": "2026-12-08T08:54:08+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, il centrodestra senza candidato e il centrosinistra apparecchia la tavola: regalo a Rapinese?",
-      "url": "https://comozero.it/politica/como-il-centrodestra-senza-candidato-e-il-centrosinistra-apparecchia-la-tavola-regalo-a-rapinese",
-      "summary": "Sembrava impossibile, ci avevano detto che non sarebbe successo, ma sta succedendo davvero. A sei mesi dalle elezioni che decideranno il nuovo sindaco di Como, il centrodestra non è ancora (per ora, quantomeno) riuscito a convergere su un nome che lo rappresenti. Una mancanza che è tanto assurda quanto coerente con le logiche che portano […] L'articolo Como, il centrodestra senza candidato e il centrosinistra apparecchia la tavola: regalo a Rapinese? proviene da ComoZero .",
-      "published_at": "2026-12-08T08:47:25+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, non solo autovelox: arrivano le strisce 5 volte più resistenti e infovelox",
-      "url": "https://comozero.it/attualita/como-non-solo-autovelox-arrivano-anche-strisce-e-segnaletica-che-non-sbiadisce-e-infovelox",
-      "summary": "Non solo i nuovi autovelox appena installati in 4 punti della città (via Napoleona direzione sud come nella foto qui sotto, via Pasquale Paoli in direzione centro città, via Varesina in direzione centro città e via Canturina). Il Comune di Como ha messo a punto il documento di indirizzo alla progettazione per un intervento di […] L'articolo Como, non solo autovelox: arrivano le strisce 5 volte più resistenti e infovelox proviene da ComoZero .",
-      "published_at": "2026-12-08T05:07:57+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il suo ultimo desiderio è realtà: lascia al Comune di Como 100mila euro per la fontana di Villa Geno",
-      "url": "https://comozero.it/attualita/il-suo-ultimo-desiderio-e-realta-lascia-al-comune-di-como-100mila-euro-per-la-fontana-di-villa-geno",
-      "summary": "Un cittadino residente a Como ha lasciato 100mila euro al Comune per sistemare e valorizzare la fontana luminosa davanti a Villa Geno. La Giunta comunale ha dato il via libera ufficiale all’operazione durante la seduta del 4 dicembre 2026, confermando la volontà di accettare la somma e destinarla esattamente allo scopo indicato nel testamento. A […] L'articolo Il suo ultimo desiderio è realtà: lascia al Comune di Como 100mila euro per la fontana di Villa Geno proviene da ComoZero .",
-      "published_at": "2026-12-07T23:22:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, nuovi orari per parchi, parchetti e aree cani: cosa cambia in città",
-      "url": "https://comozero.it/attualita/como-nuovi-orari-per-parchi-parchetti-e-aree-cani-cosa-cambia-in-citta",
-      "summary": "La giunta del sindaco Alessandro Rapinese ha approvato l’aggiornamento degli orari di apertura e chiusura di parchi, giardini pubblici e aree cani cittadini, con l’obiettivo di uniformare le regole di accesso e rendere più chiara la fruizione degli spazi verdi. Il provvedimento, adottato il 4 dicembre 2026 con immediata eseguibilità, prevede anche l’aggiornamento o la […] L'articolo Como, nuovi orari per parchi, parchetti e aree cani: cosa cambia in città proviene da ComoZero .",
-      "published_at": "2026-12-07T23:21:09+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
