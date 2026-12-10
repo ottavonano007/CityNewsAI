@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T14:49:05.672671+00:00",
+  "generated_at": "2026-12-10T05:42:53.539925+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -28,10 +28,138 @@
   ],
   "articles": [
     {
-      "title": "Cjarlins Muzane e Piacenza in campo: senza reti il primo tempo (0-0) DIRETTA",
+      "title": "La Bakery firma il bis: battuta anche Forlimpopoli 81-72",
+      "url": "https://www.piacenzasera.it/2026/12/la-bakery-firma-il-bis-battuta-anche-forlimpopoli-81-72/674342",
+      "summary": "Nuova vittoria, nel turno infrasettimanale, per i biancorossi dopo la lunga trasferta a Terni The post La Bakery firma il bis: battuta anche Forlimpopoli 81-72 appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T22:03:07+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "tr"
+      ],
+      "territory_codes": [
+        "TR"
+      ]
+    },
+    {
+      "title": "Chalobah e Ramon tornano giganti, Da Cunha è la guida dei lariani: le pagelle europee del Como dopo il Betis",
+      "url": "https://comozero.it/sport/chalobah-e-ramon-tornano-giganti-da-cunha-e-la-guida-dei-lariani-le-pagelle-europee-del-como-dopo-il-betis",
+      "summary": "Il Como risponde alle sconfitte contro Cremonese e Monza grazie ad una prestazione convincente in Spagna contro il Betis Siviglia. Alla Cartuja i lariani mancano l’appuntamento con il gol per la terza sfida consecutiva, ma mostrano coraggio, organizzazione difensiva e grande spirito e portano a casa uno 0-0 prezioso in ottica classifica (qui le parole […] L'articolo Chalobah e Ramon tornano giganti, Da Cunha è la guida dei lariani: le pagelle europee del Como dopo il Betis proviene da ComoZero .",
+      "published_at": "2026-12-09T21:43:29+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Fabregas dopo il Betis: “Orgoglioso di tutti, gara durissima. E sulle trasferte in Spagna vi dico una cosa…”",
+      "url": "https://comozero.it/sport/fabregas-il-betis-orgoglioso-di-tutti-gara-durissima-e-sulle-trasferte-in-spagna-vi-dico-una-cosa",
+      "summary": "Il Como conquista un punto sul campo del Betis ed è ufficialmente qualificato ai playoff di Champions League. I lariani cambiano modulo ed interpreti, ma escono indenni dalla scomodissima trasferta di Siviglia. Per il sogno qualificazione diretta agli ottavi bisogna guardare a gennaio e aspettare le super sfide con Psg e Barcellona. Ecco il commento […] L'articolo Fabregas dopo il Betis: “Orgoglioso di tutti, gara durissima. E sulle trasferte in Spagna vi dico una cosa…” proviene da ComoZero .",
+      "published_at": "2026-12-09T20:32:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Le pagelle di Mario Molteni del Como a Siviglia: voti alti per tutti e Nico ancora il migliore della serata",
+      "url": "https://www.ciaocomo.it/2026/12/09/le-pagelle-di-mario-molteni-del-como-a-siviglia-voti-alti-per-tutti-e-nico-ancora-il-migliore-della-serata/350015",
+      "summary": "The post Le pagelle di Mario Molteni del Como a Siviglia: voti alti per tutti e Nico ancora il migliore della serata appeared first on CiaoComo .",
+      "published_at": "2026-12-09T20:22:27+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Vigili del Fuoco volontari: “291 mila euro alla provincia di Como per nuovi mezzi, attrezzature e interventi nelle sedi”",
+      "url": "https://comozero.it/attualita/vigili-del-fuoco-volontari-291-mila-euro-alla-provincia-di-como-per-nuovi-mezzi-attrezzature-e-interventi-nelle-sedi",
+      "summary": "Ammontano a 291.343,31 euro i contributi destinati alla Provincia di Como nell’ambito del bando di Regione Lombardia a sostegno dei Vigili del Fuoco Volontari. Le risorse rientrano nello stanziamento regionale di oltre 2 milioni di euro che ha permesso di finanziare complessivamente 56 progetti in undici province lombarde, con l’obiettivo di consolidare la capacità operativa […] L'articolo Vigili del Fuoco volontari: “291 mila euro alla provincia di Como per nuovi mezzi, attrezzature e interventi nelle sedi” proviene da ComoZero .",
+      "published_at": "2026-12-09T20:18:05+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dall’AI nei frutteti al riciclo tessile: 5 nuove startup rivoluzionarie entrano in ComoNext",
+      "url": "https://comozero.it/attualita/dallai-nei-frutteti-al-riciclo-tessile-5-nuove-startup-rivoluzionarie-entrano-in-comonext",
+      "summary": "Dall’intelligenza artificiale applicata ai frutteti e ai cantieri fino al recupero degli scarti tessili e agli avatar interattivi per i musei. Sono cinque le nuove realtà ad alto contenuto tecnologico selezionate nell’ambito del bando “Dall’Idea all’Impresa – Bando Incubatore d’Impresa 2026“, promosso dalla Camera di Commercio di Como-Lecco insieme a ComoNExT – Innovation Hub. I […] L'articolo Dall’AI nei frutteti al riciclo tessile: 5 nuove startup rivoluzionarie entrano in ComoNext proviene da ComoZero .",
+      "published_at": "2026-12-09T20:11:36+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "lc"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC"
+      ]
+    },
+    {
+      "title": "Un Como formato Champions: pari d’oro (0-0) in casa del Real Betis e sogno ottavi sempre vivo per i ragazzi di Cesc",
+      "url": "https://www.ciaocomo.it/2026/12/09/real-betis-como-segui-con-noi-la-diretta-da-siviglia-stadio-la-cartuja/349956",
+      "summary": "Buona partita degli azzurri, quasi mai in affanno. Tre pali dei padroni di casa, clamoroso quello nel finale del primo tempo. Nella ripresa occasionissima sui piedi di Smolcic: non va, peccato. The post Un Como formato Champions: pari d’oro (0-0) in casa del Real Betis e sogno ottavi sempre vivo per i ragazzi di Cesc appeared first on CiaoComo .",
+      "published_at": "2026-12-09T17:40:16+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il Betis sbatte sul palo: punto importante conquistato dal Como in Spagna",
+      "url": "https://comozero.it/sport/betis-siviglia-como-la-cronaca-della-partita-di-champions-in-diretta",
+      "summary": "BETIS SIVIGLIA-COMO 0-0 Il Como resiste agli assalti del Betis e guadagna un punto prezioso nella corsa agli ottavi di finale: alla Cartuja finisce 0-0. Fabregas (qui il commento post partita) si presenta con una formazione rimaneggiata e con un modulo mai usato in stagione, ma, nonostante ciò, i lariani rispondono colpo su colpo agli […] L'articolo Il Betis sbatte sul palo: punto importante conquistato dal Como in Spagna proviene da ComoZero .",
+      "published_at": "2026-12-09T17:01:24+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Carburante troppo caro, arrivano altri 10 milioni di euro per il Tpl (1 milione a Como)",
+      "url": "https://comozero.it/attualita/carburante-troppo-caro-arrivano-altri-10-milioni-di-euro-per-il-tpl-1-milione-a-como",
+      "summary": "Arrivano altri 10 milioni di euro per sostenere il trasporto pubblico locale (Tpl) lombardo, messo sotto pressione dal rincaro dei carburanti registrato nel 2026. Lo stabilisce una delibera approvata dalla Giunta regionale su proposta dell’assessore ai Trasporti e Mobilità sostenibile, Franco Lucente. Il provvedimento integra le risorse statali e regionali già assegnate lo scorso 23 […] L'articolo Carburante troppo caro, arrivano altri 10 milioni di euro per il Tpl (1 milione a Como) proviene da ComoZero .",
+      "published_at": "2026-12-09T15:58:42+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Raffini stende il Cjarlins Muzane, Piacenza in semifinale di Coppa Italia (0-1)",
       "url": "https://www.piacenzasera.it/2026/12/oggi-piace-in-coppa-contro-il-cjarlins-muzane-in-palio-la-semifinale-di-coppa/674194",
-      "summary": "Si gioca in gara unica, in caso di parità al termine dei tempi regolamentari si procederà direttamente ai calci di rigore The post Cjarlins Muzane e Piacenza in campo: senza reti il primo tempo (0-0) DIRETTA appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T14:20:37+00:00",
+      "summary": "I biancorossi si giocheranno ora l’accesso in finale contro la Pro Patria, che ha battuto 2-1 il Valenzana Mado (andata il 20 gennaio, ritorno il 3 febbraio) The post Raffini stende il Cjarlins Muzane, Piacenza in semifinale di Coppa Italia (0-1) appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T15:40:37+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -42,10 +170,24 @@
       ]
     },
     {
-      "title": "Start up, imprenditoria giovanile e intelligenza artificiale, incontro all’Hub Rete Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/start-up-imprenditoria-giovanile-e-intelligenza-artificiale-incontro-allhub-rete-piacenza/674261",
-      "summary": "Un evento gratuito, rivolto alla fascia tra i 16 e i 35 anni, rivolto alla fascia tra i 16 e i 35 anni The post Start up, imprenditoria giovanile e intelligenza artificiale, incontro all’Hub Rete Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T14:16:50+00:00",
+      "title": "Il cardinale Cantoni agli imprenditori comaschi: “Siate una minoranza profetica di pace”",
+      "url": "https://comozero.it/attualita/il-cardinale-cantoni-agli-imprenditore-comaschi-siate-una-minoranza-profetica-di-pace",
+      "summary": "Nella sede dell’Associazione Cometa di Como si è svolta la conviviale organizzata congiuntamente da UCID Sezione di Como e Rotary Club Como. L’incontro ha visto l’intervento di Sua Eminenza il Cardinal Oscar Cantoni, Vescovo di Como, che ha offerto una profonda riflessione intitolata “Lupi o agnelli? Il Vangelo disarmante della pace”. La serata è stata […] L'articolo Il cardinale Cantoni agli imprenditori comaschi: “Siate una minoranza profetica di pace” proviene da ComoZero .",
+      "published_at": "2026-12-09T15:36:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Fermare l’espansione logistica” La posizione del Movimento 5 Stelle",
+      "url": "https://www.piacenzasera.it/2026/12/fermare-lespansione-logistica-la-posizione-del-movimento-5-stelle/674294",
+      "summary": "E' la posizione del Movimento 5 Stelle di Piacenza sulla logistica, al centro di alcune sedute del consiglio comunale in queste settimane The post “Fermare l’espansione logistica” La posizione del Movimento 5 Stelle appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T15:29:07+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -56,10 +198,10 @@
       ]
     },
     {
-      "title": "Smog, confermate a Piacenza le misure emergenziali con il blocco esteso ai Diesel Euro 5",
-      "url": "https://www.piacenzasera.it/2026/12/smog-confermate-a-piacenza-le-misure-emergenziali-con-il-blocco-esteso-ai-diesel-euro-5/674257",
-      "summary": "Resterà in atto il divieto di circolazione esteso ai mezzi Diesel di categoria Euro 5 The post Smog, confermate a Piacenza le misure emergenziali con il blocco esteso ai Diesel Euro 5 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T14:05:58+00:00",
+      "title": "Natale in Musica a Palazzo Gotico con lo Spirit Gospel Choir",
+      "url": "https://www.piacenzasera.it/2026/12/natale-in-musica-a-palazzo-gotico-con-lo-spirit-gospel-choir/674282",
+      "summary": "Il 16 dicembre l'appuntamento promosso dal Comune di Piacenza con la collaborazione di Confapi e del Piacenza Jazz Club The post Natale in Musica a Palazzo Gotico con lo Spirit Gospel Choir appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T15:14:43+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -67,6 +209,76 @@
       ],
       "territory_codes": [
         "PC"
+      ]
+    },
+    {
+      "title": "Dopo sei anni torna a Piacenza Expo il 57° Campionato italiano di Ornitologia",
+      "url": "https://www.piacenzasera.it/2026/12/dopo-sei-anni-torna-a-piacenza-expo-il-57-campionato-italiano-di-ornitologia/674284",
+      "summary": "Il covid aveva interrotto una tradizione per Piacenza Expo: ora torna dopo un lungo stop il Campionato italiano di Ornitologico The post Dopo sei anni torna a Piacenza Expo il 57° Campionato italiano di Ornitologia appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T15:04:25+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Con “Deserti” i detenuti delle Novate rileggono Brecht",
+      "url": "https://www.piacenzasera.it/2026/12/con-deserti-i-detenuti-delle-novate-rileggono-brecht/674275",
+      "summary": "Lo spettacolo, in programma mercoledì 16 dicembre, è il culmine del percorso del Centro Artistico nel carcere di Piacenza, con un gruppo di 20 persone detenute, in collaborazione con il Gruppo Teatrale Quarta Parete Aps The post Con “Deserti” i detenuti delle Novate rileggono Brecht appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T14:53:57+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Il Panathlon di Como sceglie Manuel come esempio di studente modello ed atleta di valore: a lui il premio giovani",
+      "url": "https://www.ciaocomo.it/2026/12/09/il-panathlon-sceglie-manuel-come-esempio-di-studente-modello-ed-atleta-di-valore-a-lui-il-premio-giovani/350021",
+      "summary": "Il ragazzo ha 18 anni, è di Uggiate e tutti i giorni va a Legnano ad allenarsi grazie ai genitori. Le sue parole:\"Lo sport ti regala emozioni uniche e ti insegna ad organizzarti bene\" The post Il Panathlon di Como sceglie Manuel come esempio di studente modello ed atleta di valore: a lui il premio giovani appeared first on CiaoComo .",
+      "published_at": "2026-12-09T14:48:14+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Torneo KVL 2026 a Modena, tutti i piazzamenti delle giovanili Gas Sales",
+      "url": "https://www.piacenzasera.it/2026/12/torneo-kvl-2026-a-modena-tutti-i-piazzamenti-delle-giovanili-gas-sales/674265",
+      "summary": "The post Torneo KVL 2026 a Modena, tutti i piazzamenti delle giovanili Gas Sales appeared first on piacenzasera.it .",
+      "published_at": "2026-12-09T14:34:05+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mo"
+      ],
+      "territory_codes": [
+        "MO"
+      ]
+    },
+    {
+      "title": "Sentiero dei Sogni: ultimo appuntamento dell’anno",
+      "url": "https://www.ciaocomo.it/2026/12/09/sentiero-dei-sogni-ultimo-appuntamento-dellanno/349954",
+      "summary": "Domenica l'associazione Sentiero dei Sogni in Sala Bianca del Teatro Sociale di Como per la premiazione del concorso Wiki Loves Lake Como e per presentare i progetti 2027 The post Sentiero dei Sogni: ultimo appuntamento dell’anno appeared first on CiaoComo .",
+      "published_at": "2026-12-09T14:30:38+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -98,20 +310,6 @@
       ]
     },
     {
-      "title": "City Tour a Piacenza nel segno di Santa Lucia",
-      "url": "https://www.piacenzasera.it/2026/12/city-tour-a-piacenza-nel-segno-di-santa-lucia/674256",
-      "summary": "Il 13 dicembre a Piacenza, con partenza alle 15 The post City Tour a Piacenza nel segno di Santa Lucia appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T13:30:02+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Gli hotel lombardi diventano spazi d’arte: accordo tra Regione e Federalberghi per valorizzare i giovani talenti",
       "url": "https://www.ciaocomo.it/2026/12/09/gli-hotel-lombardi-diventano-spazi-darte-accordo-tra-regione-e-federalberghi-per-valorizzare-i-giovani-talenti/349921",
       "summary": "Il protocollo triennale punta a promuovere il turismo culturale anche nei piccoli Comuni. Nel Comasco sono già diverse le strutture ricettive impegnate in iniziative artistiche e culturali The post Gli hotel lombardi diventano spazi d’arte: accordo tra Regione e Federalberghi per valorizzare i giovani talenti appeared first on CiaoComo .",
@@ -140,20 +338,6 @@
       ]
     },
     {
-      "title": "La protesta Coldiretti a Bruxelles contro la proteina “artificiale”, anche da Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/la-protesta-coldiretti-a-bruxelles-contro-la-proteina-artificiale-anche-da-piacenza/674237",
-      "summary": "Sarà presente una nutrita delegazione di Coldiretti Piacenza con tanti giovani agricoltori, guidati dal direttore Roberto Gallizioli The post La protesta Coldiretti a Bruxelles contro la proteina “artificiale”, anche da Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T11:47:12+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, La Stecca accende il Natale in piazza Duomo: regali, dolci e una splendida causa da sostenere",
       "url": "https://comozero.it/solidarieta-e-sociale/como-la-stecca-accende-il-natale-in-piazza-duomo-regali-dolci-e-una-splendida-causa-da-sostenere",
       "summary": "Un filo può diventare una coperta, un piccolo dono, la pagina di un libro da esplorare con le dita. Cambiano le forme, resta il gesto: dedicare tempo e cura a qualcuno che ancora non conosciamo. Fedele al suo motto “Ul ben par ul ben”, sabato 12 e domenica 13 dicembre, dalle 10 alle 18.30, La […] L'articolo Como, La Stecca accende il Natale in piazza Duomo: regali, dolci e una splendida causa da sostenere proviene da ComoZero .",
@@ -165,20 +349,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Novedrate, la magia della neve nella XXXIII Mostra Presepi e Diorami",
-      "url": "https://www.ciaocomo.it/2026/12/09/novedrate-la-magia-della-neve-nella-xxxiii-mostra-presepi-e-diorami/349903",
-      "summary": "A Villa Casana un percorso espositivo dedicato alla Natività nei paesaggi innevati, che riprende e sviluppa un progetto artistico presentato dieci anni fa al convegno internazionale di Bergamo The post Novedrate, la magia della neve nella XXXIII Mostra Presepi e Diorami appeared first on CiaoComo .",
-      "published_at": "2026-12-09T11:41:24+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "bg"
-      ],
-      "territory_codes": [
-        "BG"
       ]
     },
     {
@@ -210,20 +380,6 @@
       ]
     },
     {
-      "title": "Cinema, social e patriarcato: a Como un incontro sulla rappresentazione delle donne",
-      "url": "https://www.ciaocomo.it/2026/12/09/cinema-social-e-patriarcato-a-como-un-incontro-sulla-rappresentazione-delle-donne/349885",
-      "summary": "Alla Cascina Massee di Albate un appuntamento promosso dal Coordinamento Donne Democratiche di Como per indagare il ruolo delle immagini nella costruzione degli stereotipi di genere The post Cinema, social e patriarcato: a Como un incontro sulla rappresentazione delle donne appeared first on CiaoComo .",
-      "published_at": "2026-12-09T10:30:18+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo",
       "url": "https://comozero.it/attualita/lo-sappiamo-che-vi-piace-tantissimo-ecco-il-calendario-2027-di-comozero-firmato-dal-grande-carlo-pozzoni-e-un-regalo-dove-trovarlo",
       "summary": "Dal fascino del Lago di Como agli scorci dei laghi minori, un viaggio fotografico attraverso i luoghi più suggestivi del nostro territorio. Anche quest’anno ComoZero regala ai suoi lettori il tradizionale calendario con le fotografie d’autore di Carlo Pozzoni. Ci sono luoghi che abbiamo davanti agli occhi ogni giorno, eppure riescono ancora a sorprenderci. Basta […] L'articolo Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo proviene da ComoZero .",
@@ -242,118 +398,6 @@
       "url": "https://comozero.it/attualita/como-altri-11-cestini-intelligenti-ad-energia-solare-per-lemergenza-rifiuti-da-passeggio",
       "summary": "Il Comune di Como corre ai ripari contro il fenomeno dei cestini strabordanti, una criticità sempre più evidente negli ultimi anni a causa dell’aumento dei flussi turistici e dei conseguenti “rifiuti da passeggio”, soprattutto nella città murata e nelle aree a maggiore vocazione ricettiva. I nuovi dispositivi, modello Citysolarbin da 240 litri, saranno forniti e […] L'articolo Como, altri 11 cestini “intelligenti” ad energia solare per l’emergenza rifiuti da passeggio proviene da ComoZero .",
       "published_at": "2026-12-09T10:01:46+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il suono di uno Stradivari alla Casa della Musica di Como, in concerto Mihail Ion e Tommaso Ronchi",
-      "url": "https://www.ciaocomo.it/2026/12/09/il-suono-di-uno-stradivari-alla-casa-della-musica-di-como-in-concerto-mihail-ion-e-tommaso-ronchi/349848",
-      "summary": "Due giovani talenti della musica da camera per un appuntamento dedicato alle grandi sonate di Brahms e Franck e al virtuosismo del compositore armeno Baghdasaryan The post Il suono di uno Stradivari alla Casa della Musica di Como, in concerto Mihail Ion e Tommaso Ronchi appeared first on CiaoComo .",
-      "published_at": "2026-12-09T10:00:10+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Migrazioni e comunità accoglienti, alla Villa del Grumello il confronto europeo sul ruolo del Terzo settore",
-      "url": "https://www.ciaocomo.it/2026/12/09/migrazioni-e-comunita-accoglienti-alla-villa-del-grumello-il-confronto-europeo-sul-ruolo-del-terzo-settore/349822",
-      "summary": "Due appuntamenti aperti alla cittadinanza per coinvolgere le realtà del territorio comasco e ricordare l’impegno di Marta Pezzati The post Migrazioni e comunità accoglienti, alla Villa del Grumello il confronto europeo sul ruolo del Terzo settore appeared first on CiaoComo .",
-      "published_at": "2026-12-09T09:30:14+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dai quartieri più periferici alla passeggiata, sempre al lavoro i volontari di “Per Como Pulita”",
-      "url": "https://comozero.it/attualita/dai-quartieri-piu-periferici-alla-passeggiata-sempre-al-lavoro-i-volontari-di-per-como-pulita-2",
-      "summary": "Il lavoro instancabile per ripulire e abbellire la città di Como, messo in campo dai volontari dell’Associazione “Per Como Pulita” ha “colpito” anche in questo fine settimana. Ad essere ripuliti, sistemati, riverniciati e aggiustati sono stati il Centro civico di piazza Martignoni, angoli di Camnago Volta, la passeggiata di Villa Geno e diversi altri punti. […] L'articolo Dai quartieri più periferici alla passeggiata, sempre al lavoro i volontari di “Per Como Pulita” proviene da ComoZero .",
-      "published_at": "2026-12-09T08:40:41+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dal cappone ripieno ai pizzoccheri: Natale e Capodanno da gustare al Crotto Civiglio con musica dal vivo",
-      "url": "https://comozero.it/pubbliredazionale/dal-cappone-ripieno-ai-pizzoccheri-natale-e-capodanno-da-gustare-al-crotto-civiglio-con-musica-dal-vivo",
-      "summary": "Salire verso Civiglio, lasciandosi alle spalle il ritmo frenetico della città, significa ritrovare quel senso di calore, quiete e tradizione che rende davvero speciali le feste. A due passi da Como, ma immerso nel verde e nel silenzio, il Crotto Civiglio rinnova infatti anche per il 2026 il suo invito per Natale e Capodanno, firmando […] L'articolo Dal cappone ripieno ai pizzoccheri: Natale e Capodanno da gustare al Crotto Civiglio con musica dal vivo proviene da ComoZero .",
-      "published_at": "2026-12-08T23:37:16+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
-      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
-      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
-      "published_at": "2026-12-08T23:07:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A due passi da Como, il Natale si vive in accappatoio: tra piscine calde, rituali spettacolari e un Capodanno da sogno",
-      "url": "https://comozero.it/pubbliredazionale/a-due-passi-da-como-il-natale-si-vive-in-accappatoio-tra-piscine-calde-rituali-spettacolari-e-un-capodanno-da-sogno",
-      "summary": "A Monticello The Entertainment SPA le feste si accendono di emozioni: dalla nuova Banja Russa ai rituali sensoriali, tra massaggi avvolgenti, golose pause e un Capodanno fuori dagli schemi. Dimenticate il freddo, il traffico e la corsa ai regali. Immaginate di immergervi nell’acqua calda, circondati dal vapore e dal profumo delle essenze naturali. Nessuna fretta, […] L'articolo A due passi da Como, il Natale si vive in accappatoio: tra piscine calde, rituali spettacolari e un Capodanno da sogno proviene da ComoZero .",
-      "published_at": "2026-12-08T23:03:02+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La cucina brilla nel cuore di Como: serata stellata con Giacomo Devoto al Méditerranée",
-      "url": "https://comozero.it/pubbliredazionale/la-cucina-brilla-nel-cuore-di-como-serata-stellata-con-giacomo-devoto-al-mediterranee",
-      "summary": "L’atmosfera delle feste si accende di alta cucina nel cuore del centro storico comasco. Dopo il successo degli appuntamenti precedenti, lunedì 21 dicembre alle ore 21, il ristorante Méditerranée di piazza Volta torna ad aprire le porte all’eccellenza gastronomica ospitando nuovamente lo chef Giacomo Devoto per un evento speciale, “Natale Stellato”. Protagonista della serata sarà, […] L'articolo La cucina brilla nel cuore di Como: serata stellata con Giacomo Devoto al Méditerranée proviene da ComoZero .",
-      "published_at": "2026-12-08T23:01:17+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, la storica società di basket contro Rapinese: “Non ci definiamo più ‘squadra della vostra città’, ecco perché”",
-      "url": "https://comozero.it/attualita/como-la-storica-societa-di-basket-contro-rapinese-non-ci-definiamo-piu-squadra-della-vostra-citta-ecco-perche",
-      "summary": "Clamorosa decisione della storica società di pallacanestro Basket Como 1956. Al culmine di anni di tensioni con il sindaco Alessandro Rapinese – ultima in ordine di tempo la diserzione della Festa dello Sport organizzata dal Comune di Como lo scorso sabato 21 novembre al Teatro Sociale – oggi il presidente Luciano Mastrapasqua ha tolto la […] L'articolo Como, la storica società di basket contro Rapinese: “Non ci definiamo più ‘squadra della vostra città’, ecco perché” proviene da ComoZero .",
-      "published_at": "2026-12-08T21:52:32+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
