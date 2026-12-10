@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-10T05:42:53.539925+00:00",
+  "generated_at": "2026-12-10T22:36:49.405542+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 8,
+      "inserted": 8,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -28,24 +28,130 @@
   ],
   "articles": [
     {
-      "title": "La Bakery firma il bis: battuta anche Forlimpopoli 81-72",
-      "url": "https://www.piacenzasera.it/2026/12/la-bakery-firma-il-bis-battuta-anche-forlimpopoli-81-72/674342",
-      "summary": "Nuova vittoria, nel turno infrasettimanale, per i biancorossi dopo la lunga trasferta a Terni The post La Bakery firma il bis: battuta anche Forlimpopoli 81-72 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T22:03:07+00:00",
+      "title": "Como, capanno in fiamme a un passo dal centro sportivo Gigi Meroni: arrivano i Vigili del Fuoco",
+      "url": "https://comozero.it/attualita/como-capanno-in-fiamme-a-un-passo-dal-centro-sportivo-gigi-meroni-arrivano-i-vigili-del-fuoco",
+      "summary": "Capanno in fiamme a un passo dal centro sportivo di Albate Gigi Meroni. Sta succedendo in questi minuti, sul posto i Vigili del Fuoco con squadre e mezzi. Dopo lo spegnimento saranno chiarite le cause. Aggiornamenti in corso. L'articolo Como, capanno in fiamme a un passo dal centro sportivo Gigi Meroni: arrivano i Vigili del Fuoco proviene da ComoZero .",
+      "published_at": "2026-12-10T21:30:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "E’ un comasco totalmente rock il primo grembiule bianco di MasterChef Italia 2026: “Ho fatto incetta di faraone in tutta la provincia”",
+      "url": "https://comozero.it/cinque-sensi/e-un-comasco-totalmente-rock-il-primo-grembiule-bianco-di-masterchef-italia-2026-ho-fatto-incetta-di-faraone-in-tutta-la-provincia",
+      "summary": "[Foto e video dal profilo Fb MasterChef Italia] Anima rock e cuore dolcissimo. E’ un comasco di Veniano, Marco, il primo concorrente ufficiale di Masterchef Italia edizione 2026-27. Regole nuove in questa edizione e così il lariano è entrato direttamente nel parterre dei concorrenti della Masterclass. A supportarlo gli amici della band di cui è […] L'articolo E’ un comasco totalmente rock il primo grembiule bianco di MasterChef Italia 2026: “Ho fatto incetta di faraone in tutta la provincia” proviene da ComoZero .",
+      "published_at": "2026-12-10T20:52:42+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Insanabile dissenso” A Como e al vertice in Lombardia il Partito di Marattin perde i pezzi, raffica di dimissioni",
+      "url": "https://comozero.it/politica/insanabile-dissenso-a-como-e-al-vertice-in-lombardia-il-partito-di-marattin-perde-i-pezzi-raffica-di-dimissioni",
+      "summary": "Perde abbondantemente i pezzi il Partito Liberaldemocratico in Lombardia e a Como. La formazione guidata a livello nazionale dal deputato (ex renziano) Luigi Marattin registra in queste ore pesanti addii a livello regionale e lariano. Con un messaggio identico affidato ai social hanno infatti detto addio al partito il segretario lombardo, Alberto Pilotto, eletto alla […] L'articolo “Insanabile dissenso” A Como e al vertice in Lombardia il Partito di Marattin perde i pezzi, raffica di dimissioni proviene da ComoZero .",
+      "published_at": "2026-12-10T20:31:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Tutte le eccellenze sportive del territorio, la premiazione al Carmine",
+      "url": "https://www.piacenzasera.it/2026/12/al-carmine-la-premiazione-delle-eccellenze-sportive-del-territorio/674514",
+      "summary": "Premiati gli atleti dall'Amministrazione comunale, a nome di tutta la comunità piacentina, per i risultati conseguiti nella stagione 2025-2026 The post Tutte le eccellenze sportive del territorio, la premiazione al Carmine appeared first on piacenzasera.it .",
+      "published_at": "2026-12-10T19:28:57+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
-        "tr"
+        "piacenza"
       ],
       "territory_codes": [
-        "TR"
+        "PC"
       ]
     },
     {
-      "title": "Chalobah e Ramon tornano giganti, Da Cunha è la guida dei lariani: le pagelle europee del Como dopo il Betis",
-      "url": "https://comozero.it/sport/chalobah-e-ramon-tornano-giganti-da-cunha-e-la-guida-dei-lariani-le-pagelle-europee-del-como-dopo-il-betis",
-      "summary": "Il Como risponde alle sconfitte contro Cremonese e Monza grazie ad una prestazione convincente in Spagna contro il Betis Siviglia. Alla Cartuja i lariani mancano l’appuntamento con il gol per la terza sfida consecutiva, ma mostrano coraggio, organizzazione difensiva e grande spirito e portano a casa uno 0-0 prezioso in ottica classifica (qui le parole […] L'articolo Chalobah e Ramon tornano giganti, Da Cunha è la guida dei lariani: le pagelle europee del Como dopo il Betis proviene da ComoZero .",
-      "published_at": "2026-12-09T21:43:29+00:00",
+      "title": "Como è la seconda città più verde d’Italia: il 75,3% della superficie abitata è coperto da vegetazione (tra pubblico e privato)",
+      "url": "https://comozero.it/attualita/como-e-la-seconda-citta-piu-verde-ditalia-il-753-della-superficie-abitata-e-coperto-da-vegetazione-tra-pubblico-e-privato",
+      "summary": "Solo Lucca fa meglio del capoluogo lariano nella prima classifica nazionale dell’Osservatorio Piantando, realizzata analizzando otto anni di immagini satellitari. Como precede Varese, terza con il 73,7%. Como è la seconda città più verde d’Italia. Il 75,3% della superficie del suo territorio abitato è infatti coperto da vegetazione: un risultato che colloca il capoluogo lariano […] L'articolo Como è la seconda città più verde d’Italia: il 75,3% della superficie abitata è coperto da vegetazione (tra pubblico e privato) proviene da ComoZero .",
+      "published_at": "2026-12-10T17:29:07+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "lu",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "LU",
+        "VA"
+      ]
+    },
+    {
+      "title": "Blitz anti-droga dei carabinieri nei boschi di Fino Mornasco: arrestato un 41enne con sostanze stupefacenti",
+      "url": "https://www.ciaocomo.it/2026/12/10/blitz-anti-droga-dei-carabinieri-nei-boschi-di-fino-mornasco-arrestato-un-41enne-con-sostanze-stupefacenti/350088",
+      "summary": "I militari hanno notato movimenti sospetti nella zona e, proseguendo l’osservazione, hanno notato proprio l'uomo effettuare degli scambi con due persone: intervento e il suo fermo. The post Blitz anti-droga dei carabinieri nei boschi di Fino Mornasco: arrestato un 41enne con sostanze stupefacenti appeared first on CiaoComo .",
+      "published_at": "2026-12-10T16:52:46+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "fm"
+      ],
+      "territory_codes": [
+        "FM"
+      ]
+    },
+    {
+      "title": "“Con Rapinese un’epoca buia di Como, Cosenza sarà l’opposto. No alla Ticosa come parcheggio da autogrill”",
+      "url": "https://comozero.it/politica/con-rapinese-unepoca-buia-di-como-cosenza-sara-lopposto-no-alla-ticosa-come-parcheggio-da-autogrill",
+      "summary": "Daniele Valsecchi ha diversi motivi di soddisfazione: il centrosinistra comasco è interamente riunito da mesi allo stesso tavolo, le frizioni sono state ridotte al minimo sindacale e la coalizione ha già il candidato sindaco in vista delle elezioni comunali di primavera. Non male come inizio di campagna elettorale, per il segretario del Pd di Como. […] L'articolo “Con Rapinese un’epoca buia di Como, Cosenza sarà l’opposto. No alla Ticosa come parcheggio da autogrill” proviene da ComoZero .",
+      "published_at": "2026-12-10T16:47:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "“Mozart in Law”, alla Pinacoteca di Como il genio musicale incontra il diritto",
+      "url": "https://www.ciaocomo.it/2026/12/10/mozart-in-law-alla-pinacoteca-di-como-il-genio-musicale-incontra-il-diritto/349896",
+      "summary": "La sessione conclusiva del convegno internazionale promosso dalle Università dell’Insubria e di Torino indaga l’eredità culturale del compositore e le trasformazioni della società europea al tempo dei Lumi The post “Mozart in Law”, alla Pinacoteca di Como il genio musicale incontra il diritto appeared first on CiaoComo .",
+      "published_at": "2026-12-10T16:00:37+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "to"
+      ],
+      "territory_codes": [
+        "CO",
+        "TO"
+      ]
+    },
+    {
+      "title": "Provincia di Como, 79enne investita da un’auto: scatta il codice rosso",
+      "url": "https://comozero.it/attualita/provincia-di-como-79enne-investita-da-unauto-scatta-il-codice-rosso",
+      "summary": "Brutto incidente questo pomeriggio a Grandola ed Uniti in via al Roccolo. Poco prime delle 15.30 un pedone è stato investito da un auto. A subire le consegue peggiori una donna di 79 anni che ha subito un trauma cranico e contusioni a volto e cranio. In codice rosso è stata trasportata all’ospedale San Gerardo […] L'articolo Provincia di Como, 79enne investita da un’auto: scatta il codice rosso proviene da ComoZero .",
+      "published_at": "2026-12-10T16:00:17+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -56,24 +162,42 @@
       ]
     },
     {
-      "title": "Fabregas dopo il Betis: “Orgoglioso di tutti, gara durissima. E sulle trasferte in Spagna vi dico una cosa…”",
-      "url": "https://comozero.it/sport/fabregas-il-betis-orgoglioso-di-tutti-gara-durissima-e-sulle-trasferte-in-spagna-vi-dico-una-cosa",
-      "summary": "Il Como conquista un punto sul campo del Betis ed è ufficialmente qualificato ai playoff di Champions League. I lariani cambiano modulo ed interpreti, ma escono indenni dalla scomodissima trasferta di Siviglia. Per il sogno qualificazione diretta agli ottavi bisogna guardare a gennaio e aspettare le super sfide con Psg e Barcellona. Ecco il commento […] L'articolo Fabregas dopo il Betis: “Orgoglioso di tutti, gara durissima. E sulle trasferte in Spagna vi dico una cosa…” proviene da ComoZero .",
-      "published_at": "2026-12-09T20:32:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
+      "title": "L’orchestra Votto diretta da Jader Bignamini apre l’anno accademico del Nicolini",
+      "url": "https://www.piacenzasera.it/2026/12/lorchestra-votto-diretta-da-jader-bignamini-apre-lanno-accademico-del-nicolini/674461",
+      "summary": "Mercoledì 23 dicembre, alle ore 20 e 30, il Teatro Municipale ospiterà l’Orchestra Sinfonica “Antonino Votto” del Conservatorio di Piacenza The post L’orchestra Votto diretta da Jader Bignamini apre l’anno accademico del Nicolini appeared first on piacenzasera.it .",
+      "published_at": "2026-12-10T15:36:24+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
       "territory_ids": [
-        "como"
+        "piacenza"
       ],
       "territory_codes": [
-        "CO"
+        "PC"
       ]
     },
     {
-      "title": "Le pagelle di Mario Molteni del Como a Siviglia: voti alti per tutti e Nico ancora il migliore della serata",
-      "url": "https://www.ciaocomo.it/2026/12/09/le-pagelle-di-mario-molteni-del-como-a-siviglia-voti-alti-per-tutti-e-nico-ancora-il-migliore-della-serata/350015",
-      "summary": "The post Le pagelle di Mario Molteni del Como a Siviglia: voti alti per tutti e Nico ancora il migliore della serata appeared first on CiaoComo .",
-      "published_at": "2026-12-09T20:22:27+00:00",
+      "title": "Turismo, Visit Emilia diventa la destinazione sostenibile più estesa d’Europa",
+      "url": "https://www.piacenzasera.it/2026/12/turismo-visit-emilia-diventa-la-destinazione-sostenibile-piu-estesa-deuropa/674454",
+      "summary": "Consegnata la certificazione del Global Sustainable Tourism Council. Il territorio delle province di Parma, Piacenza e Reggio Emilia, 8.324 km² e 1,28 milioni di abitanti, forma la destinazione certificata più estesa d’Occidente. The post Turismo, Visit Emilia diventa la destinazione sostenibile più estesa d’Europa appeared first on piacenzasera.it .",
+      "published_at": "2026-12-10T15:20:26+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pr",
+        "piacenza",
+        "re"
+      ],
+      "territory_codes": [
+        "PR",
+        "PC",
+        "RE"
+      ]
+    },
+    {
+      "title": "Presepi lombardi, da Regione quasi 70 mila euro per sei progetti in provincia di Como",
+      "url": "https://www.ciaocomo.it/2026/12/10/presepi-lombardi-da-regione-quasi-70-mila-euro-per-sei-progetti-in-provincia-di-como/350077",
+      "summary": "Il Comasco ottiene finanziamenti per rappresentazioni viventi, mostre di arte presepistica e iniziative che coinvolgono scuole, oratori e volontari nella salvaguardia delle tradizioni natalizie The post Presepi lombardi, da Regione quasi 70 mila euro per sei progetti in provincia di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-10T15:00:12+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -84,10 +208,24 @@
       ]
     },
     {
-      "title": "Vigili del Fuoco volontari: “291 mila euro alla provincia di Como per nuovi mezzi, attrezzature e interventi nelle sedi”",
-      "url": "https://comozero.it/attualita/vigili-del-fuoco-volontari-291-mila-euro-alla-provincia-di-como-per-nuovi-mezzi-attrezzature-e-interventi-nelle-sedi",
-      "summary": "Ammontano a 291.343,31 euro i contributi destinati alla Provincia di Como nell’ambito del bando di Regione Lombardia a sostegno dei Vigili del Fuoco Volontari. Le risorse rientrano nello stanziamento regionale di oltre 2 milioni di euro che ha permesso di finanziare complessivamente 56 progetti in undici province lombarde, con l’obiettivo di consolidare la capacità operativa […] L'articolo Vigili del Fuoco volontari: “291 mila euro alla provincia di Como per nuovi mezzi, attrezzature e interventi nelle sedi” proviene da ComoZero .",
-      "published_at": "2026-12-09T20:18:05+00:00",
+      "title": "“Psa, quasi due milioni per la biosicurezza degli allevamenti: verificare attuazione degli interventi”",
+      "url": "https://www.piacenzasera.it/2026/12/psa-quasi-due-milioni-per-la-biosicurezza-degli-allevamenti-verificare-attuazione-degli-interventi/674452",
+      "summary": "Il consigliere regionale piacentino interviene in merito alle annunciate misure di contrasto alla peste suina africana The post “Psa, quasi due milioni per la biosicurezza degli allevamenti: verificare attuazione degli interventi” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-10T14:57:39+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, posti residenti: “Ztl, oggi domande doppie rispetto al disponibile. Ora come facciamo con le persone disabili? Serve risposta urgentissima”",
+      "url": "https://comozero.it/attualita/como-posti-residenti-ztl-oggi-domande-doppie-rispetto-al-disponibile-ora-come-facciamo-con-le-persone-disabili-serve-risposta-urgentissima",
+      "summary": "Sul tema dei posti auto assegnati ogni anno ai residenti arriva la segnalazione di due lettrici (con mail firmata) piuttosto arrabbiate. Ecco quanto scrivono: Questa mattina si è svolto il sorteggio dei posti auto residenti. Nella ASA (Area di Sosta Agevolata) ZTL le domande sono state oltre 150, cioè più del doppio di quelli disponibili. […] L'articolo Como, posti residenti: “Ztl, oggi domande doppie rispetto al disponibile. Ora come facciamo con le persone disabili? Serve risposta urgentissima” proviene da ComoZero .",
+      "published_at": "2026-12-10T14:47:22+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -98,10 +236,54 @@
       ]
     },
     {
-      "title": "Dall’AI nei frutteti al riciclo tessile: 5 nuove startup rivoluzionarie entrano in ComoNext",
-      "url": "https://comozero.it/attualita/dallai-nei-frutteti-al-riciclo-tessile-5-nuove-startup-rivoluzionarie-entrano-in-comonext",
-      "summary": "Dall’intelligenza artificiale applicata ai frutteti e ai cantieri fino al recupero degli scarti tessili e agli avatar interattivi per i musei. Sono cinque le nuove realtà ad alto contenuto tecnologico selezionate nell’ambito del bando “Dall’Idea all’Impresa – Bando Incubatore d’Impresa 2026“, promosso dalla Camera di Commercio di Como-Lecco insieme a ComoNExT – Innovation Hub. I […] L'articolo Dall’AI nei frutteti al riciclo tessile: 5 nuove startup rivoluzionarie entrano in ComoNext proviene da ComoZero .",
-      "published_at": "2026-12-09T20:11:36+00:00",
+      "title": "Coldiretti, agricoltori di Como e Lecco a Bruxelles per protestare contro le proteine artificiali",
+      "url": "https://www.ciaocomo.it/2026/12/10/coldiretti-agricoltori-di-como-e-lecco-a-bruxelles-per-protestare-contro-le-proteine-artificiali/350074",
+      "summary": "Nel mirino della mobilitazione il progetto della società finlandese Solar Foods. Trezzi e Salvadori chiedono alla Commissione europea di bloccare l’autorizzazione alla commercializzazione di Solein The post Coldiretti, agricoltori di Como e Lecco a Bruxelles per protestare contro le proteine artificiali appeared first on CiaoComo .",
+      "published_at": "2026-12-10T14:40:40+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "lc"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC"
+      ]
+    },
+    {
+      "title": "Como, omaggio a Giuseppe Sinigaglia a 110 anni dalla scomparsa",
+      "url": "https://www.ciaocomo.it/2026/12/10/como-omaggio-a-giuseppe-sinigaglia-a-110-anni-dalla-scomparsa/350068",
+      "summary": "In Sala Sacchi la prima assoluta del cortometraggio di animazione di Paolo Lipari, che racconta la vicenda umana e sportiva del campione comasco The post Como, omaggio a Giuseppe Sinigaglia a 110 anni dalla scomparsa appeared first on CiaoComo .",
+      "published_at": "2026-12-10T14:30:49+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Erba, Lo Snodo conquista il secondo posto e il Premio del pubblico al contest «Strike!»",
+      "url": "https://www.ciaocomo.it/2026/12/10/erba-lo-snodo-conquista-il-secondo-posto-e-il-premio-del-pubblico-al-contest-strike/350043",
+      "summary": "Con 166 voti, l’associazione erbese ha raccolto il 41,5% delle preferenze, portando sul palco di Trento la propria esperienza di partecipazione giovanile nata all’interno della stazione ferroviaria The post Erba, Lo Snodo conquista il secondo posto e il Premio del pubblico al contest «Strike!» appeared first on CiaoComo .",
+      "published_at": "2026-12-10T14:30:21+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "tn"
+      ],
+      "territory_codes": [
+        "TN"
+      ]
+    },
+    {
+      "title": "Como, 110 anni dalla morte di Giuseppe Sinigaglia: una storia monumentale diventa un corto animato firmato da Paolo Lipari",
+      "url": "https://comozero.it/attualita/como-110-anni-dalla-morte-di-giuseppe-sinigaglia-una-storia-monumentale-diventa-un-corto-animato-firmato-da-paolo-lipari",
+      "summary": "Il Comune di Como, insieme alla Camera di Commercio di Como e Lecco, in collaborazione con l’Ordine degli Architetti della Provincia di Como, il CONI e la Canottieri Lario, rende omaggio alla figura di Giuseppe Sinigaglia a 110 anni dalla sua scomparsa. Venerdì 11 dicembre, alle ore 18.00, presso la Sala Sacchi dell’ente camerale, verrà […] L'articolo Como, 110 anni dalla morte di Giuseppe Sinigaglia: una storia monumentale diventa un corto animato firmato da Paolo Lipari proviene da ComoZero .",
+      "published_at": "2026-12-10T13:55:33+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -114,10 +296,38 @@
       ]
     },
     {
-      "title": "Un Como formato Champions: pari d’oro (0-0) in casa del Real Betis e sogno ottavi sempre vivo per i ragazzi di Cesc",
-      "url": "https://www.ciaocomo.it/2026/12/09/real-betis-como-segui-con-noi-la-diretta-da-siviglia-stadio-la-cartuja/349956",
-      "summary": "Buona partita degli azzurri, quasi mai in affanno. Tre pali dei padroni di casa, clamoroso quello nel finale del primo tempo. Nella ripresa occasionissima sui piedi di Smolcic: non va, peccato. The post Un Como formato Champions: pari d’oro (0-0) in casa del Real Betis e sogno ottavi sempre vivo per i ragazzi di Cesc appeared first on CiaoComo .",
-      "published_at": "2026-12-09T17:40:16+00:00",
+      "title": "A Como la nuova area Luna Park, durissima accusa: “Un milione di euro per distruggere prati e alberi”",
+      "url": "https://comozero.it/attualita/a-como-la-nuova-area-luna-park-durissima-accusa-un-milione-di-euro-per-distruggere-prati-e-alberi",
+      "summary": "[Foto di copertina: Gmaps] Poche ore fa davamo conto della notizia: “Como, nuova area luna park e circhi da un milione nel quartiere sud: il Comune tira dritto, scelto il progettista“. Sul fronte politico ecco arrivare la prima, dura, replica al progetto dell’amministrazione Rapinese. E’ del Movimento Cinque Stelle: La notizia dell’ultimo progetto pensato da […] L'articolo A Como la nuova area Luna Park, durissima accusa: “Un milione di euro per distruggere prati e alberi” proviene da ComoZero .",
+      "published_at": "2026-12-10T13:30:44+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il colosso da 7.5 miliardi di euro apre il decimo super in provincia di Como: 1.500 metri quadri e 130 posti auto",
+      "url": "https://comozero.it/attualita/il-colosso-da-7-5-miliardi-di-euro-apre-il-decimo-super-in-provincia-di-como-1-500-metri-quadri-e-130-posti-auto",
+      "summary": "Nuovo supermercato Lidl in provincia di Como. È stato inaugurato questa mattina, 10 dicembre, il punto vendita di Lurago Marinone, in via Pirelli, all’angolo con via Como, all’interno del nuovo polo commerciale al confine con Veniano e a ridosso della direttrice Appiano-Mozzate. Alla cerimonia del taglio del nastro ha partecipato anche il sindaco Luigi Berlusconi. […] L'articolo Il colosso da 7.5 miliardi di euro apre il decimo super in provincia di Como: 1.500 metri quadri e 130 posti auto proviene da ComoZero .",
+      "published_at": "2026-12-10T13:19:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale in provincia, le iniziative sul territorio nel weekend",
+      "url": "https://www.ciaocomo.it/2026/12/10/natale-in-provincia-le-iniziative-sul-territorio-nel-weekend/349867",
+      "summary": "Piste del ghiaccio da tutte le parti, eventi collaterali sul territorio comasco. Leggete qui il dettaglio aggiornato The post Natale in provincia, le iniziative sul territorio nel weekend appeared first on CiaoComo .",
+      "published_at": "2026-12-10T13:00:55+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -128,10 +338,10 @@
       ]
     },
     {
-      "title": "Il Betis sbatte sul palo: punto importante conquistato dal Como in Spagna",
-      "url": "https://comozero.it/sport/betis-siviglia-como-la-cronaca-della-partita-di-champions-in-diretta",
-      "summary": "BETIS SIVIGLIA-COMO 0-0 Il Como resiste agli assalti del Betis e guadagna un punto prezioso nella corsa agli ottavi di finale: alla Cartuja finisce 0-0. Fabregas (qui il commento post partita) si presenta con una formazione rimaneggiata e con un modulo mai usato in stagione, ma, nonostante ciò, i lariani rispondono colpo su colpo agli […] L'articolo Il Betis sbatte sul palo: punto importante conquistato dal Como in Spagna proviene da ComoZero .",
-      "published_at": "2026-12-09T17:01:24+00:00",
+      "title": "Como, porta un giocattolo e vai al cinema gratis: la magia del Natale che regala sorrisi ai bambini in ospedale",
+      "url": "https://comozero.it/attualita/como-porta-un-giocattolo-e-vai-al-cinema-gratis-la-magia-del-natale-che-regala-sorrisi-ai-bambini-in-ospedale",
+      "summary": "Sabato 19 dicembre un pomeriggio speciale al Cinema Astra di Como: Confartigianato Imprese Como e ABIO Como Odv insieme per un Natale all’insegna del divertimento e della solidarietà Ci sono regali che valgono molto più di ciò che contengono. Un giocattolo, ad esempio, può trasformarsi in un sorriso, in un momento di spensieratezza, in una […] L'articolo Como, porta un giocattolo e vai al cinema gratis: la magia del Natale che regala sorrisi ai bambini in ospedale proviene da ComoZero .",
+      "published_at": "2026-12-10T12:13:29+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -142,268 +352,18 @@
       ]
     },
     {
-      "title": "Carburante troppo caro, arrivano altri 10 milioni di euro per il Tpl (1 milione a Como)",
-      "url": "https://comozero.it/attualita/carburante-troppo-caro-arrivano-altri-10-milioni-di-euro-per-il-tpl-1-milione-a-como",
-      "summary": "Arrivano altri 10 milioni di euro per sostenere il trasporto pubblico locale (Tpl) lombardo, messo sotto pressione dal rincaro dei carburanti registrato nel 2026. Lo stabilisce una delibera approvata dalla Giunta regionale su proposta dell’assessore ai Trasporti e Mobilità sostenibile, Franco Lucente. Il provvedimento integra le risorse statali e regionali già assegnate lo scorso 23 […] L'articolo Carburante troppo caro, arrivano altri 10 milioni di euro per il Tpl (1 milione a Como) proviene da ComoZero .",
-      "published_at": "2026-12-09T15:58:42+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Raffini stende il Cjarlins Muzane, Piacenza in semifinale di Coppa Italia (0-1)",
-      "url": "https://www.piacenzasera.it/2026/12/oggi-piace-in-coppa-contro-il-cjarlins-muzane-in-palio-la-semifinale-di-coppa/674194",
-      "summary": "I biancorossi si giocheranno ora l’accesso in finale contro la Pro Patria, che ha battuto 2-1 il Valenzana Mado (andata il 20 gennaio, ritorno il 3 febbraio) The post Raffini stende il Cjarlins Muzane, Piacenza in semifinale di Coppa Italia (0-1) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T15:40:37+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Il cardinale Cantoni agli imprenditori comaschi: “Siate una minoranza profetica di pace”",
-      "url": "https://comozero.it/attualita/il-cardinale-cantoni-agli-imprenditore-comaschi-siate-una-minoranza-profetica-di-pace",
-      "summary": "Nella sede dell’Associazione Cometa di Como si è svolta la conviviale organizzata congiuntamente da UCID Sezione di Como e Rotary Club Como. L’incontro ha visto l’intervento di Sua Eminenza il Cardinal Oscar Cantoni, Vescovo di Como, che ha offerto una profonda riflessione intitolata “Lupi o agnelli? Il Vangelo disarmante della pace”. La serata è stata […] L'articolo Il cardinale Cantoni agli imprenditori comaschi: “Siate una minoranza profetica di pace” proviene da ComoZero .",
-      "published_at": "2026-12-09T15:36:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Fermare l’espansione logistica” La posizione del Movimento 5 Stelle",
-      "url": "https://www.piacenzasera.it/2026/12/fermare-lespansione-logistica-la-posizione-del-movimento-5-stelle/674294",
-      "summary": "E' la posizione del Movimento 5 Stelle di Piacenza sulla logistica, al centro di alcune sedute del consiglio comunale in queste settimane The post “Fermare l’espansione logistica” La posizione del Movimento 5 Stelle appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T15:29:07+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Natale in Musica a Palazzo Gotico con lo Spirit Gospel Choir",
-      "url": "https://www.piacenzasera.it/2026/12/natale-in-musica-a-palazzo-gotico-con-lo-spirit-gospel-choir/674282",
-      "summary": "Il 16 dicembre l'appuntamento promosso dal Comune di Piacenza con la collaborazione di Confapi e del Piacenza Jazz Club The post Natale in Musica a Palazzo Gotico con lo Spirit Gospel Choir appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T15:14:43+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Dopo sei anni torna a Piacenza Expo il 57° Campionato italiano di Ornitologia",
-      "url": "https://www.piacenzasera.it/2026/12/dopo-sei-anni-torna-a-piacenza-expo-il-57-campionato-italiano-di-ornitologia/674284",
-      "summary": "Il covid aveva interrotto una tradizione per Piacenza Expo: ora torna dopo un lungo stop il Campionato italiano di Ornitologico The post Dopo sei anni torna a Piacenza Expo il 57° Campionato italiano di Ornitologia appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T15:04:25+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Con “Deserti” i detenuti delle Novate rileggono Brecht",
-      "url": "https://www.piacenzasera.it/2026/12/con-deserti-i-detenuti-delle-novate-rileggono-brecht/674275",
-      "summary": "Lo spettacolo, in programma mercoledì 16 dicembre, è il culmine del percorso del Centro Artistico nel carcere di Piacenza, con un gruppo di 20 persone detenute, in collaborazione con il Gruppo Teatrale Quarta Parete Aps The post Con “Deserti” i detenuti delle Novate rileggono Brecht appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T14:53:57+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Il Panathlon di Como sceglie Manuel come esempio di studente modello ed atleta di valore: a lui il premio giovani",
-      "url": "https://www.ciaocomo.it/2026/12/09/il-panathlon-sceglie-manuel-come-esempio-di-studente-modello-ed-atleta-di-valore-a-lui-il-premio-giovani/350021",
-      "summary": "Il ragazzo ha 18 anni, è di Uggiate e tutti i giorni va a Legnano ad allenarsi grazie ai genitori. Le sue parole:\"Lo sport ti regala emozioni uniche e ti insegna ad organizzarti bene\" The post Il Panathlon di Como sceglie Manuel come esempio di studente modello ed atleta di valore: a lui il premio giovani appeared first on CiaoComo .",
-      "published_at": "2026-12-09T14:48:14+00:00",
+      "title": "Como-Bologna, autobus gratuiti per i tifosi e cinque corse straordinarie dopo la conclusione della partita",
+      "url": "https://www.ciaocomo.it/2026/12/10/como-bologna-autobus-gratuiti-per-i-tifosi-e-cinque-corse-straordinarie-dopo-la-partita/350063",
+      "summary": "ASF Autolinee modifica gli orari delle linee urbane 1 e 6 per agevolare il deflusso degli spettatori. Sospeso il servizio Flex dalle 22 a mezzanotte The post Como-Bologna, autobus gratuiti per i tifosi e cinque corse straordinarie dopo la conclusione della partita appeared first on CiaoComo .",
+      "published_at": "2026-12-10T11:37:13+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
+        "bo",
         "como"
       ],
       "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Torneo KVL 2026 a Modena, tutti i piazzamenti delle giovanili Gas Sales",
-      "url": "https://www.piacenzasera.it/2026/12/torneo-kvl-2026-a-modena-tutti-i-piazzamenti-delle-giovanili-gas-sales/674265",
-      "summary": "The post Torneo KVL 2026 a Modena, tutti i piazzamenti delle giovanili Gas Sales appeared first on piacenzasera.it .",
-      "published_at": "2026-12-09T14:34:05+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "mo"
-      ],
-      "territory_codes": [
-        "MO"
-      ]
-    },
-    {
-      "title": "Sentiero dei Sogni: ultimo appuntamento dell’anno",
-      "url": "https://www.ciaocomo.it/2026/12/09/sentiero-dei-sogni-ultimo-appuntamento-dellanno/349954",
-      "summary": "Domenica l'associazione Sentiero dei Sogni in Sala Bianca del Teatro Sociale di Como per la premiazione del concorso Wiki Loves Lake Como e per presentare i progetti 2027 The post Sentiero dei Sogni: ultimo appuntamento dell’anno appeared first on CiaoComo .",
-      "published_at": "2026-12-09T14:30:38+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Guerra al piccione del Comune in provincia di Como: vietato dar da mangiare, multe fino a 500 euro (e altre regole)",
-      "url": "https://comozero.it/attualita/guerra-al-piccione-nel-comune-in-provincia-di-como-vietato-dar-da-mangiare-multe-fino-a-500-euro-e-altre-regole",
-      "summary": "[Immagine di Copertina con parziali interventi AI] Il Comune invita proprietari e amministratori condominiali a mettere in sicurezza tetti, sottotetti e cornicioni per impedire la nidificazione. Previste anche pulizie e disinfestazioni (sempre a carico dei proprietari) Stop al cibo per i piccioni e interventi sugli edifici per limitare la nidificazione. Il Comune di Mariano Comense […] L'articolo Guerra al piccione del Comune in provincia di Como: vietato dar da mangiare, multe fino a 500 euro (e altre regole) proviene da ComoZero .",
-      "published_at": "2026-12-09T14:02:46+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Vini & Vinili Lake Como Slow Edition: la prima fiera del vino naturale a 33 giri",
-      "url": "https://www.ciaocomo.it/2026/12/09/vini-vinili-lake-como-slow-edition-la-prima-fiera-del-vino-naturale-a-33-giri/349912",
-      "summary": "Strade Blu Live, nuovo appuntamento con \"Vini & Vinili Lake Como Slow Edition\" domenica 13 dicembre The post Vini & Vinili Lake Como Slow Edition: la prima fiera del vino naturale a 33 giri appeared first on CiaoComo .",
-      "published_at": "2026-12-09T13:56:19+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Gli hotel lombardi diventano spazi d’arte: accordo tra Regione e Federalberghi per valorizzare i giovani talenti",
-      "url": "https://www.ciaocomo.it/2026/12/09/gli-hotel-lombardi-diventano-spazi-darte-accordo-tra-regione-e-federalberghi-per-valorizzare-i-giovani-talenti/349921",
-      "summary": "Il protocollo triennale punta a promuovere il turismo culturale anche nei piccoli Comuni. Nel Comasco sono già diverse le strutture ricettive impegnate in iniziative artistiche e culturali The post Gli hotel lombardi diventano spazi d’arte: accordo tra Regione e Federalberghi per valorizzare i giovani talenti appeared first on CiaoComo .",
-      "published_at": "2026-12-09T13:23:11+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Disabilità, 18,5 milioni per l’autonomia: una nuova opportunità per le reti del Comasco",
-      "url": "https://comozero.it/attualita/disabilita-185-milioni-per-lautonomia-una-nuova-opportunita-per-le-reti-del-comasco",
-      "summary": "Un bando congiunto di Fondazione Cariplo e Regione Lombardia punta su co-housing, lavoro e inclusione. Contributi fino a 1,5 milioni di euro per progetti che coinvolgano enti pubblici e Terzo settore, con particolare attenzione ai divari delle aree interne Costruire percorsi concreti di vita indipendente per le persone con disabilità, superando la frammentazione degli interventi […] L'articolo Disabilità, 18,5 milioni per l’autonomia: una nuova opportunità per le reti del Comasco proviene da ComoZero .",
-      "published_at": "2026-12-09T11:56:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, La Stecca accende il Natale in piazza Duomo: regali, dolci e una splendida causa da sostenere",
-      "url": "https://comozero.it/solidarieta-e-sociale/como-la-stecca-accende-il-natale-in-piazza-duomo-regali-dolci-e-una-splendida-causa-da-sostenere",
-      "summary": "Un filo può diventare una coperta, un piccolo dono, la pagina di un libro da esplorare con le dita. Cambiano le forme, resta il gesto: dedicare tempo e cura a qualcuno che ancora non conosciamo. Fedele al suo motto “Ul ben par ul ben”, sabato 12 e domenica 13 dicembre, dalle 10 alle 18.30, La […] L'articolo Como, La Stecca accende il Natale in piazza Duomo: regali, dolci e una splendida causa da sostenere proviene da ComoZero .",
-      "published_at": "2026-12-09T11:44:58+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Matrimoni e unioni civili in a Como: il Comune cerca ville storiche e hotel (gratis)",
-      "url": "https://comozero.it/attualita/matrimoni-e-unioni-civili-in-a-como-il-comune-cerca-ville-storiche-e-hotel-gratis",
-      "summary": "Il Comune di Como apre le porte a matrimoni e unioni civili fuori dalla Casa comunale e lancia un avviso esplorativo per trovare strutture ricettive, edifici e ville di indubbia rilevanza storica, architettonica, ambientale o artistica sul territorio cittadino. La formula scelta da Palazzo Cernezzi — con determina n. 3312 del 7 dicembre 2026, dopo […] L'articolo Matrimoni e unioni civili in a Como: il Comune cerca ville storiche e hotel (gratis) proviene da ComoZero .",
-      "published_at": "2026-12-09T11:20:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, furia Gaddi sull’albero di Natale proiettato: “Auguri woke e stile da tovaglietta di Wish. Capolavoro umiliato”",
-      "url": "https://comozero.it/attualita/como-furia-gaddi-sullalbero-di-natale-proiettato-auguri-woke-e-stile-da-tovaglietta-di-wish-capolavoro-umiliato",
-      "summary": "“Come ti umilio un capolavoro di architettura”. La polemica di Natale a Como è servita ed è firmata Sergio Gaddi. Il coordinatore provinciale e consigliere regionale di Forza Italia, che è anche critico d’arte, stronca pesantemente la proiezione dell’albero stilizzato e tricolore sulla facciata della Casa del Fascio, capolavoro razionalista di Giuseppe Terragni. L’attacco su […] L'articolo Como, furia Gaddi sull’albero di Natale proiettato: “Auguri woke e stile da tovaglietta di Wish. Capolavoro umiliato” proviene da ComoZero .",
-      "published_at": "2026-12-09T10:44:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo",
-      "url": "https://comozero.it/attualita/lo-sappiamo-che-vi-piace-tantissimo-ecco-il-calendario-2027-di-comozero-firmato-dal-grande-carlo-pozzoni-e-un-regalo-dove-trovarlo",
-      "summary": "Dal fascino del Lago di Como agli scorci dei laghi minori, un viaggio fotografico attraverso i luoghi più suggestivi del nostro territorio. Anche quest’anno ComoZero regala ai suoi lettori il tradizionale calendario con le fotografie d’autore di Carlo Pozzoni. Ci sono luoghi che abbiamo davanti agli occhi ogni giorno, eppure riescono ancora a sorprenderci. Basta […] L'articolo Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo proviene da ComoZero .",
-      "published_at": "2026-12-09T10:07:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, altri 11 cestini “intelligenti” ad energia solare per l’emergenza rifiuti da passeggio",
-      "url": "https://comozero.it/attualita/como-altri-11-cestini-intelligenti-ad-energia-solare-per-lemergenza-rifiuti-da-passeggio",
-      "summary": "Il Comune di Como corre ai ripari contro il fenomeno dei cestini strabordanti, una criticità sempre più evidente negli ultimi anni a causa dell’aumento dei flussi turistici e dei conseguenti “rifiuti da passeggio”, soprattutto nella città murata e nelle aree a maggiore vocazione ricettiva. I nuovi dispositivi, modello Citysolarbin da 240 litri, saranno forniti e […] L'articolo Como, altri 11 cestini “intelligenti” ad energia solare per l’emergenza rifiuti da passeggio proviene da ComoZero .",
-      "published_at": "2026-12-09T10:01:46+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
+        "BO",
         "CO"
       ]
     },
