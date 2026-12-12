@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T05:51:52.081394+00:00",
+  "generated_at": "2026-12-12T22:06:56.596247+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 9,
+      "inserted": 9,
       "ok": true
     },
     {
@@ -27,6 +27,240 @@
     }
   ],
   "articles": [
+    {
+      "title": "Segui con noi in diretta dal Sinigaglia: Como – Bologna 2 a 1 (Parziale s.t.)",
+      "url": "https://www.ciaocomo.it/2026/12/12/segui-con-noi-in-diretta-dal-sinigaglia-como-bologna-0-a-0-parziale-p-t/350186",
+      "summary": "The post Segui con noi in diretta dal Sinigaglia: Como – Bologna 2 a 1 (Parziale s.t.) appeared first on CiaoComo .",
+      "published_at": "2026-12-12T19:37:03+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "bo",
+        "como"
+      ],
+      "territory_codes": [
+        "BO",
+        "CO"
+      ]
+    },
+    {
+      "title": "Salvini “A gennaio il candidato a sindaco di Piacenza, centrodestra unito”",
+      "url": "https://www.piacenzasera.it/2026/12/salvini-a-gennaio-il-candidato-a-sindaco-di-piacenza-centrodestra-unito/674743",
+      "summary": "Salvini ai cronisti ha ammesso di essere occupato \"h24\" sui temi della legge di Bilancio The post Salvini “A gennaio il candidato a sindaco di Piacenza, centrodestra unito” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-12T19:16:38+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo",
+      "url": "https://comozero.it/sport/como-bologna-la-cronaca-della-partita-in-diretta-3",
+      "summary": "COMO-BOLOGNA 2-1 Marcatori: Ferguson 31 pt. Ramon 25 st. Alex Valle 31 st. Como (4-2-3-1): Butez; Chalobah, Ramon, Kempf, Kaiki; Ricci, Da Cunha; Addai, Nico Paz, Baturina; Douvikas. Allenatore: Fabregas. A disposizione: Caqueret, Couto, Diao, Dossena, Goldaniga, Kambwala, Lahdo, Liberali, Papaccioli, Perrone, Robert Sanchez, Smolcic, Valle, Vigorito. Bologna (3-4-2-1): Skorupski; Darmian, Casale, Theate; Zortea, Pobega, […] L'articolo Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo proviene da ComoZero .",
+      "published_at": "2026-12-12T19:04:48+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "bo",
+        "como"
+      ],
+      "territory_codes": [
+        "BO",
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, scatta il riordino dei tavolini dei locali: coinvolte 56 attività. Attenzione agli edifici monumentali e al decoro",
+      "url": "https://comozero.it/attualita/como-scatta-il-riordino-dei-tavolini-dei-locali-coinvolte-56-attivita-attenzione-a-decoro-e-edifici-monumentali",
+      "summary": "Scatta l’immediato adeguamento per gli spazi occupati dai tavolini in centro storico e città murata a Como e viale Geno. In alcuni casi non cambiano le superfici, mentre in altri — a partire da piazza della Funicolare e da diverse piazze centrali — si profilano tagli sensibili. Al centro del caso c’è la delibera di […] L'articolo Como, scatta il riordino dei tavolini dei locali: coinvolte 56 attività. Attenzione agli edifici monumentali e al decoro proviene da ComoZero .",
+      "published_at": "2026-12-12T16:47:13+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "In Cattedrale la musica si fa dono: mercoledì 16 dicembre il Grande Concerto di Natale",
+      "url": "https://comozero.it/attualita/in-cattedrale-la-musica-si-fa-dono-mercoledi-16-dicembre-il-grande-concerto-di-natale",
+      "summary": "Torna l’appuntamento con il Grande Concerto di Natale nella Cattedrale di Como, in programma mercoledì 16 dicembre alle 21.15. L’evento, a ingresso libero fino a esaurimento posti, assume quest’anno un significato particolare: l’intera serata è infatti il dono natalizio offerto alla città dall’associazione Amici di Como in occasione del suo 25° anniversario. L’iniziativa è organizzata […] L'articolo In Cattedrale la musica si fa dono: mercoledì 16 dicembre il Grande Concerto di Natale proviene da ComoZero .",
+      "published_at": "2026-12-12T15:51:16+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Progetto Mizar, Tagliaferri (FdI) “Street tutor, quando parte il servizio a Piacenza?”",
+      "url": "https://www.piacenzasera.it/2026/12/progetto-mizar-tagliaferri-fdi-street-tutor-quando-parte-il-servizio-a-piacenza/674720",
+      "summary": "Alla Giunta, il consigliere regionale chiede il calendario aggiornato degli interventi e lo stato della proroga The post Progetto Mizar, Tagliaferri (FdI) “Street tutor, quando parte il servizio a Piacenza?” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-12T15:03:52+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "A Piacenza arriva Natale su ruote, motori vintage per sostenere la Croce Rossa",
+      "url": "https://www.piacenzasera.it/2026/12/a-piacenza-arriva-natale-su-ruote-motori-vintage-per-sostenere-la-croce-rossa/674718",
+      "summary": "Il 19 dicembre, in Via Pubblico Passeggio, un ritrovo spontaneo di auto e moto d’epoca, storiche, youngtimer e instant classic The post A Piacenza arriva Natale su ruote, motori vintage per sostenere la Croce Rossa appeared first on piacenzasera.it .",
+      "published_at": "2026-12-12T14:58:14+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Al Sociale sindaci, autorità ed imprenditori per gli auguri del Prefetto per il Natale:”Coesione ed unità”",
+      "url": "https://www.ciaocomo.it/2026/12/12/al-sociale-sindaci-autorita-ed-imprenditori-per-gli-auguri-del-prefetto-per-il-natalecoesione-ed-unita/350175",
+      "summary": "Le sue parole oggi al Sociale: Inno nazionale ed accompagnamento con brani di Natale del Conservatorio di Como. Arrivati quasi tutti i sindaci del nostro territorio. The post Al Sociale sindaci, autorità ed imprenditori per gli auguri del Prefetto per il Natale:”Coesione ed unità” appeared first on CiaoComo .",
+      "published_at": "2026-12-12T13:54:27+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Provincia di Como, 650mila euro per rendere sicure le strade per Erbonne e Pigra",
+      "url": "https://comozero.it/attualita/provincia-di-como-650mila-euro-per-rendere-sicure-le-strade-per-erbonne-e-pigra",
+      "summary": "Proseguono gli interventi della Provincia di Como per migliorare la sicurezza della rete viaria provinciale. Sono attualmente in corso due interventi lungo la SP 13, diramazione per Pigra, e la SP 15, diramazione per Erbonne, per un investimento complessivo di circa 650.000 euro, finanziato con fondi del Ministero delle Infrastrutture e dei Trasporti. Lungo la […] L'articolo Provincia di Como, 650mila euro per rendere sicure le strade per Erbonne e Pigra proviene da ComoZero .",
+      "published_at": "2026-12-12T13:40:57+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, le mura si illuminano di verde e azzurro per dare voce a chi convive con una malattia invisibile",
+      "url": "https://www.ciaocomo.it/2026/12/12/como-le-mura-si-illuminano-di-verde-e-azzurro-per-dare-voce-a-chi-convive-con-una-malattia-invisibile/350041",
+      "summary": "Nel giorno di Santa Lucia la città aderisce alla quinta edizione della campagna nazionale di sensibilizzazione sulla neuropatia delle piccole fibre, una patologia invalidante ancora troppo spesso sottodiagnosticata The post Como, le mura si illuminano di verde e azzurro per dare voce a chi convive con una malattia invisibile appeared first on CiaoComo .",
+      "published_at": "2026-12-12T11:00:20+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, prende a calci un agente per sottrarsi al controllo: arrestato un 37enne",
+      "url": "https://www.ciaocomo.it/2026/12/12/como-prende-a-calci-un-agente-per-sottrarsi-al-controllo-arrestato-un-37enne/350181",
+      "summary": "L'uomo era destinatario di un ordine di carcerazione emesso dalla Corte d’Appello di Napoli. È stato condotto al Bassone The post Como, prende a calci un agente per sottrarsi al controllo: arrestato un 37enne appeared first on CiaoComo .",
+      "published_at": "2026-12-12T10:45:16+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "na"
+      ],
+      "territory_codes": [
+        "CO",
+        "NA"
+      ]
+    },
+    {
+      "title": "Como, controllo in via Milano: prende a calci un agente, arrestato 37enne con ordine di carcerazione",
+      "url": "https://comozero.it/attualita/como-controllo-in-via-milano-prende-a-calci-un-agente-arrestato-37enne-con-ordine-di-carcerazione",
+      "summary": "Tentativo di fuga, calci a un agente e arresto nel pomeriggio di ieri in via Milano, nel centro di Como. La Polizia di Stato ha fermato un uomo di 37 anni, di nazionalità nigeriana, senza fissa dimora e irregolare sul territorio nazionale. Intorno alle 15.30, durante l’ordinario servizio di pattugliamento, le Volanti della Questura hanno […] L'articolo Como, controllo in via Milano: prende a calci un agente, arrestato 37enne con ordine di carcerazione proviene da ComoZero .",
+      "published_at": "2026-12-12T10:32:22+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "mi"
+      ],
+      "territory_codes": [
+        "CO",
+        "MI"
+      ]
+    },
+    {
+      "title": "Giovane con replica di fucile d’assalto vicino alle poste di Colverde: scatta la denuncia",
+      "url": "https://comozero.it/attualita/giovane-con-replica-di-fucile-dassalto-vicino-alle-poste-di-colverde-scatta-la-denuncia",
+      "summary": "Allarme rientrato, ma scatta la denuncia. Nella giornata di ieri, venerdì 11 dicembre 2026, nei pressi dell’ufficio postale di Parè, frazione di Colverde, nel Comasco i Carabinieri della Stazione di Faloppio, insieme allo Squadrone Eliportato Cacciatori “Puglia”, sono intervenuti dopo la segnalazione di un’autovettura sospetta e di un gruppo di giovani, uno dei quali sembrava […] L'articolo Giovane con replica di fucile d’assalto vicino alle poste di Colverde: scatta la denuncia proviene da ComoZero .",
+      "published_at": "2026-12-12T10:16:14+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Passaggio di consegne al “Rudere” di Faggeto: Giuseppe Guin cede la famosa dimora a Fabio D’Ottavio",
+      "url": "https://www.ciaocomo.it/2026/12/12/passaggio-di-consegne-al-rudere-di-faggeto-giuseppe-guin-cede-la-famosa-dimora-a-fabio-dottavio/350168",
+      "summary": "Dopo 25 anni il giornalista e scrittore comasco ha venduto la sua proprietà sul Lago di Como divenuta famosa in tutto il mondo The post Passaggio di consegne al “Rudere” di Faggeto: Giuseppe Guin cede la famosa dimora a Fabio D’Ottavio appeared first on CiaoComo .",
+      "published_at": "2026-12-12T09:00:40+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale in Duomo, a Como il grande concerto del Conservatorio Giuseppe Verdi",
+      "url": "https://www.ciaocomo.it/2026/12/12/natale-in-duomo-a-como-il-grande-concerto-del-conservatorio-giuseppe-verdi/349889",
+      "summary": "Tre formazioni musicali daranno voce a secoli di tradizione natalizia, dagli antichi canti ambrosiani e gregoriani alle melodie anglosassoni arrangiate per ensemble di ottoni The post Natale in Duomo, a Como il grande concerto del Conservatorio Giuseppe Verdi appeared first on CiaoComo .",
+      "published_at": "2026-12-12T09:00:25+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Serie A, oggi il match Como-Bologna: tutte le modifiche alla viabilità in città",
+      "url": "https://comozero.it/attualita/serie-a-oggi-il-match-como-bologna-tutte-le-modifiche-alla-viabilita-in-citta",
+      "summary": "In vista della partita di Serie A tra Como e Bologna, in programma questa sera alle 20.45 allo stadio Sinigaglia, la Polizia locale ha comunicato le modifiche temporanee al traffico. Nonostante il fischio d’inizio sia fissato in serata, le principali chiusure sono scattate dalle 6.30 di questa mattina.. Strade chiuse e divieti di sosta attorno […] L'articolo Serie A, oggi il match Como-Bologna: tutte le modifiche alla viabilità in città proviene da ComoZero .",
+      "published_at": "2026-12-12T08:04:36+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "bo",
+        "como"
+      ],
+      "territory_codes": [
+        "BO",
+        "CO"
+      ]
+    },
     {
       "title": "Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo",
       "url": "https://comozero.it/attualita/lo-sappiamo-che-vi-piace-tantissimo-ecco-il-calendario-2027-di-comozero-firmato-dal-grande-carlo-pozzoni-e-un-regalo-dove-trovarlo",
@@ -53,346 +287,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "La cucina brilla nel cuore di Como: serata stellata con Giacomo Devoto al Méditerranée",
-      "url": "https://comozero.it/pubbliredazionale/la-cucina-brilla-nel-cuore-di-como-serata-stellata-con-giacomo-devoto-al-mediterranee",
-      "summary": "L’atmosfera delle feste si accende di alta cucina nel cuore del centro storico comasco. Dopo il successo degli appuntamenti precedenti, lunedì 21 dicembre alle ore 21, il ristorante Méditerranée di piazza Volta torna ad aprire le porte all’eccellenza gastronomica ospitando nuovamente lo chef Giacomo Devoto per un evento speciale, “Natale Stellato”. Protagonista della serata sarà, […] L'articolo La cucina brilla nel cuore di Como: serata stellata con Giacomo Devoto al Méditerranée proviene da ComoZero .",
-      "published_at": "2026-12-11T23:05:17+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dal cappone ripieno ai pizzoccheri: Natale e Capodanno da gustare al Crotto Civiglio con musica dal vivo",
-      "url": "https://comozero.it/pubbliredazionale/dal-cappone-ripieno-ai-pizzoccheri-natale-e-capodanno-da-gustare-al-crotto-civiglio-con-musica-dal-vivo",
-      "summary": "Salire verso Civiglio, lasciandosi alle spalle il ritmo frenetico della città, significa ritrovare quel senso di calore, quiete e tradizione che rende davvero speciali le feste. A due passi da Como, ma immerso nel verde e nel silenzio, il Crotto Civiglio rinnova infatti anche per il 2026 il suo invito per Natale e Capodanno, firmando […] L'articolo Dal cappone ripieno ai pizzoccheri: Natale e Capodanno da gustare al Crotto Civiglio con musica dal vivo proviene da ComoZero .",
-      "published_at": "2026-12-11T23:03:16+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, polemiche di fuoco e scatta la raccolta firme: “No al Luna Park a Lazzago, siamo 500 a rischio”",
-      "url": "https://comozero.it/attualita/como-polemiche-di-fuoco-e-scatta-la-raccolta-firme-no-al-luna-park-a-lazzago-appuntamento-domenica",
-      "summary": "Una petizione popolare per chiedere al Comune di Como di revocare il progetto della nuova area per Luna Park, circhi e spettacoli viaggianti a Lazzago. E contestuale raccolta firme organizzata per domenica 13 dicembre, dalle 9 alle 12, in via Venturino. La mobilitazione contro il trasferimento delle giostre dall’ex piazza d’Armi di Muggiò al quartiere […] L'articolo Como, polemiche di fuoco e scatta la raccolta firme: “No al Luna Park a Lazzago, siamo 500 a rischio” proviene da ComoZero .",
-      "published_at": "2026-12-11T21:09:45+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La nostra città tra Coppe, Bastoni, Spade e Denari: ecco la mostra sulle carte piacentine",
-      "url": "https://www.piacenzasera.it/2026/12/la-nostra-citta-tra-coppe-bastoni-spade-e-denari-ecco-la-mostra-sulle-carte-piacentine/674669",
-      "summary": "Inaugurata al PalabancaEventi la mostra di Natale della Banca di Piacenza dedicata alle nostre carte da gioco The post La nostra città tra Coppe, Bastoni, Spade e Denari: ecco la mostra sulle carte piacentine appeared first on piacenzasera.it .",
-      "published_at": "2026-12-11T21:09:32+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "80 anni di Unicef, la consigliera nazionale comasca Bovolenta:”Noi sempre al fianco dei più piccoli e fragili”",
-      "url": "https://www.ciaocomo.it/2026/12/11/80-anni-di-unicef-la-consigliera-nazionale-comasca-bovolentanoi-sempre-al-fianco-dei-piu-piccoli-e-fragili/350156",
-      "summary": "Una lariana ai vertici dell'associazione, le sue parole. Messaggio di Mattarella oggi e gli impegni concreti portati avanti in tutti questi anni. The post 80 anni di Unicef, la consigliera nazionale comasca Bovolenta:”Noi sempre al fianco dei più piccoli e fragili” appeared first on CiaoComo .",
-      "published_at": "2026-12-11T20:04:16+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Urla e proteste, a Mussolini impedito di tenere la conferenza a Como: “Hanno vinto l’intolleranza e la violenza”",
-      "url": "https://comozero.it/attualita/urla-e-proteste-a-mussolini-impedito-di-tenere-la-conferenza-a-como-hanno-vinto-lintolleranza-e-la-violenza",
-      "summary": "“Provo una grande tristezza, hanno vinto l’intolleranza e gli insulti”. Caio Mussolini parla a pochi minuti dall’irruzione nella biblioteca comunale di Como di un gruppo di contestatori che, tra grida e interruzioni, gli ha impedito la presentazione del libro “Mussolini e il fascismo. L’altra storia”. La conferenza era in programma alle 17.30 e già nei […] L'articolo Urla e proteste, a Mussolini impedito di tenere la conferenza a Como: “Hanno vinto l’intolleranza e la violenza” proviene da ComoZero .",
-      "published_at": "2026-12-11T18:55:46+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Ecco i migliori del “Respighi” nel ricordo di insegnanti ed ex studenti",
-      "url": "https://www.piacenzasera.it/2026/12/ecco-i-migliori-del-respighi-nel-ricordo-di-insegnanti-ed-ex-studenti/674643",
-      "summary": "Tradizionale appuntamento con le borse di studio ai migliori studenti dello scientifico promosse dall'associazione Amici del Liceo Respighi di Piacenza The post Ecco i migliori del “Respighi” nel ricordo di insegnanti ed ex studenti appeared first on piacenzasera.it .",
-      "published_at": "2026-12-11T18:22:06+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "A Como il libro di Mussolini: ‘Bella ciao’ durante l’evento. Striscione al liceo: “Fuori i fascisti dalla città”",
-      "url": "https://comozero.it/politica/a-como-il-libro-di-mussolini-bella-ciao-durante-levento-striscione-al-liceo-fuori-i-fascisti-dalla-citta",
-      "summary": "Dopo le proteste l’incontro si è svolto. Parliamo dell’arrivo oggi, venerdì 11 dicembre, alla biblioteca comunale di Como, il pronipote di Benito Mussolini, Caio Mussolini, per presentare il suo libro “Mussolini e il Fascismo. L’altra storia” edito dalla casa editrice Passaggio al Bosco. Evento che ha portato il durissimo intervento dell’Anpi e poi del Pd. Nel […] L'articolo A Como il libro di Mussolini: ‘Bella ciao’ durante l’evento. Striscione al liceo: “Fuori i fascisti dalla città” proviene da ComoZero .",
-      "published_at": "2026-12-11T18:10:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Arriva il Bologna al Sinigaglia, ultima in casa del 2026. Cesc ai ragazzi:”Bravi e reattivi fin dai primi minuti”",
-      "url": "https://www.ciaocomo.it/2026/12/11/arriva-il-bologna-al-sinigaglia-ultima-in-casa-del-2026-cescbravi-e-reattivi-fin-dai-primi-minuti/350153",
-      "summary": "Così il tecnico azzurro alla vigilia della gara con gli emiliani di Palladino:\"Loro arrivano da sette risultati utili di fila, squadra temibile ed in ottimo stato di forma\" The post Arriva il Bologna al Sinigaglia, ultima in casa del 2026. Cesc ai ragazzi:”Bravi e reattivi fin dai primi minuti” appeared first on CiaoComo .",
-      "published_at": "2026-12-11T17:55:28+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "bo"
-      ],
-      "territory_codes": [
-        "BO"
-      ]
-    },
-    {
-      "title": "“Aiutare i ragazzi a crescere” Festa di Natale per il settore giovanile del Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/aiutare-i-ragazzi-a-crescere-festa-di-natale-per-il-settore-giovanile-del-piacenza/674651",
-      "summary": "Allenatori, dirigenti, famiglie e collaboratori, riuniti per condividere lo spirito delle festività e celebrare il lavoro svolto quotidianamente dentro e fuori dal campo The post “Aiutare i ragazzi a crescere” Festa di Natale per il settore giovanile del Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-11T17:37:28+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Provincia di Como, incendio durante i lavori sul tetto di un capannone: una persona soccorsa",
-      "url": "https://comozero.it/attualita/provincia-di-como-incendio-durante-i-lavori-sul-tetto-di-un-capannone-una-persona-soccorsa",
-      "summary": "Incendio nel pomeriggio di oggi, poco dopo le 15, in via Sant’Agata a Mariano Comense. Tre squadre dei vigili del fuoco, provenienti dalle sedi di Cantù e Como, sono intervenute per spegnere le fiamme divampate sulla copertura di un edificio adibito ad attività artigianale. Secondo una prima ricostruzione, la combustione sarebbe stata provocata proprio dai […] L'articolo Provincia di Como, incendio durante i lavori sul tetto di un capannone: una persona soccorsa proviene da ComoZero .",
-      "published_at": "2026-12-11T16:54:51+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Volta, la Lombardia accende la luce: 500mila euro per il Bicentenario",
-      "url": "https://comozero.it/attualita/volta-la-lombardia-accende-la-luce-500mila-euro-per-il-bicentenario",
-      "summary": "[Copertina, proiezione del ritratto di Volta su Casa del Fascio, opera di Fabrizio Musa]Un finanziamento da 500mila euro per valorizzare l’eredità scientifica e culturale di Alessandro Volta in vista del 2027, quando ricorreranno i 200 anni dalla morte dello scienziato comasco. Le risorse serviranno a sostenere progetti che coinvolgeranno quattro città lombarde, tra cui Como […] L'articolo Volta, la Lombardia accende la luce: 500mila euro per il Bicentenario proviene da ComoZero .",
-      "published_at": "2026-12-11T16:47:08+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "In Duomo a Como il tradizionale Concerto di Natale del Conservatorio Verdi: il programma è una gioia",
-      "url": "https://comozero.it/cultura-e-spettacolo/in-duomo-a-como-il-tradizionale-concerto-di-natale-del-conservatorio-verdi-il-programma-e-una-gioia",
-      "summary": "Sarà il magnifico scenario della Cattedrale di Santa Maria Assunta di Como a ospitare, domenica 13 dicembre 2026 alle ore 15, il tradizionale Concerto di Natale del Conservatorio “Giuseppe Verdi”, appuntamento a ingresso libero che ogni anno richiama numerosi appassionati di musica e cittadini desiderosi di vivere l’atmosfera delle festività attraverso l’arte e la cultura. […] L'articolo In Duomo a Como il tradizionale Concerto di Natale del Conservatorio Verdi: il programma è una gioia proviene da ComoZero .",
-      "published_at": "2026-12-11T16:34:08+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Al via a Piacenza Expo il campionato Italiano di Ornitologia: esposizione aperta tutto il week end",
-      "url": "https://www.piacenzasera.it/2026/12/al-via-a-piacenza-expo-il-campionato-italiano-di-ornitologia-esposizione-aperta-tutto-il-week-end/674638",
-      "summary": "Gli uccelli esposti al Campionato Italiano sono tutti provenienti dagli aviari di appassionati allevatori di avifauna domestica iscritti alla Federazione Ornicoltori Italiani The post Al via a Piacenza Expo il campionato Italiano di Ornitologia: esposizione aperta tutto il week end appeared first on piacenzasera.it .",
-      "published_at": "2026-12-11T16:25:18+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Idrogeno per decarbonizzare il distretto ceramico, progetto piacentino tra gli “Innovatori Responsabili”",
-      "url": "https://www.piacenzasera.it/2026/12/idrogeno-per-decarbonizzare-il-distretto-ceramico-progetto-piacentino-tra-gli-innovatori-responsabili/674634",
-      "summary": "I riconoscimenti assegnati al Dama Tecnopolo di Bologna: premio per l'azienda Fsc Tech Eu di Piacenza The post Idrogeno per decarbonizzare il distretto ceramico, progetto piacentino tra gli “Innovatori Responsabili” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-11T16:17:03+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "bo",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "BO",
-        "PC"
-      ]
-    },
-    {
-      "title": "Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci",
-      "url": "https://comozero.it/pubbliredazionale/natale-vista-lago-di-como-gran-menu-a-le-restaurant-in-villa-dal-gambero-rosso-al-cappone-con-albicocche-e-fichi-fino-al-trionfo-dei-dolci",
-      "summary": "Pranzare sul lago ad Argegno durante le festività significa lasciarsi avvolgere da un’atmosfera elegante, luminosa e raccolta, dove il ritmo rallenta e ogni dettaglio invita a godersi il momento. Nel cuore di questo scenario, Le Restaurant in Villa, il raffinato locale affacciato sul lago all’interno del Villa Belvedere Como Lake Relais si prepara ad accogliere […] L'articolo Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci proviene da ComoZero .",
-      "published_at": "2026-12-11T16:01:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Turismo, Piacenza sempre più attraente: oltre 275mila visitatori in dieci mesi",
-      "url": "https://www.piacenzasera.it/2026/12/turismo-piacenza-sempre-piu-attraente-oltre-275mila-visitatori-in-dieci-mesi/674623",
-      "summary": "In Emilia Romagna oltre 12,1 milioni di arrivi e circa 42,2 milioni di presenze. Tutti con il segno più per presenze e arrivi Riviera, Appennino, terme e città d’arte The post Turismo, Piacenza sempre più attraente: oltre 275mila visitatori in dieci mesi appeared first on piacenzasera.it .",
-      "published_at": "2026-12-11T15:44:27+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Ricercato per corruzione, 40enne ucraino arrestato nel comasco a bordo di un treno diretto in Svizzera",
-      "url": "https://www.ciaocomo.it/2026/12/11/ricercato-per-corruzione-arrestato-nel-comasco-a-bordo-di-un-treno-diretto-in-svizzera/350141",
-      "summary": "Il 42enne ucraino, destinatario di un mandato di arresto internazionale, è stato individuato dagli agenti della Polizia Ferroviaria nei pressi della stazione di Carimate The post Ricercato per corruzione, 40enne ucraino arrestato nel comasco a bordo di un treno diretto in Svizzera appeared first on CiaoComo .",
-      "published_at": "2026-12-11T15:00:49+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Impronte di Natale”, parata di stelle a Roma per sostenere il rifugio Quattro Zampe di Cermenate",
-      "url": "https://www.ciaocomo.it/2026/12/11/impronte-di-natale-parata-di-stelle-a-roma-per-sostenere-il-rifugio-quattro-zampe-di-cermenate/350100",
-      "summary": "Oltre 400 ospiti del mondo dello spettacolo, delle istituzioni e della comunicazione alla prima edizione della festa dedicata agli amici degli animali, inaugurata dalla mascotte dell’Arma dei Carabinieri The post “Impronte di Natale”, parata di stelle a Roma per sostenere il rifugio Quattro Zampe di Cermenate appeared first on CiaoComo .",
-      "published_at": "2026-12-11T15:00:20+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "rm"
-      ],
-      "territory_codes": [
-        "RM"
-      ]
-    },
-    {
-      "title": "Elezioni a Como, il candidato del centrosinistra incontra i cittadini: debutto di Beppe Cosenza il 19 dicembre",
-      "url": "https://comozero.it/politica/elezioni-il-candidato-del-centrosinistra-incontra-i-cittadini-debutto-di-beppe-cosenza-il-19-dicembre",
-      "summary": "Nei giorni scorsi l’ufficialità: La coalizione di centrosinistra ha il candidato sindaco per Como: è Giuseppe Cosenza. Dopo l’annuncio Cosenza ha deciso di aspettare e di non rilasciare dichiarazioni e interviste rinviando tutto a una presentazione pubblica. Evento che da oggi ha data e orario come fa sapere la coalizione in una Nota: Como, si […] L'articolo Elezioni a Como, il candidato del centrosinistra incontra i cittadini: debutto di Beppe Cosenza il 19 dicembre proviene da ComoZero .",
-      "published_at": "2026-12-11T14:27:51+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Navigazione Laghi apre alla pubblicità e agli eventi: le motonavi diventano spazi per aziende e brand",
-      "url": "https://www.ciaocomo.it/2026/12/11/navigazione-laghi-apre-alla-pubblicita-e-agli-eventi-le-motonavi-diventano-spazi-per-aziende-e-brand/350138",
-      "summary": "Presentato a Como il nuovo Network Commerciale. Lo storico piroscafo Concordia, che quest’anno celebra il suo centenario, ha già ospitato un evento internazionale di GUESS The post Navigazione Laghi apre alla pubblicità e agli eventi: le motonavi diventano spazi per aziende e brand appeared first on CiaoComo .",
-      "published_at": "2026-12-11T14:13:01+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Scuola di Tavernola, amianto nel linoleum dell’auditorium:  scatta il piano di bonifica da 79mila euro",
-      "url": "https://comozero.it/scuola/scuola-di-tavernola-amianto-nel-linoleum-dellauditorium-scatta-il-piano-di-bonifica-da-79mila-euro",
-      "summary": "Fibre di amianto nel pavimento in linoleum dell’auditorium del plesso scolastico di via Friuli, a Tavernola: la sala è già stata chiusa per precauzione e il Comune di Como ha dato il via libera al piano per bonificarla e rifare la pavimentazione. Nella seduta del 10 dicembre 2026 la giunta Rapinese ha approvato il Documento […] L'articolo Scuola di Tavernola, amianto nel linoleum dell’auditorium: scatta il piano di bonifica da 79mila euro proviene da ComoZero .",
-      "published_at": "2026-12-11T13:46:49+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, maxi investimento da 4,2 milioni per antincendio e lavori in scuole e nidi: via Zezio, via di Lora, Giussani e Segantini",
-      "url": "https://comozero.it/attualita/via-zezio-maxi-investimento-da-17-milioni-per-antincendio-e-manutenzione-di-materna-e-nido-e-il-caso-della-villa-sottoterra",
-      "summary": "Un pacchetto complessivo da 4,2 milioni di euro per mettere a norma sul fronte antincendio e sottoporre a manutenzione straordinaria quattro poli dedicati all’infanzia a Como: 1,7 milioni per l’edificio di via Zezio 27 (scuola dell’infanzia “Gianni Rodari” e asilo nido “Girotondo”), 900mila euro per l’asilo nido di via di Lora e 1,6 milioni per […] L'articolo Como, maxi investimento da 4,2 milioni per antincendio e lavori in scuole e nidi: via Zezio, via di Lora, Giussani e Segantini proviene da ComoZero .",
-      "published_at": "2026-12-11T13:39:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Cantù a Verona, la ricetta di coach Brotto:”In campo con la mente libera e senza pensare alla classifica: proviamoci dai…”",
-      "url": "https://www.ciaocomo.it/2026/12/11/cantu-a-verona-la-ricetta-di-coach-brottoin-campo-con-la-mente-libera-e-senza-pensare-alla-classifica-proviamoci-dai/350147",
-      "summary": "L'allenatore brianzolo alla vigilia di una partita che può rappresentare la svolta della stagione:\"Loro ottima squadra, molto solida. Ecco cosa chiedo ai miei ragazzi per cercare di ottenere punti\". The post Cantù a Verona, la ricetta di coach Brotto:”In campo con la mente libera e senza pensare alla classifica: proviamoci dai…” appeared first on CiaoComo .",
-      "published_at": "2026-12-11T13:08:45+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "vr"
-      ],
-      "territory_codes": [
-        "VR"
       ]
     },
     {
