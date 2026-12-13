@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-12T22:06:56.596247+00:00",
+  "generated_at": "2026-12-13T09:39:38.825743+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 9,
-      "inserted": 9,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -28,9 +28,153 @@
   ],
   "articles": [
     {
-      "title": "Segui con noi in diretta dal Sinigaglia: Como – Bologna 2 a 1 (Parziale s.t.)",
+      "title": "La cucina piacentina raccontata agli spagnoli: il libro di Danilo Magistrali, docente a Madrid",
+      "url": "https://www.piacenzasera.it/2026/12/la-cucina-piacentina-raccontata-agli-spagnoli-il-libro-di-danilo-magistrali-docente-a-madrid/674767",
+      "summary": "Trapiantato nella capitale iberica da ventitré anni, il professore universitario ha pubblicato in spagnolo un volume illustrato fatto di ricette e legami storici dal cardinale Alberoni a oggi The post La cucina piacentina raccontata agli spagnoli: il libro di Danilo Magistrali, docente a Madrid appeared first on piacenzasera.it .",
+      "published_at": "2026-12-13T09:16:58+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Omaggio a Santa Lucia a San Rocco: 180 trattori ‘disegnano’ l’asinello e il carretto",
+      "url": "https://www.piacenzasera.it/2026/12/omaggio-a-santa-lucia-a-san-rocco-180-trattori-disegnano-lasinello-e-il-carretto/674763",
+      "summary": "Suggestivo omaggio alla Santa, festeggiata anche nel Piacentino The post Omaggio a Santa Lucia a San Rocco: 180 trattori ‘disegnano’ l’asinello e il carretto appeared first on piacenzasera.it .",
+      "published_at": "2026-12-13T09:04:27+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Accusato di aver picchiato e rapinato, i Carabinieri fermano un 22enne senza fissa dimora",
+      "url": "https://comozero.it/attualita/accusato-di-aver-picchiato-e-rapinato-i-carabinieri-fermano-un-22enne-senza-fissa-dimora",
+      "summary": "I Carabinieri di Cantù hanno svolto ieri sera un controllo straordinario del territorio per prevenire e contrastare i reati. Durante l’operazione i militari hanno verificato 46 persone e 8 veicoli. Nel corso dei controlli, due persone sono state segnalate alla Prefettura di Como per uso di droga. I Carabinieri hanno sequestrato oltre 10 grammi di […] L'articolo Accusato di aver picchiato e rapinato, i Carabinieri fermano un 22enne senza fissa dimora proviene da ComoZero .",
+      "published_at": "2026-12-13T08:57:46+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Basket, Italia Chef Piacenza beffata a Scandiano: dal +6 al ko nel finale",
+      "url": "https://www.piacenzasera.it/2026/12/basket-italia-chef-piacenza-beffata-a-scandiano-dal-6-al-ko-nel-finale/674756",
+      "summary": "Avanti per gran parte della gara, i biancorossi crollano negli ultimi minuti The post Basket, Italia Chef Piacenza beffata a Scandiano: dal +6 al ko nel finale appeared first on piacenzasera.it .",
+      "published_at": "2026-12-13T08:36:04+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como-Bologna, le pagelle: Ramon trascinatore da 7.5, Alex Valle jolly, mistero Baturina",
+      "url": "https://comozero.it/attualita/como-bologna-le-pagelle-ramon-trascinatore-da-7-5-alex-valle-jolly-mistero-baturina",
+      "summary": "Como-Bologna è una partita a due facce in cui i felsinei giocano meglio, vanno avanti con Ferguson, sfiorano lo 0-2, ma vengono rimontati nel finale da un Como non eccezionale, ma feroce. Fabregas batte dunque Palladino e si rilancia dopo la caduta di settimana scorsa a Monza. Ecco le pagelle dei giocatori lariani. Butez 6: […] L'articolo Como-Bologna, le pagelle: Ramon trascinatore da 7.5, Alex Valle jolly, mistero Baturina proviene da ComoZero .",
+      "published_at": "2026-12-13T05:54:29+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "bo",
+        "como"
+      ],
+      "territory_codes": [
+        "BO",
+        "CO"
+      ]
+    },
+    {
+      "title": "La vendetta è un piatto che Gaddi serve caldo: big e pienone alla cena di Natale, ribelli assenti (tranne uno)",
+      "url": "https://comozero.it/politica/la-vendetta-e-un-piatto-che-gaddi-serve-caldo-due-volte-big-e-pienone-alla-cena-di-natale-ribelli-assenti",
+      "summary": "Se è vero che la vendetta è un piatto che va servito freddo, Sergio Gaddi ha fatto il contrario. E l’ha apparecchiata a modo suo, quello un po’ smargiasso, tra pizze calde, boccali di birra e crasse risate al Birrificio di Como, in via Paoli. Come quale vendetta? Ma ovvio, quella pianificata con chirurgica perfidia […] L'articolo La vendetta è un piatto che Gaddi serve caldo: big e pienone alla cena di Natale, ribelli assenti (tranne uno) proviene da ComoZero .",
+      "published_at": "2026-12-13T05:13:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La protesta degli Ncc (con ‘appello’ a Suwarso) per le nuove regole Ztl: “Cose inaudite. E quei 16 euro…”",
+      "url": "https://comozero.it/attualita/la-protesta-degli-ncc-con-appello-a-suwarso-per-le-nuove-regole-ztl-cose-inaudite-e-quei-16-euro",
+      "summary": "Protesta l’Ancci, l’aggregazione dei noleggiatori con conducente (Ncc), per le nuove regole introdotte dal Comune di Como per l’accesso alla Ztl. Nel mirino, la decisione dell’amministrazione di introdurre i permessi da rinnovare ogni anno e la marca da bollo di 16 euro da pagare. A illustrare le rimostranze, il presidente Ferdinanto Verotta. “Mi piacerebbe sapere […] L'articolo La protesta degli Ncc (con ‘appello’ a Suwarso) per le nuove regole Ztl: “Cose inaudite. E quei 16 euro…” proviene da ComoZero .",
+      "published_at": "2026-12-13T04:53:01+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Riapre lo storico crotto affacciato sul Lago di Como con la cantina scavata nella roccia",
+      "url": "https://comozero.it/attualita/riapre-lo-storico-crotto-affacciato-sul-lago-di-como-con-la-cantina-scavata-nella-roccia",
+      "summary": "Dopo oltre un anno di chiusura, riapre uno dei ristoranti simbolo del Lago di Como, il Crotto dei Platani di Brienno. L’annuncio è arrivato ieri, sabato 12 dicembre, dai canali social dell’attività. “Ci sono luoghi che il tempo non cambia, ma rende ancora più speciali – recita il messaggio ufficiale – Il Crotto dei Platani […] L'articolo Riapre lo storico crotto affacciato sul Lago di Como con la cantina scavata nella roccia proviene da ComoZero .",
+      "published_at": "2026-12-13T04:37:02+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Fabregas: “Ho chiesto cosa stesse succedendo, la svolta con i cambi. Due prove commuoventi”",
+      "url": "https://comozero.it/sport/fabregas-dopo-il-bologna-i-cambi-hanno-fatto-la-differenza-ora-chiudiamo-bene-lanno-a-san-siro",
+      "summary": "Ad un passo dalla seconda sconfitta consecutiva in campionato, il Como cambia registro, ribalta il Bologna grazie alle reti di Ramon e Alex Valle e sale a quota 32 punti in classifica. Dopo 70 minuti non proprio esaltanti, i lariani escono di forza nel finale e infliggono ai rossoblù la seconda sconfitta dell’era Palladino. Questo […] L'articolo Fabregas: “Ho chiesto cosa stesse succedendo, la svolta con i cambi. Due prove commuoventi” proviene da ComoZero .",
+      "published_at": "2026-12-12T23:24:49+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "bo",
+        "como"
+      ],
+      "territory_codes": [
+        "BO",
+        "CO"
+      ]
+    },
+    {
+      "title": "Fabregas e la svolta contro il Bologna:”Un grande secondo tempo: cuore, passione ed anche tanta qualità”",
+      "url": "https://www.ciaocomo.it/2026/12/13/fabregas-e-la-svolta-contro-il-bolognaun-grande-secondo-tempo-cuore-passione-ed-anche-tanta-qualita/350230",
+      "summary": "L'allenatore azzurro spiega come è cambiata la partita del Sinigaglia:\"Con i nostri cambi gli abbiamo dato fastidio\". Le sue parole post-gara. The post Fabregas e la svolta contro il Bologna:”Un grande secondo tempo: cuore, passione ed anche tanta qualità” appeared first on CiaoComo .",
+      "published_at": "2026-12-12T23:08:34+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "bo"
+      ],
+      "territory_codes": [
+        "BO"
+      ]
+    },
+    {
+      "title": "Cuore Como al Sinigaglia: i cambi di Fabregas funzionano, Bologna battuto 2 -1 in una rimonta da urlo",
       "url": "https://www.ciaocomo.it/2026/12/12/segui-con-noi-in-diretta-dal-sinigaglia-como-bologna-0-a-0-parziale-p-t/350186",
-      "summary": "The post Segui con noi in diretta dal Sinigaglia: Como – Bologna 2 a 1 (Parziale s.t.) appeared first on CiaoComo .",
+      "summary": "I ragazzi di Cesc non brillano nel primo tempo, poi l'allenatore cambia e azzecca le mosse. Prima Ramon e poi Valle, i lariani chiudono in bellezza il 2026. The post Cuore Como al Sinigaglia: i cambi di Fabregas funzionano, Bologna battuto 2 -1 in una rimonta da urlo appeared first on CiaoComo .",
       "published_at": "2026-12-12T19:37:03+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -60,7 +204,7 @@
     {
       "title": "Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo",
       "url": "https://comozero.it/sport/como-bologna-la-cronaca-della-partita-in-diretta-3",
-      "summary": "COMO-BOLOGNA 2-1 Marcatori: Ferguson 31 pt. Ramon 25 st. Alex Valle 31 st. Como (4-2-3-1): Butez; Chalobah, Ramon, Kempf, Kaiki; Ricci, Da Cunha; Addai, Nico Paz, Baturina; Douvikas. Allenatore: Fabregas. A disposizione: Caqueret, Couto, Diao, Dossena, Goldaniga, Kambwala, Lahdo, Liberali, Papaccioli, Perrone, Robert Sanchez, Smolcic, Valle, Vigorito. Bologna (3-4-2-1): Skorupski; Darmian, Casale, Theate; Zortea, Pobega, […] L'articolo Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo proviene da ComoZero .",
+      "summary": "COMO-BOLOGNA 2-1 Dopo tre gare a secco di vittorie e gol, il Como batte 2-1 il Bologna grazie a una reazione da grande squadra e si rialza in classifica. Il primo tempo del Sinigaglia è molto equilibrato anche se i lariani appaiono ancora una volta privi di idee e un po’ troppo lenti nella manovra. […] L'articolo Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo proviene da ComoZero .",
       "published_at": "2026-12-12T19:04:48+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -99,34 +243,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Progetto Mizar, Tagliaferri (FdI) “Street tutor, quando parte il servizio a Piacenza?”",
-      "url": "https://www.piacenzasera.it/2026/12/progetto-mizar-tagliaferri-fdi-street-tutor-quando-parte-il-servizio-a-piacenza/674720",
-      "summary": "Alla Giunta, il consigliere regionale chiede il calendario aggiornato degli interventi e lo stato della proroga The post Progetto Mizar, Tagliaferri (FdI) “Street tutor, quando parte il servizio a Piacenza?” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-12T15:03:52+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "A Piacenza arriva Natale su ruote, motori vintage per sostenere la Croce Rossa",
-      "url": "https://www.piacenzasera.it/2026/12/a-piacenza-arriva-natale-su-ruote-motori-vintage-per-sostenere-la-croce-rossa/674718",
-      "summary": "Il 19 dicembre, in Via Pubblico Passeggio, un ritrovo spontaneo di auto e moto d’epoca, storiche, youngtimer e instant classic The post A Piacenza arriva Natale su ruote, motori vintage per sostenere la Croce Rossa appeared first on piacenzasera.it .",
-      "published_at": "2026-12-12T14:58:14+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -208,78 +324,6 @@
       "url": "https://comozero.it/attualita/giovane-con-replica-di-fucile-dassalto-vicino-alle-poste-di-colverde-scatta-la-denuncia",
       "summary": "Allarme rientrato, ma scatta la denuncia. Nella giornata di ieri, venerdì 11 dicembre 2026, nei pressi dell’ufficio postale di Parè, frazione di Colverde, nel Comasco i Carabinieri della Stazione di Faloppio, insieme allo Squadrone Eliportato Cacciatori “Puglia”, sono intervenuti dopo la segnalazione di un’autovettura sospetta e di un gruppo di giovani, uno dei quali sembrava […] L'articolo Giovane con replica di fucile d’assalto vicino alle poste di Colverde: scatta la denuncia proviene da ComoZero .",
       "published_at": "2026-12-12T10:16:14+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Passaggio di consegne al “Rudere” di Faggeto: Giuseppe Guin cede la famosa dimora a Fabio D’Ottavio",
-      "url": "https://www.ciaocomo.it/2026/12/12/passaggio-di-consegne-al-rudere-di-faggeto-giuseppe-guin-cede-la-famosa-dimora-a-fabio-dottavio/350168",
-      "summary": "Dopo 25 anni il giornalista e scrittore comasco ha venduto la sua proprietà sul Lago di Como divenuta famosa in tutto il mondo The post Passaggio di consegne al “Rudere” di Faggeto: Giuseppe Guin cede la famosa dimora a Fabio D’Ottavio appeared first on CiaoComo .",
-      "published_at": "2026-12-12T09:00:40+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale in Duomo, a Como il grande concerto del Conservatorio Giuseppe Verdi",
-      "url": "https://www.ciaocomo.it/2026/12/12/natale-in-duomo-a-como-il-grande-concerto-del-conservatorio-giuseppe-verdi/349889",
-      "summary": "Tre formazioni musicali daranno voce a secoli di tradizione natalizia, dagli antichi canti ambrosiani e gregoriani alle melodie anglosassoni arrangiate per ensemble di ottoni The post Natale in Duomo, a Como il grande concerto del Conservatorio Giuseppe Verdi appeared first on CiaoComo .",
-      "published_at": "2026-12-12T09:00:25+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Serie A, oggi il match Como-Bologna: tutte le modifiche alla viabilità in città",
-      "url": "https://comozero.it/attualita/serie-a-oggi-il-match-como-bologna-tutte-le-modifiche-alla-viabilita-in-citta",
-      "summary": "In vista della partita di Serie A tra Como e Bologna, in programma questa sera alle 20.45 allo stadio Sinigaglia, la Polizia locale ha comunicato le modifiche temporanee al traffico. Nonostante il fischio d’inizio sia fissato in serata, le principali chiusure sono scattate dalle 6.30 di questa mattina.. Strade chiuse e divieti di sosta attorno […] L'articolo Serie A, oggi il match Como-Bologna: tutte le modifiche alla viabilità in città proviene da ComoZero .",
-      "published_at": "2026-12-12T08:04:36+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "bo",
-        "como"
-      ],
-      "territory_codes": [
-        "BO",
-        "CO"
-      ]
-    },
-    {
-      "title": "Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo",
-      "url": "https://comozero.it/attualita/lo-sappiamo-che-vi-piace-tantissimo-ecco-il-calendario-2027-di-comozero-firmato-dal-grande-carlo-pozzoni-e-un-regalo-dove-trovarlo",
-      "summary": "Dal fascino del Lago di Como agli scorci dei laghi minori, un viaggio fotografico attraverso i luoghi più suggestivi del nostro territorio. Anche quest’anno ComoZero regala ai suoi lettori il tradizionale calendario con le fotografie d’autore di Carlo Pozzoni. Ci sono luoghi che abbiamo davanti agli occhi ogni giorno, eppure riescono ancora a sorprenderci. Basta […] L'articolo Lo sappiamo che vi piace tantissimo: ecco il calendario 2027 di ComoZero firmato dal grande Carlo Pozzoni. E’ un regalo, dove trovarlo proviene da ComoZero .",
-      "published_at": "2026-12-11T23:09:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane",
-      "url": "https://comozero.it/pubbliredazionale/como-ha-un-luogo-del-cuore-dal-1887-e-ora-il-mariett-e-nel-registro-delle-imprese-storiche-italiane",
-      "summary": "Ci sono luoghi che, in una città, non sono semplici indirizzi, ma punti di riferimento del cuore. Posti dove ci si dà appuntamento da una vita, dove il profumo del caffè del mattino o le chiacchiere all’aperitivo si mescolano ai ricordi di intere generazioni. Il Mariett 1887 di via Vittorio Emanuele, proprio davanti all’ingresso del […] L'articolo Como ha un luogo del cuore dal 1887. E ora il Mariett è nel Registro delle Imprese Storiche Italiane proviene da ComoZero .",
-      "published_at": "2026-12-11T23:07:18+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
