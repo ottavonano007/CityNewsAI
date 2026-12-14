@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-14T01:54:09.706089+00:00",
+  "generated_at": "2026-12-14T17:22:27.613878+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 9,
+      "inserted": 9,
       "ok": true
     },
     {
@@ -28,96 +28,24 @@
   ],
   "articles": [
     {
-      "title": "Il sindaco di Olgiate Comasco non sta più nella pelle per il suo campione del mondo:”Sei il nostro orgoglio”",
-      "url": "https://www.ciaocomo.it/2026/12/13/il-sindaco-di-olgiate-comasco-non-sta-piu-nella-pelle-per-il-suo-campione-del-mondosei-il-nostro-orgoglio/350251",
-      "summary": "Il suo post diffuso poco fa: il ragazzo stasera ha conquistato il titolo mondiale under 17 a Doha assieme ai compagni. Il primo cittadino:\"Emozione indescrivibile per tutta la nostra comunità\" The post Il sindaco di Olgiate Comasco non sta più nella pelle per il suo campione del mondo:”Sei il nostro orgoglio” appeared first on CiaoComo .",
-      "published_at": "2026-12-13T21:00:57+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Gas Sales supera in tre set Allianz Milano e blinda il quarto posto (0-3)",
-      "url": "https://www.piacenzasera.it/2026/12/gas-sales-scende-in-campo-contro-lallianz-milano-la-diretta-0-0/674862",
-      "summary": "Galassi e compagni hanno combattuto, in particolare nel secondo parziale andato ai vantaggi The post Gas Sales supera in tre set Allianz Milano e blinda il quarto posto (0-3) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-13T18:55:47+00:00",
+      "title": "Ciclocross, per Pietro Basso (Scott Gagabike) sesta perla stagionale",
+      "url": "https://www.piacenzasera.it/2026/12/ciclocross-per-pietro-basso-scott-gagabike-sesta-perla-stagionale/675030",
+      "summary": "Per il giovane talento reggiano, l’ennesima prova di forza su un tracciato reso particolarmente impegnativo dal fango The post Ciclocross, per Pietro Basso (Scott Gagabike) sesta perla stagionale appeared first on piacenzasera.it .",
+      "published_at": "2026-12-14T16:08:14+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
-        "mi"
+        "re"
       ],
       "territory_codes": [
-        "MI"
+        "RE"
       ]
     },
     {
-      "title": "“Como ha perso 3mila residenti, come fossero spariti i paesi di Blevio e Brunate. In Ticosa fino a 620 alloggi”",
-      "url": "https://comozero.it/attualita/como-ha-perso-3mila-residenti-come-fossero-spariti-i-paesi-di-blevio-e-brunate-in-ticosa-fino-a-620-alloggi",
-      "summary": "Una Como che in sette anni ha perso 3mila residenti a causa di affitti saliti a cifre mostruose. E una proposta destinata a far discutere: archiviare pressoché in toto il parcheggione da mille posti auto in Ticosa per far spazio fino a 620 nuovi alloggi. A fornire dati e analisi, nel corso dell’evento organizzato a […] L'articolo “Como ha perso 3mila residenti, come fossero spariti i paesi di Blevio e Brunate. In Ticosa fino a 620 alloggi” proviene da ComoZero .",
-      "published_at": "2026-12-13T18:19:03+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il Como ed un 2026 con numeri straordinari: Sinigaglia mai espugnato, +8 punti rispetto ad un anno fa",
-      "url": "https://www.ciaocomo.it/2026/12/13/il-como-ed-un-2026-con-numeri-straordinari-sinigaglia-mai-espugnato-8-punti-rispetto-ad-un-anno-fa/350253",
-      "summary": "In casa 9 vittorie ed un pareggio (con la Roma): unico ko contro la Cremonese in Coppa, in campionato ed Europa il cammino è impressionante. Leggi tutto. The post Il Como ed un 2026 con numeri straordinari: Sinigaglia mai espugnato, +8 punti rispetto ad un anno fa appeared first on CiaoComo .",
-      "published_at": "2026-12-13T17:13:41+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "rm"
-      ],
-      "territory_codes": [
-        "CO",
-        "RM"
-      ]
-    },
-    {
-      "title": "Giornata perfetta per la Teco Cortemaggiore: vincono tutte le squadre",
-      "url": "https://www.piacenzasera.it/2026/12/giornata-perfetta-per-la-teco-cortemaggiore-vincono-tutte-le-squadre-tra-campionati-nazionali-e-regionali/674852",
-      "summary": "In Serie B2 successo netto su Montichiari, mentre in Serie C1 la formazione capolista consolida il primato battendo Bergamo The post Giornata perfetta per la Teco Cortemaggiore: vincono tutte le squadre appeared first on piacenzasera.it .",
-      "published_at": "2026-12-13T16:33:32+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "bg"
-      ],
-      "territory_codes": [
-        "BG"
-      ]
-    },
-    {
-      "title": "Como, 2 milioni di euro per la piazza della stazione centrale. Bici, pensiline, scale mobili: cambia tutto",
-      "url": "https://comozero.it/attualita/como-2-milioni-di-euro-per-la-piazza-della-stazione-centrale-bici-pensiline-scale-mobili-cambia-tutto",
-      "summary": "Ora i 650mila euro legati al bando emesso a suo tempo da Regione Lombardia sono a bilancio: il progetto da 2 milioni totali per il massiccio restyling della stazione San Giovanni di Como può prendere forma. Il nuovo passaggio formale per avere la piena disponibilità della cifra è stato sancito dagli uffici comunali nei giorni […] L'articolo Como, 2 milioni di euro per la piazza della stazione centrale. Bici, pensiline, scale mobili: cambia tutto proviene da ComoZero .",
-      "published_at": "2026-12-13T16:07:17+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Sesta vittoria consecutiva, il Piacenza non si ferma: Virtus Ciserano ko (0-2)",
-      "url": "https://www.piacenzasera.it/2026/12/serie-d-turno-esterno-per-il-piacenza-in-casa-della-virtus-ciserano-alle-14-30-la-diretta/674789",
-      "summary": "I gol di Mustacchio (47') e Sereni (59') regalano ai biancorossi il sesto successo di fila The post Sesta vittoria consecutiva, il Piacenza non si ferma: Virtus Ciserano ko (0-2) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-13T15:50:51+00:00",
+      "title": "La storia dei Teatini racchiusa in un libro: ecco la strenna della Fondazione di Piacenza e Vigevano",
+      "url": "https://www.piacenzasera.it/2026/12/la-storia-dei-teatini-racchiusa-in-un-libro-ecco-la-strenna-della-fondazione-di-piacenza-e-vigevano/675023",
+      "summary": "La presentazione si terrà il 19 dicembre proprio nella Sala dei Teatini, alla presenza dei due autori: la storica dell’arte Anna Còccioli Mastroviti e il direttore dei Musei Civici Antonio Iommelli The post La storia dei Teatini racchiusa in un libro: ecco la strenna della Fondazione di Piacenza e Vigevano appeared first on piacenzasera.it .",
+      "published_at": "2026-12-14T15:54:11+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -128,10 +56,24 @@
       ]
     },
     {
-      "title": "Como, auto si schianta contro il guard rail vicino al supermercato",
-      "url": "https://comozero.it/attualita/como-auto-si-schianta-contro-il-guard-rail-vicino-al-supermercato",
-      "summary": "Intorno alle 12:40 si è verificato un incidente stradale in via Asiago a Como, a pochi metri dal Bennet di Tavernola. Nell’episodio è rimasta coinvolta una sola autovettura. ​Una donna di 68 anni è rimasta ferita ed è stata assistita in codice giallo, segno di condizioni che richiedono cure ospedaliere non di immediato pericolo di […] L'articolo Como, auto si schianta contro il guard rail vicino al supermercato proviene da ComoZero .",
-      "published_at": "2026-12-13T13:18:25+00:00",
+      "title": "Infortuni sul lavoro, a Piacenza quasi 4mila denunce in 10 mesi (+10%) “Più controlli e formazione”",
+      "url": "https://www.piacenzasera.it/2026/12/infortuni-sul-lavoro-a-piacenza-quasi-4mila-denunce-in-10-mesi-10-piu-controlli-e-formazione/675016",
+      "summary": "Carrà (Cgil) \"Servono misure urgenti e interventi concreti: risorse per la prevenzione e rafforzamento della vigilanza con assunzioni mirate nei servizi ispettivi per restituire sicurezza\" The post Infortuni sul lavoro, a Piacenza quasi 4mila denunce in 10 mesi (+10%) “Più controlli e formazione” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-14T15:43:36+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "“A Como servono 103 stipendi per una alloggio di 60 metri quadrati. Ma Rapinese rende la vita ancora più difficile”",
+      "url": "https://comozero.it/politica/a-como-servono-103-stipendi-per-una-alloggio-di-60-metri-quadrati-ma-rapinese-rende-la-vita-ancora-piu-difficile",
+      "summary": "Il tema della casa è forse il primo ad agitare un po’ le acque della nascente campagna elettorale per le elezioni a Como. Dopo il Piano presentato da Azione — con la proposta di costruire tra i 460 e i 620 alloggi in Ticosa — oggi è Fratelli d’Italia a prendere posizione. Una nota del […] L'articolo “A Como servono 103 stipendi per una alloggio di 60 metri quadrati. Ma Rapinese rende la vita ancora più difficile” proviene da ComoZero .",
+      "published_at": "2026-12-14T15:22:48+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -142,10 +84,124 @@
       ]
     },
     {
-      "title": "Como, incidente stradale in via Asiago: l’auto sbanda e finisce contro il guard-rail, spavento per il conducente",
-      "url": "https://www.ciaocomo.it/2026/12/13/como-incidente-stradale-in-via-asiago-un-ferito-in-codice-giallo/350238",
-      "summary": "L'auto, rimasta danneggiata nella parte anteriore, ha terminato la sua corsa a ridosso del marciapiede. Sul posto Vigili del Fuoco, 118 e Polizia locale. Il conducente non ricoverato The post Como, incidente stradale in via Asiago: l’auto sbanda e finisce contro il guard-rail, spavento per il conducente appeared first on CiaoComo .",
-      "published_at": "2026-12-13T13:14:47+00:00",
+      "title": "Pet therapy in Oncologia: nuovo progetto a Piacenza con “La collina dei ciuchini”",
+      "url": "https://www.piacenzasera.it/2026/12/pet-therapy-in-oncologia-nuovo-progetto-a-piacenza-con-la-collina-dei-ciuchini/675008",
+      "summary": "L'Azienda Usl amplia le attività assistite con animali nei propri reparti di Oncologia, rafforzando un'esperienza già avviata a Fiorenzuola e introducendo un nuovo progetto all'ospedale di Piacenza The post Pet therapy in Oncologia: nuovo progetto a Piacenza con “La collina dei ciuchini” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-14T15:19:39+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Per il River Decalaque convincente vittoria sullo Sport Club Parma (3-1)",
+      "url": "https://www.piacenzasera.it/2026/12/per-il-river-decalaque-convincente-vittoria-sullo-sport-club-parma-3-1/674996",
+      "summary": "Una prestazione decisamente all'altezza per avere ragione dell'ottima squadra parmense The post Per il River Decalaque convincente vittoria sullo Sport Club Parma (3-1) appeared first on piacenzasera.it .",
+      "published_at": "2026-12-14T14:56:09+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pr"
+      ],
+      "territory_codes": [
+        "PR"
+      ]
+    },
+    {
+      "title": "L’assedio dei ladri tra Colverde e San Fermo: fine settimana con l’incubo dei furti nelle abitazioni, tante le segnalazioni",
+      "url": "https://www.ciaocomo.it/2026/12/14/lassedio-dei-ladri-tra-colverde-e-san-fermo-fine-settimana-con-lincubo-dei-furti-tante-le-segnalazioni/350346",
+      "summary": "Allarmi ripetuti dai vari gruppi pubblici della zona. Spesso visti aggirarsi in tre vestiti di scuro: le forze dell'ordine rafforzano controllo e verifiche. The post L’assedio dei ladri tra Colverde e San Fermo: fine settimana con l’incubo dei furti nelle abitazioni, tante le segnalazioni appeared first on CiaoComo .",
+      "published_at": "2026-12-14T14:39:15+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "fm"
+      ],
+      "territory_codes": [
+        "FM"
+      ]
+    },
+    {
+      "title": "ATS Insubria e ANCI Lombardia, un anno di amministrazione condivisa per rafforzare il welfare territoriale",
+      "url": "https://www.ciaocomo.it/2026/12/14/ats-insubria-e-anci-lombardia-un-anno-di-amministrazione-condivisa-per-rafforzare-il-welfare-territoriale/350332",
+      "summary": "A Varese il confronto tra istituzioni, aziende sociosanitarie e Terzo Settore per consolidare la collaborazione e rispondere alle esigenze delle comunità locali The post ATS Insubria e ANCI Lombardia, un anno di amministrazione condivisa per rafforzare il welfare territoriale appeared first on CiaoComo .",
+      "published_at": "2026-12-14T14:26:18+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "va"
+      ],
+      "territory_codes": [
+        "VA"
+      ]
+    },
+    {
+      "title": "A Como servono nuove sentinelle dell’ambiente: parte il corso per diventare Guardia Ecologica Volontaria",
+      "url": "https://comozero.it/ambiente/a-como-servono-nuove-sentinelle-dellambiente-parte-il-corso-per-diventare-guardia-ecologica-volontaria",
+      "summary": "Prende ufficialmente il via il nuovo percorso formativo promosso dal Comune di Como per aspiranti Guardie Ecologiche Volontarie (GEV), un’iniziativa strategica volta a rafforzare il presidio ambientale, la tutela della biodiversità e la sensibilizzazione civica sul territorio comunale. La serata di presentazione del corso si terrà lunedì 21 dicembre 2026 alle ore 18.00, presso la […] L'articolo A Como servono nuove sentinelle dell’ambiente: parte il corso per diventare Guardia Ecologica Volontaria proviene da ComoZero .",
+      "published_at": "2026-12-14T14:23:23+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Da Erba a Roma, Lo Snodo dà vita a una rete nazionale di associazioni giovanili",
+      "url": "https://www.ciaocomo.it/2026/12/14/da-erba-a-roma-lo-snodo-da-vita-a-una-rete-nazionale-di-associazioni-giovanili/350330",
+      "summary": "Diciassette realtà provenienti da tutta Italia si sono incontrate nella sede di Acri per sviluppare progetti condivisi e nuove opportunità di partecipazione per le giovani generazioni The post Da Erba a Roma, Lo Snodo dà vita a una rete nazionale di associazioni giovanili appeared first on CiaoComo .",
+      "published_at": "2026-12-14T14:16:49+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "rm"
+      ],
+      "territory_codes": [
+        "RM"
+      ]
+    },
+    {
+      "title": "Giardini a Lago, 200mila euro per la pavimentazione tra viale Marconi e Mafalda di Savoia: cantiere assegnato, ecco qual è l’impresa",
+      "url": "https://comozero.it/attualita/giardini-a-lago-200mila-euro-per-la-pavimentazione-tra-viale-marconi-e-mafalda-di-savoia-cantiere-assegnato-ecco-qual-e-limpresa",
+      "summary": "La pavimentazione in pietra del percorso pedonale compreso tra viale Guglielmo Marconi e viale Mafalda di Savoia necessita di un intervento di manutenzione straordinaria (ne avevamo parlato qui). Il Comune di Como ha affidato i lavori alla società Porfidi dell’Isola Srl, con sede a Bonate Sopra (Bergamo), per un importo di 137.685,27 euro al netto […] L'articolo Giardini a Lago, 200mila euro per la pavimentazione tra viale Marconi e Mafalda di Savoia: cantiere assegnato, ecco qual è l’impresa proviene da ComoZero .",
+      "published_at": "2026-12-14T13:09:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "bg",
+        "como"
+      ],
+      "territory_codes": [
+        "BG",
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, il Comune acquista un terreno ad Albate: 17.350 euro per collegare i due centri sportivi",
+      "url": "https://comozero.it/attualita/como-il-comune-acquista-un-terreno-ad-albate-17-350-euro-per-collegare-i-due-centri-sportivi",
+      "summary": "L’area si trova nella zona di Camerlata, ha una superficie di 6.940 metri quadrati e servirà a creare un collegamento tra le strutture sportive di via Acquanera (il Gigi Meroni) e via Baldassarre Longoni (il campo del Rugby Como) Il Comune di Como mette a bilancio 17.350 euro per acquistare un terreno agricolo ad Albate, […] L'articolo Como, il Comune acquista un terreno ad Albate: 17.350 euro per collegare i due centri sportivi proviene da ComoZero .",
+      "published_at": "2026-12-14T12:56:06+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, nuovo corso per diventare Guardie Ecologiche Volontarie: il Comune cerca aspiranti GEV",
+      "url": "https://www.ciaocomo.it/2026/12/14/como-nuovo-corso-per-diventare-guardie-ecologiche-volontarie-il-comune-cerca-aspiranti-gev/350301",
+      "summary": "Il servizio, coordinato dalla Polizia Locale, si occupa della tutela del patrimonio naturale cittadino, della vigilanza ambientale e dell'educazione nelle scuole The post Como, nuovo corso per diventare Guardie Ecologiche Volontarie: il Comune cerca aspiranti GEV appeared first on CiaoComo .",
+      "published_at": "2026-12-14T12:15:14+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -156,24 +212,10 @@
       ]
     },
     {
-      "title": "Quattro giorni per diventare il chitarrista dei Pooh: l’avventura americana di Filadelfo Castro",
-      "url": "https://www.ciaocomo.it/2026/12/13/quattro-giorni-per-diventare-il-chitarrista-dei-pooh-lavventura-americana-di-filadelfo-castro/350143",
-      "summary": "Il musicista e produttore comasco racconta la straordinaria esperienza al fianco della storica band italiana, la telefonata di Dodi Battaglia, le notti trascorse a studiare e l’emozione davanti a cinquemila spettatori The post Quattro giorni per diventare il chitarrista dei Pooh: l’avventura americana di Filadelfo Castro appeared first on CiaoComo .",
-      "published_at": "2026-12-13T13:00:19+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Luna Park a Lazzago, 400 firme contro il Comune: “No a cemento e tir sotto casa. Si distruggono 50 anni di socialità”",
-      "url": "https://comozero.it/attualita/luna-park-a-lazzago-400-firme-contro-il-comune-no-a-cemento-e-tir-sotto-casa-si-distruggono-50-anni-di-socialita",
-      "summary": "I residenti di via Venturino hanno risposto in massa alla raccolta firme lanciata per dire un no squillante al progetto del Comune di Como da un milione di euro per trasformare l’area verde del quartiere nella nuova zona destinata a circhi e Luna Park (i cui esponenti, peraltro, sono a loro volta contrari). Già prima […] L'articolo Luna Park a Lazzago, 400 firme contro il Comune: “No a cemento e tir sotto casa. Si distruggono 50 anni di socialità” proviene da ComoZero .",
-      "published_at": "2026-12-13T11:45:12+00:00",
+      "title": "“Como centro, un bastardo lascia biscotti per cani e soda caustica sulla strada. Fate attenzione in quella via”",
+      "url": "https://comozero.it/attualita/como-centro-un-bastardo-lascia-biscotti-per-cani-e-soda-caustica-sulla-strada-fate-attenzione-in-quella-via",
+      "summary": "Biscotti per cani e soda caustica. Si fatica davvero a crederci ma è successo davvero in centro Como, via Petrarca in particolare nella prima parte (muovendosi da Borghi) poco prima del semaforo sul lato sinistro. E’ quanto segnalano due lettrici con foto: C’è un bastardo in via Petrarca che mette biscotti e soda caustica per […] L'articolo “Como centro, un bastardo lascia biscotti per cani e soda caustica sulla strada. Fate attenzione in quella via” proviene da ComoZero .",
+      "published_at": "2026-12-14T11:58:17+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -184,24 +226,26 @@
       ]
     },
     {
-      "title": "Como, il Concerto di Natale del Teatro Sociale sostiene i bambini e le famiglie di Cometa",
-      "url": "https://www.ciaocomo.it/2026/12/13/como-il-concerto-di-natale-del-teatro-sociale-sostiene-i-bambini-e-le-famiglie-di-cometa/350121",
-      "summary": "Le voci dei più piccoli si uniranno a quelle degli adulti, accompagnate dall’Orchestra Sinfonica Kids, in una serata che spazierà dal repertorio barocco alla musica pop The post Como, il Concerto di Natale del Teatro Sociale sostiene i bambini e le famiglie di Cometa appeared first on CiaoComo .",
-      "published_at": "2026-12-13T09:00:14+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
+      "title": "Rapinese e Cosenza in campo, centrodestra no. Manca tanto? Forse, ma 102 voti decidono le elezioni",
+      "url": "https://comozero.it/punti-di-vista/rapinese-e-cosenza-in-campo-centrodestra-no-manca-tanto-forse-ma-102-voti-decidono-le-elezioni",
+      "summary": "Probabilmente, in tutto il sistema solare non esistono due pianeti più diversi di Alessandro Rapinese e Giuseppe Cosenza. Anche senza volare nello spazio profondo, almeno a Como il sindaco uscente e il candidato alla successione lanciato dal centrosinistra rappresentano gli opposti della politica per visione, stile, formazione e idee. Eppure — magari l’uno sganasciandosi e […] L'articolo Rapinese e Cosenza in campo, centrodestra no. Manca tanto? Forse, ma 102 voti decidono le elezioni proviene da ComoZero .",
+      "published_at": "2026-12-14T11:02:49+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
-        "como"
+        "como",
+        "cs"
       ],
       "territory_codes": [
-        "CO"
+        "CO",
+        "CS"
       ]
     },
     {
-      "title": "Accusato di aver picchiato e rapinato, i Carabinieri fermano un 22enne senza fissa dimora",
-      "url": "https://comozero.it/attualita/accusato-di-aver-picchiato-e-rapinato-i-carabinieri-fermano-un-22enne-senza-fissa-dimora",
-      "summary": "I Carabinieri di Cantù hanno svolto ieri sera un controllo straordinario del territorio per prevenire e contrastare i reati. Durante l’operazione i militari hanno verificato 46 persone e 8 veicoli. Nel corso dei controlli, due persone sono state segnalate alla Prefettura di Como per uso di droga. I Carabinieri hanno sequestrato oltre 10 grammi di […] L'articolo Accusato di aver picchiato e rapinato, i Carabinieri fermano un 22enne senza fissa dimora proviene da ComoZero .",
-      "published_at": "2026-12-13T08:57:46+00:00",
+      "title": "Trecento nuovi alberi e la foresta del futuro: in provincia di Como la rivoluzione verde",
+      "url": "https://comozero.it/attualita/trecento-nuovi-alberi-e-la-foresta-del-futuro-in-provincia-di-como-la-rivoluzione-verde",
+      "summary": "L’intervento di Rete Clima, realizzato con il Comune, celebra i 15 anni dell’ente con sede in città. Coinvolte anche due classi della scuola primaria IV Novembre Trecento nuovi alberi e arbusti per creare un’area verde dedicata alla biodiversità. A Mariano Comense nasce la BioForest® di Rete Clima, realizzata all’interno del Parco dei Vivai in collaborazione […] L'articolo Trecento nuovi alberi e la foresta del futuro: in provincia di Como la rivoluzione verde proviene da ComoZero .",
+      "published_at": "2026-12-14T10:04:11+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -212,149 +256,45 @@
       ]
     },
     {
-      "title": "Como-Bologna, le pagelle: Ramon trascinatore da 7.5, Alex Valle jolly, mistero Baturina",
-      "url": "https://comozero.it/attualita/como-bologna-le-pagelle-ramon-trascinatore-da-7-5-alex-valle-jolly-mistero-baturina",
-      "summary": "Como-Bologna è una partita a due facce in cui i felsinei giocano meglio, vanno avanti con Ferguson, sfiorano lo 0-2, ma vengono rimontati nel finale da un Como non eccezionale, ma feroce. Fabregas batte dunque Palladino e si rilancia dopo la caduta di settimana scorsa a Monza. Ecco le pagelle dei giocatori lariani. Butez 6: […] L'articolo Como-Bologna, le pagelle: Ramon trascinatore da 7.5, Alex Valle jolly, mistero Baturina proviene da ComoZero .",
-      "published_at": "2026-12-13T05:54:29+00:00",
+      "title": "Lecco regina della Qualità della vita 2026, Como avanza al 24esimo posto: bene giustizia e sicurezza, male le disuguaglianze economiche",
+      "url": "https://comozero.it/attualita/lecco-regina-della-qualita-della-vita-2026-como-avanza-al-24esimo-posto-bene-giustizia-e-sicurezza-male-le-disuguaglianze-economiche",
+      "summary": "Lecco conquista il primo posto nella classifica sulla Qualità della vita del Il Sole 24 Ore, scalzando le pluripremiate Bolzano e Trento, che quest’anno si fermano rispettivamente sul secondo e sul terzo gradino del podio (in fondo alla graduatoria Caltanissetta, Siracusa e Reggio Calabria a chiudere). Il primato arriva senza primeggiare in nessuna delle sei […] L'articolo Lecco regina della Qualità della vita 2026, Como avanza al 24esimo posto: bene giustizia e sicurezza, male le disuguaglianze economiche proviene da ComoZero .",
+      "published_at": "2026-12-14T08:34:31+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
-        "bo",
-        "como"
+        "bz",
+        "cl",
+        "como",
+        "lc",
+        "rc",
+        "sr",
+        "tn"
       ],
       "territory_codes": [
-        "BO",
-        "CO"
+        "BZ",
+        "CL",
+        "CO",
+        "LC",
+        "RC",
+        "SR",
+        "TN"
       ]
     },
     {
-      "title": "La vendetta è un piatto che Gaddi serve caldo: big e pienone alla cena di Natale, ribelli assenti (tranne uno)",
-      "url": "https://comozero.it/politica/la-vendetta-e-un-piatto-che-gaddi-serve-caldo-due-volte-big-e-pienone-alla-cena-di-natale-ribelli-assenti",
-      "summary": "Se è vero che la vendetta è un piatto che va servito freddo, Sergio Gaddi ha fatto il contrario. E l’ha apparecchiata a modo suo, quello un po’ smargiasso, tra pizze calde, boccali di birra e crasse risate al Birrificio di Como, in via Paoli. Come quale vendetta? Ma ovvio, quella pianificata con chirurgica perfidia […] L'articolo La vendetta è un piatto che Gaddi serve caldo: big e pienone alla cena di Natale, ribelli assenti (tranne uno) proviene da ComoZero .",
-      "published_at": "2026-12-13T05:13:40+00:00",
+      "title": "Politeama opposti: a Varese l’ex cinema diventa super teatro, Como sogna la musichetta da ipermercato",
+      "url": "https://comozero.it/attualita/politeama-opposti-a-varese-lex-cinema-diventa-super-teatro-como-sogna-la-musichetta-da-ipermercato",
+      "summary": "Un nome, Politeama, e due destini diversissimi: a Como il sindaco Alessandro Rapinese sogna la musichetta da centro commerciale non appena si varcherà il futuro ingresso; a Varese si è appena festeggiato il conto alla rovescia per il ritorno di lirica e prosa sul palco. Corrono su binari paralleli, ma senza possibilità di incrocio, i destini […] L'articolo Politeama opposti: a Varese l’ex cinema diventa super teatro, Como sogna la musichetta da ipermercato proviene da ComoZero .",
+      "published_at": "2026-12-14T05:03:55+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
-        "como"
+        "como",
+        "va"
       ],
       "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La protesta degli Ncc (con ‘appello’ a Suwarso) per le nuove regole Ztl: “Cose inaudite. E quei 16 euro…”",
-      "url": "https://comozero.it/attualita/la-protesta-degli-ncc-con-appello-a-suwarso-per-le-nuove-regole-ztl-cose-inaudite-e-quei-16-euro",
-      "summary": "Protesta l’Ancci, l’aggregazione dei noleggiatori con conducente (Ncc), per le nuove regole introdotte dal Comune di Como per l’accesso alla Ztl. Nel mirino, la decisione dell’amministrazione di introdurre i permessi da rinnovare ogni anno e la marca da bollo di 16 euro da pagare. A illustrare le rimostranze, il presidente Ferdinanto Verotta. “Mi piacerebbe sapere […] L'articolo La protesta degli Ncc (con ‘appello’ a Suwarso) per le nuove regole Ztl: “Cose inaudite. E quei 16 euro…” proviene da ComoZero .",
-      "published_at": "2026-12-13T04:53:01+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Riapre lo storico crotto affacciato sul Lago di Como con la cantina scavata nella roccia",
-      "url": "https://comozero.it/attualita/riapre-lo-storico-crotto-affacciato-sul-lago-di-como-con-la-cantina-scavata-nella-roccia",
-      "summary": "Dopo oltre un anno di chiusura, riapre uno dei ristoranti simbolo del Lago di Como, il Crotto dei Platani di Brienno. L’annuncio è arrivato ieri, sabato 12 dicembre, dai canali social dell’attività. “Ci sono luoghi che il tempo non cambia, ma rende ancora più speciali – recita il messaggio ufficiale – Il Crotto dei Platani […] L'articolo Riapre lo storico crotto affacciato sul Lago di Como con la cantina scavata nella roccia proviene da ComoZero .",
-      "published_at": "2026-12-13T04:37:02+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Fabregas: “Ho chiesto cosa stesse succedendo, la svolta con i cambi. Due prove commuoventi”",
-      "url": "https://comozero.it/sport/fabregas-dopo-il-bologna-i-cambi-hanno-fatto-la-differenza-ora-chiudiamo-bene-lanno-a-san-siro",
-      "summary": "Ad un passo dalla seconda sconfitta consecutiva in campionato, il Como cambia registro, ribalta il Bologna grazie alle reti di Ramon e Alex Valle e sale a quota 32 punti in classifica. Dopo 70 minuti non proprio esaltanti, i lariani escono di forza nel finale e infliggono ai rossoblù la seconda sconfitta dell’era Palladino. Questo […] L'articolo Fabregas: “Ho chiesto cosa stesse succedendo, la svolta con i cambi. Due prove commuoventi” proviene da ComoZero .",
-      "published_at": "2026-12-12T23:24:49+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "bo",
-        "como"
-      ],
-      "territory_codes": [
-        "BO",
-        "CO"
-      ]
-    },
-    {
-      "title": "Fabregas e la svolta contro il Bologna:”Un grande secondo tempo: cuore, passione ed anche tanta qualità”",
-      "url": "https://www.ciaocomo.it/2026/12/13/fabregas-e-la-svolta-contro-il-bolognaun-grande-secondo-tempo-cuore-passione-ed-anche-tanta-qualita/350230",
-      "summary": "L'allenatore azzurro spiega come è cambiata la partita del Sinigaglia:\"Con i nostri cambi gli abbiamo dato fastidio\". Le sue parole post-gara. The post Fabregas e la svolta contro il Bologna:”Un grande secondo tempo: cuore, passione ed anche tanta qualità” appeared first on CiaoComo .",
-      "published_at": "2026-12-12T23:08:34+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "bo"
-      ],
-      "territory_codes": [
-        "BO"
-      ]
-    },
-    {
-      "title": "Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo",
-      "url": "https://comozero.it/sport/como-bologna-la-cronaca-della-partita-in-diretta-3",
-      "summary": "COMO-BOLOGNA 2-1 Dopo tre gare a secco di vittorie e gol, il Como batte 2-1 il Bologna grazie a una reazione da grande squadra e si rialza in classifica. Il primo tempo del Sinigaglia è molto equilibrato anche se i lariani appaiono ancora una volta privi di idee e un po’ troppo lenti nella manovra. […] L'articolo Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo proviene da ComoZero .",
-      "published_at": "2026-12-12T19:04:48+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "bo",
-        "como"
-      ],
-      "territory_codes": [
-        "BO",
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, scatta il riordino dei tavolini dei locali: coinvolte 56 attività. Attenzione agli edifici monumentali e al decoro",
-      "url": "https://comozero.it/attualita/como-scatta-il-riordino-dei-tavolini-dei-locali-coinvolte-56-attivita-attenzione-a-decoro-e-edifici-monumentali",
-      "summary": "Scatta l’immediato adeguamento per gli spazi occupati dai tavolini in centro storico e città murata a Como e viale Geno. In alcuni casi non cambiano le superfici, mentre in altri — a partire da piazza della Funicolare e da diverse piazze centrali — si profilano tagli sensibili. Al centro del caso c’è la delibera di […] L'articolo Como, scatta il riordino dei tavolini dei locali: coinvolte 56 attività. Attenzione agli edifici monumentali e al decoro proviene da ComoZero .",
-      "published_at": "2026-12-12T16:47:13+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "In Cattedrale la musica si fa dono: mercoledì 16 dicembre il Grande Concerto di Natale",
-      "url": "https://comozero.it/attualita/in-cattedrale-la-musica-si-fa-dono-mercoledi-16-dicembre-il-grande-concerto-di-natale",
-      "summary": "Torna l’appuntamento con il Grande Concerto di Natale nella Cattedrale di Como, in programma mercoledì 16 dicembre alle 21.15. L’evento, a ingresso libero fino a esaurimento posti, assume quest’anno un significato particolare: l’intera serata è infatti il dono natalizio offerto alla città dall’associazione Amici di Como in occasione del suo 25° anniversario. L’iniziativa è organizzata […] L'articolo In Cattedrale la musica si fa dono: mercoledì 16 dicembre il Grande Concerto di Natale proviene da ComoZero .",
-      "published_at": "2026-12-12T15:51:16+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, 650mila euro per rendere sicure le strade per Erbonne e Pigra",
-      "url": "https://comozero.it/attualita/provincia-di-como-650mila-euro-per-rendere-sicure-le-strade-per-erbonne-e-pigra",
-      "summary": "Proseguono gli interventi della Provincia di Como per migliorare la sicurezza della rete viaria provinciale. Sono attualmente in corso due interventi lungo la SP 13, diramazione per Pigra, e la SP 15, diramazione per Erbonne, per un investimento complessivo di circa 650.000 euro, finanziato con fondi del Ministero delle Infrastrutture e dei Trasporti. Lungo la […] L'articolo Provincia di Como, 650mila euro per rendere sicure le strade per Erbonne e Pigra proviene da ComoZero .",
-      "published_at": "2026-12-12T13:40:57+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
+        "CO",
+        "VA"
       ]
     },
     {
