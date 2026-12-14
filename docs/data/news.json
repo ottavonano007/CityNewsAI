@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-13T09:39:38.825743+00:00",
+  "generated_at": "2026-12-14T01:54:09.706089+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -28,10 +28,96 @@
   ],
   "articles": [
     {
-      "title": "La cucina piacentina raccontata agli spagnoli: il libro di Danilo Magistrali, docente a Madrid",
-      "url": "https://www.piacenzasera.it/2026/12/la-cucina-piacentina-raccontata-agli-spagnoli-il-libro-di-danilo-magistrali-docente-a-madrid/674767",
-      "summary": "Trapiantato nella capitale iberica da ventitré anni, il professore universitario ha pubblicato in spagnolo un volume illustrato fatto di ricette e legami storici dal cardinale Alberoni a oggi The post La cucina piacentina raccontata agli spagnoli: il libro di Danilo Magistrali, docente a Madrid appeared first on piacenzasera.it .",
-      "published_at": "2026-12-13T09:16:58+00:00",
+      "title": "Il sindaco di Olgiate Comasco non sta più nella pelle per il suo campione del mondo:”Sei il nostro orgoglio”",
+      "url": "https://www.ciaocomo.it/2026/12/13/il-sindaco-di-olgiate-comasco-non-sta-piu-nella-pelle-per-il-suo-campione-del-mondosei-il-nostro-orgoglio/350251",
+      "summary": "Il suo post diffuso poco fa: il ragazzo stasera ha conquistato il titolo mondiale under 17 a Doha assieme ai compagni. Il primo cittadino:\"Emozione indescrivibile per tutta la nostra comunità\" The post Il sindaco di Olgiate Comasco non sta più nella pelle per il suo campione del mondo:”Sei il nostro orgoglio” appeared first on CiaoComo .",
+      "published_at": "2026-12-13T21:00:57+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Gas Sales supera in tre set Allianz Milano e blinda il quarto posto (0-3)",
+      "url": "https://www.piacenzasera.it/2026/12/gas-sales-scende-in-campo-contro-lallianz-milano-la-diretta-0-0/674862",
+      "summary": "Galassi e compagni hanno combattuto, in particolare nel secondo parziale andato ai vantaggi The post Gas Sales supera in tre set Allianz Milano e blinda il quarto posto (0-3) appeared first on piacenzasera.it .",
+      "published_at": "2026-12-13T18:55:47+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
+      ]
+    },
+    {
+      "title": "“Como ha perso 3mila residenti, come fossero spariti i paesi di Blevio e Brunate. In Ticosa fino a 620 alloggi”",
+      "url": "https://comozero.it/attualita/como-ha-perso-3mila-residenti-come-fossero-spariti-i-paesi-di-blevio-e-brunate-in-ticosa-fino-a-620-alloggi",
+      "summary": "Una Como che in sette anni ha perso 3mila residenti a causa di affitti saliti a cifre mostruose. E una proposta destinata a far discutere: archiviare pressoché in toto il parcheggione da mille posti auto in Ticosa per far spazio fino a 620 nuovi alloggi. A fornire dati e analisi, nel corso dell’evento organizzato a […] L'articolo “Como ha perso 3mila residenti, come fossero spariti i paesi di Blevio e Brunate. In Ticosa fino a 620 alloggi” proviene da ComoZero .",
+      "published_at": "2026-12-13T18:19:03+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il Como ed un 2026 con numeri straordinari: Sinigaglia mai espugnato, +8 punti rispetto ad un anno fa",
+      "url": "https://www.ciaocomo.it/2026/12/13/il-como-ed-un-2026-con-numeri-straordinari-sinigaglia-mai-espugnato-8-punti-rispetto-ad-un-anno-fa/350253",
+      "summary": "In casa 9 vittorie ed un pareggio (con la Roma): unico ko contro la Cremonese in Coppa, in campionato ed Europa il cammino è impressionante. Leggi tutto. The post Il Como ed un 2026 con numeri straordinari: Sinigaglia mai espugnato, +8 punti rispetto ad un anno fa appeared first on CiaoComo .",
+      "published_at": "2026-12-13T17:13:41+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "rm"
+      ],
+      "territory_codes": [
+        "CO",
+        "RM"
+      ]
+    },
+    {
+      "title": "Giornata perfetta per la Teco Cortemaggiore: vincono tutte le squadre",
+      "url": "https://www.piacenzasera.it/2026/12/giornata-perfetta-per-la-teco-cortemaggiore-vincono-tutte-le-squadre-tra-campionati-nazionali-e-regionali/674852",
+      "summary": "In Serie B2 successo netto su Montichiari, mentre in Serie C1 la formazione capolista consolida il primato battendo Bergamo The post Giornata perfetta per la Teco Cortemaggiore: vincono tutte le squadre appeared first on piacenzasera.it .",
+      "published_at": "2026-12-13T16:33:32+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "bg"
+      ],
+      "territory_codes": [
+        "BG"
+      ]
+    },
+    {
+      "title": "Como, 2 milioni di euro per la piazza della stazione centrale. Bici, pensiline, scale mobili: cambia tutto",
+      "url": "https://comozero.it/attualita/como-2-milioni-di-euro-per-la-piazza-della-stazione-centrale-bici-pensiline-scale-mobili-cambia-tutto",
+      "summary": "Ora i 650mila euro legati al bando emesso a suo tempo da Regione Lombardia sono a bilancio: il progetto da 2 milioni totali per il massiccio restyling della stazione San Giovanni di Como può prendere forma. Il nuovo passaggio formale per avere la piena disponibilità della cifra è stato sancito dagli uffici comunali nei giorni […] L'articolo Como, 2 milioni di euro per la piazza della stazione centrale. Bici, pensiline, scale mobili: cambia tutto proviene da ComoZero .",
+      "published_at": "2026-12-13T16:07:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Sesta vittoria consecutiva, il Piacenza non si ferma: Virtus Ciserano ko (0-2)",
+      "url": "https://www.piacenzasera.it/2026/12/serie-d-turno-esterno-per-il-piacenza-in-casa-della-virtus-ciserano-alle-14-30-la-diretta/674789",
+      "summary": "I gol di Mustacchio (47') e Sereni (59') regalano ai biancorossi il sesto successo di fila The post Sesta vittoria consecutiva, il Piacenza non si ferma: Virtus Ciserano ko (0-2) appeared first on piacenzasera.it .",
+      "published_at": "2026-12-13T15:50:51+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -42,17 +128,73 @@
       ]
     },
     {
-      "title": "Omaggio a Santa Lucia a San Rocco: 180 trattori ‘disegnano’ l’asinello e il carretto",
-      "url": "https://www.piacenzasera.it/2026/12/omaggio-a-santa-lucia-a-san-rocco-180-trattori-disegnano-lasinello-e-il-carretto/674763",
-      "summary": "Suggestivo omaggio alla Santa, festeggiata anche nel Piacentino The post Omaggio a Santa Lucia a San Rocco: 180 trattori ‘disegnano’ l’asinello e il carretto appeared first on piacenzasera.it .",
-      "published_at": "2026-12-13T09:04:27+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
+      "title": "Como, auto si schianta contro il guard rail vicino al supermercato",
+      "url": "https://comozero.it/attualita/como-auto-si-schianta-contro-il-guard-rail-vicino-al-supermercato",
+      "summary": "Intorno alle 12:40 si è verificato un incidente stradale in via Asiago a Como, a pochi metri dal Bennet di Tavernola. Nell’episodio è rimasta coinvolta una sola autovettura. ​Una donna di 68 anni è rimasta ferita ed è stata assistita in codice giallo, segno di condizioni che richiedono cure ospedaliere non di immediato pericolo di […] L'articolo Como, auto si schianta contro il guard rail vicino al supermercato proviene da ComoZero .",
+      "published_at": "2026-12-13T13:18:25+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
-        "piacenza"
+        "como"
       ],
       "territory_codes": [
-        "PC"
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, incidente stradale in via Asiago: l’auto sbanda e finisce contro il guard-rail, spavento per il conducente",
+      "url": "https://www.ciaocomo.it/2026/12/13/como-incidente-stradale-in-via-asiago-un-ferito-in-codice-giallo/350238",
+      "summary": "L'auto, rimasta danneggiata nella parte anteriore, ha terminato la sua corsa a ridosso del marciapiede. Sul posto Vigili del Fuoco, 118 e Polizia locale. Il conducente non ricoverato The post Como, incidente stradale in via Asiago: l’auto sbanda e finisce contro il guard-rail, spavento per il conducente appeared first on CiaoComo .",
+      "published_at": "2026-12-13T13:14:47+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Quattro giorni per diventare il chitarrista dei Pooh: l’avventura americana di Filadelfo Castro",
+      "url": "https://www.ciaocomo.it/2026/12/13/quattro-giorni-per-diventare-il-chitarrista-dei-pooh-lavventura-americana-di-filadelfo-castro/350143",
+      "summary": "Il musicista e produttore comasco racconta la straordinaria esperienza al fianco della storica band italiana, la telefonata di Dodi Battaglia, le notti trascorse a studiare e l’emozione davanti a cinquemila spettatori The post Quattro giorni per diventare il chitarrista dei Pooh: l’avventura americana di Filadelfo Castro appeared first on CiaoComo .",
+      "published_at": "2026-12-13T13:00:19+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Luna Park a Lazzago, 400 firme contro il Comune: “No a cemento e tir sotto casa. Si distruggono 50 anni di socialità”",
+      "url": "https://comozero.it/attualita/luna-park-a-lazzago-400-firme-contro-il-comune-no-a-cemento-e-tir-sotto-casa-si-distruggono-50-anni-di-socialita",
+      "summary": "I residenti di via Venturino hanno risposto in massa alla raccolta firme lanciata per dire un no squillante al progetto del Comune di Como da un milione di euro per trasformare l’area verde del quartiere nella nuova zona destinata a circhi e Luna Park (i cui esponenti, peraltro, sono a loro volta contrari). Già prima […] L'articolo Luna Park a Lazzago, 400 firme contro il Comune: “No a cemento e tir sotto casa. Si distruggono 50 anni di socialità” proviene da ComoZero .",
+      "published_at": "2026-12-13T11:45:12+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, il Concerto di Natale del Teatro Sociale sostiene i bambini e le famiglie di Cometa",
+      "url": "https://www.ciaocomo.it/2026/12/13/como-il-concerto-di-natale-del-teatro-sociale-sostiene-i-bambini-e-le-famiglie-di-cometa/350121",
+      "summary": "Le voci dei più piccoli si uniranno a quelle degli adulti, accompagnate dall’Orchestra Sinfonica Kids, in una serata che spazierà dal repertorio barocco alla musica pop The post Como, il Concerto di Natale del Teatro Sociale sostiene i bambini e le famiglie di Cometa appeared first on CiaoComo .",
+      "published_at": "2026-12-13T09:00:14+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -67,20 +209,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Basket, Italia Chef Piacenza beffata a Scandiano: dal +6 al ko nel finale",
-      "url": "https://www.piacenzasera.it/2026/12/basket-italia-chef-piacenza-beffata-a-scandiano-dal-6-al-ko-nel-finale/674756",
-      "summary": "Avanti per gran parte della gara, i biancorossi crollano negli ultimi minuti The post Basket, Italia Chef Piacenza beffata a Scandiano: dal +6 al ko nel finale appeared first on piacenzasera.it .",
-      "published_at": "2026-12-13T08:36:04+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -172,36 +300,6 @@
       ]
     },
     {
-      "title": "Cuore Como al Sinigaglia: i cambi di Fabregas funzionano, Bologna battuto 2 -1 in una rimonta da urlo",
-      "url": "https://www.ciaocomo.it/2026/12/12/segui-con-noi-in-diretta-dal-sinigaglia-como-bologna-0-a-0-parziale-p-t/350186",
-      "summary": "I ragazzi di Cesc non brillano nel primo tempo, poi l'allenatore cambia e azzecca le mosse. Prima Ramon e poi Valle, i lariani chiudono in bellezza il 2026. The post Cuore Como al Sinigaglia: i cambi di Fabregas funzionano, Bologna battuto 2 -1 in una rimonta da urlo appeared first on CiaoComo .",
-      "published_at": "2026-12-12T19:37:03+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "bo",
-        "como"
-      ],
-      "territory_codes": [
-        "BO",
-        "CO"
-      ]
-    },
-    {
-      "title": "Salvini “A gennaio il candidato a sindaco di Piacenza, centrodestra unito”",
-      "url": "https://www.piacenzasera.it/2026/12/salvini-a-gennaio-il-candidato-a-sindaco-di-piacenza-centrodestra-unito/674743",
-      "summary": "Salvini ai cronisti ha ammesso di essere occupato \"h24\" sui temi della legge di Bilancio The post Salvini “A gennaio il candidato a sindaco di Piacenza, centrodestra unito” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-12T19:16:38+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo",
       "url": "https://comozero.it/sport/como-bologna-la-cronaca-della-partita-in-diretta-3",
       "summary": "COMO-BOLOGNA 2-1 Dopo tre gare a secco di vittorie e gol, il Como batte 2-1 il Bologna grazie a una reazione da grande squadra e si rialza in classifica. Il primo tempo del Sinigaglia è molto equilibrato anche se i lariani appaiono ancora una volta privi di idee e un po’ troppo lenti nella manovra. […] L'articolo Carattere Como: Ramon e Alex Valle ribaltano il Bologna e i lariani tornano al successo proviene da ComoZero .",
@@ -246,84 +344,10 @@
       ]
     },
     {
-      "title": "Al Sociale sindaci, autorità ed imprenditori per gli auguri del Prefetto per il Natale:”Coesione ed unità”",
-      "url": "https://www.ciaocomo.it/2026/12/12/al-sociale-sindaci-autorita-ed-imprenditori-per-gli-auguri-del-prefetto-per-il-natalecoesione-ed-unita/350175",
-      "summary": "Le sue parole oggi al Sociale: Inno nazionale ed accompagnamento con brani di Natale del Conservatorio di Como. Arrivati quasi tutti i sindaci del nostro territorio. The post Al Sociale sindaci, autorità ed imprenditori per gli auguri del Prefetto per il Natale:”Coesione ed unità” appeared first on CiaoComo .",
-      "published_at": "2026-12-12T13:54:27+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Provincia di Como, 650mila euro per rendere sicure le strade per Erbonne e Pigra",
       "url": "https://comozero.it/attualita/provincia-di-como-650mila-euro-per-rendere-sicure-le-strade-per-erbonne-e-pigra",
       "summary": "Proseguono gli interventi della Provincia di Como per migliorare la sicurezza della rete viaria provinciale. Sono attualmente in corso due interventi lungo la SP 13, diramazione per Pigra, e la SP 15, diramazione per Erbonne, per un investimento complessivo di circa 650.000 euro, finanziato con fondi del Ministero delle Infrastrutture e dei Trasporti. Lungo la […] L'articolo Provincia di Como, 650mila euro per rendere sicure le strade per Erbonne e Pigra proviene da ComoZero .",
       "published_at": "2026-12-12T13:40:57+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, le mura si illuminano di verde e azzurro per dare voce a chi convive con una malattia invisibile",
-      "url": "https://www.ciaocomo.it/2026/12/12/como-le-mura-si-illuminano-di-verde-e-azzurro-per-dare-voce-a-chi-convive-con-una-malattia-invisibile/350041",
-      "summary": "Nel giorno di Santa Lucia la città aderisce alla quinta edizione della campagna nazionale di sensibilizzazione sulla neuropatia delle piccole fibre, una patologia invalidante ancora troppo spesso sottodiagnosticata The post Como, le mura si illuminano di verde e azzurro per dare voce a chi convive con una malattia invisibile appeared first on CiaoComo .",
-      "published_at": "2026-12-12T11:00:20+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, prende a calci un agente per sottrarsi al controllo: arrestato un 37enne",
-      "url": "https://www.ciaocomo.it/2026/12/12/como-prende-a-calci-un-agente-per-sottrarsi-al-controllo-arrestato-un-37enne/350181",
-      "summary": "L'uomo era destinatario di un ordine di carcerazione emesso dalla Corte d’Appello di Napoli. È stato condotto al Bassone The post Como, prende a calci un agente per sottrarsi al controllo: arrestato un 37enne appeared first on CiaoComo .",
-      "published_at": "2026-12-12T10:45:16+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "na"
-      ],
-      "territory_codes": [
-        "CO",
-        "NA"
-      ]
-    },
-    {
-      "title": "Como, controllo in via Milano: prende a calci un agente, arrestato 37enne con ordine di carcerazione",
-      "url": "https://comozero.it/attualita/como-controllo-in-via-milano-prende-a-calci-un-agente-arrestato-37enne-con-ordine-di-carcerazione",
-      "summary": "Tentativo di fuga, calci a un agente e arresto nel pomeriggio di ieri in via Milano, nel centro di Como. La Polizia di Stato ha fermato un uomo di 37 anni, di nazionalità nigeriana, senza fissa dimora e irregolare sul territorio nazionale. Intorno alle 15.30, durante l’ordinario servizio di pattugliamento, le Volanti della Questura hanno […] L'articolo Como, controllo in via Milano: prende a calci un agente, arrestato 37enne con ordine di carcerazione proviene da ComoZero .",
-      "published_at": "2026-12-12T10:32:22+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
-      ]
-    },
-    {
-      "title": "Giovane con replica di fucile d’assalto vicino alle poste di Colverde: scatta la denuncia",
-      "url": "https://comozero.it/attualita/giovane-con-replica-di-fucile-dassalto-vicino-alle-poste-di-colverde-scatta-la-denuncia",
-      "summary": "Allarme rientrato, ma scatta la denuncia. Nella giornata di ieri, venerdì 11 dicembre 2026, nei pressi dell’ufficio postale di Parè, frazione di Colverde, nel Comasco i Carabinieri della Stazione di Faloppio, insieme allo Squadrone Eliportato Cacciatori “Puglia”, sono intervenuti dopo la segnalazione di un’autovettura sospetta e di un gruppo di giovani, uno dei quali sembrava […] L'articolo Giovane con replica di fucile d’assalto vicino alle poste di Colverde: scatta la denuncia proviene da ComoZero .",
-      "published_at": "2026-12-12T10:16:14+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
