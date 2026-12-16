@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-15T13:53:53.511353+00:00",
+  "generated_at": "2026-12-16T06:58:12.811751+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -28,9 +28,167 @@
   ],
   "articles": [
     {
-      "title": "Como, vigili del fuoco in sciopero il 19 dicembre: «Chiediamo equità e pari dignità»",
+      "title": "Lago di Como, l’altra variante: “Indispensabile per il progetto della Tremezzina. Salvini lo sa”",
+      "url": "https://comozero.it/attualita/lago-di-como-laltra-variante-indispensabile-per-il-progetto-della-tremezzina-salvini-lo-sa",
+      "summary": "La Variante di Argegno come passaggio fondamentale per completare il progetto della Tremezzina, ma anche la necessità di trovare case per i lavoratori e investire nella formazione tecnica. Sono tre questioni strettamente legate al futuro economico della provincia di Como e del Lago, al centro della riunione del Tavolo per la competitività e lo sviluppo […] L'articolo Lago di Como, l’altra variante: “Indispensabile per il progetto della Tremezzina. Salvini lo sa” proviene da ComoZero .",
+      "published_at": "2026-12-15T22:30:57+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La seta, lo storico oro di Como e le sfide dell’industria europea. In città il confronto tra oltre 50 aziende",
+      "url": "https://comozero.it/attualita/la-seta-lo-storico-oro-di-como-e-le-sfide-dellindustria-europea-in-citta-il-confronto-tra-oltre-50-aziende",
+      "summary": "Si è svolto venerdì 11 dicembre, presso la sede di Confindustria Como, l’incontro plenario di AIUFFASS, l’Associazione internazionale degli utilizzatori di fili di fibre artificiali e sintetiche e di seta naturale, che ha riunito i rappresentanti di oltre 50 aziende del settore serico, provenienti da Italia, Francia, Germania e Svizzera. L’incontro, aperto dalla Presidente Laura Sofia […] L'articolo La seta, lo storico oro di Como e le sfide dell’industria europea. In città il confronto tra oltre 50 aziende proviene da ComoZero .",
+      "published_at": "2026-12-15T22:15:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Sospesi sulle acque del Lago di Como: la nuova passerella mozzafiato da 32 milioni prende forma",
+      "url": "https://comozero.it/attualita/sospesi-sulle-acque-del-lago-di-como-la-nuova-passerella-mozzafiato-da-32-milioni-prende-forma",
+      "summary": "Camminare e pedalare letteralmente sospesi sulle acque del Lario, con lo sguardo aperto sul profilo delle montagne e sulle insenature della sponda orientale. A dodici mesi esatti dalla posa della prima pietra – avvenuta il 15 dicembre 2025 alla presenza del Ministro delle Infrastrutture e dei Trasporti Matteo Salvini – prende sempre più forma la […] L'articolo Sospesi sulle acque del Lago di Como: la nuova passerella mozzafiato da 32 milioni prende forma proviene da ComoZero .",
+      "published_at": "2026-12-15T21:55:43+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Centro Como, amore ruspante e gigantesca nostalgia. Per la Polleria Bancora è arrivato il giorno dell’addio: “Groppo alla gola e vi aspettiamo domenica per salutarvi”",
+      "url": "https://comozero.it/attualita/centro-como-amore-ruspante-e-gigantesca-nostalgia-per-la-polleria-bancora-e-arrivato-il-giorno-delladdio-groppo-alla-gola-e-vi-aspettiamo-domenica-per-salutarvi",
+      "summary": "Ci sono luoghi che non sono semplici negozi, ma punti cardinali dell’anima di una città. Stanno lì, fermi al loro posto, mentre intorno il mondo corre, le abitudini mutano e la città cambia pelle. E per il centro storico di Como, uno di quei luoghi è sempre stata la Polleria Bancora, con le sue vetrine […] L'articolo Centro Como, amore ruspante e gigantesca nostalgia. Per la Polleria Bancora è arrivato il giorno dell’addio: “Groppo alla gola e vi aspettiamo domenica per salutarvi” proviene da ComoZero .",
+      "published_at": "2026-12-15T21:47:49+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Bilancio, Tarasconi replica alle critiche “Ridotta la tariffa rifiuti, a gennaio parcheggi meno cari”",
+      "url": "https://www.piacenzasera.it/2026/12/bilancio-tarasconi-replica-alle-critiche-ridotta-la-tariffa-rifiuti-a-gennaio-parcheggi-meno-cari/675191",
+      "summary": "Seconda tappa in consiglio comunale per l'esame del bilancio di previsione del Comune di Piacenza e della nota di aggiornamento al Documento unico di programmazione The post Bilancio, Tarasconi replica alle critiche “Ridotta la tariffa rifiuti, a gennaio parcheggi meno cari” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-15T20:14:55+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, musica d’autore a Rebbio per l’Associazione Diabetici Larius",
+      "url": "https://www.ciaocomo.it/2026/12/15/como-musica-dautore-a-rebbio-per-lassociazione-diabetici-larius/350480",
+      "summary": "Giovedì 17 dicembre alle 21 il Teatro Nuovo ospita il cantautore Luca Ghielmetti, il clarinettista jazz Alfredo Ferrario e una sostenuta band per un concerto a favore dei diabetici comaschi The post Como, musica d’autore a Rebbio per l’Associazione Diabetici Larius appeared first on CiaoComo .",
+      "published_at": "2026-12-15T18:30:23+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dylan Dog compie 40 anni, il Consiglio regionale premia il fumettista comasco Claudio Villa",
+      "url": "https://www.ciaocomo.it/2026/12/15/dylan-dog-compie-40-anni-il-consiglio-regionale-premia-il-fumettista-comasco-claudio-villa/350446",
+      "summary": "L’artista di Lomazzo ha dato il volto all’indagatore dell’incubo, firmando le copertine dei primi 41 numeri della celebre serie. Il riconoscimento su iniziativa della consigliera Anna Dotti The post Dylan Dog compie 40 anni, il Consiglio regionale premia il fumettista comasco Claudio Villa appeared first on CiaoComo .",
+      "published_at": "2026-12-15T16:41:55+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Presentato a Piacenza il CalendEsercito 2027: protagonisti i volti dei soldati",
+      "url": "https://www.piacenzasera.it/2026/12/presentato-a-piacenza-il-calendesercito-2027-protagonisti-i-volti-dei-soldati/675188",
+      "summary": "Il calendario istituzionale della Forza Armata ritrae uomini e donne in uniforme durante attività addestrative e operative condotte tramite l’impiego di nuove tecnologie The post Presentato a Piacenza il CalendEsercito 2027: protagonisti i volti dei soldati appeared first on piacenzasera.it .",
+      "published_at": "2026-12-15T15:52:38+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Premio Gemelli, tra i bravissimi della Cattolica anche due studenti da Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/premio-gemelli-tra-i-bravissimi-della-cattolica-anche-due-studenti-da-piacenza/675183",
+      "summary": "Il rettore Elena Beccalli ha consegnato il riconoscimento ai migliori laureati del 2025: un appuntamento che celebra il merito e rinnova il legame tra l’Ateneo e i suoi Alumni The post Premio Gemelli, tra i bravissimi della Cattolica anche due studenti da Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-15T15:22:07+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "L’intelligenza artificiale per traffico, semafori, parcheggi e Ztl di Como: al Comune 2,3 milioni da Roma",
+      "url": "https://comozero.it/attualita/lintelligenza-artificiale-per-traffico-semafori-parcheggi-e-ztl-di-como-al-comune-23-milioni-da-roma",
+      "summary": "Il Comune di Como sblocca la prima tranche di fondi ministeriali per il progetto “Como Agent”. Un piano da oltre 2,3 milioni di euro a costo zero per le casse comunali grazie ai fondi chiesti e ottenuto dal Ministero dell’Ambiente che rivoluzionerà il traffico cittadino attraverso l’intelligenza artificiale e inciderà anche su varchi elettronici, parcheggi, […] L'articolo L’intelligenza artificiale per traffico, semafori, parcheggi e Ztl di Como: al Comune 2,3 milioni da Roma proviene da ComoZero .",
+      "published_at": "2026-12-15T15:17:56+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "rm"
+      ],
+      "territory_codes": [
+        "CO",
+        "RM"
+      ]
+    },
+    {
+      "title": "Raccolta differenziata, Emilia Romagna prima in Italia: Modena la più virtuosa, Piacenza penultima",
+      "url": "https://www.piacenzasera.it/2026/12/raccolta-differenziata-emilia-romagna-prima-in-italia-modena-la-piu-virtuosa-piacenza-penultima/675175",
+      "summary": "I dati del Rapporto rifiuti urbani 2026 di Ispra: la provincia di Piacenza al 76,4% (+2,2%), il capoluogo raggiunge il 75,5% (+3,5%) The post Raccolta differenziata, Emilia Romagna prima in Italia: Modena la più virtuosa, Piacenza penultima appeared first on piacenzasera.it .",
+      "published_at": "2026-12-15T14:54:10+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mo",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "MO",
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, i vigili del fuoco annunciano lo sciopero per sabato prossimo:”Chiediamo equità e pari dignità a tutti gli altri”",
       "url": "https://www.ciaocomo.it/2026/12/15/como-vigili-del-fuoco-in-sciopero-il-19-dicembre-chiediamo-equita-e-pari-dignita/350413",
-      "summary": "La protesta contro l’esclusione dalle misure della legge di bilancio destinate alle forze di polizia. I sindacati chiedono maggiori risorse anche per straordinari e assunzioni The post Como, vigili del fuoco in sciopero il 19 dicembre: «Chiediamo equità e pari dignità» appeared first on CiaoComo .",
+      "summary": "La protesta contro l’esclusione dalle misure della legge di bilancio destinate alle forze di polizia. I sindacati chiedono maggiori risorse anche per straordinari e assunzioni. The post Como, i vigili del fuoco annunciano lo sciopero per sabato prossimo:”Chiediamo equità e pari dignità a tutti gli altri” appeared first on CiaoComo .",
       "published_at": "2026-12-15T13:07:54+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -56,17 +214,17 @@
       ]
     },
     {
-      "title": "Compie 40 anni il concerto di Natale della Banca di Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/compie-40-anni-il-concerto-di-natale-della-banca-di-piacenza/675152",
-      "summary": "Si terrà lunedì 21 dicembre, alle 21, nella Basilica di Santa Maria di Campagna The post Compie 40 anni il concerto di Natale della Banca di Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-15T12:39:10+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
+      "title": "Nuove regole per la consegna delle merci da gennaio e per i tavolini, Ciceri non ci sta:”Pazienza non infinita…”",
+      "url": "https://www.ciaocomo.it/2026/12/15/nuove-regole-per-la-consegna-delle-merci-da-gennaio-e-per-i-tavolini-confcommercio-non-ci-stapaziena-non-infinita/350474",
+      "summary": "Il presidente di Confcommercio Como e le sollecitazioni all'amministrazione comunale:\"Chiediamo di fare un esperiemento con eventuali correttivi\" The post Nuove regole per la consegna delle merci da gennaio e per i tavolini, Ciceri non ci sta:”Pazienza non infinita…” appeared first on CiaoComo .",
+      "published_at": "2026-12-15T12:42:30+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
-        "piacenza"
+        "como"
       ],
       "territory_codes": [
-        "PC"
+        "CO"
       ]
     },
     {
@@ -81,20 +239,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Trasporto scolastico disabili, dalla Regione contributo di 36mila euro a Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/trasporto-scolastico-disabili-dalla-regione-contributo-di-36mila-euro-a-piacenza/675139",
-      "summary": "Le risorse aggiuntive potranno essere utilizzate dagli Enti locali anche con riferimento all’anno scolastico 2027-2028 The post Trasporto scolastico disabili, dalla Regione contributo di 36mila euro a Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-15T11:35:25+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -154,80 +298,10 @@
       ]
     },
     {
-      "title": "Como, donato un nuovo ventilatore polmonare alla Cardiologia del Valduce",
-      "url": "https://www.ciaocomo.it/2026/12/15/como-donato-un-nuovo-ventilatore-polmonare-alla-cardiologia-del-valduce/350400",
-      "summary": "L’iniziativa dell’associazione A.MA.TE ODV è stata resa possibile dal determinante contributo della BCC di Cantù, che ha sostenuto quasi interamente il costo dell’apparecchiatura The post Como, donato un nuovo ventilatore polmonare alla Cardiologia del Valduce appeared first on CiaoComo .",
-      "published_at": "2026-12-15T10:45:13+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Riff e chitarre, i concerti dei prossimi sette giorni",
-      "url": "https://www.ciaocomo.it/2026/12/15/riff-e-chitarre-i-concerti-dei-prossimi-sette-giorni/350315",
-      "summary": "Tutto quello che Como e provincia hanno da offrire: tanti i concerti e le serate di musica dal vivo in programma The post Riff e chitarre, i concerti dei prossimi sette giorni appeared first on CiaoComo .",
-      "published_at": "2026-12-15T10:30:41+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La stagione lirica al Municipale si apre con “Siberia” di Umberto Giordano",
-      "url": "https://www.piacenzasera.it/2026/12/la-stagione-lirica-al-municipale-si-apre-con-siberia-di-umberto-giordano/675116",
-      "summary": "L’opera torna al Teatro Municipale dopo 122 anni di assenza: è andata in scena a Piacenza un’unica volta, sempre in occasione dell’inaugurazione della Stagione, il 26 dicembre 1904: la prima si terrà venerdì 18 The post La stagione lirica al Municipale si apre con “Siberia” di Umberto Giordano appeared first on piacenzasera.it .",
-      "published_at": "2026-12-15T09:55:32+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como, il calendario storico 2027 celebra Alessandro Volta nel bicentenario della morte",
-      "url": "https://www.ciaocomo.it/2026/12/15/como-il-calendario-storico-2027-celebra-alessandro-volta-nel-bicentenario-della-morte/350377",
-      "summary": "Il Comune rende omaggio al suo più illustre concittadino attraverso immagini, documenti e testimonianze. Le copie sono già disponibili gratuitamente in diversi punti della città The post Como, il calendario storico 2027 celebra Alessandro Volta nel bicentenario della morte appeared first on CiaoComo .",
-      "published_at": "2026-12-15T08:42:47+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Yacht Club Como, Natale in musica con la storica banda di Rebbio",
-      "url": "https://www.ciaocomo.it/2026/12/15/yacht-club-como-natale-in-musica-con-la-storica-banda-di-rebbio/350272",
-      "summary": "Oltre un secolo di storia e una scuola musicale attiva dal 1972: la formazione diretta da Consuelo Meroni è una delle realtà più longeve del panorama bandistico comasco The post Yacht Club Como, Natale in musica con la storica banda di Rebbio appeared first on CiaoComo .",
-      "published_at": "2026-12-15T08:30:14+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, quasi 4mila euro per il ramo precipitato sull’auto: “Rimborso? Comune e assicurazione ci hanno detto no”",
-      "url": "https://comozero.it/attualita/como-quasi-4mila-euro-per-il-ramo-precipitato-sullauto-rimborso-comune-e-assicurazione-ci-hanno-detto-no",
-      "summary": "Ci scrive Denys (mail verificata e contatto confermato con scambio successivo) raccontando, con grande garbo, una peripezia partita il primo luglio scorso. Il soggetto della mail è molto chiaro: “Alberi, parcheggi e sicurezza a Como: quasi 4.000 euro di danni e nessun risarcimento”. Ma andiamo subito alle sue parole, ecco quanto racconta: Buongiorno, ho letto […] L'articolo Como, quasi 4mila euro per il ramo precipitato sull’auto: “Rimborso? Comune e assicurazione ci hanno detto no” proviene da ComoZero .",
-      "published_at": "2026-12-14T23:19:25+00:00",
+      "title": "Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci",
+      "url": "https://comozero.it/pubbliredazionale/natale-vista-lago-di-como-gran-menu-a-le-restaurant-in-villa-dal-gambero-rosso-al-cappone-con-albicocche-e-fichi-fino-al-trionfo-dei-dolci",
+      "summary": "Pranzare sul lago ad Argegno durante le festività significa lasciarsi avvolgere da un’atmosfera elegante, luminosa e raccolta, dove il ritmo rallenta e ogni dettaglio invita a godersi il momento. Nel cuore di questo scenario, Le Restaurant in Villa, il raffinato locale affacciato sul lago all’interno del Villa Belvedere Como Lake Relais si prepara ad accogliere […] L'articolo Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci proviene da ComoZero .",
+      "published_at": "2026-12-14T23:21:35+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -235,92 +309,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Il birrificio che ha fatto storia in Lombardia e il grandissimo riconoscimento dopo 30 anni di lavoro e successi",
-      "url": "https://comozero.it/attualita/il-birrificio-che-ha-fatto-storia-in-lombardia-e-il-grandissimo-premio-dopo-30-anni-di-lavoro-e-successi",
-      "summary": "Nell’anno in cui si celebrano i trent’anni della birra artigianale italiana, uno dei birrifici che hanno dato origine al movimento riceve una delle più prestigiose onorificenze civiche. Il Birrificio Lambrate è stato insignito dal Comune di Milano dell’Attestato di Civica Benemerenza, nell’ambito della tradizionale cerimonia degli Ambrogini d’Oro, svoltasi al Teatro Dal Verme. A esprimere soddisfazione per […] L'articolo Il birrificio che ha fatto storia in Lombardia e il grandissimo riconoscimento dopo 30 anni di lavoro e successi proviene da ComoZero .",
-      "published_at": "2026-12-14T21:54:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "mi"
-      ],
-      "territory_codes": [
-        "MI"
-      ]
-    },
-    {
-      "title": "Como e provincia, torna la pioggia: da giovedì cambia tutto. Weekend sotto l’acqua, neve sulle montagne",
-      "url": "https://comozero.it/attualita/meteo-como-provincia-previsioni-pioggia-neve-weekend",
-      "summary": "Dopo numerose giornate di tempo stabile, il Comasco si prepara a una nuova fase di maltempo. L’anticiclone garantirà ancora condizioni prevalentemente asciutte fino a mercoledì, ma da giovedì 17 dicembre è atteso l’arrivo di una perturbazione che porterà piogge diffuse. E anche il fine settimana, almeno in parte, sarà caratterizzato da cieli grigi e precipitazioni. […] L'articolo Como e provincia, torna la pioggia: da giovedì cambia tutto. Weekend sotto l’acqua, neve sulle montagne proviene da ComoZero .",
-      "published_at": "2026-12-14T20:39:58+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Bicentenario voltiano, 500mila euro dalla Regione. Butti: “Dal metodo di Volta al rinascimento digitale”",
-      "url": "https://comozero.it/attualita/bicentenario-voltiano-500mila-euro-dalla-regione-butti-dal-metodo-di-volta-al-rinascimento-digitale",
-      "summary": "Cinquecentomila euro per valorizzare l’eredità di Alessandro Volta e lasciare un segno concreto sui territori lombardi in vista del Bicentenario della sua morte, che ricorrerà il 5 marzo 2027. È il contributo di Regione Lombardia al programma delle celebrazioni, realizzato in collaborazione con il Comitato Nazionale per il Bicentenario della Morte dello scienziato comasco. Le […] L'articolo Bicentenario voltiano, 500mila euro dalla Regione. Butti: “Dal metodo di Volta al rinascimento digitale” proviene da ComoZero .",
-      "published_at": "2026-12-14T17:28:46+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, attenzione: due giorni di chiusure per il Viadotto dei Lavatoi. Date, orari e deviazioni",
-      "url": "https://comozero.it/attualita/como-attenzione-due-giorni-di-chiusure-per-il-viadotto-dei-lavatoi-date-orari-e-deviazioni",
-      "summary": "Il Comune di Como Mercoledì 16 e giovedì 17 dicembre, dalle 9:30 alle 16:30, sarà vietato il transito in entrambi i sensi di marcia nel tratto compreso tra gli svincoli di entrata e uscita del sottopasso del viadotto dei Lavatoi, per permettere l’espurgo della sottostante vasca di accumulo delle acque meteoriche. Durante la fascia oraria indicata, la […] L'articolo Como, attenzione: due giorni di chiusure per il Viadotto dei Lavatoi. Date, orari e deviazioni proviene da ComoZero .",
-      "published_at": "2026-12-14T17:14:54+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Lago di Como, altri 450mila euro dopo il disastro nella piccola frazione",
-      "url": "https://comozero.it/attualita/lago-di-como-450mila-euro-dopo-il-disastro-nella-piccola-frazione",
-      "summary": "Regione Lombardia stanzia 450.000 euro per la realizzazione di interventi urgenti di difesa del suolo e consolidamento degli argini del torrente Valle Pedegola, nel Comune di Torno, a protezione dell’abitato della frazione di Rasina. Lo prevede una delibera approvata oggi dalla Giunta regionale, su proposta dell’assessore al Territorio e Sistemi verdi Gianluca Comazzi, di concerto […] L'articolo Lago di Como, altri 450mila euro dopo il disastro nella piccola frazione proviene da ComoZero .",
-      "published_at": "2026-12-14T17:06:20+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Elezioni a Como, Alessandro (l’altro) è l’underdog? “Vogliamo vincere da soli. Rapinese? Opposizione permanente”. Poi dardi a destra e sinistra",
-      "url": "https://comozero.it/politica/elezioni-a-como-alessandro-laltro-e-lunderdog-vogliamo-vincere-da-soli-rapinese-opposizione-permanente-poi-dardi-a-destra-e-sinistra",
-      "summary": "Nato a Cantù, quattro anni di lavoro a Ginevra e poi una parentesi importante trascorsa a Venezia. Subito dopo un periodo – durante il Covid – vissuto a Olgiate Comasco (“quando facevo il master a Lugano”) e infine il rientro a Como. E qui, in riva al lago, dopo aver osservato con attenzione i mutamenti […] L'articolo Elezioni a Como, Alessandro (l’altro) è l’underdog? “Vogliamo vincere da soli. Rapinese? Opposizione permanente”. Poi dardi a destra e sinistra proviene da ComoZero .",
-      "published_at": "2026-12-14T16:52:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "ve"
-      ],
-      "territory_codes": [
-        "CO",
-        "VE"
       ]
     },
     {
