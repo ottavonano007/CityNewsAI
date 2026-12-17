@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-17T12:58:41.812026+00:00",
+  "generated_at": "2026-12-17T18:25:22.131571+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 8,
-      "inserted": 8,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -28,10 +28,24 @@
   ],
   "articles": [
     {
-      "title": "Cantine d’Italia 2027, recensite 6 aziende di Piacenza. Doppia ‘impronta’ per Torre Fornello",
-      "url": "https://www.piacenzasera.it/2026/12/cantine-ditalia-2027-recensite-6-aziende-di-piacenza-doppia-impronta-per-torre-fornello/675476",
-      "summary": "Presentata la nuova guida, curata dall’associazione Go Wine The post Cantine d’Italia 2027, recensite 6 aziende di Piacenza. Doppia ‘impronta’ per Torre Fornello appeared first on piacenzasera.it .",
-      "published_at": "2026-12-17T12:39:42+00:00",
+      "title": "Yacht Club Como, una serata di musica classica e tango argentino",
+      "url": "https://www.ciaocomo.it/2026/12/17/yacht-club-como-una-serata-di-musica-classica-e-tango-argentino/350404",
+      "summary": "Il concerto benefico, ideato dal pianista e compositore Paolo Landi, sosterrà i percorsi terapeutici ed educativi della Fondazione Rosa dei Venti The post Yacht Club Como, una serata di musica classica e tango argentino appeared first on CiaoComo .",
+      "published_at": "2026-12-17T18:00:16+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Piacenza, Gianluca Barba ai saluti: risoluzione consensuale",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-gianluca-barba-ai-saluti-risoluzione-consensuale/675538",
+      "summary": "Termina l'avventura in biancorosso per il centrocampista originario di Cadeo The post Piacenza, Gianluca Barba ai saluti: risoluzione consensuale appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T17:49:05+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -39,6 +53,228 @@
       ],
       "territory_codes": [
         "PC"
+      ]
+    },
+    {
+      "title": "Sant’Anna, nuovi colori in Neonatologia e Terapia Intensiva Neonatale grazie ad ABIO Como",
+      "url": "https://www.ciaocomo.it/2026/12/17/santanna-nuovi-colori-in-neonatologia-e-terapia-intensiva-neonatale-grazie-ad-abio-como/350639",
+      "summary": "Un progetto di umanizzazione degli spazi ospedalieri per rendere più serena la permanenza delle famiglie e sostenere il lavoro del personale sanitario. The post Sant’Anna, nuovi colori in Neonatologia e Terapia Intensiva Neonatale grazie ad ABIO Como appeared first on CiaoComo .",
+      "published_at": "2026-12-17T17:34:05+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Quando il reparto diventa un abbraccio, ecco la nuova Neonatologia dell’ospedale Sant’Anna: il dono di Abio",
+      "url": "https://comozero.it/sanita/quando-il-reparto-diventa-un-abbraccio-ecco-la-nuova-neonatologia-dellospedale-santanna-il-dono-di-abio",
+      "summary": "Ambienti pensati per rasserenare lo sguardo dei genitori nei giorni più delicati e sostenere il lavoro quotidiano dell’équipe sanitaria. Sono stati presentati i nuovi allestimenti della Neonatologia e Terapia Intensiva Neonatale (TIN) dell’ospedale Sant’Anna, diretta dal dottor Mario Barbarini: un intervento di umanizzazione pittorica degli spazi reso possibile dalla generosa donazione di ABIO Como ODV. Alla consegna […] L'articolo Quando il reparto diventa un abbraccio, ecco la nuova Neonatologia dell’ospedale Sant’Anna: il dono di Abio proviene da ComoZero .",
+      "published_at": "2026-12-17T17:14:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Fine di un’epoca, venduta la storica discoteca che ha fatto ballare la Lombardia: “È un pezzo di cuore: qui ci ho abitato”",
+      "url": "https://comozero.it/attualita/fine-di-unepoca-venduta-la-storica-discoteca-che-ha-fatto-ballare-la-lombardia-e-un-pezzo-di-cuore-qui-ci-ho-abitato",
+      "summary": "Meta fissa per i nottambuli non solo della provincia di Varese, era un punto di riferimento nel mondo dei giovani e delle discoteche. Si è però chiuso definitivamente un capitolo lungo oltre mezzo secolo. Il 15 dicembre è arrivata la firma che sancisce il passaggio di proprietà del Nautilus, la storica discoteca di Cardano al […] L'articolo Fine di un’epoca, venduta la storica discoteca che ha fatto ballare la Lombardia: “È un pezzo di cuore: qui ci ho abitato” proviene da ComoZero .",
+      "published_at": "2026-12-17T17:09:27+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "va"
+      ],
+      "territory_codes": [
+        "VA"
+      ]
+    },
+    {
+      "title": "Celiachia, ok in commissione al disegno di legge. Murelli (Lega) “Più tutele”",
+      "url": "https://www.piacenzasera.it/2026/12/celiachia-ok-in-commissione-al-disegno-di-legge-murelli-lega-piu-tutele/675519",
+      "summary": "La senatrice piacentina \"Il mio auspicio è che il 2027 sia l’anno dell’approvazione definitiva di questa legge\" The post Celiachia, ok in commissione al disegno di legge. Murelli (Lega) “Più tutele” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T16:08:16+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Natale a tutto punk, i Succo Marcio al Joshua Blues Club con nuove canzoni",
+      "url": "https://www.ciaocomo.it/2026/12/17/natale-a-tutto-punk-i-succo-marcio-al-joshua-blues-club-con-nuove-canzoni/350596",
+      "summary": "La storica band comasca chiude un anno ricco di concerti con uno speciale Xmas Party. In apertura le Angèlia, giovanissima formazione pop rock trevigiana The post Natale a tutto punk, i Succo Marcio al Joshua Blues Club con nuove canzoni appeared first on CiaoComo .",
+      "published_at": "2026-12-17T16:00:29+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Strenna Piacentina 2026, presentazione agli Amici dell’Arte: in mostra il Toncini “ritrovato”",
+      "url": "https://www.piacenzasera.it/2026/12/strenna-piacentina-2026-presentazione-agli-amici-dellarte-in-mostra-il-toncini-ritrovato/675510",
+      "summary": "Appuntamento domenica 20 dicembre alle 17 nel Salone monumentale di via San Siro. Per la prima volta in città sarà esposto il dipinto \"Il Cardinale Federico Borromeo in casa del sarto\", a lungo ritenuto disperso The post Strenna Piacentina 2026, presentazione agli Amici dell’Arte: in mostra il Toncini “ritrovato” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T15:53:12+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Esplusione in alternativa alla detenzione, due stranieri accompagnati dalle Novate alla frontiera",
+      "url": "https://www.piacenzasera.it/2026/12/esplusione-in-alternativa-alla-detenzione-due-stranieri-accompagnati-dalle-novate-alla-frontiera/675508",
+      "summary": "Le pratiche sono state curate dall'ufficio immigrazione della Questura di Piacenza: per i due stranieri è stato applicato l'art. 16 comma 5 (espulsione in alternativa alla detenzione) The post Esplusione in alternativa alla detenzione, due stranieri accompagnati dalle Novate alla frontiera appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T15:44:55+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Tremezzina, perde il controllo dello scooter e finisce contro il muro di una casa: 50enne in gravi condizioni",
+      "url": "https://www.ciaocomo.it/2026/12/17/tremezzina-perde-il-controllo-dello-scooter-e-finisce-contro-il-muro-di-una-casa-50enne-in-gravi-condizioni/350631",
+      "summary": "Incidente oggi in località Lenno. Non ci sarebbero altri mezzi coinvolti: avrebbe fatto tutto da solo. Violento impatto e corsa verso il pronto soccorso di San Fermo. The post Tremezzina, perde il controllo dello scooter e finisce contro il muro di una casa: 50enne in gravi condizioni appeared first on CiaoComo .",
+      "published_at": "2026-12-17T15:28:30+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "fm"
+      ],
+      "territory_codes": [
+        "FM"
+      ]
+    },
+    {
+      "title": "Como, due ali di folla, bacio accademico e applausi per Riccardo Cassano: “Al Canossa si studia e si diventa campioni del mondo. Orgoglio di tutti” (video)",
+      "url": "https://comozero.it/attualita/como-due-ali-di-folla-bacio-accademico-e-applausi-per-riccardo-cassano-al-canossa-si-studia-e-si-diventa-campioni-del-mondo-orgoglio-di-tutti-video",
+      "summary": "“Nessuno qui è campione del mondo”, gli aveva detto mister Fabregas vedendolo intimorito dopo averlo invitato a parlare davanti davanti ai giocatori della prima squadra. E ieri anche la sua scuola, L’Istituto Matilde di Canossa di Como dove frequenta la quarta del Liceo Scientifico Sportivo, lo ha accolto con tutti gli onori tributandogli un lungo […] L'articolo Como, due ali di folla, bacio accademico e applausi per Riccardo Cassano: “Al Canossa si studia e si diventa campioni del mondo. Orgoglio di tutti” (video) proviene da ComoZero .",
+      "published_at": "2026-12-17T14:50:56+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La mazzata a taxi boat e buttadentro: “Rapinese perseguita chi lavora, non ha mai voluto regolamentare”",
+      "url": "https://comozero.it/attualita/la-mazzata-a-taxi-boat-e-buttadentro-rapinese-perseguita-chi-lavora-nel-settore-non-ha-mai-voluto-regolamentare",
+      "summary": "Poco fa davamo conto della notizia: Como, stangata per buttadentro e società di taxi boat: retroattivo lo stop di 2 anni agli ormeggi. Immediatya è arrivata la prima replica, è di Alessandro Nardone, coordinatore cittadino di Fratelli d’Italia: Taxi boat, Nardone (FdI): «Rapinese non ha mai voluto regolamentare il settore, ha scelto di perseguitare chi […] L'articolo La mazzata a taxi boat e buttadentro: “Rapinese perseguita chi lavora, non ha mai voluto regolamentare” proviene da ComoZero .",
+      "published_at": "2026-12-17T14:39:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La Provincia di Piacenza nella Rete europea di monitoraggio dell’inquinamento luminoso",
+      "url": "https://www.piacenzasera.it/2026/12/la-provincia-di-piacenza-nella-rete-europea-di-monitoraggio-dellinquinamento-luminoso/675487",
+      "summary": "Grazie al Progetto Notte sull'Aserei, in funzione da gennaio nel piacentino tre strumenti di misurazione dell'Istituto Nazionale di Astrofisica (INAF) The post La Provincia di Piacenza nella Rete europea di monitoraggio dell’inquinamento luminoso appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T14:22:54+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Dalla ‘nduja alla picanha, passando per il lago: HSA Ambrogio ha casa nel cuore di Como",
+      "url": "https://comozero.it/attualita/dalla-nduja-alla-picanha-passando-per-il-lago-hsa-ambrogio-ha-casa-nel-cuore-di-como",
+      "summary": "Tre lettere che significano «A Casa di Ambrogio»: il progetto dell’imprenditore Ambrogio Cichello unisce la cultura dell’accoglienza del Sud Italia a una proposta gastronomica che attraversa tradizioni regionali e ingredienti internazionali. Tra i protagonisti il forno Josper, i piatti di mare, i prodotti stagionali e gli ambienti con dehors e igloo invernali HSA sta per […] L'articolo Dalla ‘nduja alla picanha, passando per il lago: HSA Ambrogio ha casa nel cuore di Como proviene da ComoZero .",
+      "published_at": "2026-12-17T14:11:01+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Disabilità, cure ospedaliere più accessibili: via libera al protocollo DAMA",
+      "url": "https://www.ciaocomo.it/2026/12/17/disabilita-cure-ospedaliere-piu-accessibili-via-libera-al-protocollo-dama/350617",
+      "summary": "La ministra comasca Alessandra Locatelli: «Un passaggio fondamentale per rendere effettivo il diritto alla salute di tutte le persone» The post Disabilità, cure ospedaliere più accessibili: via libera al protocollo DAMA appeared first on CiaoComo .",
+      "published_at": "2026-12-17T13:55:31+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Emergenza smog in Lombardia: da domani misure antinquinamento in 9 province",
+      "url": "https://comozero.it/attualita/emergenza-smog-in-lombardia-da-domani-misure-antinquinamento-in-9-province",
+      "summary": "I dati registrati da Arpa Lombardia ieri, mercoledì 16 dicembre, hanno certificato il superamento del valore limite riferito alla media giornaliera di PM10 nelle province di Milano, Bergamo, Brescia, Lodi, Mantova, Monza e Brianza, Pavia e Varese. Pertanto, tenuto conto dei valori rilevati, e delle previsioni meteorologiche parzialmente favorevoli alla dispersione di inquinanti, a partire […] L'articolo Emergenza smog in Lombardia: da domani misure antinquinamento in 9 province proviene da ComoZero .",
+      "published_at": "2026-12-17T13:46:25+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "bg",
+        "bs",
+        "lo",
+        "mn",
+        "mi",
+        "pv",
+        "va"
+      ],
+      "territory_codes": [
+        "BG",
+        "BS",
+        "LO",
+        "MN",
+        "MI",
+        "PV",
+        "VA"
+      ]
+    },
+    {
+      "title": "Como, stangata per buttadentro e società di taxi boat: retroattivo lo stop di 2 anni agli ormeggi",
+      "url": "https://comozero.it/attualita/como-stangata-per-buttadentro-e-societa-di-taxi-boat-retroattivo-lo-stop-di-2-due-anni-agli-ormeggi",
+      "summary": "La pesantissima sanzione che prevede la sospensione di 2 anni della possibilità di ormeggiare a Como per i taxi boat che abbiano legami con buttadentro multati (attività che nello specifico è già vietata) sarà retroattiva e colpirà sia chi ha venduto le gite in barca ‘accalappiando’ turisti per il lungolago, sia le aziende che a […] L'articolo Como, stangata per buttadentro e società di taxi boat: retroattivo lo stop di 2 anni agli ormeggi proviene da ComoZero .",
+      "published_at": "2026-12-17T13:37:50+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -70,22 +306,6 @@
       ]
     },
     {
-      "title": "Coldiretti Como Lecco, a Natale quasi un consumatore su due più attento alla salute a tavola",
-      "url": "https://www.ciaocomo.it/2026/12/17/coldiretti-como-lecco-a-natale-quasi-un-consumatore-su-due-piu-attento-alla-salute-a-tavola/350603",
-      "summary": "Il 68% degli italiani limiterà il consumo di cibi ultraformulati durante le feste. Nei mercati contadini di Campagna Amica spazio alle produzioni agricole del territorio The post Coldiretti Como Lecco, a Natale quasi un consumatore su due più attento alla salute a tavola appeared first on CiaoComo .",
-      "published_at": "2026-12-17T11:53:02+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "lc"
-      ],
-      "territory_codes": [
-        "CO",
-        "LC"
-      ]
-    },
-    {
       "title": "“Sindaco Rapinese, ecco cosa penso dei suoi attacchi personali e delle minacce sugli affitti”",
       "url": "https://comozero.it/attualita/sindaco-rapinese-ecco-cosa-penso-dei-suoi-attacchi-personali-e-delle-minacce-sugli-affitti",
       "summary": "Non citato ma evocato dalla frase sibillina e vistosamente polemica del sindaco di Como Alessandro Rapinese, il presidente della Comense, Guido Corti, ha lasciato una lunga replica tramite i nostri canali. La disputa in questione è quella relativa alla decisione della giunta di assegnare alcuni contributi economici soltanto alle società sportive che partecipano agli eventi […] L'articolo “Sindaco Rapinese, ecco cosa penso dei suoi attacchi personali e delle minacce sugli affitti” proviene da ComoZero .",
@@ -100,84 +320,12 @@
       ]
     },
     {
-      "title": "“L’economia del riarmo” La giornata di studi sull’impatto della guerra nella società",
-      "url": "https://www.piacenzasera.it/2026/12/leconomia-del-riarmo-la-giornata-di-studi-sullimpatto-della-guerra-nella-societa/675470",
-      "summary": "“L’economia del riarmo” si svolgerà venerdi 18 dicembre presso l’Auditorium della Fondazione di Piacenza e Vigevano in Via S.Eufemia dalle ore 15 alle19 The post “L’economia del riarmo” La giornata di studi sull’impatto della guerra nella società appeared first on piacenzasera.it .",
-      "published_at": "2026-12-17T11:15:52+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "“Como… che incanto!”, il programma del weekend prenatalizio",
-      "url": "https://www.ciaocomo.it/2026/12/17/como-che-incanto-il-programma-del-weekend-prenatalizio/350483",
-      "summary": "Pista del ghiaccio, mercatini, luci, musica e teatro: il programma dettagliato da venerdì 18 a domenica 20 dicembre The post “Como… che incanto!”, il programma del weekend prenatalizio appeared first on CiaoComo .",
-      "published_at": "2026-12-17T11:00:50+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Sono felice che tu sia qui” 40 anni di servizio di assistenza domiciliare di Unicoop",
-      "url": "https://www.piacenzasera.it/2026/12/sono-felice-che-tu-sia-qui-40-anni-di-servizio-di-assistenza-domiciliare-di-unicoop/675444",
-      "summary": "Il 16 dicembre alla Chiesetta Auditorium del Facsal a Piacenza la più grande coop sociale piacenitina ha celebrato questo traguardo The post “Sono felice che tu sia qui” 40 anni di servizio di assistenza domiciliare di Unicoop appeared first on piacenzasera.it .",
-      "published_at": "2026-12-17T10:23:17+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Dalle rotaie alla bicicletta: un viaggio lento di pura bellezza tra Lario, Piano e Ceresio",
       "url": "https://comozero.it/attualita/dalle-rotaie-alla-bicicletta-un-viaggio-lento-di-pura-bellezza-tra-lario-piano-e-ceresio",
       "summary": "Cinque Comuni si uniscono per rilanciare uno dei percorsi ciclopedonali più suggestivi della Lombardia. Un viaggio lento tra il Lago di Como, il Lago di Piano e il Ceresio, seguendo il tracciato dell’antica ferrovia Menaggio-Porlezza. C’è un modo speciale di attraversare il territorio lariano, lontano dal traffico e dalla fretta: è il ritmo cadenzato della […] L'articolo Dalle rotaie alla bicicletta: un viaggio lento di pura bellezza tra Lario, Piano e Ceresio proviene da ComoZero .",
       "published_at": "2026-12-17T09:59:17+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Domenica al Palabanca arriva Prata Pordenone: è la terza sfida con Gas Sales",
-      "url": "https://www.piacenzasera.it/2026/12/domenica-al-palabanca-arriva-prata-pordenone-e-la-terza-sfida-con-gas-sales/675432",
-      "summary": "Il bilancio nei due precedenti tra le due squadre è a favore di Gas Sales Bluenergy Volley Piacenza che ha vinto entrambe le gare The post Domenica al Palabanca arriva Prata Pordenone: è la terza sfida con Gas Sales appeared first on piacenzasera.it .",
-      "published_at": "2026-12-17T09:32:06+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza",
-        "pn"
-      ],
-      "territory_codes": [
-        "PC",
-        "PN"
-      ]
-    },
-    {
-      "title": "Punto Sicurezza Casa a Como, competenza e soluzioni personalizzate per il benessere abitativo",
-      "url": "https://www.ciaocomo.it/2026/12/17/punto-sicurezza-casa-a-como-competenza-e-soluzioni-personalizzate-per-il-benessere-abitativo/350501",
-      "summary": "Dalla progettazione alla posa certificata, fino all’assistenza post-vendita: un servizio specializzato nella riqualificazione delle abitazioni già arredate, nel rispetto della quotidianità delle famiglie The post Punto Sicurezza Casa a Como, competenza e soluzioni personalizzate per il benessere abitativo appeared first on CiaoComo .",
-      "published_at": "2026-12-17T09:00:41+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -204,48 +352,6 @@
       "url": "https://comozero.it/politica/rapinese-i-contributi-alle-societa-sportive-non-servono-ce-solo-un-esponente-di-fdi-che-sobilla-per-fini-politici",
       "summary": "Polemica in consiglio comunale sulla decisione della giunta di distribuire contributi economici solo alle società sportive che collaborano agli eventi organizzati dal Comune di Como (qui l’antefatto). L’attacco del Pd: “Una decisione discriminatoria” “Una società potrebbe non aderire a una iniziativa organizzata dalla giunta per qualsiasi ragione o anche perché non la condivide – ha detto […] L'articolo Rapinese: “I contributi alle società sportive non servono. C’è solo un esponente di FdI che sobilla per fini politici” proviene da ComoZero .",
       "published_at": "2026-12-17T08:00:58+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Teatro Sociale di Como, il Natale si accende con le voci del Gospel",
-      "url": "https://www.ciaocomo.it/2026/12/17/teatro-sociale-di-como-il-natale-si-accende-con-le-voci-del-gospel/350384",
-      "summary": "Sul palco Cedric Shannon Rives & The Unlimited Praise, ensemble statunitense protagonista del tradizionale appuntamento solidale a favore di ASST Lariana The post Teatro Sociale di Como, il Natale si accende con le voci del Gospel appeared first on CiaoComo .",
-      "published_at": "2026-12-17T07:00:18+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci",
-      "url": "https://comozero.it/pubbliredazionale/natale-vista-lago-di-como-gran-menu-a-le-restaurant-in-villa-dal-gambero-rosso-al-cappone-con-albicocche-e-fichi-fino-al-trionfo-dei-dolci",
-      "summary": "Pranzare sul lago ad Argegno durante le festività significa lasciarsi avvolgere da un’atmosfera elegante, luminosa e raccolta, dove il ritmo rallenta e ogni dettaglio invita a godersi il momento. Nel cuore di questo scenario, Le Restaurant in Villa, il raffinato locale affacciato sul lago all’interno del Villa Belvedere Como Lake Relais si prepara ad accogliere […] L'articolo Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci proviene da ComoZero .",
-      "published_at": "2026-12-16T23:21:35+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Elezioni, la lista Inséma invita tutti (in particolare il quartiere): “Parola ai residenti e impariamo a leggere il Bilancio della città”",
-      "url": "https://comozero.it/politica/elezioni-la-lista-insema-invita-tutti-in-particolare-il-quartiere-parola-ai-residenti-e-impariamo-a-leggere-il-bilancio-della-citta",
-      "summary": "Giusto un paio di giorni fa, dopo il debutto, abbiamo intervistato Alessandro Cecconi, l’outsider in vista delle elezioni comunali a Como nel 2027: Elezioni a Como, Alessandro (l’altro) è l’underdog? “Vogliamo vincere da soli. Rapinese? Opposizione permanente”. Poi dardi a destra e sinistra. Ora la lista che guida, Inséma, come annunciato dal candidato, invita i […] L'articolo Elezioni, la lista Inséma invita tutti (in particolare il quartiere): “Parola ai residenti e impariamo a leggere il Bilancio della città” proviene da ComoZero .",
-      "published_at": "2026-12-16T19:32:40+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
