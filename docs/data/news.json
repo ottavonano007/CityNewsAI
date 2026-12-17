@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T17:57:04.110722+00:00",
+  "generated_at": "2026-12-17T00:01:55.287459+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Bilancio senza maratona notturna: l’ok a maggioranza (astenuta ApP) arriva prima delle 22",
+      "url": "https://www.piacenzasera.it/2026/12/bilancio-senza-maratona-notturna-lok-a-maggioranza-astenuta-app-arriva-prima-delle-22/675406",
+      "summary": "E' stato approvato poco prima delle 22 del 16 dicembre il bilancio di previsione 2027/2029 del Comune di Piacenza The post Bilancio senza maratona notturna: l’ok a maggioranza (astenuta ApP) arriva prima delle 22 appeared first on piacenzasera.it .",
+      "published_at": "2026-12-16T21:07:05+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Elezioni, la lista Inséma invita tutti (in particolare il quartiere): “Parola ai residenti e impariamo a leggere il Bilancio della città”",
+      "url": "https://comozero.it/politica/elezioni-la-lista-insema-invita-tutti-in-particolare-il-quartiere-parola-ai-residenti-e-impariamo-a-leggere-il-bilancio-della-citta",
+      "summary": "Giusto un paio di giorni fa, dopo il debutto, abbiamo intervistato Alessandro Cecconi, l’outsider in vista delle elezioni comunali a Como nel 2027: Elezioni a Como, Alessandro (l’altro) è l’underdog? “Vogliamo vincere da soli. Rapinese? Opposizione permanente”. Poi dardi a destra e sinistra. Ora la lista che guida, Inséma, come annunciato dal candidato, invita i […] L'articolo Elezioni, la lista Inséma invita tutti (in particolare il quartiere): “Parola ai residenti e impariamo a leggere il Bilancio della città” proviene da ComoZero .",
+      "published_at": "2026-12-16T19:32:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Lavori a Como, la via dello shopping senza luce dalle 18: “Almeno 50 negozi e centinaia di residenti al buio”",
       "url": "https://comozero.it/attualita/lavori-a-como-la-via-dello-shopping-senza-luce-dalle-18-almeno-50-negozi-e-centinaia-di-residenti-al-buio",
@@ -41,6 +69,20 @@
       "territory_codes": [
         "CO",
         "MI"
+      ]
+    },
+    {
+      "title": "Incidente a Piacenza Sud, traffico in tilt in autostrada",
+      "url": "https://www.piacenzasera.it/2026/12/incidente-a-piacenza-sud-traffico-in-tilt-in-autostrada/675393",
+      "summary": "Lunghe code tra Piacenza e Fiorenzuola, ripercussioni anche in A21 The post Incidente a Piacenza Sud, traffico in tilt in autostrada appeared first on piacenzasera.it .",
+      "published_at": "2026-12-16T17:33:49+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
       ]
     },
     {
@@ -100,22 +142,6 @@
       ]
     },
     {
-      "title": "“Bene le risorse aggiuntive per la montagna, ora intesa tra Regione e territori per renderle operative”",
-      "url": "https://www.piacenzasera.it/2026/12/bene-le-risorse-aggiuntive-per-la-montagna-ora-intesa-tra-regione-e-territori-per-renderle-operative/675337",
-      "summary": "Così il consigliere regionale del Partito Democratico Lodovico Albasi interviene in merito al percorso avviato oggi a Roma per la definizione del Contratto istituzionale di sviluppo dell’Appennino piacentino e parmense The post “Bene le risorse aggiuntive per la montagna, ora intesa tra Regione e territori per renderle operative” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-16T15:25:54+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza",
-        "rm"
-      ],
-      "territory_codes": [
-        "PC",
-        "RM"
-      ]
-    },
-    {
       "title": "Como, stipendi sotto la media lombarda: oltre 5.400 euro in meno l’anno. E la concorrenza della Svizzera è uno schiaffo",
       "url": "https://comozero.it/attualita/como-stipendi-sotto-la-media-lombarda-oltre-5-400-euro-in-meno-lanno-e-la-concorrenza-della-svizzera-e-uno-schiaffo",
       "summary": "La retribuzione media nel territorio comasco si ferma a 25.785 euro lordi annui, contro i 31.205 della Lombardia. Il rapporto UIL fotografa anche la fragilità del mercato del lavoro regionale: oltre 1,34 milioni di lavoratori sotto i 20mila euro e quasi il 77% dei nuovi contratti a carattere precario A Como si guadagna sensibilmente meno […] L'articolo Como, stipendi sotto la media lombarda: oltre 5.400 euro in meno l’anno. E la concorrenza della Svizzera è uno schiaffo proviene da ComoZero .",
@@ -160,7 +186,7 @@
     {
       "title": "Como, al mega computer quantistico servono spazio e fresco: 120mila euro di lavori per i locali in Provincia",
       "url": "https://comozero.it/attualita/como-al-mega-computer-quantistico-servono-spazio-e-fresco-120mila-euro-di-lavori-per-i-locali-in-provincia",
-      "summary": "La Provincia di Como ha approvato il documento di indirizzo alla progettazione per adeguare il locale CED nella sede di via Borgovico (foto sotto), dove è destinato a trovare posto il computer quantistico realizzato in collaborazione con il Governo Italiano e il Dipartimento per la Trasformazione Digitale e presentato lo scorso 16 ottobre. Il documento […] L'articolo Como, al mega computer quantistico servono spazio e fresco: 120mila euro di lavori per i locali in Provincia proviene da ComoZero .",
+      "summary": "La Provincia di Como ha approvato il documento di indirizzo alla progettazione per adeguare il locale CED nella sede di via Borgovico (foto sotto), dove è destinato a trovare posto il computer quantistico presentato lo scorso 16 ottobre. Il documento definisce le opere necessarie a preparare gli spazi e il quadro economico dell’intervento, con responsabile unico […] L'articolo Como, al mega computer quantistico servono spazio e fresco: 120mila euro di lavori per i locali in Provincia proviene da ComoZero .",
       "published_at": "2026-12-16T14:26:12+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -274,48 +300,6 @@
       "url": "https://comozero.it/politica/como-polveriera-centrodestra-noi-moderati-lancia-favara-si-confermo-e-forza-italia-si-spacca-su-gelpi",
       "summary": "La scelta del candidato sindaco del centrodestra a Como è finita su un crinale delicatissimo. Per non dire alle soglie di una polveriera, almeno stando a ciò che emerge dal tavolo regionale di coalizione che si è confrontato ieri sera e che, per il capoluogo lariano, ha prodotto più scintille che accordi. Enrico Gelpi e […] L'articolo Como, polveriera centrodestra. Noi Moderati lancia Favara: “Sì, confermo”. E Forza Italia si spacca su Gelpi proviene da ComoZero .",
       "published_at": "2026-12-16T10:29:26+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "In provincia di Como la guerra dei tigli: l’associazione chiede l’intervento del Difensore civico",
-      "url": "https://comozero.it/attualita/in-provincia-di-como-la-guerra-dei-tigli-lassociazione-chiede-lintervento-del-difensore-civico",
-      "summary": "Sulla vicenda dei tigli di via San Rocco, che il Comune di Erba vorrebbe tagliare, il Circolo Ambiente “Ilaria Alpi” ha chiesto l’intervento del Difensore civico. La richiesta dell’associazione ambientalista nasce dal fatto che il Comune “non ci ha mai fornito alcuna risposta e documentazione alla nostra richiesta di informazioni inviata fin dallo scorso mese di luglio […] L'articolo In provincia di Como la guerra dei tigli: l’associazione chiede l’intervento del Difensore civico proviene da ComoZero .",
-      "published_at": "2026-12-16T08:37:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, piccoli poliziotti crescono: 12 bambini alla scoperta della Questura tra volanti e scena del crimine",
-      "url": "https://comozero.it/attualita/como-piccoli-poliziotti-crescono-12-bambini-alla-scoperta-della-questura-tra-volanti-e-scena-del-crimine",
-      "summary": "Una mattinata speciale all’insegna della curiosità, del divertimento e della legalità. La Questura di Como ha aperto le proprie porte a dodici piccoli ospiti, bambini di circa quattro anni della scuola dell’infanzia “G. Garibaldi” di via Briantea, accompagnati dalle loro insegnanti. Ad accoglierli è stata la dottoressa Ilaria Maria Serpi, Primo Dirigente della Polizia di […] L'articolo Como, piccoli poliziotti crescono: 12 bambini alla scoperta della Questura tra volanti e scena del crimine proviene da ComoZero .",
-      "published_at": "2026-12-16T07:35:20+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, pubblicizzava sui social griffe d’alta moda taroccate e sigarette elettroniche irregolari: in casa un vero bazar VIDEO",
-      "url": "https://comozero.it/attualita/pubblicizzava-sui-social-griffe-dalta-moda-taroccate-e-sigarette-elettroniche-irregolari-in-casa-un-vero-bazar",
-      "summary": "Aveva trasformato il proprio appartamento in un vero e proprio «bazar» del falso, promuovendo la merce su Instagram e TikTok davanti a oltre 8 mila follower. È scattato nei giorni scorsi l’ennesimo blitz della Guardia di Finanza contro la filiera della contraffazione e del commercio irregolare nel Comasco, condotto dai militari del Gruppo di Ponte […] L'articolo Como, pubblicizzava sui social griffe d’alta moda taroccate e sigarette elettroniche irregolari: in casa un vero bazar VIDEO proviene da ComoZero .",
-      "published_at": "2026-12-16T07:16:59+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
