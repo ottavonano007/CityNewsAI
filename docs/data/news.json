@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:48:20.437004+00:00",
+  "generated_at": "2026-12-17T12:58:41.812026+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 11,
-      "inserted": 11,
+      "parsed": 8,
+      "inserted": 8,
       "ok": true
     },
     {
@@ -28,10 +28,10 @@
   ],
   "articles": [
     {
-      "title": "Bilancio senza maratona notturna: l’ok a maggioranza (astenuta ApP) arriva prima delle 22",
-      "url": "https://www.piacenzasera.it/2026/12/bilancio-senza-maratona-notturna-lok-a-maggioranza-astenuta-app-arriva-prima-delle-22/675406",
-      "summary": "E' stato approvato poco prima delle 22 del 16 dicembre il bilancio di previsione 2027/2029 del Comune di Piacenza The post Bilancio senza maratona notturna: l’ok a maggioranza (astenuta ApP) arriva prima delle 22 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-16T21:07:05+00:00",
+      "title": "Cantine d’Italia 2027, recensite 6 aziende di Piacenza. Doppia ‘impronta’ per Torre Fornello",
+      "url": "https://www.piacenzasera.it/2026/12/cantine-ditalia-2027-recensite-6-aziende-di-piacenza-doppia-impronta-per-torre-fornello/675476",
+      "summary": "Presentata la nuova guida, curata dall’associazione Go Wine The post Cantine d’Italia 2027, recensite 6 aziende di Piacenza. Doppia ‘impronta’ per Torre Fornello appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T12:39:42+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -39,6 +39,206 @@
       ],
       "territory_codes": [
         "PC"
+      ]
+    },
+    {
+      "title": "Como in miniatura, due modelli per raccontare la città romana e medievale: progetto da 55mila euro",
+      "url": "https://comozero.it/attualita/como-in-miniatura-due-modelli-per-raccontare-la-citta-romana-e-medievale-progetto-da-55mila-euro",
+      "summary": "Approvato il progetto esecutivo annunciato lo scorso maggio per la realizzazione e la posa dei manufatti tridimensionali. Il prossimo passaggio sarà la scelta dell’impresa che dovrà occuparsi dei lavori. Como vista dall’alto, ma in due momenti diversi della sua storia. In piazza Grimoldi, nelle vasche accanto al Broletto, il Comune si prepara a collocare due […] L'articolo Como in miniatura, due modelli per raccontare la città romana e medievale: progetto da 55mila euro proviene da ComoZero .",
+      "published_at": "2026-12-17T12:31:07+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, il re della pizza medaglia d’argento al trofeo Internazionale. Ma l’Ambrogio non si ferma mai e prepara una dolcissima sorpresa",
+      "url": "https://comozero.it/attualita/como-il-re-della-pizza-medaglia-dargento-al-trofeo-internazionale-ma-lambrogio-non-si-ferma-mai-e-prepara-una-dolcissima-sorpresa",
+      "summary": "C’è un filo invisibile che parte dal silenzio sospeso del borgo di San Maurizio, a Brunate, e arriva diritto sui palcoscenici più competitivi dell’arte bianca. È la traiettoria ormai inconfondibile di Ambrogio Radrizzani, anima e mani della Pizzeria Osteria Il Faro, che dopo aver scalato classifiche mondiali, collezionato podi e trasformato il suo locale sopra […] L'articolo Como, il re della pizza medaglia d’argento al trofeo Internazionale. Ma l’Ambrogio non si ferma mai e prepara una dolcissima sorpresa proviene da ComoZero .",
+      "published_at": "2026-12-17T12:08:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Coldiretti Como Lecco, a Natale quasi un consumatore su due più attento alla salute a tavola",
+      "url": "https://www.ciaocomo.it/2026/12/17/coldiretti-como-lecco-a-natale-quasi-un-consumatore-su-due-piu-attento-alla-salute-a-tavola/350603",
+      "summary": "Il 68% degli italiani limiterà il consumo di cibi ultraformulati durante le feste. Nei mercati contadini di Campagna Amica spazio alle produzioni agricole del territorio The post Coldiretti Como Lecco, a Natale quasi un consumatore su due più attento alla salute a tavola appeared first on CiaoComo .",
+      "published_at": "2026-12-17T11:53:02+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "lc"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC"
+      ]
+    },
+    {
+      "title": "“Sindaco Rapinese, ecco cosa penso dei suoi attacchi personali e delle minacce sugli affitti”",
+      "url": "https://comozero.it/attualita/sindaco-rapinese-ecco-cosa-penso-dei-suoi-attacchi-personali-e-delle-minacce-sugli-affitti",
+      "summary": "Non citato ma evocato dalla frase sibillina e vistosamente polemica del sindaco di Como Alessandro Rapinese, il presidente della Comense, Guido Corti, ha lasciato una lunga replica tramite i nostri canali. La disputa in questione è quella relativa alla decisione della giunta di assegnare alcuni contributi economici soltanto alle società sportive che partecipano agli eventi […] L'articolo “Sindaco Rapinese, ecco cosa penso dei suoi attacchi personali e delle minacce sugli affitti” proviene da ComoZero .",
+      "published_at": "2026-12-17T11:32:27+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“L’economia del riarmo” La giornata di studi sull’impatto della guerra nella società",
+      "url": "https://www.piacenzasera.it/2026/12/leconomia-del-riarmo-la-giornata-di-studi-sullimpatto-della-guerra-nella-societa/675470",
+      "summary": "“L’economia del riarmo” si svolgerà venerdi 18 dicembre presso l’Auditorium della Fondazione di Piacenza e Vigevano in Via S.Eufemia dalle ore 15 alle19 The post “L’economia del riarmo” La giornata di studi sull’impatto della guerra nella società appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T11:15:52+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "“Como… che incanto!”, il programma del weekend prenatalizio",
+      "url": "https://www.ciaocomo.it/2026/12/17/como-che-incanto-il-programma-del-weekend-prenatalizio/350483",
+      "summary": "Pista del ghiaccio, mercatini, luci, musica e teatro: il programma dettagliato da venerdì 18 a domenica 20 dicembre The post “Como… che incanto!”, il programma del weekend prenatalizio appeared first on CiaoComo .",
+      "published_at": "2026-12-17T11:00:50+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Sono felice che tu sia qui” 40 anni di servizio di assistenza domiciliare di Unicoop",
+      "url": "https://www.piacenzasera.it/2026/12/sono-felice-che-tu-sia-qui-40-anni-di-servizio-di-assistenza-domiciliare-di-unicoop/675444",
+      "summary": "Il 16 dicembre alla Chiesetta Auditorium del Facsal a Piacenza la più grande coop sociale piacenitina ha celebrato questo traguardo The post “Sono felice che tu sia qui” 40 anni di servizio di assistenza domiciliare di Unicoop appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T10:23:17+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Dalle rotaie alla bicicletta: un viaggio lento di pura bellezza tra Lario, Piano e Ceresio",
+      "url": "https://comozero.it/attualita/dalle-rotaie-alla-bicicletta-un-viaggio-lento-di-pura-bellezza-tra-lario-piano-e-ceresio",
+      "summary": "Cinque Comuni si uniscono per rilanciare uno dei percorsi ciclopedonali più suggestivi della Lombardia. Un viaggio lento tra il Lago di Como, il Lago di Piano e il Ceresio, seguendo il tracciato dell’antica ferrovia Menaggio-Porlezza. C’è un modo speciale di attraversare il territorio lariano, lontano dal traffico e dalla fretta: è il ritmo cadenzato della […] L'articolo Dalle rotaie alla bicicletta: un viaggio lento di pura bellezza tra Lario, Piano e Ceresio proviene da ComoZero .",
+      "published_at": "2026-12-17T09:59:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Domenica al Palabanca arriva Prata Pordenone: è la terza sfida con Gas Sales",
+      "url": "https://www.piacenzasera.it/2026/12/domenica-al-palabanca-arriva-prata-pordenone-e-la-terza-sfida-con-gas-sales/675432",
+      "summary": "Il bilancio nei due precedenti tra le due squadre è a favore di Gas Sales Bluenergy Volley Piacenza che ha vinto entrambe le gare The post Domenica al Palabanca arriva Prata Pordenone: è la terza sfida con Gas Sales appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T09:32:06+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza",
+        "pn"
+      ],
+      "territory_codes": [
+        "PC",
+        "PN"
+      ]
+    },
+    {
+      "title": "Punto Sicurezza Casa a Como, competenza e soluzioni personalizzate per il benessere abitativo",
+      "url": "https://www.ciaocomo.it/2026/12/17/punto-sicurezza-casa-a-como-competenza-e-soluzioni-personalizzate-per-il-benessere-abitativo/350501",
+      "summary": "Dalla progettazione alla posa certificata, fino all’assistenza post-vendita: un servizio specializzato nella riqualificazione delle abitazioni già arredate, nel rispetto della quotidianità delle famiglie The post Punto Sicurezza Casa a Como, competenza e soluzioni personalizzate per il benessere abitativo appeared first on CiaoComo .",
+      "published_at": "2026-12-17T09:00:41+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, alla fine il pontile in viale Geno era davvero rischioso: 300mila euro per una nuova struttura",
+      "url": "https://comozero.it/attualita/como-alla-fine-il-pontile-in-viale-geno-era-davvero-rischioso-300mila-euro-per-una-nuova-struttura",
+      "summary": "Dopo il trasloco del pontile per i taxi boat da Sant’Agostino al fondo di viale Geno – spostamento più volte finito in cause legali, vinte dal Comune – e dopo le polemiche sul rischio che la nuova struttura inaugurata a settembre non fosse sicura (qui un esempio), ieri sera in consiglio comunale è emerso un […] L'articolo Como, alla fine il pontile in viale Geno era davvero rischioso: 300mila euro per una nuova struttura proviene da ComoZero .",
+      "published_at": "2026-12-17T08:27:25+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Rapinese: “I contributi alle società sportive non servono. C’è solo un esponente di FdI che sobilla per fini politici”",
+      "url": "https://comozero.it/politica/rapinese-i-contributi-alle-societa-sportive-non-servono-ce-solo-un-esponente-di-fdi-che-sobilla-per-fini-politici",
+      "summary": "Polemica in consiglio comunale sulla decisione della giunta di distribuire contributi economici solo alle società sportive che collaborano agli eventi organizzati dal Comune di Como (qui l’antefatto). L’attacco del Pd: “Una decisione discriminatoria” “Una società potrebbe non aderire a una iniziativa organizzata dalla giunta per qualsiasi ragione o anche perché non la condivide – ha detto […] L'articolo Rapinese: “I contributi alle società sportive non servono. C’è solo un esponente di FdI che sobilla per fini politici” proviene da ComoZero .",
+      "published_at": "2026-12-17T08:00:58+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Teatro Sociale di Como, il Natale si accende con le voci del Gospel",
+      "url": "https://www.ciaocomo.it/2026/12/17/teatro-sociale-di-como-il-natale-si-accende-con-le-voci-del-gospel/350384",
+      "summary": "Sul palco Cedric Shannon Rives & The Unlimited Praise, ensemble statunitense protagonista del tradizionale appuntamento solidale a favore di ASST Lariana The post Teatro Sociale di Como, il Natale si accende con le voci del Gospel appeared first on CiaoComo .",
+      "published_at": "2026-12-17T07:00:18+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci",
+      "url": "https://comozero.it/pubbliredazionale/natale-vista-lago-di-como-gran-menu-a-le-restaurant-in-villa-dal-gambero-rosso-al-cappone-con-albicocche-e-fichi-fino-al-trionfo-dei-dolci",
+      "summary": "Pranzare sul lago ad Argegno durante le festività significa lasciarsi avvolgere da un’atmosfera elegante, luminosa e raccolta, dove il ritmo rallenta e ogni dettaglio invita a godersi il momento. Nel cuore di questo scenario, Le Restaurant in Villa, il raffinato locale affacciato sul lago all’interno del Villa Belvedere Como Lake Relais si prepara ad accogliere […] L'articolo Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci proviene da ComoZero .",
+      "published_at": "2026-12-16T23:21:35+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -46,260 +246,6 @@
       "url": "https://comozero.it/politica/elezioni-la-lista-insema-invita-tutti-in-particolare-il-quartiere-parola-ai-residenti-e-impariamo-a-leggere-il-bilancio-della-citta",
       "summary": "Giusto un paio di giorni fa, dopo il debutto, abbiamo intervistato Alessandro Cecconi, l’outsider in vista delle elezioni comunali a Como nel 2027: Elezioni a Como, Alessandro (l’altro) è l’underdog? “Vogliamo vincere da soli. Rapinese? Opposizione permanente”. Poi dardi a destra e sinistra. Ora la lista che guida, Inséma, come annunciato dal candidato, invita i […] L'articolo Elezioni, la lista Inséma invita tutti (in particolare il quartiere): “Parola ai residenti e impariamo a leggere il Bilancio della città” proviene da ComoZero .",
       "published_at": "2026-12-16T19:32:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Lavori a Como, la via dello shopping senza luce dalle 18: “Almeno 50 negozi e centinaia di residenti al buio”",
-      "url": "https://comozero.it/attualita/lavori-a-como-la-via-dello-shopping-senza-luce-dalle-18-almeno-50-negozi-e-centinaia-di-residenti-al-buio",
-      "summary": "Disagi e forti malumori alle porte del centro storico di Como, oggi mercoledì 16 dicembre, nella zona tra via Milano bassa, via Cigalini, via Mugiasca, via Cadorna e piazza Vittoria. Per un intervento di riparazione a un grosso impianto elettrico da parte di Enel Distribuzione, case e negozi – per quanto avvisati qualche giorno fa – […] L'articolo Lavori a Como, la via dello shopping senza luce dalle 18: “Almeno 50 negozi e centinaia di residenti al buio” proviene da ComoZero .",
-      "published_at": "2026-12-16T17:37:06+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
-      ]
-    },
-    {
-      "title": "Incidente a Piacenza Sud, traffico in tilt in autostrada",
-      "url": "https://www.piacenzasera.it/2026/12/incidente-a-piacenza-sud-traffico-in-tilt-in-autostrada/675393",
-      "summary": "Lunghe code tra Piacenza e Fiorenzuola, ripercussioni anche in A21 The post Incidente a Piacenza Sud, traffico in tilt in autostrada appeared first on piacenzasera.it .",
-      "published_at": "2026-12-16T17:33:49+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "“Talento, passione e determinazione” In Provincia l’omaggio alle donne dello sport piacentino",
-      "url": "https://www.piacenzasera.it/2026/12/talento-passione-e-determinazione-in-provincia-lomaggio-alle-donne-dello-sport-piacentino/675376",
-      "summary": "Consegnate ad atlete, allenatrici e dirigenti le copie di \"Calendaria 2027\", il calendario annuale promosso dall’associazione Toponomastica femminile, dedicato quest'anno allo \"sport in rosa\" The post “Talento, passione e determinazione” In Provincia l’omaggio alle donne dello sport piacentino appeared first on piacenzasera.it .",
-      "published_at": "2026-12-16T16:41:12+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Caos centrodestra, sfogo Minniti (con like ‘vip’): “Como ostaggio di una minoranza, stupido e irresponsabile”",
-      "url": "https://comozero.it/politica/caos-centrodestra-sfogo-minniti-con-like-vip-como-ostaggio-di-una-minoranza-stupido-e-irresponsabile",
-      "summary": "Che Teresa Minniti, avvocato e ormai figura notissima sulla scena pubblica per le battaglie condotte da vicepresidente dell’associazione Nova Como, sia un carattere forte (e capace di creare scossoni nello scenario politico) non lo si scopre oggi. Ma c’è pur sempre forte e forte. E il commento con cui oggi ha stroncato le manovre che […] L'articolo Caos centrodestra, sfogo Minniti (con like ‘vip’): “Como ostaggio di una minoranza, stupido e irresponsabile” proviene da ComoZero .",
-      "published_at": "2026-12-16T16:30:33+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il Piacenza Rugby supera Valsugana. La partita vista dagli spalti",
-      "url": "https://www.piacenzasera.it/2026/12/il-piacenza-rugby-supera-valsugana-la-partita-vista-dagli-spalti/675230",
-      "summary": "The post Il Piacenza Rugby supera Valsugana. La partita vista dagli spalti appeared first on piacenzasera.it .",
-      "published_at": "2026-12-16T16:23:20+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como e provincia, gli aiutanti di Babbo Natale sono i volontari della Croce Rossa: pronti a girare per le case",
-      "url": "https://www.ciaocomo.it/2026/12/16/como-e-provincia-gli-aiutanti-di-babbo-natale-sono-i-volontari-della-croce-rossa/350541",
-      "summary": "Con “Babbo Natale Express” una Vigilia speciale per i bambini del territorio. I comitati di Como, Basso Lario e Lomazzo consegneranno i regali a domicilio, trasformando la festa in un’occasione di solidarietà The post Como e provincia, gli aiutanti di Babbo Natale sono i volontari della Croce Rossa: pronti a girare per le case appeared first on CiaoComo .",
-      "published_at": "2026-12-16T16:00:55+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, stipendi sotto la media lombarda: oltre 5.400 euro in meno l’anno. E la concorrenza della Svizzera è uno schiaffo",
-      "url": "https://comozero.it/attualita/como-stipendi-sotto-la-media-lombarda-oltre-5-400-euro-in-meno-lanno-e-la-concorrenza-della-svizzera-e-uno-schiaffo",
-      "summary": "La retribuzione media nel territorio comasco si ferma a 25.785 euro lordi annui, contro i 31.205 della Lombardia. Il rapporto UIL fotografa anche la fragilità del mercato del lavoro regionale: oltre 1,34 milioni di lavoratori sotto i 20mila euro e quasi il 77% dei nuovi contratti a carattere precario A Como si guadagna sensibilmente meno […] L'articolo Como, stipendi sotto la media lombarda: oltre 5.400 euro in meno l’anno. E la concorrenza della Svizzera è uno schiaffo proviene da ComoZero .",
-      "published_at": "2026-12-16T14:55:29+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Vertemate con Minoprio, Regione Lombardia premia La Vallée dopo il successo internazionale di Ginevra",
-      "url": "https://www.ciaocomo.it/2026/12/16/vertemate-con-minoprio-regione-lombardia-premia-la-vallee-dopo-il-successo-internazionale-di-ginevra/350543",
-      "summary": "L’azienda comasca ha conquistato il prestigioso Mechanical Clock Prize con Cosmo, un orologio astronomico da tavolo con un’autonomia di 406 giorni The post Vertemate con Minoprio, Regione Lombardia premia La Vallée dopo il successo internazionale di Ginevra appeared first on CiaoComo .",
-      "published_at": "2026-12-16T14:37:51+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, musica d’autore a Rebbio per l’Associazione Diabetici Larius",
-      "url": "https://www.ciaocomo.it/2026/12/16/como-musica-dautore-a-rebbio-per-lassociazione-diabetici-larius/350480",
-      "summary": "Giovedì 17 dicembre alle 21 il Teatro Nuovo ospita il cantautore Luca Ghielmetti, il clarinettista jazz Alfredo Ferrario e una sostenuta band per un concerto a favore dei diabetici comaschi The post Como, musica d’autore a Rebbio per l’Associazione Diabetici Larius appeared first on CiaoComo .",
-      "published_at": "2026-12-16T14:30:23+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, al mega computer quantistico servono spazio e fresco: 120mila euro di lavori per i locali in Provincia",
-      "url": "https://comozero.it/attualita/como-al-mega-computer-quantistico-servono-spazio-e-fresco-120mila-euro-di-lavori-per-i-locali-in-provincia",
-      "summary": "La Provincia di Como ha approvato il documento di indirizzo alla progettazione per adeguare il locale CED nella sede di via Borgovico (foto sotto), dove è destinato a trovare posto il computer quantistico presentato lo scorso 16 ottobre. Il documento definisce le opere necessarie a preparare gli spazi e il quadro economico dell’intervento, con responsabile unico […] L'articolo Como, al mega computer quantistico servono spazio e fresco: 120mila euro di lavori per i locali in Provincia proviene da ComoZero .",
-      "published_at": "2026-12-16T14:26:12+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale solidale a Como: idee regalo per fare un dono e aiutare il territorio",
-      "url": "https://www.ciaocomo.it/2026/12/16/natale-solidale-a-como-idee-regalo-per-fare-un-dono-e-aiutare-il-territorio/350352",
-      "summary": "A Natale, anche un piccolo regalo può trasformarsi in un gesto concreto di solidarietà. Sul territorio comasco sono tante le associazioni e le realtà che propongono idee regalo solidali per sostenere progetti sociali e aiutare chi ne ha più bisogno. The post Natale solidale a Como: idee regalo per fare un dono e aiutare il territorio appeared first on CiaoComo .",
-      "published_at": "2026-12-16T14:11:25+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A Como il Concerto di Natale con la “Messa dell’Incoronazione” di Mozart, appuntamento sabato",
-      "url": "https://comozero.it/cultura-e-spettacolo/a-como-il-concerto-di-natale-con-la-messa-dellincoronazione-di-mozart-appuntamento-sabato",
-      "summary": "Sabato 19 dicembre alle ore 21, nella chiesa di Sant’Agostino a Como, con ingresso libero, andrà in scena un atteso Concerto di Natale che unirà grande musica, spiritualità e tradizione natalizia. Protagonisti della serata saranno il Coro Coelacanthus e l’Orchestra Euphoria, diretti dal maestro Davide Dell’Oca, che proporranno al pubblico la celebre Messa dell’Incoronazione K.317 […] L'articolo A Como il Concerto di Natale con la “Messa dell’Incoronazione” di Mozart, appuntamento sabato proviene da ComoZero .",
-      "published_at": "2026-12-16T13:48:31+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Milano, tutti pazzi (e da tutto il mondo) per l’asta dell’Hotel Principe di Savoia: prezzi +330% sulla base e via il 99,8% dei lotti",
-      "url": "https://comozero.it/attualita/milano-tutti-pazzi-e-da-tutto-il-mondo-per-lasta-dellhotel-principe-di-savoia-prezzi-330-sulla-base-e-via-il-998-dei-lotti",
-      "summary": "Si è conclusa dopo una maratona di rilanci e aggiudicazioni l’asta dedicata agli arredi dell’Hotel Principe di Savoia di Milano, parte di Dorchester Collection, organizzata da San Luca Casa d’Aste dal 9 al 12 dicembre scorsi. Le quattro intense giornate di vendita hanno registrato un’ampia partecipazione di pubblico italiano e internazionale, confermando il fascino e […] L'articolo Milano, tutti pazzi (e da tutto il mondo) per l’asta dell’Hotel Principe di Savoia: prezzi +330% sulla base e via il 99,8% dei lotti proviene da ComoZero .",
-      "published_at": "2026-12-16T13:45:10+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "mi"
-      ],
-      "territory_codes": [
-        "MI"
-      ]
-    },
-    {
-      "title": "Nico Paz e Cesc in panchina:”Si arrabbia spesso con noi quando sbagliamo in campo, ma ci insegna tantissimo…”",
-      "url": "https://www.ciaocomo.it/2026/12/16/nico-paz-e-cesc-in-panchinasi-arrabbia-spesso-con-noi-quando-sbagliamo-ma-ci-insegna-tantissimo/350555",
-      "summary": "Il numero dieci del Como premiato come \"Rovelazione dell'anno\" ai premi della Gazzetta. Le sue parole ed il rapporto speciale con il mister:\"E' stato al top, sa cosa fare...\" The post Nico Paz e Cesc in panchina:”Si arrabbia spesso con noi quando sbagliamo in campo, ma ci insegna tantissimo…” appeared first on CiaoComo .",
-      "published_at": "2026-12-16T13:33:43+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "L’azienda comasca che fa letteralmente danzare l’orologio con le stelle: nuovo riconoscimento al genio",
-      "url": "https://comozero.it/attualita/lazienda-comasca-che-fa-letteralmente-danzare-lorologio-con-le-stelle-nuovo-riconoscimento-al-genio",
-      "summary": "Un premio per chi ha saputo dar lustro al territorio comasco e alla Lombardia nel mondo. L’assessore regionale a Università, Ricerca e Innovazione Alessandro Fermi ha consegnato questa mattina il riconoscimento a Massimiliano Quintavalle, titolare dell’azienda La Vallée di Vertemate con Minoprio, insieme a una pergamena che intende sottolineare il valore del premio e l’orgoglio […] L'articolo L’azienda comasca che fa letteralmente danzare l’orologio con le stelle: nuovo riconoscimento al genio proviene da ComoZero .",
-      "published_at": "2026-12-16T13:32:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, Succederà questa notte di Nanni Moretti al Cinema Astra con sorpresa: in sala la grandissima Elena Lietti",
-      "url": "https://comozero.it/cultura-e-spettacolo/como-succedera-questa-notte-di-nanni-moretti-al-cinema-astra-con-sorpresa-in-sala-la-grandissima-elena-lietti",
-      "summary": "A distanza di tre anni dal sublime Le Otto Montagne, Elena Lietti ritorna al Cinema Astra per presentare la sua ultima collaborazione con Nanni Moretti. Dopo diciassette film (tra cui anche La pazza Gioia e Il grande giorno, girato sul Lario) e una vasta carriera teatrale, l’attrice saronnese è infatti tornata a collaborare per la […] L'articolo Como, Succederà questa notte di Nanni Moretti al Cinema Astra con sorpresa: in sala la grandissima Elena Lietti proviene da ComoZero .",
-      "published_at": "2026-12-16T13:25:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como-Brunate, funicolare ferma per quasi due mesi: stop dall’11 gennaio al 28 febbraio 2027",
-      "url": "https://comozero.it/attualita/como-brunate-funicolare-ferma-per-quasi-due-mesi-stop-dall11-gennaio-al-28-febbraio-2027",
-      "summary": "La funicolare Como-Brunate si fermerà per quasi sette settimane, lo ha fatto sapere il Comune di Brunate tramite il servizio Whatsapp ‘Brunate per te’. La circolazione sarà infatti sospesa dall’11 gennaio al 28 febbraio 2027 per consentire lo svolgimento di alcuni interventi di manutenzione straordinaria programmati. A comunicarlo è SPT Holding Spa, che spiega come […] L'articolo Como-Brunate, funicolare ferma per quasi due mesi: stop dall’11 gennaio al 28 febbraio 2027 proviene da ComoZero .",
-      "published_at": "2026-12-16T12:55:55+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, polveriera centrodestra. Noi Moderati lancia Favara: “Sì, confermo”. E Forza Italia si spacca su Gelpi",
-      "url": "https://comozero.it/politica/como-polveriera-centrodestra-noi-moderati-lancia-favara-si-confermo-e-forza-italia-si-spacca-su-gelpi",
-      "summary": "La scelta del candidato sindaco del centrodestra a Como è finita su un crinale delicatissimo. Per non dire alle soglie di una polveriera, almeno stando a ciò che emerge dal tavolo regionale di coalizione che si è confrontato ieri sera e che, per il capoluogo lariano, ha prodotto più scintille che accordi. Enrico Gelpi e […] L'articolo Como, polveriera centrodestra. Noi Moderati lancia Favara: “Sì, confermo”. E Forza Italia si spacca su Gelpi proviene da ComoZero .",
-      "published_at": "2026-12-16T10:29:26+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
