@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T22:47:50.056824+00:00",
+  "generated_at": "2026-12-18T02:17:16.230193+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 15,
-      "inserted": 15,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci",
+      "url": "https://comozero.it/pubbliredazionale/natale-vista-lago-di-como-gran-menu-a-le-restaurant-in-villa-dal-gambero-rosso-al-cappone-con-albicocche-e-fichi-fino-al-trionfo-dei-dolci",
+      "summary": "Pranzare sul lago ad Argegno durante le festività significa lasciarsi avvolgere da un’atmosfera elegante, luminosa e raccolta, dove il ritmo rallenta e ogni dettaglio invita a godersi il momento. Nel cuore di questo scenario, Le Restaurant in Villa, il raffinato locale affacciato sul lago all’interno del Villa Belvedere Como Lake Relais si prepara ad accogliere […] L'articolo Natale vista Lago di Como, gran menu a Le Restaurant in Villa: dal gambero rosso al cappone con albicocche e fichi fino al trionfo dei dolci proviene da ComoZero .",
+      "published_at": "2026-12-17T23:21:35+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Trent’anni di Temple “Siamo sempre gli stessi anche se è cambiato tutto”",
+      "url": "https://www.piacenzasera.it/2026/12/trentanni-di-temple-bar-il-nostro-segreto-siamo-sempre-gli-stessi-anche-se-e-cambiato-tutto/675474",
+      "summary": "Era il 19 dicembre del 1996 quando aprì i battenti in via X Giugno a Piacenza il locale dal nome ispirato allo storico pub di Dublino coi muri rosso fuoco The post Trent’anni di Temple “Siamo sempre gli stessi anche se è cambiato tutto” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-17T23:15:55+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Lo sport per tutti è bellissimo: a Como karate e Qi Gong gratuiti dai 3 ai 70 anni (e più) contro solitudine e disuguaglianze",
       "url": "https://comozero.it/attualita/lo-sport-per-tutti-e-bellissimo-a-como-karate-e-qi-gong-gratuiti-dai-3-ai-70-anni-contro-solitudine-e-disuguaglianze",
@@ -88,6 +116,20 @@
       "url": "https://comozero.it/politica/non-mangio-pasticcini-indegno-gran-maleducato-avrete-nipotini-natale-con-le-urla-in-consiglio-a-como",
       "summary": "Parole grosse, urla e clima rissoso conducono il consiglio comunale di Como verso la pausa natalizia. Tutto è accaduto poco prima del voto su Dup e bilancio triennale, quando è intervenuto il capogruppo di Forza Italia Giordano Molteni con toni molto duri verso sindaco e maggioranza. “Vorrei entrare nel merito di come sono state condotte […] L'articolo “Non mangio pasticcini”, “Indegno”, “Gran maleducato”, “Avrete nipotini…”: Natale con le urla in consiglio a Como proviene da ComoZero .",
       "published_at": "2026-12-17T18:26:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il Lago di Como e lo spettacolo di Varenna, Natale e Capodanno a Villa Cipressi: il giardino delle meraviglie e i menu delle feste",
+      "url": "https://comozero.it/pubbliredazionale/lago-di-como-natale-e-capodanno-a-villa-cipressi-il-giardino-delle-meraviglie-e-i-menu-delle-feste-a-varenna",
+      "summary": "Natale e Capodanno avvolti nell’eleganza di Villa Cipressi a Varenna e nell’incanto del suo storico giardino botanico trasformato in un Christmas Garden da fiaba che illumina le terrazze, i vialetti e le scalinate con migliaia di luci e installazioni scenografiche. La magia del Natale e di Capodanno tra i sapori della tradizione e l’incanto del […] L'articolo Il Lago di Como e lo spettacolo di Varenna, Natale e Capodanno a Villa Cipressi: il giardino delle meraviglie e i menu delle feste proviene da ComoZero .",
+      "published_at": "2026-12-17T18:25:30+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -324,48 +366,6 @@
       "url": "https://comozero.it/attualita/como-stangata-per-buttadentro-e-societa-di-taxi-boat-retroattivo-lo-stop-di-2-due-anni-agli-ormeggi",
       "summary": "La pesantissima sanzione che prevede la sospensione di 2 anni della possibilità di ormeggiare a Como per i taxi boat che abbiano legami con buttadentro multati (attività che nello specifico è già vietata) sarà retroattiva e colpirà sia chi ha venduto le gite in barca ‘accalappiando’ turisti per il lungolago, sia le aziende che a […] L'articolo Como, stangata per buttadentro e società di taxi boat: retroattivo lo stop di 2 anni agli ormeggi proviene da ComoZero .",
       "published_at": "2026-12-17T13:37:50+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como in miniatura, due modelli per raccontare la città romana e medievale: progetto da 55mila euro",
-      "url": "https://comozero.it/attualita/como-in-miniatura-due-modelli-per-raccontare-la-citta-romana-e-medievale-progetto-da-55mila-euro",
-      "summary": "Approvato il progetto esecutivo annunciato lo scorso maggio per la realizzazione e la posa dei manufatti tridimensionali. Il prossimo passaggio sarà la scelta dell’impresa che dovrà occuparsi dei lavori. Como vista dall’alto, ma in due momenti diversi della sua storia. In piazza Grimoldi, nelle vasche accanto al Broletto, il Comune si prepara a collocare due […] L'articolo Como in miniatura, due modelli per raccontare la città romana e medievale: progetto da 55mila euro proviene da ComoZero .",
-      "published_at": "2026-12-17T12:31:07+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, il re della pizza medaglia d’argento al trofeo Internazionale. Ma l’Ambrogio non si ferma mai e prepara una dolcissima sorpresa",
-      "url": "https://comozero.it/attualita/como-il-re-della-pizza-medaglia-dargento-al-trofeo-internazionale-ma-lambrogio-non-si-ferma-mai-e-prepara-una-dolcissima-sorpresa",
-      "summary": "C’è un filo invisibile che parte dal silenzio sospeso del borgo di San Maurizio, a Brunate, e arriva diritto sui palcoscenici più competitivi dell’arte bianca. È la traiettoria ormai inconfondibile di Ambrogio Radrizzani, anima e mani della Pizzeria Osteria Il Faro, che dopo aver scalato classifiche mondiali, collezionato podi e trasformato il suo locale sopra […] L'articolo Como, il re della pizza medaglia d’argento al trofeo Internazionale. Ma l’Ambrogio non si ferma mai e prepara una dolcissima sorpresa proviene da ComoZero .",
-      "published_at": "2026-12-17T12:08:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Sindaco Rapinese, ecco cosa penso dei suoi attacchi personali e delle minacce sugli affitti”",
-      "url": "https://comozero.it/attualita/sindaco-rapinese-ecco-cosa-penso-dei-suoi-attacchi-personali-e-delle-minacce-sugli-affitti",
-      "summary": "Non citato ma evocato dalla frase sibillina e vistosamente polemica del sindaco di Como Alessandro Rapinese, il presidente della Comense, Guido Corti, ha lasciato una lunga replica tramite i nostri canali. La disputa in questione è quella relativa alla decisione della giunta di assegnare alcuni contributi economici soltanto alle società sportive che partecipano agli eventi […] L'articolo “Sindaco Rapinese, ecco cosa penso dei suoi attacchi personali e delle minacce sugli affitti” proviene da ComoZero .",
-      "published_at": "2026-12-17T11:32:27+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
