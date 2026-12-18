@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-18T15:45:18.266170+00:00",
+  "generated_at": "2026-12-18T20:30:50.888324+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,134 @@
     }
   ],
   "articles": [
+    {
+      "title": "“Il peso della Pietra”, presentato il libro d’artista di Colombo, Ballabio e Garlaschi",
+      "url": "https://www.ciaocomo.it/2026/12/18/il-peso-della-pietra-presentato-il-libro-dartista-di-colombo-ballabio-e-garlaschi/350723",
+      "summary": "Nell’ambito della mostra collettiva VOLTA NON VOLTA presso The Art Company Como, \"Il peso della Pietra\" di Alberto Colombo, Massimo Ballabio e Attilia Garlaschi, The post “Il peso della Pietra”, presentato il libro d’artista di Colombo, Ballabio e Garlaschi appeared first on CiaoComo .",
+      "published_at": "2026-12-18T19:00:20+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Casa e lavoro, il paradosso comasco: qualità della vita alta, stipendi sotto la media lombarda",
+      "url": "https://comozero.it/attualita/casa-e-lavoro-il-paradosso-comasco-qualita-della-vita-alta-stipendi-sotto-la-media-lombarda",
+      "summary": "Centotre stipendi per acquistare un appartamento di 60 metri quadrati in una zona semicentrale di Como. È il dato che fotografa con maggiore efficacia il divario tra la qualità della vita e il costo effettivo di vivere nel capoluogo lariano. Un paradosso evidenziato dal segretario generale della Cgil di Como, Sandro Estelli, che richiama gli […] L'articolo Casa e lavoro, il paradosso comasco: qualità della vita alta, stipendi sotto la media lombarda proviene da ComoZero .",
+      "published_at": "2026-12-18T17:36:21+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Piacenza Futura si presenta “Lista civica a fianco del centrodestra: giovani protagonisti della politica”",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-futura-si-presenta-lista-civica-a-fianco-del-centrodestra-giovani-protagonisti-della-politica/675678",
+      "summary": "Lo annuncia Mattia Settineri, portavoce di quello che da movimento ora si presenta come lista civica, insieme a un gruppo di giovanissimi sostenitori The post Piacenza Futura si presenta “Lista civica a fianco del centrodestra: giovani protagonisti della politica” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-18T16:50:06+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, tutto pronto per la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra",
+      "url": "https://comozero.it/attualita/como-tutto-pronto-per-la-presentazione-di-beppe-cosenza-candidato-sindaco-della-coalizione-di-centrosinistra",
+      "summary": "Domani, sabato 19 dicembre 2026, alle ore 10:00, al Cinema Astra di Como, in viale Giulio Cesare 3, si terrà la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra alle elezioni amministrative del 2027. “Invitiamo cittadine e cittadini a incontrare Beppe, conoscere la sua storia e condividere l’energia di questo nuovo inizio. Ci […] L'articolo Como, tutto pronto per la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra proviene da ComoZero .",
+      "published_at": "2026-12-18T16:43:32+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "Studiare senza confini: la doppia laurea in International Management porta Piacenza nel mondo",
+      "url": "https://www.piacenzasera.it/2026/12/studiare-senza-confini-la-doppia-laurea-in-international-management-porta-piacenza-nel-mondo/675679",
+      "summary": "In 64 hanno celebrato la Graduation Ceremony in Cattolica dopo un percorso tra Germania, Inghilterra, Francia, Spagna, Messico e USA. E un impagabile bagaglio di esperienze The post Studiare senza confini: la doppia laurea in International Management porta Piacenza nel mondo appeared first on piacenzasera.it .",
+      "published_at": "2026-12-18T16:38:00+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Emissioni, il Parlamento Ue riporta alle soglie del 2010 gli allevamenti di suini e pollame",
+      "url": "https://www.piacenzasera.it/2026/12/emissioni-il-parlamento-ue-riporta-alle-soglie-del-2010-gli-allevamenti-di-suini-e-pollame/675672",
+      "summary": "Dieci (Confagricoltura Piacenza): \"Bene che i bovini escano dal mirino, ora nei triloghi vanno difese le soglie e corrette le regole sull'aggregazione\" The post Emissioni, il Parlamento Ue riporta alle soglie del 2010 gli allevamenti di suini e pollame appeared first on piacenzasera.it .",
+      "published_at": "2026-12-18T16:02:58+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Due turni, 25 chili di anolini e tanti volontari per il pranzo di Natale alla mensa Caritas",
+      "url": "https://www.piacenzasera.it/2026/12/due-turni-25-chili-di-anolini-e-tanti-volontari-per-il-pranzo-di-natale-alla-mensa-caritas/675529",
+      "summary": "Come avviene ogni Natale, la Mensa della Fraternità della Caritas di Piacenza si prepara a celebrare la festa accogliendo le persone nel segno della condivisione The post Due turni, 25 chili di anolini e tanti volontari per il pranzo di Natale alla mensa Caritas appeared first on piacenzasera.it .",
+      "published_at": "2026-12-18T15:59:00+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "La Bakery fa visita alla Pediatria di Piacenza: donati i peluche del Teddy bear Toss",
+      "url": "https://www.piacenzasera.it/2026/12/la-bakery-fa-visita-alla-pediatria-di-piacenza-donati-i-peluche-del-teddy-bear-toss/675668",
+      "summary": "Amara Fanè, Andrea Paoletti e Gianluca Prosek hanno idealmente rappresentato tutta la società biancorossa consegnando nelle mani dei bambini piccoli peluche e scambiando alcune battute sul basket The post La Bakery fa visita alla Pediatria di Piacenza: donati i peluche del Teddy bear Toss appeared first on piacenzasera.it .",
+      "published_at": "2026-12-18T15:42:45+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Da Versailles a Broadway, fino al Natale, a Lecco il concerto gratuito degli Ottoni della Scala",
+      "url": "https://www.ciaocomo.it/2026/12/18/da-versailles-a-broadway-fino-al-natale-a-lecco-il-concerto-gratuito-degli-ottoni-della-scala/350721",
+      "summary": "Domenica 20 dicembre alle ore 20.30 un viaggio musicale tra grandi capolavori della musica classica, melodie del cinema, jazz e atmosfere natalizie. L’appuntamento, a ingresso libero, si inserisce nella ministagione diffusa promossa da Fondazione Teàrte in collaborazione con il Comune di Lecco. The post Da Versailles a Broadway, fino al Natale, a Lecco il concerto gratuito degli Ottoni della Scala appeared first on CiaoComo .",
+      "published_at": "2026-12-18T15:30:49+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "lc"
+      ],
+      "territory_codes": [
+        "LC"
+      ]
+    },
     {
       "title": "Talento umano e intelligenza artificiale nel presepe: donata al vescovo di Como la statuina del 2026",
       "url": "https://comozero.it/attualita/talento-umano-e-lintelligenza-artificiale-nel-presepe-donata-al-vescovo-di-como-la-statuina-del-2026",
@@ -97,48 +225,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Dal Club 41 Piacenza oltre 60 pandori agli ospiti della Rsa Gasparini di Pieve Dugliara",
-      "url": "https://www.piacenzasera.it/2026/12/dal-club-41-piacenza-oltre-60-pandori-agli-ospiti-della-rsa-gasparini-di-pieve-dugliara/675648",
-      "summary": "\"La consegna - sottolineano dal Club 41 - è stata il migliore augurio di buon Natale: vedere un sorriso sui volti degli ospiti della casa di riposo è qualcosa di impagabile\" The post Dal Club 41 Piacenza oltre 60 pandori agli ospiti della Rsa Gasparini di Pieve Dugliara appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T14:48:16+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Coop Alleanza 3.0 sostiene Admo Piacenza: consegnato assegno da 4.700 euro",
-      "url": "https://www.piacenzasera.it/2026/12/coop-alleanza-3-0-sostiene-admo-piacenza-consegnato-assegno-da-4-700-euro/675629",
-      "summary": "Il contributo è destinato a sostenere la sensibilizzazione sull’importanza della donazione di midollo osseo e iscrizione di giovani tra i 18-35 anni al Registro Donatori The post Coop Alleanza 3.0 sostiene Admo Piacenza: consegnato assegno da 4.700 euro appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T14:01:29+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Dal Codice Landiano all’arte contemporeanea: inaugurata la mostra su Dante a XNL Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/dal-codice-landiano-allarte-contemporeanea-inaugurata-la-mostra-su-dante-a-xnl-piacenza/675627",
-      "summary": "The post Dal Codice Landiano all’arte contemporeanea: inaugurata la mostra su Dante a XNL Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T13:55:04+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -279,52 +365,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Como, tentata truffa telefonica: si finge carabiniere e chiede oro e contanti, ma i coniugi lo smascherano",
-      "url": "https://comozero.it/attualita/como-tentata-truffa-telefonica-si-finge-carabiniere-e-chiede-oro-e-contanti-ma-i-coniugi-lo-smascherano",
-      "summary": "Si è concluso senza danni un tentativo di truffa telefonica messo a segno nel pomeriggio di mercoledì 16 dicembre ai danni di una coppia residente in città. A far saltare il piano del malvivente è stata la prontezza del marito, che ha interrotto il contatto e allertato il 112 prima che il raggiro potesse degenerare. […] L'articolo Como, tentata truffa telefonica: si finge carabiniere e chiede oro e contanti, ma i coniugi lo smascherano proviene da ComoZero .",
-      "published_at": "2026-12-18T08:29:01+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Turismo degli acquisti, Como e Varese cuore dello shopping svizzero: scontrini da 240 fino a 1800 euro. Ecco i numeri",
-      "url": "https://comozero.it/attualita/turismo-degli-acquisti-como-e-varese-cuore-dello-shopping-svizzero-scontrini-da-240-fino-a-1800-euro-ecco-i-numeri",
-      "summary": "I numeri, come sempre, fotografano un fenomeno economico senza crisi che vede la fascia di confine grande protagonista. Secondo uno studio dell’Università di San Gallo, i cittadini elvetici hanno speso oltre 9 miliardi di franchi nei punti vendita all’estero, segnando un aumento di quasi il 10% rispetto al 2022. E se il turismo degli acquisti […] L'articolo Turismo degli acquisti, Como e Varese cuore dello shopping svizzero: scontrini da 240 fino a 1800 euro. Ecco i numeri proviene da ComoZero .",
-      "published_at": "2026-12-18T07:35:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Grave incidente a Olgiate Comasco: pedone investito, soccorsi in codice rosso",
-      "url": "https://comozero.it/attualita/grave-incidente-a-olgiate-comasco-pedone-investito-soccorsi-in-codice-rosso",
-      "summary": "Paura alle prime luci del mattino di oggi in viale Trieste, dove un pedone è rimasto coinvolto in un grave investimento stradale. L’allarme è scattato intorno alle 7:12. Secondo le prime informazioni diffuse dalla centrale operativa Soreu dei Laghi, l’impatto ha coinvolto una persona le cui generalità e l’età non sono ancora state rese note. […] L'articolo Grave incidente a Olgiate Comasco: pedone investito, soccorsi in codice rosso proviene da ComoZero .",
-      "published_at": "2026-12-18T06:52:52+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "ts"
-      ],
-      "territory_codes": [
-        "CO",
-        "TS"
       ]
     },
     {
