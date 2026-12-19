@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:15:30.900574+00:00",
+  "generated_at": "2026-12-19T23:04:18.745006+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,22 @@
     }
   ],
   "articles": [
+    {
+      "title": "Le pagelle del Como: Chalobah insuperabile e Nico Paz decisivo, 7 a tutti e due. Male Diao",
+      "url": "https://comozero.it/sport/le-pagelle-del-como-chalobah-insuperabile-e-nico-paz-deciviso-7-a-tutti-e-due-male-diao",
+      "summary": "Il Como strappa un punto a San Siro grazie al gol di Nico Paz. Pulisic sblocca il big match su assist di Tomori nel primo tempo, ma l’argentino riprende i rossoneri nella ripresa. I lariani salgono a quota 33 punti e agganciano momentaneamente la Roma al quarto posto. Le pagelle del Como Butez 6: bucato […] L'articolo Le pagelle del Como: Chalobah insuperabile e Nico Paz decisivo, 7 a tutti e due. Male Diao proviene da ComoZero .",
+      "published_at": "2026-12-19T20:38:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "rm"
+      ],
+      "territory_codes": [
+        "CO",
+        "RM"
+      ]
+    },
     {
       "title": "Fabregas contento e signore: “Due punti persi? Scelta dei giornalisti. Un abbraccio a Gila, lo volevo anche io”",
       "url": "https://comozero.it/sport/fabregas-contento-e-signore-due-punti-persi-scelta-dei-giornalisti-un-abbraccio-a-gila-lo-volevo-anche-io",
@@ -303,22 +319,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Como, tutto pronto per la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra",
-      "url": "https://comozero.it/attualita/como-tutto-pronto-per-la-presentazione-di-beppe-cosenza-candidato-sindaco-della-coalizione-di-centrosinistra",
-      "summary": "Domani, sabato 19 dicembre 2026, alle ore 10:00, al Cinema Astra di Como, in viale Giulio Cesare 3, si terrà la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra alle elezioni amministrative del 2027. “Invitiamo cittadine e cittadini a incontrare Beppe, conoscere la sua storia e condividere l’energia di questo nuovo inizio. Ci […] L'articolo Como, tutto pronto per la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra proviene da ComoZero .",
-      "published_at": "2026-12-18T16:43:32+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
