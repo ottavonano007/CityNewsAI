@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:30:50.888324+00:00",
+  "generated_at": "2026-12-19T00:28:05.372360+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Scoppia il caso dei pontili del Lago di Como: chi paga il personale? La Navigazione convoca i Comuni al ministero",
+      "url": "https://comozero.it/attualita/scoppia-il-caso-dei-pontili-del-lago-di-como-chi-paga-il-personale-la-navigazione-convoca-i-comuni-al-ministero",
+      "summary": "Dodici approdi stagionali, nove comaschi e tre lecchesi, sono finiti al centro di una controversia sulla gestione degli addetti che assistono i passeggeri. Dopo le polemiche sulla modifica della legge regionale e il rischio di perdere alcune fermate, arriva l’annuncio di un confronto con Regione Lombardia e Ministero Chi deve pagare il personale che assiste […] L'articolo Scoppia il caso dei pontili del Lago di Como: chi paga il personale? La Navigazione convoca i Comuni al ministero proviene da ComoZero .",
+      "published_at": "2026-12-18T21:50:54+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Immensa Marta Pezzati, morta troppo presto. Non è solo memoria ma testimonianza per Como: come don Roberto Malgesini ma laica",
+      "url": "https://comozero.it/attualita/immensa-marta-pezzati-morta-troppo-presto-non-e-solo-memoria-ma-testimonianza-per-como-come-don-roberto-malgesini-ma-laica",
+      "summary": "Del premio Don Roberto Malgesini abbiamo parlato qui: Como, premio Don Roberto Malgesini: consegnate le benemerenze 2026. Però, in particolare merita un piccolo-grande punto di ricordo il riconoscimento alla grandissima Marta Pezzati Marta Pezzati, storica presidente di Como Accoglie, è stata ricordata con il Premio Don Roberto Malgesini. Un riconoscimento per il suo impegno a […] L'articolo Immensa Marta Pezzati, morta troppo presto. Non è solo memoria ma testimonianza per Como: come don Roberto Malgesini ma laica proviene da ComoZero .",
+      "published_at": "2026-12-18T21:27:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "“Il peso della Pietra”, presentato il libro d’artista di Colombo, Ballabio e Garlaschi",
       "url": "https://www.ciaocomo.it/2026/12/18/il-peso-della-pietra-presentato-il-libro-dartista-di-colombo-ballabio-e-garlaschi/350723",
@@ -48,6 +76,20 @@
       "published_at": "2026-12-18T17:36:21+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Luchino Visconti: arte e politica. Un saggio di Davide Fent",
+      "url": "https://www.ciaocomo.it/2026/12/18/luchino-visconti-arte-e-politica-un-saggio-di-davide-fent/350734",
+      "summary": "Il giornalista comasco dedica un nuovo libro a Visconti esplorandone la personalità artistica e l’impegno politico. Un maestro del cinema profondamente legato al Lario e alla dimora di famiglia, Villa Erba a Cernobbio. The post Luchino Visconti: arte e politica. Un saggio di Davide Fent appeared first on CiaoComo .",
+      "published_at": "2026-12-18T17:30:01+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -344,20 +386,6 @@
       "url": "https://comozero.it/attualita/como-premio-don-roberto-malgesini-consegnate-le-benemerenze-2026",
       "summary": "Sono state consegnate oggi le benemerenze della sesta edizione del Premio Don Roberto Malgesini, istituito dalla Provincia di Como per mantenere vivo il ricordo e l’esempio di don Roberto e riconoscere chi, attraverso il proprio impegno concreto, contribuisce al bene della comunità. Per l’edizione 2026 i riconoscimenti sono stati assegnati a Suor Maria Bianchetti, che […] L'articolo Como, premio Don Roberto Malgesini: consegnate le benemerenze 2026 proviene da ComoZero .",
       "published_at": "2026-12-18T10:33:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "I ciliegi di Como fanno scuola: a Erba mobilitazione continua per salvare 15 tigli",
-      "url": "https://comozero.it/attualita/i-ciliegi-di-como-fanno-scuola-a-erba-mobilitazione-continua-per-salvare-15-tigli",
-      "summary": "Salvare gli alberi senza rinunciare alla sicurezza dei marciapiedi. È questo l’obiettivo del nuovo presidio organizzato dal gruppo Radici esposte, in programma sabato 19 dicembre, alle ore 15, sotto i tigli di via San Rocco a Erba. Al centro della protesta c’è la decisione dell’amministrazione comunale di abbattere 15 tigli presenti tra via San Rocco […] L'articolo I ciliegi di Como fanno scuola: a Erba mobilitazione continua per salvare 15 tigli proviene da ComoZero .",
-      "published_at": "2026-12-18T10:02:55+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
