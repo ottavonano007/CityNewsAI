@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T17:00:31.864160+00:00",
+  "generated_at": "2026-12-19T20:15:30.900574+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 15,
-      "inserted": 15,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -28,10 +28,10 @@
   ],
   "articles": [
     {
-      "title": "MILAN-COMO La cronaca della partita in diretta",
-      "url": "https://comozero.it/sport/milan-como-la-cronaca-della-partita-in-diretta-2",
-      "summary": "MILAN-COMO 0-0 Milan (3-4-2-1): Maignan; Gila, De Winter, Pavlovic; Bartesaghi, Musah, Modric, Diego Moreira; Cisse, Pulisic; Gonçalo Ramos. Allenatore: Amorim. A disposizione: Pittarella, Torriani; Diawara, Tomori, Terracciano, Vladimirov; Comotto, Jashari, Hutchinson, Loftus-Cheek; Borsani, Camarda, Ossola. Como (4-2-3-1): Butez; Chalobah, Ramon, Kempf, Valle; Perrone, Da Cunha; Diao, Nico Paz, Caqueret; Douvikas. Allenatore: Fabregas A disposizione: Sánchez, […] L'articolo MILAN-COMO La cronaca della partita in diretta proviene da ComoZero .",
-      "published_at": "2026-12-19T16:15:04+00:00",
+      "title": "Fabregas contento e signore: “Due punti persi? Scelta dei giornalisti. Un abbraccio a Gila, lo volevo anche io”",
+      "url": "https://comozero.it/sport/fabregas-contento-e-signore-due-punti-persi-scelta-dei-giornalisti-un-abbraccio-a-gila-lo-volevo-anche-io",
+      "summary": "Como e Milan chiudono il loro 2026 con un punto a testa che permette a Lazio e Inter di scappare in vetta alla classifica. A San Siro va in scena un match piacevole e deciso dai giocatori più forti delle due formazioni: apre le danze Pulisic e pareggia Nico Paz nella ripresa. I lariani, dopo […] L'articolo Fabregas contento e signore: “Due punti persi? Scelta dei giornalisti. Un abbraccio a Gila, lo volevo anche io” proviene da ComoZero .",
+      "published_at": "2026-12-19T19:50:11+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -39,6 +39,50 @@
       ],
       "territory_codes": [
         "CO"
+      ]
+    },
+    {
+      "title": "Cuore e cambi d’oro: Nico Paz riprende Pulisic, il Como soffre ma esce imbattuto da San Siro, 1-1 il finale",
+      "url": "https://www.ciaocomo.it/2026/12/19/diretta-live-da-san-siro-milan-como-1-a-0-parziale-p-t/350763",
+      "summary": "Al vantaggio di Pulisic nel primo tempo risponde Nico Paz nella ripresa su assist del neoentrato Couto. Il Milan spinge nel finale e prende un palo con Moreira al 92' ma i lariani resistono e strappano un punto d'oro. The post Cuore e cambi d’oro: Nico Paz riprende Pulisic, il Como soffre ma esce imbattuto da San Siro, 1-1 il finale appeared first on CiaoComo .",
+      "published_at": "2026-12-19T17:47:03+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Il governo si muova per Gaza con aiuti umanitari” La manifestazione a Piacenza il 23 dicembre",
+      "url": "https://www.piacenzasera.it/2026/12/il-governo-si-muova-per-gaza-con-aiuti-umanitari-la-manifestazione-a-piacenza-il-23-dicembre/675776",
+      "summary": "E' l'invito lanciato da Europe for Peace Piacenza per sostenere sostegno dell’appello di Raniero La Valle, Andrea Riccardi e Gustavo Zagrebelsky The post “Il governo si muova per Gaza con aiuti umanitari” La manifestazione a Piacenza il 23 dicembre appeared first on piacenzasera.it .",
+      "published_at": "2026-12-19T16:54:47+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "MILAN-COMO è una battaglia sotto la pioggia: la decidono i due fuoriclasse",
+      "url": "https://comozero.it/sport/milan-como-la-cronaca-della-partita-in-diretta-2",
+      "summary": "MILAN-COMO 1-1 Come l’anno scorso Milan-Como finisce 1-1. Pulisic apre le danze a fine primo tempo, ma ci pensa Nico Paz a rimettere in carreggiata i lariani che portano fuori da San Siro un punto importante. A Milano si gioca sotto una pioggia battente e con un campo non in perfette condizioni e le due […] L'articolo MILAN-COMO è una battaglia sotto la pioggia: la decidono i due fuoriclasse proviene da ComoZero .",
+      "published_at": "2026-12-19T16:15:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "mi"
+      ],
+      "territory_codes": [
+        "CO",
+        "MI"
       ]
     },
     {
@@ -100,34 +144,6 @@
       ]
     },
     {
-      "title": "Anche lo sport piacentino scende in campo per Iris, il fiore di Natale",
-      "url": "https://www.piacenzasera.it/2026/12/anche-lo-sport-piacentino-scende-in-campo-per-iris-il-fiore-di-natale/675754",
-      "summary": "Le quattro squadre piacentine hanno raccolto con entusiasmo l’invito di Piacenza Expo e si sono unite alla promozione della cena benefica per l’Hospice La Casa di Iris e Progetto Vita The post Anche lo sport piacentino scende in campo per Iris, il fiore di Natale appeared first on piacenzasera.it .",
-      "published_at": "2026-12-19T13:30:34+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "“Il Comune di Piacenza convochi subito il tavolo tecnico sulla Pertite”",
-      "url": "https://www.piacenzasera.it/2026/12/il-comune-di-piacenza-convochi-subito-il-tavolo-tecnico-sulla-pertite/675758",
-      "summary": "E' la presa di posizione netta dell'associazione, affiancata da altri movimenti ambientalisti di Piacenza The post “Il Comune di Piacenza convochi subito il tavolo tecnico sulla Pertite” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-19T13:00:38+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, cinema strapieno per Cosenza sindaco: “C’è già un assessore, no alle risse di Rapinese, mai l’autosilo al posto della scuola”",
       "url": "https://comozero.it/politica/como-cinema-strapieno-per-cosenza-sindaco-ce-gia-un-assessore-no-alle-risse-di-rapinese-mai-lautosilo-al-posto-della-scuola",
       "summary": "Ben oltre 300 persone hanno affollato il cinema Astra di Como per la presentazione del candidato sindaco del centrosinistra, Giuseppe Cosenza, 70 anni, già dirigente all’Urbanistica in Provincia e in Comune a Como con la giunta Lucini. Ma, al di là dei numeri pur importanti (la scelta del cinema si sarebbe anche potuta rivelare un […] L'articolo Como, cinema strapieno per Cosenza sindaco: “C’è già un assessore, no alle risse di Rapinese, mai l’autosilo al posto della scuola” proviene da ComoZero .",
@@ -141,20 +157,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Incidenti stradali e alcol al volante tra Groppallo e Fiorenzuola: denunciati due 52enni, ritirate le patenti",
-      "url": "https://www.piacenzasera.it/2026/12/incidenti-stradali-e-alcol-al-volante-tra-groppallo-e-fiorenzuola-denunciati-due-52enni-ritirate-le-patenti/675747",
-      "summary": "Interventi dei carabinieri in provincia di Piacenza tra il 17 e il 18 dicembre The post Incidenti stradali e alcol al volante tra Groppallo e Fiorenzuola: denunciati due 52enni, ritirate le patenti appeared first on piacenzasera.it .",
-      "published_at": "2026-12-19T11:47:56+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -199,20 +201,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Pontili sul lago di Como, Navigazione Laghi convoca un tavolo con Comuni, Regione e Ministero",
-      "url": "https://www.ciaocomo.it/2026/12/19/pontili-sul-lago-di-como-navigazione-laghi-convoca-un-tavolo-con-comuni-regione-e-ministero/350738",
-      "summary": "Dopo l'approvazione dell'emendamento in Consiglio regionale, l'ente conferma la piena continuità del servizio di trasporto pubblico lacustre The post Pontili sul lago di Como, Navigazione Laghi convoca un tavolo con Comuni, Regione e Ministero appeared first on CiaoComo .",
-      "published_at": "2026-12-19T07:56:40+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
@@ -331,36 +319,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Talento umano e intelligenza artificiale nel presepe: donata al vescovo di Como la statuina del 2026",
-      "url": "https://comozero.it/attualita/talento-umano-e-lintelligenza-artificiale-nel-presepe-donata-al-vescovo-di-como-la-statuina-del-2026",
-      "summary": "Confartigianato Imprese Como e Coldiretti Como-Lecco hanno consegnato questa mattina al Vescovo di Como, Oscar Cantoni, la statuina del presepe che quest’anno raffigura un imprenditore, simbolo della collaborazione tra talento umano e intelligenza artificiale. Alla consegna hanno partecipato, per Confartigianato Imprese Como, il Presidente Roberto Galli, il Segretario Generale Alberto Caramel e il Vice Segretario […] L'articolo Talento umano e intelligenza artificiale nel presepe: donata al vescovo di Como la statuina del 2026 proviene da ComoZero .",
-      "published_at": "2026-12-18T15:23:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "lc"
-      ],
-      "territory_codes": [
-        "CO",
-        "LC"
-      ]
-    },
-    {
-      "title": "Piazza Grimoldi, elegante stroncatura del progettista: “Le fontane già mortificate con le fioriere. Ora i bronzi, sfida alla schiena dei visitatori”",
-      "url": "https://comozero.it/punti-di-vista/piazza-grimoldi-elegante-stroncatura-del-progettista-le-fontane-gia-mortificate-con-le-fioriere-ora-i-bronzi-sfida-alla-schiena-dei-visitatori",
-      "summary": "Non c’è pace per le ex fontane di piazza Grimoldi a Como. Realizzate nel contesto della riqualificazione dell’intera area e inaugurate nel luglio del 2016 con la giunta Lucini, il progetto dell’architetto comasco Stefano Seneca ha vissuto molti cambiamenti. Il primo, voluto e attuato dall’attuale primo cittadino Alessandro Rapinese, è stato lo svuotamento dall’acqua e […] L'articolo Piazza Grimoldi, elegante stroncatura del progettista: “Le fontane già mortificate con le fioriere. Ora i bronzi, sfida alla schiena dei visitatori” proviene da ComoZero .",
-      "published_at": "2026-12-18T15:17:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
