@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T06:11:05.299895+00:00",
+  "generated_at": "2026-12-19T11:59:46.803282+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,122 @@
     }
   ],
   "articles": [
+    {
+      "title": "Incidenti stradali e alcol al volante tra Groppallo e Fiorenzuola: denunciati due 52enni, ritirate le patenti",
+      "url": "https://www.piacenzasera.it/2026/12/incidenti-stradali-e-alcol-al-volante-tra-groppallo-e-fiorenzuola-denunciati-due-52enni-ritirate-le-patenti/675747",
+      "summary": "Interventi dei carabinieri in provincia di Piacenza tra il 17 e il 18 dicembre The post Incidenti stradali e alcol al volante tra Groppallo e Fiorenzuola: denunciati due 52enni, ritirate le patenti appeared first on piacenzasera.it .",
+      "published_at": "2026-12-19T11:47:56+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, piove nella palestra eletta a ‘simbolo di rinascita’ da Rapinese: secchi, campo dimezzato e partita trasferita",
+      "url": "https://comozero.it/attualita/como-piove-nella-palestra-eletta-a-simbolo-di-rinascita-da-rapinese-secchi-campo-dimezzato-e-partita-trasferita",
+      "summary": "“Quando mi sono insediato la palestra di via Giulini era stata chiusa ed era l’ennesimo impianto sportivo comasco destinato a sparire per sempre. Volevo diventasse il simbolo della rinascita sportiva della città. Lo è diventato”. Così, nel marzo scorso, il sindaco di Como Alessandro Rapinese celebrava i lavori conclusi nella struttura sportiva che, nel tempo, […] L'articolo Como, piove nella palestra eletta a ‘simbolo di rinascita’ da Rapinese: secchi, campo dimezzato e partita trasferita proviene da ComoZero .",
+      "published_at": "2026-12-19T11:17:05+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il romanzo di Jessica Bellanca: Route of Love",
+      "url": "https://www.ciaocomo.it/2026/12/19/il-romanzo-di-jessica-bellanca-route-of-love/350559",
+      "summary": "La giovane scrittrice comasca Jessica Bellanca ha pubblicato il suo primo romanzo che parla di amore, esperienze e incontri attraverso la narrazione. The post Il romanzo di Jessica Bellanca: Route of Love appeared first on CiaoComo .",
+      "published_at": "2026-12-19T11:00:16+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A1, annullata la chiusura Parma-Fidenza: nella notte tra il 22 e il 23 dicembre stop tra Fiorenzuola e Basso Lodigiano",
+      "url": "https://www.piacenzasera.it/2026/12/a1-annullata-la-chiusura-parma-fidenza-nella-notte-tra-il-22-e-il-23-dicembre-stop-tra-fiorenzuola-e-basso-lodigiano/675727",
+      "summary": "Lavori notturni in A1 verso Milano: dalle 22 del 22 alle 5 del 23 dicembre chiusi il tratto D21–Basso Lodigiano, i caselli di Fiorenzuola e Piacenza Sud e gli svincoli A21 The post A1, annullata la chiusura Parma-Fidenza: nella notte tra il 22 e il 23 dicembre stop tra Fiorenzuola e Basso Lodigiano appeared first on piacenzasera.it .",
+      "published_at": "2026-12-19T08:37:01+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mi",
+        "pr",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "MI",
+        "PR",
+        "PC"
+      ]
+    },
+    {
+      "title": "Solidarietà per l’Ucraina: Anteas Piacenza dona 1.500 euro a Nadiya ODV per l’acquisto di generatori",
+      "url": "https://www.piacenzasera.it/2026/12/solidarieta-per-lucraina-anteas-piacenza-dona-1-500-euro-a-nadiya-odv-per-lacquisto-di-generatori/675725",
+      "summary": "Grazie ai fondi del 5 per mille, l'associazione promossa da Fnp Cisl sostiene il progetto \"Salviamo le vite insieme\" per portare energia e assistenza ai centri di protezione civile e agli ospedali colpiti dai blackout invernali The post Solidarietà per l’Ucraina: Anteas Piacenza dona 1.500 euro a Nadiya ODV per l’acquisto di generatori appeared first on piacenzasera.it .",
+      "published_at": "2026-12-19T08:32:04+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Pontili sul lago di Como, Navigazione Laghi convoca un tavolo con Comuni, Regione e Ministero",
+      "url": "https://www.ciaocomo.it/2026/12/19/pontili-sul-lago-di-como-navigazione-laghi-convoca-un-tavolo-con-comuni-regione-e-ministero/350738",
+      "summary": "Dopo l'approvazione dell'emendamento in Consiglio regionale, l'ente conferma la piena continuità del servizio di trasporto pubblico lacustre The post Pontili sul lago di Como, Navigazione Laghi convoca un tavolo con Comuni, Regione e Ministero appeared first on CiaoComo .",
+      "published_at": "2026-12-19T07:56:40+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Gas Sales ospita Tinet Prata, Boninfante “Squadra che gioca con entusiasmo”",
+      "url": "https://www.piacenzasera.it/2026/12/gas-sales-ospita-tinet-prata-boninfante-squadra-che-gioca-con-entusiasmo/675715",
+      "summary": "Gas Sales domenica 20 dicembre (ore 18, diretta VBTV) ospita al PalabancaSport, per l’ultimo atto del girone d’andata della SuperLega Credem Banca Tinet Prata di Pordenone The post Gas Sales ospita Tinet Prata, Boninfante “Squadra che gioca con entusiasmo” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-19T07:30:25+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pn"
+      ],
+      "territory_codes": [
+        "PN"
+      ]
+    },
+    {
+      "title": "Veranda mozzafiato sul Lago di Como, menu top alla carta e il soffio magico del Sorel: Crotto dei Platani, grande ritorno",
+      "url": "https://comozero.it/pubbliredazionale/veranda-mozzafiato-sul-lago-di-como-menu-top-alla-carta-e-il-soffio-magico-del-sorel-crotto-dei-platani-grande-ritorno",
+      "summary": "“Ci sono luoghi che il tempo non cambia, ma rende ancora più speciali”, recita il messaggio con cui il Crotto dei Platani di Brienno ha annunciato il ritorno. Dopo un anno di attesa, infatti, torna ad aprire le sue porte uno dei locali più affascinanti e amati del Lago di Como. In questi giorni, la […] L'articolo Veranda mozzafiato sul Lago di Como, menu top alla carta e il soffio magico del Sorel: Crotto dei Platani, grande ritorno proviene da ComoZero .",
+      "published_at": "2026-12-19T06:25:25+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Gli svizzeri varcano il confine e abbandonano i rifiuti a Como: non è solo un mito, ecco la ‘prova regina’",
       "url": "https://comozero.it/attualita/gli-svizzeri-varcano-il-confine-e-abbandonano-i-rifiuti-a-como-non-e-solo-un-mito-ecco-la-prova-regina",
@@ -144,20 +260,6 @@
       ]
     },
     {
-      "title": "Piacenza Futura si presenta “Lista civica a fianco del centrodestra: giovani protagonisti della politica”",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-futura-si-presenta-lista-civica-a-fianco-del-centrodestra-giovani-protagonisti-della-politica/675678",
-      "summary": "Lo annuncia Mattia Settineri, portavoce di quello che da movimento ora si presenta come lista civica, insieme a un gruppo di giovanissimi sostenitori The post Piacenza Futura si presenta “Lista civica a fianco del centrodestra: giovani protagonisti della politica” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T16:50:06+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, tutto pronto per la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra",
       "url": "https://comozero.it/attualita/como-tutto-pronto-per-la-presentazione-di-beppe-cosenza-candidato-sindaco-della-coalizione-di-centrosinistra",
       "summary": "Domani, sabato 19 dicembre 2026, alle ore 10:00, al Cinema Astra di Como, in viale Giulio Cesare 3, si terrà la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra alle elezioni amministrative del 2027. “Invitiamo cittadine e cittadini a incontrare Beppe, conoscere la sua storia e condividere l’energia di questo nuovo inizio. Ci […] L'articolo Como, tutto pronto per la presentazione di Beppe Cosenza, candidato sindaco della coalizione di centrosinistra proviene da ComoZero .",
@@ -171,62 +273,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Studiare senza confini: la doppia laurea in International Management porta Piacenza nel mondo",
-      "url": "https://www.piacenzasera.it/2026/12/studiare-senza-confini-la-doppia-laurea-in-international-management-porta-piacenza-nel-mondo/675679",
-      "summary": "In 64 hanno celebrato la Graduation Ceremony in Cattolica dopo un percorso tra Germania, Inghilterra, Francia, Spagna, Messico e USA. E un impagabile bagaglio di esperienze The post Studiare senza confini: la doppia laurea in International Management porta Piacenza nel mondo appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T16:38:00+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Emissioni, il Parlamento Ue riporta alle soglie del 2010 gli allevamenti di suini e pollame",
-      "url": "https://www.piacenzasera.it/2026/12/emissioni-il-parlamento-ue-riporta-alle-soglie-del-2010-gli-allevamenti-di-suini-e-pollame/675672",
-      "summary": "Dieci (Confagricoltura Piacenza): \"Bene che i bovini escano dal mirino, ora nei triloghi vanno difese le soglie e corrette le regole sull'aggregazione\" The post Emissioni, il Parlamento Ue riporta alle soglie del 2010 gli allevamenti di suini e pollame appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T16:02:58+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Due turni, 25 chili di anolini e tanti volontari per il pranzo di Natale alla mensa Caritas",
-      "url": "https://www.piacenzasera.it/2026/12/due-turni-25-chili-di-anolini-e-tanti-volontari-per-il-pranzo-di-natale-alla-mensa-caritas/675529",
-      "summary": "Come avviene ogni Natale, la Mensa della Fraternità della Caritas di Piacenza si prepara a celebrare la festa accogliendo le persone nel segno della condivisione The post Due turni, 25 chili di anolini e tanti volontari per il pranzo di Natale alla mensa Caritas appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T15:59:00+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "La Bakery fa visita alla Pediatria di Piacenza: donati i peluche del Teddy bear Toss",
-      "url": "https://www.piacenzasera.it/2026/12/la-bakery-fa-visita-alla-pediatria-di-piacenza-donati-i-peluche-del-teddy-bear-toss/675668",
-      "summary": "Amara Fanè, Andrea Paoletti e Gianluca Prosek hanno idealmente rappresentato tutta la società biancorossa consegnando nelle mani dei bambini piccoli peluche e scambiando alcune battute sul basket The post La Bakery fa visita alla Pediatria di Piacenza: donati i peluche del Teddy bear Toss appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T15:42:45+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -260,20 +306,6 @@
       ]
     },
     {
-      "title": "A Udine brillano gli spadisti under 14 del Circolo “Pettorelli”",
-      "url": "https://www.piacenzasera.it/2026/12/a-udine-brillano-gli-spadisti-under-14-del-circolo-pettorelli/675663",
-      "summary": "Nella seconda prova interregionale Gran Premio Giovanissimi doppio settimo posto per Gabriele Mega e Nicole Bassi The post A Udine brillano gli spadisti under 14 del Circolo “Pettorelli” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T15:23:11+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "ud"
-      ],
-      "territory_codes": [
-        "UD"
-      ]
-    },
-    {
       "title": "Piazza Grimoldi, elegante stroncatura del progettista: “Le fontane già mortificate con le fioriere. Ora i bronzi, sfida alla schiena dei visitatori”",
       "url": "https://comozero.it/punti-di-vista/piazza-grimoldi-elegante-stroncatura-del-progettista-le-fontane-gia-mortificate-con-le-fioriere-ora-i-bronzi-sfida-alla-schiena-dei-visitatori",
       "summary": "Non c’è pace per le ex fontane di piazza Grimoldi a Como. Realizzate nel contesto della riqualificazione dell’intera area e inaugurate nel luglio del 2016 con la giunta Lucini, il progetto dell’architetto comasco Stefano Seneca ha vissuto molti cambiamenti. Il primo, voluto e attuato dall’attuale primo cittadino Alessandro Rapinese, è stato lo svuotamento dall’acqua e […] L'articolo Piazza Grimoldi, elegante stroncatura del progettista: “Le fontane già mortificate con le fioriere. Ora i bronzi, sfida alla schiena dei visitatori” proviene da ComoZero .",
@@ -285,20 +317,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Prezzi all’ingrosso a Piacenza: aumenti per Grana e frumento, giù il burro",
-      "url": "https://www.piacenzasera.it/2026/12/prezzi-allingrosso-a-piacenza-aumenti-per-grana-e-frumento-giu-il-burro/675655",
-      "summary": "La seduta del 17 dicembre registra diminuzioni per il burro, a fronte di aumenti per Grana Padano 20 mesi, frumento fino e buono mercantile, soia e cavoli e della stazionarietà di foraggi e vini The post Prezzi all’ingrosso a Piacenza: aumenti per Grana e frumento, giù il burro appeared first on piacenzasera.it .",
-      "published_at": "2026-12-18T15:07:59+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -322,20 +340,6 @@
       "published_at": "2026-12-18T13:29:41+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Centenario ACI Como, il cardinale Oscar Cantoni in visita alla sede",
-      "url": "https://www.ciaocomo.it/2026/12/18/centenario-aci-como-il-cardinale-oscar-cantoni-in-visita-alla-sede/350695",
-      "summary": "In occasione dell’incontro, il presidente Enrico Gelpi ha consegnato al vescovo di Como la tessera di socio onorario dell’ente The post Centenario ACI Como, il cardinale Oscar Cantoni in visita alla sede appeared first on CiaoComo .",
-      "published_at": "2026-12-18T12:28:19+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -369,34 +373,6 @@
       ],
       "territory_codes": [
         "MI"
-      ]
-    },
-    {
-      "title": "Dalla Guinea al lavoro in vetreria a Lomazzo: la storia di Barry, tra formazione e nuove opportunità",
-      "url": "https://comozero.it/attualita/dalla-guinea-al-lavoro-in-vetreria-a-lomazzo-la-storia-di-barry-tra-formazione-e-nuove-opportunita",
-      "summary": "Sei mesi di tirocinio, tanta voglia di imparare e, al termine del percorso, un contratto di lavoro. È il traguardo raggiunto da Barry Therno Ibrahima, arrivato in Italia dalla Guinea, che grazie al progetto Puoi Plus e al supporto di IAL Lombardia Como ha trasformato un’opportunità formativa in un concreto percorso di inserimento lavorativo. La […] L'articolo Dalla Guinea al lavoro in vetreria a Lomazzo: la storia di Barry, tra formazione e nuove opportunità proviene da ComoZero .",
-      "published_at": "2026-12-18T11:26:44+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Feste in città senz’auto: Asf Autolinee potenzia il servizio Flex Urbano a Como",
-      "url": "https://comozero.it/attualita/feste-in-citta-senzauto-asf-autolinee-potenzia-il-servizio-flex-urbano-a-como",
-      "summary": "In occasione delle festività natalizie, ASF Autolinee rimodula la programmazione del servizio FLEX Urbano di Como, prevedendo sei serate straordinarie per agevolare gli spostamenti di cittadini e visitatori che vorranno trascorrere le serate in città durante il periodo delle feste. Il servizio di trasporto pubblico notturno a chiamata sarà eccezionalmente attivo dalle ore 21 alle […] L'articolo Feste in città senz’auto: Asf Autolinee potenzia il servizio Flex Urbano a Como proviene da ComoZero .",
-      "published_at": "2026-12-18T11:19:43+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
