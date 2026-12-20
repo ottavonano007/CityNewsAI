@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T01:54:46.473496+00:00",
+  "generated_at": "2026-12-20T08:06:22.400260+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Tragico incidente a Gragnanino, muore don François Kitenge Owandji",
+      "url": "https://www.piacenzasera.it/2026/12/tragico-incidente-a-gragnanino-muore-don-francois-kitenge-owandji/675812",
+      "summary": "Originario del Congo, dopo il suo arrivo nella Diocesi di Piacenza Bobbio, ha svolto diversi incarichi nelle parrocchie del territorio The post Tragico incidente a Gragnanino, muore don François Kitenge Owandji appeared first on piacenzasera.it .",
+      "published_at": "2026-12-20T07:00:21+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Como piange il grande Generale: è morto Vincenzo Cardiello, colonna portante della città, uomo d’un tempo perduto, signore ineffabile",
       "url": "https://comozero.it/attualita/como-piange-il-grande-generale-e-morto-vincenzo-cardiello-colonna-portante-della-citta-uomo-dun-tempo-perduto-sorriso-ineffabile",
@@ -57,6 +71,20 @@
       "territory_codes": [
         "CO",
         "RM"
+      ]
+    },
+    {
+      "title": "Fabregas chiude il 2026 da record e guarda già al prossimo anno:”Anno indimenticabile, ma vogliamo sempre di più…”",
+      "url": "https://www.ciaocomo.it/2026/12/19/fabregas-chiude-il-2026-da-record-e-guarda-gia-al-prossimo-annoanno-indimenticabile-ma-vogliamo-sempre-di-piu/350784",
+      "summary": "L'allenatore analizza i momenti della gara di Milano e guarda avanti:\"Ma prima pensiamo al Natale ed a riposare bene\". Si torna in campo al Sinigaglia il 3 gennaio. The post Fabregas chiude il 2026 da record e guarda già al prossimo anno:”Anno indimenticabile, ma vogliamo sempre di più…” appeared first on CiaoComo .",
+      "published_at": "2026-12-19T19:52:41+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "mi"
+      ],
+      "territory_codes": [
+        "MI"
       ]
     },
     {
@@ -203,36 +231,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Il romanzo di Jessica Bellanca: Route of Love",
-      "url": "https://www.ciaocomo.it/2026/12/19/il-romanzo-di-jessica-bellanca-route-of-love/350559",
-      "summary": "La giovane scrittrice comasca Jessica Bellanca ha pubblicato il suo primo romanzo che parla di amore, esperienze e incontri attraverso la narrazione. The post Il romanzo di Jessica Bellanca: Route of Love appeared first on CiaoComo .",
-      "published_at": "2026-12-19T11:00:16+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Esperienza e passione, ho anche tanto coraggio e sono pronto per Como”: Beppe Cosenza si presenta così all’Astra",
-      "url": "https://www.ciaocomo.it/2026/12/19/esperienza-e-passione-ho-coraggio-e-sono-pronto-per-como-beppe-cosenza-si-presenta-cosi/350749",
-      "summary": "Sala gremita all'Astra stamane. Le sue parole, la sua storia di bambino arrivato a Como dal sud. Poi la sua determinazione:\"Ho tutto per provarci: datemi una mano\" The post “Esperienza e passione, ho anche tanto coraggio e sono pronto per Como”: Beppe Cosenza si presenta così all’Astra appeared first on CiaoComo .",
-      "published_at": "2026-12-19T10:35:09+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
