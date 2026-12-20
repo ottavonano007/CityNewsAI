@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:19:21.465117+00:00",
+  "generated_at": "2026-12-20T23:31:46.032119+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -28,24 +28,24 @@
   ],
   "articles": [
     {
-      "title": "Vittoria in tre set per Gas Sales su Tinet Prata Pordenone (3-0)",
-      "url": "https://www.piacenzasera.it/2026/12/al-palabanca-gas-sales-ospita-tinet-prata-in-campo-alle-18/675822",
-      "summary": "Ultimo atto del girone d’andata della SuperLega Credem per i biancorossi The post Vittoria in tre set per Gas Sales su Tinet Prata Pordenone (3-0) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-20T18:33:57+00:00",
+      "title": "Bees rimontano fino al meno 1, ma Vicenza scappa nel finale: 90-76",
+      "url": "https://www.piacenzasera.it/2026/12/bees-rimontano-fino-al-meno-1-ma-vicenza-scappa-nel-finale-90-76/675955",
+      "summary": "Si interrompe a Vicenza il tentativo dei Fiorenzuola Bees di dare continuità al successo infrasettimanale The post Bees rimontano fino al meno 1, ma Vicenza scappa nel finale: 90-76 appeared first on piacenzasera.it .",
+      "published_at": "2026-12-20T22:06:45+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
-        "pn"
+        "vi"
       ],
       "territory_codes": [
-        "PN"
+        "VI"
       ]
     },
     {
-      "title": "Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde”",
-      "url": "https://comozero.it/ambiente/como-il-giustiziere-delle-aiuole-e-tornato-nel-parcheggio-pianto-anche-i-peri-ma-quelli-buoni-la-mia-guerrilla-gardening-per-un-regolamento-del-verde",
-      "summary": "Era già successo un paio di anni fa nello stesso posto: il parcheggio ex Ippocastano di via Aldo Moro a Como. Un’azione di guerrilla gardening, la ben nota protesta che consiste nel piantumare o coltivare piante e ortaggi senza autorizzazione su terreni di cui non si ha diritto di utilizzo, in particolare aiuole o aree […] L'articolo Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde” proviene da ComoZero .",
-      "published_at": "2026-12-20T18:13:59+00:00",
+      "title": "Provincia di Como, frontale tra due auto: cinque persone coinvolte, c’è anche una bimba di 5 anni",
+      "url": "https://comozero.it/cronaca/provincia-di-como-frontale-tra-due-auto-cinque-persone-coinvolte-ce-anche-una-bimba-di-5-anni",
+      "summary": "Incidente stradale poco dopo le 19.30 di oggi domenica 20 dicembre ad Alzate Brianza, lungo la Provinciale 38. Due autovetture si sono scontrate frontalmente e nello schianto sono rimaste coinvolte cinque persone, tra le quali una bambina di 5 anni. Sul posto l’intervento dei Vigili del Fuoco. Per prestare assistenza alle persone coinvolte sono intervenuti […] L'articolo Provincia di Como, frontale tra due auto: cinque persone coinvolte, c’è anche una bimba di 5 anni proviene da ComoZero .",
+      "published_at": "2026-12-20T19:46:21+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "title": "Piacenza fermato dal Chievo, ma è capolista solitario alla fine del girone di andata (0-0)",
-      "url": "https://www.piacenzasera.it/2026/12/attesa-per-il-big-match-piacenza-chievo-franzini-pronti-a-una-bella-sfida/675806",
-      "summary": "Allo stadio partita intensa davanti a oltre 4300 spettatori, al termine polemiche per il mancato recupero The post Piacenza fermato dal Chievo, ma è capolista solitario alla fine del girone di andata (0-0) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-20T15:27:13+00:00",
+      "title": "Senigallia mette la freccia nell’ultimo quarto: è 70-73 al PalaBakery",
+      "url": "https://www.piacenzasera.it/2026/12/senigallia-mette-la-freccia-nellultimo-quarto-e-70-73-al-palabakery/675949",
+      "summary": "Il 2026 della Bakery Basket Piacenza si chiude con una sconfitta di misura The post Senigallia mette la freccia nell’ultimo quarto: è 70-73 al PalaBakery appeared first on piacenzasera.it .",
+      "published_at": "2026-12-20T19:12:26+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -67,6 +67,36 @@
       ],
       "territory_codes": [
         "PC"
+      ]
+    },
+    {
+      "title": "Gas Sales supera Pordenone (3-0). Nei quarti di Coppa c’è Modena",
+      "url": "https://www.piacenzasera.it/2026/12/al-palabanca-gas-sales-ospita-tinet-prata-in-campo-alle-18/675822",
+      "summary": "I biancorossi superano Prata per 3-0 e chiudono al quarto posto in classifica The post Gas Sales supera Pordenone (3-0). Nei quarti di Coppa c’è Modena appeared first on piacenzasera.it .",
+      "published_at": "2026-12-20T18:33:57+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mo",
+        "pn"
+      ],
+      "territory_codes": [
+        "MO",
+        "PN"
+      ]
+    },
+    {
+      "title": "Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde”",
+      "url": "https://comozero.it/ambiente/como-il-giustiziere-delle-aiuole-e-tornato-nel-parcheggio-pianto-anche-i-peri-ma-quelli-buoni-la-mia-guerrilla-gardening-per-un-regolamento-del-verde",
+      "summary": "Era già successo un paio di anni fa nello stesso posto: il parcheggio ex Ippocastano di via Aldo Moro a Como. Un’azione di guerrilla gardening, la ben nota protesta nata negli anni ’70 del ‘900 che consiste nel piantumare o coltivare piante e ortaggi senza autorizzazione su terreni di cui non si ha diritto di […] L'articolo Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde” proviene da ComoZero .",
+      "published_at": "2026-12-20T18:13:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -139,20 +169,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Allerta meteo in Appennino: possibili frane e smottamenti",
-      "url": "https://www.piacenzasera.it/2026/12/allerta-meteo-in-appennino-possibili-frane-e-smottamenti/675866",
-      "summary": "Allerta meteo 'gialla' diffusa dal servizio di Protezione Civile dell'Emilia Romagna, per l'area collinare e montuosa di Piacenza The post Allerta meteo in Appennino: possibili frane e smottamenti appeared first on piacenzasera.it .",
-      "published_at": "2026-12-20T13:46:09+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -302,6 +318,20 @@
       ]
     },
     {
+      "title": "Il Lago di Como e lo spettacolo di Varenna, Natale e Capodanno a Villa Cipressi: il giardino delle meraviglie e i menu delle feste",
+      "url": "https://comozero.it/pubbliredazionale/lago-di-como-natale-e-capodanno-a-villa-cipressi-il-giardino-delle-meraviglie-e-i-menu-delle-feste-a-varenna",
+      "summary": "Natale e Capodanno avvolti nell’eleganza di Villa Cipressi a Varenna e nell’incanto del suo storico giardino botanico trasformato in un Christmas Garden da fiaba che illumina le terrazze, i vialetti e le scalinate con migliaia di luci e installazioni scenografiche. La magia del Natale e di Capodanno tra i sapori della tradizione e l’incanto del […] L'articolo Il Lago di Como e lo spettacolo di Varenna, Natale e Capodanno a Villa Cipressi: il giardino delle meraviglie e i menu delle feste proviene da ComoZero .",
+      "published_at": "2026-12-19T18:25:30+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "MILAN-COMO è una battaglia sotto la pioggia: la decidono i due fuoriclasse",
       "url": "https://comozero.it/sport/milan-como-la-cronaca-della-partita-in-diretta-2",
       "summary": "MILAN-COMO 1-1 Come l’anno scorso Milan-Como finisce 1-1. Pulisic apre le danze a fine primo tempo, ma ci pensa Nico Paz a rimettere in carreggiata i lariani che portano fuori da San Siro un punto importante. A Milano si gioca sotto una pioggia battente e con un campo non in perfette condizioni e le due […] L'articolo MILAN-COMO è una battaglia sotto la pioggia: la decidono i due fuoriclasse proviene da ComoZero .",
@@ -322,36 +352,6 @@
       "url": "https://comozero.it/punti-di-vista/lovazione-per-il-nessi-chic-il-non-vannacciano-sulluscio-il-sindaco-alla-baggio-frivolezze-dal-giorno-di-cosenza",
       "summary": "La cronaca ufficiale la trovate qui. Ma la presentazione del candidato sindaco del centrosinistra Beppe Cosenza ha ovviamente riservato anche piccoli e medi retroscena più leggeri, meritevoli di citazione. Primo colpo di scena, subito all’ingresso del cinema Astra. La prima persona che incontriamo è Niki D’Angelo, volto conosciutissimo a Como perché delegato provinciale del Coni […] L'articolo L’ovazione per il Nessi chic, il (non) Vannacciano sull’uscio, il sindaco alla Baggio: frivolezze dal giorno di Cosenza proviene da ComoZero .",
       "published_at": "2026-12-19T15:14:10+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Prende fuoco il tetto nella palazzina di 3 piani in provincia di Como: video e cronaca",
-      "url": "https://comozero.it/attualita/prende-fuoco-il-tetto-nella-palazzina-di-3-piani-in-provincia-di-como-video-e-cronaca",
-      "summary": "LOCATE VARESINO (CO) – Paura in tarda mattinata a Locate Varesino per un vasto incendio scoppiato sul tetto di un’abitazione di tre piani in via Cadorna. L’allarme è scattato intorno alle 11.30 e non si registrano fortunatamente feriti o intossicati. L’intervento dei Vigili del Fuoco Sul posto sono intervenute tempestivamente sei squadre dei Vigili del […] L'articolo Prende fuoco il tetto nella palazzina di 3 piani in provincia di Como: video e cronaca proviene da ComoZero .",
-      "published_at": "2026-12-19T14:46:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, cinema strapieno per Cosenza sindaco: “C’è già un assessore, no alle risse di Rapinese, mai l’autosilo al posto della scuola”",
-      "url": "https://comozero.it/politica/como-cinema-strapieno-per-cosenza-sindaco-ce-gia-un-assessore-no-alle-risse-di-rapinese-mai-lautosilo-al-posto-della-scuola",
-      "summary": "Ben oltre 300 persone hanno affollato il cinema Astra di Como per la presentazione del candidato sindaco del centrosinistra, Giuseppe Cosenza, 70 anni, già dirigente all’Urbanistica in Provincia e in Comune a Como con la giunta Lucini. Ma, al di là dei numeri pur importanti (la scelta del cinema si sarebbe anche potuta rivelare un […] L'articolo Como, cinema strapieno per Cosenza sindaco: “C’è già un assessore, no alle risse di Rapinese, mai l’autosilo al posto della scuola” proviene da ComoZero .",
-      "published_at": "2026-12-19T12:57:28+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
