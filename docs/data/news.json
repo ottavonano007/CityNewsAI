@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:31:46.032119+00:00",
+  "generated_at": "2026-12-21T05:35:06.754131+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Provincia di Como, dai ciliegi ai tigli: c’è chi si batte per salvare gli alberi contro le scelte dei Comuni",
+      "url": "https://comozero.it/ambiente/provincia-di-como-dai-ciliegi-ai-tigli-ce-chi-si-batte-per-salvare-gli-alberi-contro-le-scelte-dei-comuni",
+      "summary": "Il gruppo Radici esposte continua la mobilitazione a Erba per impedire l’abbattimento di 15 tigli tra via San Rocco e via Turati, deciso dall’amministrazione comunale. I promotori sostengono che gli alberi siano sani e che i problemi provocati dalle radici sui marciapiedi possano essere risolti con interventi alternativi, senza ricorrere all’abbattimento. Ne abbiamo parlato qui, […] L'articolo Provincia di Como, dai ciliegi ai tigli: c’è chi si batte per salvare gli alberi contro le scelte dei Comuni proviene da ComoZero .",
+      "published_at": "2026-12-21T01:05:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Bees rimontano fino al meno 1, ma Vicenza scappa nel finale: 90-76",
       "url": "https://www.piacenzasera.it/2026/12/bees-rimontano-fino-al-meno-1-ma-vicenza-scappa-nel-finale-90-76/675955",
@@ -345,22 +359,6 @@
       "territory_codes": [
         "CO",
         "MI"
-      ]
-    },
-    {
-      "title": "L’ovazione per il Nessi chic, il (non) Vannacciano sull’uscio, il sindaco alla Baggio: frivolezze dal giorno di Cosenza",
-      "url": "https://comozero.it/punti-di-vista/lovazione-per-il-nessi-chic-il-non-vannacciano-sulluscio-il-sindaco-alla-baggio-frivolezze-dal-giorno-di-cosenza",
-      "summary": "La cronaca ufficiale la trovate qui. Ma la presentazione del candidato sindaco del centrosinistra Beppe Cosenza ha ovviamente riservato anche piccoli e medi retroscena più leggeri, meritevoli di citazione. Primo colpo di scena, subito all’ingresso del cinema Astra. La prima persona che incontriamo è Niki D’Angelo, volto conosciutissimo a Como perché delegato provinciale del Coni […] L'articolo L’ovazione per il Nessi chic, il (non) Vannacciano sull’uscio, il sindaco alla Baggio: frivolezze dal giorno di Cosenza proviene da ComoZero .",
-      "published_at": "2026-12-19T15:14:10+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
