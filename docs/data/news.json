@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T15:11:46.904389+00:00",
+  "generated_at": "2026-12-21T22:38:05.228715+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -27,6 +27,268 @@
     }
   ],
   "articles": [
+    {
+      "title": "Il sigillo di Ghilardotti e la notte di festa dell’Atletica Piacenza",
+      "url": "https://www.piacenzasera.it/2026/12/il-sigillo-di-ghilardotti-e-la-notte-di-festa-dellatletica-piacenza/676114",
+      "summary": "A fare da ideale apripista al brindisi di fine anno era stato proprio Flavio Ghilardotti, protagonista domenica 13 dicembre alla 30ª edizione della Mezza Maratona di Reggio Emilia The post Il sigillo di Ghilardotti e la notte di festa dell’Atletica Piacenza appeared first on piacenzasera.it .",
+      "published_at": "2026-12-21T22:06:05+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "br",
+        "piacenza",
+        "re"
+      ],
+      "territory_codes": [
+        "BR",
+        "PC",
+        "RE"
+      ]
+    },
+    {
+      "title": "Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi comunali",
+      "url": "https://www.piacenzasera.it/2026/12/sostenibilita-inclusione-rigenerazione-urbana-i-progetti-vincitori-dei-bandi-comunali/676106",
+      "summary": "Due gli avvisi pubblici: Piacenza 2030 - Giovane Città Futura\" e \"UAU PC! - Urban Art Unites Piacenza The post Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi comunali appeared first on piacenzasera.it .",
+      "published_at": "2026-12-21T21:51:49+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "La famiglia comasca De Santis aggiunge un gioiello da 30 milioni ai suoi hotel: acquisita una tenuta da sogno",
+      "url": "https://comozero.it/attualita/la-famiglia-comasca-de-santis-aggiunge-un-gioiello-da-30-milioni-ai-suoi-hotel-acquisita-una-tenuta-da-sogno",
+      "summary": "Cambio di proprietà ai vertici dell’hôtellerie di lusso italiana. L’Andana, Tenuta La Badiola, celebre resort situato a Castiglione della Pescaia nel cuore della Maremma Toscana, entra ufficialmente nell’orbita della famiglia De Santis. A riportarlo, l’autrevolissima testata pambianconews.com. L’asset ricettivo, che si estende su una superficie di 500 ettari, apparteneva da oltre vent’anni alla holding Terra […] L'articolo La famiglia comasca De Santis aggiunge un gioiello da 30 milioni ai suoi hotel: acquisita una tenuta da sogno proviene da ComoZero .",
+      "published_at": "2026-12-21T20:26:30+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Con Amici di Como ‘Un Dono a Natale’ porta 1.800 pacchi alimentari alle famiglie più fragili",
+      "url": "https://comozero.it/attualita/con-amici-di-como-un-dono-a-natale-porta-1-800-pacchi-alimentari-alle-famiglie-piu-fragili",
+      "summary": "Amici di Como festeggia il venticinquesimo anniversario incrementando l’iniziativa di solidarietà natalizia Per il settimo anno consecutivo Amici di Como rinnova il proprio impegno a favore delle fasce più deboli della comunità con “Un Dono a Natale”. In questi giorni si sta completando la distribuzione di 1.800 pacchi alimentari, contenenti prodotti di prima scelta, […] L'articolo Con Amici di Como ‘Un Dono a Natale’ porta 1.800 pacchi alimentari alle famiglie più fragili proviene da ComoZero .",
+      "published_at": "2026-12-21T20:17:44+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como: “L’infinitamente grande è in grado di occupare l’infinitamente piccolo”. Le parole del cardinale in ospedale, carezza per i cuori",
+      "url": "https://comozero.it/attualita/como-linfinitamente-grande-e-in-grado-di-occupare-linfinitamente-piccolo-le-parole-del-cardinale-in-ospedale-carezza-per-i-cuori",
+      "summary": "“La mia presenza qui in ospedale è un segno di vicinanza e stima per voi che operate a servizio dei malati, che mettete a disposizione degli altri le vostre competenze. Svolgete un servizio sociale, grazie. E non dimenticate che serve un tocco umano per raggiungere le persone, voi incontrate persone non macchine, fratelli e sorelle […] L'articolo Como: “L’infinitamente grande è in grado di occupare l’infinitamente piccolo”. Le parole del cardinale in ospedale, carezza per i cuori proviene da ComoZero .",
+      "published_at": "2026-12-21T19:36:40+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "D’Amo e i Racconti partigiani di Caproni “Esempio di narrativa antieroica della Resistenza”",
+      "url": "https://www.piacenzasera.it/2026/12/damo-e-i-racconti-partigiani-di-caproni-esempio-di-narrativa-antieroica-della-resistenza/676097",
+      "summary": "L’associazione culturale piacentina Cittàcomune a palazzo Ghizzoni Nasali ha promosso un incontro dedicato ai “Racconti partigiani” di Caproni The post D’Amo e i Racconti partigiani di Caproni “Esempio di narrativa antieroica della Resistenza” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-21T18:23:14+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, il verde di quartiere cancellato per il Luna Park: 500 firme contro. E Patelli: “Si azzera un luogo sociale”",
+      "url": "https://comozero.it/attualita/oltre-500-firme-per-dire-no-al-luna-park-a-lazzago-ascoltate-la-nostra-voce-prima-di-decisioni-irreversibili",
+      "summary": "La protesta è scoppiata all’inizio di dicembre quando i residenti di via Venturino a Lazzago si sono mobilitati per dire un no tonante al progetto del Comune di Como da un milione di euro per trasformare l’area verde del quartiere nella nuova zona destinata a circhi e Luna Park ( da sottolineare come gli stessi […] L'articolo Como, il verde di quartiere cancellato per il Luna Park: 500 firme contro. E Patelli: “Si azzera un luogo sociale” proviene da ComoZero .",
+      "published_at": "2026-12-21T17:59:05+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il «De Santis touch» arriva in Toscana: la famiglia comasca acquista il resort 5 stelle L’Andana in Maremma",
+      "url": "https://www.ciaocomo.it/2026/12/21/il-de-santis-touch-arriva-in-toscana-la-famiglia-comasca-acquista-il-resort-5-stelle-landana-in-maremma/350910",
+      "summary": "Un resort che si estende su 500 ettari tra boschi, colline, vigneti e uliveti è questa la nuova avventura nell'accoglienza di lusso per Paolo De Santis e la sua famiglia The post Il «De Santis touch» arriva in Toscana: la famiglia comasca acquista il resort 5 stelle L’Andana in Maremma appeared first on CiaoComo .",
+      "published_at": "2026-12-21T17:54:37+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A Giulia, Cesare e Anita le borse di studio “Rondine” per imparare a costruire la pace",
+      "url": "https://www.piacenzasera.it/2026/12/a-giulia-cesare-e-anita-le-borse-di-studio-rondine-per-imparare-a-costruire-la-pace/676101",
+      "summary": "Grazie alla visione del Metodo Rondine, il percorso formativo promosso dalla Cittadella della Pace, in provincia di Arezzo, che a Piacenza ha trovato negli anni un seguito sempre più rilevante The post A Giulia, Cesare e Anita le borse di studio “Rondine” per imparare a costruire la pace appeared first on piacenzasera.it .",
+      "published_at": "2026-12-21T17:39:15+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "ar",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "AR",
+        "PC"
+      ]
+    },
+    {
+      "title": "Murelli (Lega) “Contro la violenza economica servono conti correnti gratuiti. Al lavoro sul Milleproroghe”",
+      "url": "https://www.piacenzasera.it/2026/12/murelli-lega-contro-la-violenza-economica-servono-conti-correnti-gratuiti-al-lavoro-sul-milleproroghe/676098",
+      "summary": "La senatrice piacentina \"Non possiamo tutelare l’indipendenza economica delle donne introducendo nuovi oneri a carico dei lavoratori e delle famiglie\" The post Murelli (Lega) “Contro la violenza economica servono conti correnti gratuiti. Al lavoro sul Milleproroghe” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-21T17:27:20+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "“Un Dono a Natale”, 1.800 pacchi alimentari per le famiglie in difficoltà del territorio comasco",
+      "url": "https://www.ciaocomo.it/2026/12/21/un-dono-a-natale-1-800-pacchi-alimentari-per-le-famiglie-in-difficolta-del-territorio-comasco/350914",
+      "summary": "Nel venticinquesimo anniversario di Amici di Como cresce l’iniziativa solidale nata durante l’emergenza sanitaria del 2020, grazie al contributo di imprenditori, volontari e realtà associative The post “Un Dono a Natale”, 1.800 pacchi alimentari per le famiglie in difficoltà del territorio comasco appeared first on CiaoComo .",
+      "published_at": "2026-12-21T17:14:03+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Andrea Bocelli in concerto sul lago di Como il 19 giugno 2027",
+      "url": "https://www.ciaocomo.it/2026/12/21/andrea-bocelli-in-concerto-sul-lago-di-como-il-19-giugno-2027/350905",
+      "summary": "Il concerto evento nel Teatro dell’Acqua davanti a Villa Olmo. La data da segnare è 19 giugno, da domani via alle prevendite dei biglietti The post Andrea Bocelli in concerto sul lago di Como il 19 giugno 2027 appeared first on CiaoComo .",
+      "published_at": "2026-12-21T17:00:02+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Brugneto, Tarasconi “Non credo nella soluzione legale, serve accordo equilibrato”",
+      "url": "https://www.piacenzasera.it/2026/12/brugneto-tarasconi-non-credo-nella-soluzione-legale-serve-accordo-equilibrato/676050",
+      "summary": "Tarasconi in aula ha risposto alle sollecitazioni del consigliere di Alternativa per Piacenza Stefano Cugini, che ha sollevato il tema The post Brugneto, Tarasconi “Non credo nella soluzione legale, serve accordo equilibrato” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-21T16:36:21+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, l’economia perde colpi: crescita sotto l’1% e margini in calo per 7 su 10, tra guerre e dazi Usa l’analisi di Confindustria (e perché lo stop con Lecco e Sondrio)",
+      "url": "https://comozero.it/economia/como-leconomia-perde-colpi-crescita-sotto-l1-e-margini-in-calo-per-7-su-10-tra-guerre-e-dazi-usa-lanalisi-di-confindustria-e-perche-lo-stop-con-lecco-e-sondrio",
+      "summary": "Tempo di bilanci 2026 per Confindustria Como. Oggi l’occasione per un momento di analisi e confronto sull’andamento dell’economia del territorio e sulle principali questioni che hanno caratterizzato il 2026. Al centro dell’incontro, il quadro congiunturale, le criticità strutturali che interessano il sistema produttivo comasco e i principali progetti strategici seguiti dall’Associazione nel corso dell’anno. Gianluca […] L'articolo Como, l’economia perde colpi: crescita sotto l’1% e margini in calo per 7 su 10, tra guerre e dazi Usa l’analisi di Confindustria (e perché lo stop con Lecco e Sondrio) proviene da ComoZero .",
+      "published_at": "2026-12-21T16:29:00+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "lc",
+        "so"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC",
+        "SO"
+      ]
+    },
+    {
+      "title": "Como, caos tavolini e balzello di 3 euro per ogni consegna in Ztl: negozi in rivolta. “Rapinese cambi o sarà scontro”",
+      "url": "https://comozero.it/attualita/como-caos-tavolini-e-balzello-di-3-euro-per-ogni-consegna-in-ztl-negozi-in-rivolta-rapinese-cambi-o-sara-scontro",
+      "summary": "Si avvicina il 25 dicembre ma lo spirito natalizio in città non è a livelli altissimi. Soprattutto se si parla delle nuove regole di accesso alla Ztl a Como e del riordino dei tavolini dei locali, i pensierini non sono dei più adatti a finire sotto l’albero. Le nuove regole Ztl e il balzello sui […] L'articolo Como, caos tavolini e balzello di 3 euro per ogni consegna in Ztl: negozi in rivolta. “Rapinese cambi o sarà scontro” proviene da ComoZero .",
+      "published_at": "2026-12-21T16:19:44+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale in provincia, la magia delle Feste",
+      "url": "https://www.ciaocomo.it/2026/12/21/natale-in-provincia-la-magia-delle-feste/350817",
+      "summary": "Piste del ghiaccio da tutte le parti, eventi collaterali sul territorio comasco. Leggete qui il dettaglio aggiornato The post Natale in provincia, la magia delle Feste appeared first on CiaoComo .",
+      "published_at": "2026-12-21T16:00:59+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La mini rivoluzione da 2 milioni del piazzale San Gottardo a Como: scelti i progettisti e c’è il cronoprogramma",
+      "url": "https://comozero.it/ambiente/la-mini-rivoluzione-da-2-milioni-del-piazzale-san-gottardo-a-como-scelti-i-progettisti-e-ce-il-cronoprogramma",
+      "summary": "Il Comune di Como accelera sulla riqualificazione del nodo ferroviario di Como San Giovanni da 2 milioni di euro: Palazzo Cernezzi ha affidato la progettazione alla società Bimetrica s.r.l. di Erba. L’intervento rientra nel bando regionale “Iniziativa Multimodale Urbano” e punta a sciogliere i nodi strutturali che oggi penalizzano l’intermodalità tra treni, autobus, bici e […] L'articolo La mini rivoluzione da 2 milioni del piazzale San Gottardo a Como: scelti i progettisti e c’è il cronoprogramma proviene da ComoZero .",
+      "published_at": "2026-12-21T15:57:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Protezione civile, oltre 562mila euro al Comasco per nuovi mezzi e attrezzature",
+      "url": "https://www.ciaocomo.it/2026/12/21/protezione-civile-oltre-562mila-euro-al-comasco-per-nuovi-mezzi-e-attrezzature/350897",
+      "summary": "Finanziate le domande di otto Comuni e della Comunità Montana Valli del Lario e del Ceresio per il potenziamento delle strutture operative The post Protezione civile, oltre 562mila euro al Comasco per nuovi mezzi e attrezzature appeared first on CiaoComo .",
+      "published_at": "2026-12-21T15:13:53+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Sicurezza sui treni lombardi, accordo da 21 milioni: più controlli anche nel Comasco",
       "url": "https://www.ciaocomo.it/2026/12/21/sicurezza-sui-treni-lombardi-accordo-da-21-milioni-piu-controlli-anche-nel-comasco/350885",
@@ -42,54 +304,12 @@
       ]
     },
     {
-      "title": "Dal Ramadan alla Caritas, Salsabil volontaria più giovane “Cambia la festa, ma la cura per gli altri è la stessa”",
-      "url": "https://www.piacenzasera.it/2026/12/dal-ramadan-alla-caritas-salsabil-volontaria-piu-giovane-cambia-la-festa-ma-la-cura-per-gli-altri-e-la-stessa/676030",
-      "summary": "Studentessa di Gragnano Trebbiense al primo anno dell'Università di Pavia ha deciso di vivere il giorno di Natale altrove, tra i tavoli e i fornelli della mensa della Caritas The post Dal Ramadan alla Caritas, Salsabil volontaria più giovane “Cambia la festa, ma la cura per gli altri è la stessa” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T14:16:17+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pv"
-      ],
-      "territory_codes": [
-        "PV"
-      ]
-    },
-    {
       "title": "Grandate, Europa Verde torna sul caso dei pini abbattuti alla rotonda dell’Iper",
       "url": "https://www.ciaocomo.it/2026/12/21/grandate-europa-verde-torna-sul-caso-dei-pini-abbattuti-alla-rotonda-delliper/350882",
       "summary": "Alleanza Verdi e Sinistra Como chiede la pubblicazione del progetto esecutivo e chiarimenti sulle conseguenze dei lavori per le alberature superstiti The post Grandate, Europa Verde torna sul caso dei pini abbattuti alla rotonda dell’Iper appeared first on CiaoComo .",
       "published_at": "2026-12-21T13:56:17+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Tira l’export piacentino grazie alla manifattura: più 5,9% nei primi nove mesi",
-      "url": "https://www.piacenzasera.it/2026/12/tira-lexport-piacentino-grazie-alla-manifattura-piu-59-nei-primi-nove-mesi/676036",
-      "summary": "Il settore più rilevante resta quello dei prodotti tessili, abbigliamento, pelli e accessori (24,7% del totale) The post Tira l’export piacentino grazie alla manifattura: più 5,9% nei primi nove mesi appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T13:48:30+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Capodanno a Como, fuochi d’artificio sul lago: spettacolo nella notte di San Silvestro",
-      "url": "https://comozero.it/attualita/capodanno-a-como-fuochi-dartificio-sul-lago-spettacolo-nella-notte-di-san-silvestro",
-      "summary": "Como si prepara a salutare il 2026 con uno spettacolo pirotecnico sul lago. Il Comune ha infatti dato il via libera all’organizzazione dei fuochi d’artificio per la notte di Capodanno, con le esplosioni colorate che illumineranno il cielo sopra il primo bacino. Lo spettacolo è previsto a partire dalla mezzanotte del 1° gennaio 2027, con […] L'articolo Capodanno a Como, fuochi d’artificio sul lago: spettacolo nella notte di San Silvestro proviene da ComoZero .",
-      "published_at": "2026-12-21T13:39:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
@@ -126,22 +346,6 @@
       ]
     },
     {
-      "title": "Auto fuori strada a Ziano, due feriti. Donna trasportata a Parma",
-      "url": "https://www.piacenzasera.it/2026/12/auto-fuori-strada-a-ziano-due-feriti-donna-trasportata-a-parma/676018",
-      "summary": "La donna è stata trasportata in elicottero al Maggiore di Parma mentre l'uomo è stato trasportato all'ospedale di Piacenza in ambulanza The post Auto fuori strada a Ziano, due feriti. Donna trasportata a Parma appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T12:20:57+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pr",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PR",
-        "PC"
-      ]
-    },
-    {
       "title": "Aziende comasche, un’occasione per aprirsi all’Europa: il Jean Monnet cerca partner per Erasmus+",
       "url": "https://comozero.it/attualita/aziende-comasche-unoccasione-per-aprirsi-alleuropa-il-jean-monnet-cerca-partner-per-erasmus",
       "summary": "Dal Comasco all’Europa, 24 studenti pronti a partire. E ora il Jean Monnet cerca aziende disposte a ospitare giovani stranieri Un finanziamento europeo di oltre 72mila euro, 24 studenti pronti a vivere un’esperienza professionale all’estero e una rete di aziende del territorio da ampliare. La scuola incontra il mondo del lavoro e guarda oltre i […] L'articolo Aziende comasche, un’occasione per aprirsi all’Europa: il Jean Monnet cerca partner per Erasmus+ proviene da ComoZero .",
@@ -156,40 +360,12 @@
       ]
     },
     {
-      "title": "Piacenza, Comune d’Europa: mostra aperta fino al 5 gennaio",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-comune-deuropa-mostra-aperta-fino-al-5-gennaio/676013",
-      "summary": "La mostra racconta i progetti più significativi che l’Amministrazione comunale ha concretizzato in questi anni The post Piacenza, Comune d’Europa: mostra aperta fino al 5 gennaio appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T11:41:21+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Oltre 500 firme per dire no al Luna Park a Lazzago: “Ascoltate la nostra voce prima di decisioni irreversibili”",
-      "url": "https://comozero.it/attualita/oltre-500-firme-per-dire-no-al-luna-park-a-lazzago-ascoltate-la-nostra-voce-prima-di-decisioni-irreversibili",
-      "summary": "La protesta è scoppiata all’inizio di dicembre quando i residenti di via Venturino a Lazzago si sono mobilitati per dire un no tonante al progetto del Comune di Como da un milione di euro per trasformare l’area verde del quartiere nella nuova zona destinata a circhi e Luna Park ( da sottolineare come gli stessi […] L'articolo Oltre 500 firme per dire no al Luna Park a Lazzago: “Ascoltate la nostra voce prima di decisioni irreversibili” proviene da ComoZero .",
-      "published_at": "2026-12-21T11:38:05+00:00",
+      "title": "Capodanno a Como, fuochi d’artificio sul lago: spettacolo nella notte di San Silvestro",
+      "url": "https://comozero.it/attualita/capodanno-a-como-fuochi-dartificio-sul-lago-spettacolo-nella-notte-di-san-silvestro",
+      "summary": "Como si prepara a salutare il 2026 con uno spettacolo pirotecnico sul lago. Il Comune ha infatti dato il via libera all’organizzazione dei fuochi d’artificio per la notte di Capodanno, con le esplosioni colorate che illumineranno il cielo sopra il primo bacino. Lo spettacolo è previsto a partire dalla mezzanotte del 1° gennaio 2027, con […] L'articolo Capodanno a Como, fuochi d’artificio sul lago: spettacolo nella notte di San Silvestro proviene da ComoZero .",
+      "published_at": "2026-12-21T11:37:38+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Sulutumana, al Teatro Sociale di Como le «Canzoni Bellissime» del nuovo album",
-      "url": "https://www.ciaocomo.it/2026/12/21/sulutumana-al-teatro-sociale-di-como-le-canzoni-bellissime-del-nuovo-album/350848",
-      "summary": "A otto anni dall’ultimo disco di inediti, la band presenta nove brani che raccontano la contemporaneità, la responsabilità individuale e il diritto delle nuove generazioni al futuro The post Sulutumana, al Teatro Sociale di Como le «Canzoni Bellissime» del nuovo album appeared first on CiaoComo .",
-      "published_at": "2026-12-21T10:30:46+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -209,136 +385,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Meteo Como e provincia: addio alle piogge, arriva un Natale soleggiato e mite",
-      "url": "https://www.ciaocomo.it/2026/12/21/meteo-como-e-provincia-addio-alle-piogge-arriva-un-natale-soleggiato-e-mite/350822",
-      "summary": "Previsioni meteo a Como fino a domenica 27 dicembre: torna l'alta pressione con giornate soleggiate e temperature miti per Natale The post Meteo Como e provincia: addio alle piogge, arriva un Natale soleggiato e mite appeared first on CiaoComo .",
-      "published_at": "2026-12-21T10:08:18+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, terza asta per il Politeama chiuso da 21 anni: in vendita per 4,3 milioni teatro, caffè, ristorante e albergo",
-      "url": "https://comozero.it/attualita/como-ecco-la-nuova-asta-il-politeama-chiuso-da-21-anni-in-vendita-per-43-milioni-teatro-caffe-ristorante-e-albergo",
-      "summary": "Il Comune di Como ci riprova e rimette ufficialmente sul mercato uno degli immobili più iconici e strategici della città. L’amministrazione ha dato il via libera a una nuova asta pubblica per la vendita del complesso del Politeama di viale Cavallotti 1, chiuso dal 2005. Si tratta del terzo tentativo, dopo i primi due andati deserti. […] L'articolo Como, terza asta per il Politeama chiuso da 21 anni: in vendita per 4,3 milioni teatro, caffè, ristorante e albergo proviene da ComoZero .",
-      "published_at": "2026-12-21T08:21:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, auto in fiamme alla Cascina Massée e furti nei quartieri. “Chiediamo più vigilanza” (VIDEO)",
-      "url": "https://comozero.it/attualita/como-auto-in-fiamme-alla-cascina-massee-e-furti-nei-quartieri-chiediamo-piu-vigilanza-video",
-      "summary": "Quattro auto avvolte dalle fiamme e andate distrutte nella notte appena trascorsa. E’ quanto accaduto nel parcheggio davanti alla Cascina Massée. A segnalare il grave episodio e a chiedere controlli e indagini – in considerazione anche del fatto che sempre nella notte si sono verificati dei furti tra Albate, Muggiò e Trecallo, è il segretario […] L'articolo Como, auto in fiamme alla Cascina Massée e furti nei quartieri. “Chiediamo più vigilanza” (VIDEO) proviene da ComoZero .",
-      "published_at": "2026-12-21T08:04:41+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Nel cinema stracolmo c’era un popolo reale, non di laboratorio. Cosenza e gli ego diranno se può vincere",
-      "url": "https://comozero.it/punti-di-vista/nel-cinema-stracolmo-cera-un-popolo-reale-non-di-laboratorio-cosenza-e-gli-ego-diranno-se-puo-vincere",
-      "summary": "C’è un punto politico su tutti che resta dopo la presentazione del candidato sindaco del centrosinistra a Como, Beppe Cosenza, una volta depositate notizie e reazioni a caldo. Quel punto si può sintetizzare nei termini già accennati dal cinema Astra: tra palco e poltroncine rosse era effettivamente presente un popolo. Certo, ancora frastagliato e multiforme, […] L'articolo Nel cinema stracolmo c’era un popolo reale, non di laboratorio. Cosenza e gli ego diranno se può vincere proviene da ComoZero .",
-      "published_at": "2026-12-21T07:48:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "A due passi da Como sequestrati 200mila giochi e luci di Natale irregolari",
-      "url": "https://comozero.it/attualita/a-due-passi-da-como-sequestrati-200mila-giochi-e-luci-di-natale-irregolari",
-      "summary": "Sotto la lente d’ingrandimento finiscono decorazioni natalizie, giocattoli e materiale elettrico in vista delle festività. I militari del Gruppo di Busto Arsizio della Guardia di Finanza hanno intensificato i controlli contro la merce non conforme, mettendo i sigilli a circa 200mila articoli elettrici pronti per gli scaffali. L’operazione ha interessato tre esercizi commerciali tra Busto […] L'articolo A due passi da Como sequestrati 200mila giochi e luci di Natale irregolari proviene da ComoZero .",
-      "published_at": "2026-12-21T07:43:11+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, dai ciliegi ai tigli: c’è chi si batte per salvare gli alberi contro le scelte dei Comuni",
-      "url": "https://comozero.it/ambiente/provincia-di-como-dai-ciliegi-ai-tigli-ce-chi-si-batte-per-salvare-gli-alberi-contro-le-scelte-dei-comuni",
-      "summary": "Il gruppo Radici esposte continua la mobilitazione a Erba per impedire l’abbattimento di 15 tigli tra via San Rocco e via Turati, deciso dall’amministrazione comunale. I promotori sostengono che gli alberi siano sani e che i problemi provocati dalle radici sui marciapiedi possano essere risolti con interventi alternativi, senza ricorrere all’abbattimento. Ne abbiamo parlato qui, […] L'articolo Provincia di Como, dai ciliegi ai tigli: c’è chi si batte per salvare gli alberi contro le scelte dei Comuni proviene da ComoZero .",
-      "published_at": "2026-12-21T01:05:26+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, frontale tra due auto: cinque persone coinvolte, c’è anche una bimba di 5 anni",
-      "url": "https://comozero.it/cronaca/provincia-di-como-frontale-tra-due-auto-cinque-persone-coinvolte-ce-anche-una-bimba-di-5-anni",
-      "summary": "Incidente stradale poco dopo le 19.30 di oggi domenica 20 dicembre ad Alzate Brianza, lungo la Provinciale 38. Due autovetture si sono scontrate frontalmente e nello schianto sono rimaste coinvolte cinque persone, tra le quali una bambina di 5 anni. Sul posto l’intervento dei Vigili del Fuoco. Per prestare assistenza alle persone coinvolte sono intervenuti […] L'articolo Provincia di Como, frontale tra due auto: cinque persone coinvolte, c’è anche una bimba di 5 anni proviene da ComoZero .",
-      "published_at": "2026-12-20T19:46:21+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde”",
-      "url": "https://comozero.it/ambiente/como-il-giustiziere-delle-aiuole-e-tornato-nel-parcheggio-pianto-anche-i-peri-ma-quelli-buoni-la-mia-guerrilla-gardening-per-un-regolamento-del-verde",
-      "summary": "Era già successo un paio di anni fa nello stesso posto: il parcheggio ex Ippocastano di via Aldo Moro a Como. Un’azione di guerrilla gardening, la ben nota protesta nata negli anni ’70 del ‘900 che consiste nel piantumare o coltivare piante e ortaggi senza autorizzazione su terreni di cui non si ha diritto di […] L'articolo Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde” proviene da ComoZero .",
-      "published_at": "2026-12-20T18:13:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, tanti Babbi Natale in visita ai piccoli pazienti del Sant’Anna: l’iniziativa solidale",
-      "url": "https://comozero.it/solidarieta-e-sociale/como-tanti-babbi-natale-fanno-visita-ai-piccoli-pazienti-del-santanna-liniziativa-solidale",
-      "summary": "Una mattinata nel segno della solidarietà per i bambini ricoverati in Pediatria e i neonati di Ostetricia. Il club ha promosso anche una raccolta fondi a favore di Asst Lariana. Una visita speciale per portare un po’ di atmosfera natalizia tra i piccoli pazienti dell’ospedale Sant’Anna di San Fermo della Battaglia. Domenica 20 dicembre il […] L'articolo Como, tanti Babbi Natale in visita ai piccoli pazienti del Sant’Anna: l’iniziativa solidale proviene da ComoZero .",
-      "published_at": "2026-12-20T14:57:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
       ]
     },
     {
