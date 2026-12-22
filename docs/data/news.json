@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:38:05.228715+00:00",
+  "generated_at": "2026-12-22T03:54:55.394625+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, la lampada del caro estinto al cimitero da pagare: ecco cosa chiede il Comune con bollettino",
+      "url": "https://comozero.it/attualita/como-la-lampada-del-caro-estinto-da-pagare-al-cimitero-con-bollettino-ecco-cosa-chiede-il-comune",
+      "summary": "Il Comune di Como fa sapere ai “cittadini che è in corso la spedizione a scaglioni dei bollettini per il pagamento del canone delle lampade votive”. Nel dettaglio, spiega l’amministrazione cittadina: La data di pagamento varierà in base al periodo di ricezione: – per i bollettini spediti a dicembre, la scadenza per il pagamento è fissata […] L'articolo Como, la lampada del caro estinto al cimitero da pagare: ecco cosa chiede il Comune con bollettino proviene da ComoZero .",
+      "published_at": "2026-12-22T00:29:49+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Il sigillo di Ghilardotti e la notte di festa dell’Atletica Piacenza",
       "url": "https://www.piacenzasera.it/2026/12/il-sigillo-di-ghilardotti-e-la-notte-di-festa-dellatletica-piacenza/676114",
@@ -46,9 +60,9 @@
       ]
     },
     {
-      "title": "Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi comunali",
+      "title": "Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi Giovani",
       "url": "https://www.piacenzasera.it/2026/12/sostenibilita-inclusione-rigenerazione-urbana-i-progetti-vincitori-dei-bandi-comunali/676106",
-      "summary": "Due gli avvisi pubblici: Piacenza 2030 - Giovane Città Futura\" e \"UAU PC! - Urban Art Unites Piacenza The post Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi comunali appeared first on piacenzasera.it .",
+      "summary": "Due gli avvisi pubblici: Piacenza 2030 - Giovane Città Futura\" e \"UAU PC! - Urban Art Unites Piacenza The post Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi Giovani appeared first on piacenzasera.it .",
       "published_at": "2026-12-21T21:51:49+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
@@ -350,34 +364,6 @@
       "url": "https://comozero.it/attualita/aziende-comasche-unoccasione-per-aprirsi-alleuropa-il-jean-monnet-cerca-partner-per-erasmus",
       "summary": "Dal Comasco all’Europa, 24 studenti pronti a partire. E ora il Jean Monnet cerca aziende disposte a ospitare giovani stranieri Un finanziamento europeo di oltre 72mila euro, 24 studenti pronti a vivere un’esperienza professionale all’estero e una rete di aziende del territorio da ampliare. La scuola incontra il mondo del lavoro e guarda oltre i […] L'articolo Aziende comasche, un’occasione per aprirsi all’Europa: il Jean Monnet cerca partner per Erasmus+ proviene da ComoZero .",
       "published_at": "2026-12-21T11:46:19+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Capodanno a Como, fuochi d’artificio sul lago: spettacolo nella notte di San Silvestro",
-      "url": "https://comozero.it/attualita/capodanno-a-como-fuochi-dartificio-sul-lago-spettacolo-nella-notte-di-san-silvestro",
-      "summary": "Como si prepara a salutare il 2026 con uno spettacolo pirotecnico sul lago. Il Comune ha infatti dato il via libera all’organizzazione dei fuochi d’artificio per la notte di Capodanno, con le esplosioni colorate che illumineranno il cielo sopra il primo bacino. Lo spettacolo è previsto a partire dalla mezzanotte del 1° gennaio 2027, con […] L'articolo Capodanno a Como, fuochi d’artificio sul lago: spettacolo nella notte di San Silvestro proviene da ComoZero .",
-      "published_at": "2026-12-21T11:37:38+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como e il rogo di Albate, dura la Lega: “Rapinese ha abbandonato i quartieri periferici. Usi la polizia non solo per fare multe”",
-      "url": "https://comozero.it/attualita/como-e-il-rogo-di-albate-dura-la-lega-rapinese-ha-abbandonato-i-quartieri-periferici-usi-la-polizia-non-solo-per-fare-multe",
-      "summary": "Dopo la notte del rogo ad Albate e lo spavento per le 4 auto andate in fiamme, arrivano le prime reazioni e non sono tenere nei confronti del sindaco Alessandro Rapinese, reo di aver abbandonato le periferie. Così la pensano Elena Negretti (Capogruppo della Lega in Consiglio Comunale a Como e Commissario della Sezione della […] L'articolo Como e il rogo di Albate, dura la Lega: “Rapinese ha abbandonato i quartieri periferici. Usi la polizia non solo per fare multe” proviene da ComoZero .",
-      "published_at": "2026-12-21T10:19:14+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
