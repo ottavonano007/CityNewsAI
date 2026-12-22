@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-22T11:32:50.951503+00:00",
+  "generated_at": "2026-12-22T19:17:47.747939+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
+      "parsed": 2,
+      "inserted": 2,
+      "ok": true
+    },
+    {
+      "source": "CiaoComo",
       "parsed": 5,
       "inserted": 5,
       "ok": true
     },
     {
-      "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
-      "ok": true
-    },
-    {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -27,6 +27,278 @@
     }
   ],
   "articles": [
+    {
+      "title": "Aggressioni, molestie e discriminazioni sul lavoro: Como fa squadra per la prevenzione",
+      "url": "https://comozero.it/attualita/aggressioni-molestie-e-discriminazioni-sul-lavoro-como-fa-squadra-per-la-prevenzione",
+      "summary": "Una convenzione per promuovere la cultura del rispetto e della prevenzione, con strumenti concretamente utilizzabili dalle micro e piccole imprese artigiane La tutela della salute e della sicurezza nei luoghi di lavoro passa anche attraverso la creazione di ambienti professionali fondati sul rispetto, sulla dignità delle persone e sulla qualità delle relazioni. È da questo […] L'articolo Aggressioni, molestie e discriminazioni sul lavoro: Como fa squadra per la prevenzione proviene da ComoZero .",
+      "published_at": "2026-12-22T16:46:55+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Pontilisti, svolta sul Lago di Como: la Navigazione Laghi aiuterà i Comuni a pagarli",
+      "url": "https://comozero.it/attualita/pontilisti-svolta-sul-lago-di-como-la-navigazione-laghi-aiutera-i-comuni-a-pagarli",
+      "summary": "“Questo è il modo migliore di lavorare”. Così l’assessore regionale Alessandro Fermi e il sottosegretario Mauro Piazza commentano la notizia giunta oggi dal Ministero delle Infrastrutture e dei Trasporti secondo la quale la Gestione Governativa Navigazione Laghi Maggiore, di Garda e di Como, per la prima volta, sosterrà economicamente i Comuni interessati dal servizio nel […] L'articolo Pontilisti, svolta sul Lago di Como: la Navigazione Laghi aiuterà i Comuni a pagarli proviene da ComoZero .",
+      "published_at": "2026-12-22T16:28:16+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Trasporto pubblico, oltre 4 milioni di euro per migliorare il servizio nelle province di Como, Lecco e Varese",
+      "url": "https://www.ciaocomo.it/2026/12/22/trasporto-pubblico-oltre-4-milioni-di-euro-per-migliorare-il-servizio-nelle-province-di-como-lecco-e-varese/350980",
+      "summary": "Le risorse saranno destinate a 16 Comuni e 9 aziende di trasporto, con particolare attenzione alla sostenibilità e all’accessibilità The post Trasporto pubblico, oltre 4 milioni di euro per migliorare il servizio nelle province di Como, Lecco e Varese appeared first on CiaoComo .",
+      "published_at": "2026-12-22T16:15:07+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "lc",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC",
+        "VA"
+      ]
+    },
+    {
+      "title": "Vigilia di Natale a Como: cinque locali comaschi dove brindare con gli amici",
+      "url": "https://www.ciaocomo.it/2026/12/22/vigilia-di-natale-a-como-cinque-locali-comaschi-dove-brindare-con-gli-amici/350972",
+      "summary": "Cinque locali di Como dove trascorrere la Vigilia di Natale in compagnia degli amici. The post Vigilia di Natale a Como: cinque locali comaschi dove brindare con gli amici appeared first on CiaoComo .",
+      "published_at": "2026-12-22T15:45:23+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Tegola Piacenza: rottura di crociato e menisco per Mazzantini, stagione finita",
+      "url": "https://www.piacenzasera.it/2026/12/tegola-piacenza-rottura-di-crociato-e-menisco-per-mazzantini-stagione-finita/676190",
+      "summary": "Il giocatore sarà sottoposto a intervento chirurgico nei prossimi giorni The post Tegola Piacenza: rottura di crociato e menisco per Mazzantini, stagione finita appeared first on piacenzasera.it .",
+      "published_at": "2026-12-22T15:34:49+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, è scontro Ztl: “Disastro orari delle consegne. Il sindaco passi mezza giornata con un corriere per capire cosa significa”",
+      "url": "https://comozero.it/attualita/como-e-scontro-ztl-disastro-orari-per-le-consegne-il-sindaco-passi-mezza-giornata-con-un-corriere-per-capire-cosa-significa",
+      "summary": "Le parole di fuoco del presidente di Confcommercio Como, Giovanni Ciceri sulle nuove disposizioni per la futura Ztl (qui tutte le notizie), che, ad esempio, imporranno ai corrieri, ogni volta che dovranno effettuare delle consegne in centro, di pagare 3 euro e l’altrettanto controversa e annunciata rivoluzione degli spazi previsti per i tavolini dei locali, hanno fatto […] L'articolo Como, è scontro Ztl: “Disastro orari delle consegne. Il sindaco passi mezza giornata con un corriere per capire cosa significa” proviene da ComoZero .",
+      "published_at": "2026-12-22T15:31:52+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Lombardia, il gruppo leader delle Rsa ha comprato una Residenza comasca: “Sarà valorizzata”",
+      "url": "https://comozero.it/sanita/lombardia-il-gruppo-leader-delle-rsa-ha-comprato-una-residenza-comasca-sara-valorizzata",
+      "summary": "Il Gruppo Sereni Orizzonti ha acquisito ieri, 21 dicembre 2026, la Residenza “Karol Wojtyla”, struttura socio-sanitaria situata a Ponte Lambro, in provincia di Como. L’espansione in Lombardia del gruppo leader nelle RSA Sereni Orizzonti, il primo gruppo per numero di posti letto in RSA in Italia, conta oggi 113 strutture tra RSA, comunità psichiatriche e […] L'articolo Lombardia, il gruppo leader delle Rsa ha comprato una Residenza comasca: “Sarà valorizzata” proviene da ComoZero .",
+      "published_at": "2026-12-22T15:21:52+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Cascina Mirandola, capolavoro comasco del ‘400: arriva il riconoscimento top a cucina e pasticceria",
+      "url": "https://comozero.it/cinque-sensi/cascina-mirandola-riconoscimento-top-alla-cucina-e-alla-pasticceria-della-cascina-del-400-immersa-nel-verde",
+      "summary": "Una cascina in pietra, un antico viale tra castagni e gelsi, il silenzio delle colline e una cucina che racconta il territorio. Ad Albese con Cassano c’è un luogo dove il tempo sembra rallentare, tra ospitalità, natura e tradizione gastronomica. A pochi minuti da Como e dal Lago di Como, lontano dal rumore e dai […] L'articolo Cascina Mirandola, capolavoro comasco del ‘400: arriva il riconoscimento top a cucina e pasticceria proviene da ComoZero .",
+      "published_at": "2026-12-22T15:13:42+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Piacenza ha scelto noi per cambiare. Con piazza Cittadella risolto stallo che durava da anni”",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-ha-scelto-noi-per-cambiare-con-piazza-cittadella-risolto-stallo-che-durava-da-anni/676175",
+      "summary": "Quasi 72 milioni di investimenti programmati per il 2027 e oltre 51 milioni destinati alle politiche sociali e all’istruzione The post “Piacenza ha scelto noi per cambiare. Con piazza Cittadella risolto stallo che durava da anni” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-22T15:02:19+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Ticket sanitari non pagati, migliaia di avvisi a Como e Varese: la Cisl apre gli sportelli per aiutare i cittadini",
+      "url": "https://comozero.it/sanita/ticket-sanitari-non-pagati-migliaia-di-avvisi-a-como-e-varese-la-cisl-apre-gli-sportelli-per-aiutare-i-cittadini",
+      "summary": "Circa 3mila verbali nella provincia di Como per esenzioni dal ticket non spettanti nel 2021. Chi ha ricevuto l’accertamento può rivolgersi ai Punti Salute Fnp/Cisl e ad Adiconsum per verificare la propria posizione e ottenere assistenza Sono circa 8mila gli avvisi di accertamento emessi in Lombardia nel 2026 per il mancato pagamento di ticket sanitari, […] L'articolo Ticket sanitari non pagati, migliaia di avvisi a Como e Varese: la Cisl apre gli sportelli per aiutare i cittadini proviene da ComoZero .",
+      "published_at": "2026-12-22T14:46:55+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "VA"
+      ]
+    },
+    {
+      "title": "BorgWarner, chiusura dello stabilimento di Orsenigo: un piano per ricollocare 63 lavoratori",
+      "url": "https://www.ciaocomo.it/2026/12/22/borgwarner-chiusura-dello-stabilimento-di-orsenigo-un-piano-per-ricollocare-63-lavoratori/350978",
+      "summary": "Due terzi dei dipendenti sono ingegneri e tecnici specializzati: l'obiettivo della Provincia di Como è salvaguardare le competenze professionali del territorio The post BorgWarner, chiusura dello stabilimento di Orsenigo: un piano per ricollocare 63 lavoratori appeared first on CiaoComo .",
+      "published_at": "2026-12-22T14:30:35+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, il Luna Park torna (per ora) a Muggiò: il Comune pubblica l’avviso per la prossima edizione",
+      "url": "https://comozero.it/attualita/como-il-luna-park-torna-per-ora-a-muggio-il-comune-pubblica-lavviso-per-la-prossima-edizione",
+      "summary": "Mentre imperversano polemiche e raccolte firme contro la nuova destinazione a Lazzago (cosa non immediata, sono previsti lavori per un milione di euro), il Luna park di Como tornerà a Muggiò per le festività pasquali del 2027. Il Comune ha approvato lo schema dell’avviso per la selezione pubblica degli operatori interessati a partecipare alla prossima […] L'articolo Como, il Luna Park torna (per ora) a Muggiò: il Comune pubblica l’avviso per la prossima edizione proviene da ComoZero .",
+      "published_at": "2026-12-22T14:13:42+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Turisti pazzi per Como ma viverci è sempre più difficile: la casa in cima alle paure. Il ‘sondaggio’ della Diocesi dice moltissimo",
+      "url": "https://comozero.it/attualita/turisti-pazzi-per-como-ma-viverci-e-sempre-piu-difficile-la-casa-in-cima-ai-timori-il-sondaggio-della-diocesi-dice-moltissimo",
+      "summary": "Como piace sempre di più a chi la visita, ma per chi vuole viverci stabilmente la situazione si fa complicata. La casa è di gran lunga la questione più sentita tra quelle emerse dai 326 questionari raccolti con «Voci della città», il percorso di ascolto promosso dai tre vicariati cittadini della Diocesi di Como, insieme […] L'articolo Turisti pazzi per Como ma viverci è sempre più difficile: la casa in cima alle paure. Il ‘sondaggio’ della Diocesi dice moltissimo proviene da ComoZero .",
+      "published_at": "2026-12-22T13:37:14+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, casa e futuro dei giovani al centro delle preoccupazioni dei cittadini: i risultati di “Voci della città”",
+      "url": "https://www.ciaocomo.it/2026/12/22/como-casa-e-futuro-dei-giovani-al-centro-delle-preoccupazioni-dei-cittadini-i-risultati-di-voci-della-citta/350963",
+      "summary": "326 questionari raccolti attraverso un percorso di ascolto promosso dai vicariati cittadini e dalle associazioni cattoliche. Tra le richieste, affitti accessibili, un dormitorio permanente e maggiore partecipazione democratica The post Como, casa e futuro dei giovani al centro delle preoccupazioni dei cittadini: i risultati di “Voci della città” appeared first on CiaoComo .",
+      "published_at": "2026-12-22T13:23:33+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale nel Comasco, presepi viventi, antichi mestieri e laboratori per riscoprire le tradizioni",
+      "url": "https://www.ciaocomo.it/2026/12/22/natale-nel-comasco-presepi-viventi-antichi-mestieri-e-laboratori-per-riscoprire-le-tradizioni/350961",
+      "summary": "Regione Lombardia sostiene le iniziative dedicate all’arte presepistica. In provincia di Como appuntamenti ad Argegno, Barni, Lurago d’Erba, Novedrate, Sormano e nel capoluogo The post Natale nel Comasco, presepi viventi, antichi mestieri e laboratori per riscoprire le tradizioni appeared first on CiaoComo .",
+      "published_at": "2026-12-22T13:11:49+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A Como la scuola da abbattere per un autosilo, il discorso di Natale ai bimbi: “Siete qui per crescere, non per combattere. Vi rassicuro, il ricorso è ben impostato”",
+      "url": "https://comozero.it/attualita/a-como-la-scuola-da-abbattere-per-un-autosilo-il-discorso-di-natale-ai-bimbi-siete-qui-per-crescere-non-per-combattere-vi-rassicuro-il-ricorso-e-ben-impostato",
+      "summary": "Auguri di Natale particolari alla scuola Corridoni. Ieri nella chiesa di Santa Brigida, alla presenza di 600 persone, si è svolto il concerto di Natale delle scuole Corridoni e Foscolo. Per l’occasione sono arrivate le lettere del Ministro Locatelli e dal Sottosegretario Frassinetti. E nel discorso del Presidente del Consiglio d’Istituto Simone Molteni si sono […] L'articolo A Como la scuola da abbattere per un autosilo, il discorso di Natale ai bimbi: “Siete qui per crescere, non per combattere. Vi rassicuro, il ricorso è ben impostato” proviene da ComoZero .",
+      "published_at": "2026-12-22T12:16:04+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A Como sanzioni per chi ha contestato Mussolini in Biblioteca, levata di scudi: “L’antifascismo non è un’opinione ma un valore della Repubblica”",
+      "url": "https://comozero.it/attualita/a-como-sanzioni-per-chi-ha-contestato-mussolini-in-biblioteca-levata-di-scudi-lantifascismo-non-e-unopinione-ma-un-valore-della-repubblica",
+      "summary": "Come noto, alcuni manifestanti che hanno protestato contro la presentazione in biblioteca a Como del libro del pronipote di Mussolini sono stati denunciati. In queste ore intervengono Anpi, Arci, Auser, Avs (Sinistra italiana ed Europa verde), Cgil, Federconsumatori, M5s, Pd a Sunia con una Nota. La pubblichiamo integralmente: Solidarietà a chi rischia pesanti sanzioni per […] L'articolo A Como sanzioni per chi ha contestato Mussolini in Biblioteca, levata di scudi: “L’antifascismo non è un’opinione ma un valore della Repubblica” proviene da ComoZero .",
+      "published_at": "2026-12-22T12:01:11+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Elezioni 2027, Don Giusto affonda: “Como istituzionalmente abbruttita, caduta in basso come mai nella storia”",
+      "url": "https://comozero.it/politica/elezioni-2027-don-giusto-affonda-como-istituzionalmente-abbruttita-caduta-in-basso-come-mai-nella-storia",
+      "summary": "Che le riflessioni di don Giusto della Valle, parroco di Rebbio e Camerlata, siano spesso destinate a far discutere non è certo cosa che si scopre oggi. L’editoriale di Natale, sul periodico della parrocchia ‘Il Focolare’, non smentisce la tradizione, anzi. Il testo si apre con la storia ‘Gesù Bambina’, la piccola Asenat di 5 […] L'articolo Elezioni 2027, Don Giusto affonda: “Como istituzionalmente abbruttita, caduta in basso come mai nella storia” proviene da ComoZero .",
+      "published_at": "2026-12-22T11:55:37+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Soldi alla formazione, scoppia il caso Lombardia. A Como fermissima posizione di Padre Marangon: “A rischio migliaia di giovani”",
+      "url": "https://comozero.it/attualita/soldi-alla-formazione-scoppia-il-caso-lombardia-a-como-fermissima-posizione-di-padre-marangon-a-rischio-migliaia-di-giovani",
+      "summary": "Il Cfp di Albate rilancia la preoccupazione di Aef Lombardia sul riparto delle risorse per il sistema duale. Padre Lorenzo Marangon: «Non si penalizzino le realtà che da anni garantiscono formazione e accompagnamento al lavoro» Revisione dei criteri di ripartizione delle risorse statali per la formazione professionale regionale, la preoccupazione riguarda anche il territorio comasco. […] L'articolo Soldi alla formazione, scoppia il caso Lombardia. A Como fermissima posizione di Padre Marangon: “A rischio migliaia di giovani” proviene da ComoZero .",
+      "published_at": "2026-12-22T11:34:02+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, arrivano le feste: prendete nota, ecco come cambia la raccolta rifiuti in città",
       "url": "https://comozero.it/attualita/como-arrivano-le-feste-prendete-nota-ecco-come-cambia-la-raccolta-rifiuti-in-citta",
@@ -42,334 +314,10 @@
       ]
     },
     {
-      "title": "Como, raccolta rifiuti durante le festività: tutte le variazioni dei servizi Aprica",
-      "url": "https://www.ciaocomo.it/2026/12/22/como-raccolta-rifiuti-durante-le-festivita-tutte-le-variazioni-dei-servizi-aprica/350950",
-      "summary": "Raccolta regolare a Natale, Santo Stefano ed Epifania. Previsti anticipi e posticipi in alcuni quartieri della città in occasione di San Silvestro e Capodanno The post Como, raccolta rifiuti durante le festività: tutte le variazioni dei servizi Aprica appeared first on CiaoComo .",
-      "published_at": "2026-12-22T11:16:02+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Calypso protagonista nel nuoto pinnato alla Christmas Cup di Lignano nell’apnea a Pavia",
-      "url": "https://www.piacenzasera.it/2026/12/calypso-protagonista-nel-nuoto-pinnato-alla-christmas-cup-di-lignano-nellapnea-a-pavia/676150",
-      "summary": "Tra i risultati ottenuti spicca il quarto posto di Alessandro Vedovelli nei 200 metri pinne, conclusi con il tempo di 1'44\"70 The post Calypso protagonista nel nuoto pinnato alla Christmas Cup di Lignano nell’apnea a Pavia appeared first on piacenzasera.it .",
-      "published_at": "2026-12-22T11:11:55+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "pv"
-      ],
-      "territory_codes": [
-        "PV"
-      ]
-    },
-    {
-      "title": "Como, il cardinale Oscar Cantoni in Questura per gli auguri di Natale alla Polizia di Stato",
-      "url": "https://www.ciaocomo.it/2026/12/22/como-il-cardinale-oscar-cantoni-in-questura-per-gli-auguri-di-natale-alla-polizia-di-stato/350937",
-      "summary": "Il vescovo ha espresso vicinanza e riconoscenza agli agenti per il loro impegno quotidiano al servizio della collettività, in un contesto sociale ed economico sempre più complesso The post Como, il cardinale Oscar Cantoni in Questura per gli auguri di Natale alla Polizia di Stato appeared first on CiaoComo .",
-      "published_at": "2026-12-22T10:26:52+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Vertenza Sda Courier Piacenza, raggiunto l’accordo per 230 lavoratori",
-      "url": "https://www.piacenzasera.it/2026/12/vertenza-sda-courier-piacenza-raggiunto-laccordo-per-230-lavoratori/676129",
-      "summary": "Riconosciute le differenze retributive e un’indennità di mille euro per il disagio legato al cambio di appalto The post Vertenza Sda Courier Piacenza, raggiunto l’accordo per 230 lavoratori appeared first on piacenzasera.it .",
-      "published_at": "2026-12-22T10:20:46+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Raccolti 23mila euro per Casa di Iris e Progetto Vita: Piacenza fa squadra",
-      "url": "https://www.piacenzasera.it/2026/12/raccolti-23mila-euro-per-casa-di-iris-e-progetto-vita-piacenza-fa-squadra/676127",
-      "summary": "Oltre 400 ospiti alla sesta edizione della cena benefica di Piacenza Expo The post Raccolti 23mila euro per Casa di Iris e Progetto Vita: Piacenza fa squadra appeared first on piacenzasera.it .",
-      "published_at": "2026-12-22T10:15:55+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Natale, il grazie del vescovo Cantoni agli agenti di Como: “Vicinanza per il vostro impegno”",
       "url": "https://comozero.it/attualita/natale-il-grazie-del-vescovo-cantoni-agli-agenti-di-como-vicinanza-per-il-vostro-impegno",
       "summary": "Il vescovo di Como, cardinale Oscar Cantoni, ha fatto visita questa mattina alla Questura per rivolgere gli auguri di Natale al personale della Polizia di Stato. Ad accoglierlo nella sala “Sabrina Pagliarani” c’erano il questore, i funzionari e una rappresentanza degli agenti in servizio nei diversi uffici e nelle Specialità. Nel corso dell’incontro, il porporato […] L'articolo Natale, il grazie del vescovo Cantoni agli agenti di Como: “Vicinanza per il vostro impegno” proviene da ComoZero .",
       "published_at": "2026-12-22T10:00:44+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale all’ospedale Sant’Anna, il cardinale Cantoni: «Nella cura dei malati non dimenticate il tocco umano»",
-      "url": "https://www.ciaocomo.it/2026/12/22/natale-allospedale-santanna-il-cardinale-cantoni-nella-cura-dei-malati-non-dimenticate-il-tocco-umano/350929",
-      "summary": "Il vescovo di Como ha espresso vicinanza e gratitudine agli operatori sanitari, ricordando il valore dell’incontro con le persone più fragili The post Natale all’ospedale Sant’Anna, il cardinale Cantoni: «Nella cura dei malati non dimenticate il tocco umano» appeared first on CiaoComo .",
-      "published_at": "2026-12-22T10:00:03+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dopo gli addii, un imprenditore segretario del Partito Liberaldemocratico comasco e nuova guida in Lombardia",
-      "url": "https://comozero.it/politica/dopo-gli-addii-un-imprenditore-segretario-del-partito-liberaldemocratico-comasco-e-nuova-guida-in-lombardia",
-      "summary": "Dopo la raffica di dimissioni e le polemiche, nuovo segretario provinciale del Partito Liberaldemocratico a Como, in Lombardia e in altre province della regione. La Direzione nazionale ha affidato la guida del PLD lombardo a Emanuele Zobbio, 45 anni, di Concesio (BS), attuale segretario provinciale di Brescia e responsabile nazionale Sport del partito, con il […] L'articolo Dopo gli addii, un imprenditore segretario del Partito Liberaldemocratico comasco e nuova guida in Lombardia proviene da ComoZero .",
-      "published_at": "2026-12-22T09:55:17+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "bs",
-        "como"
-      ],
-      "territory_codes": [
-        "BS",
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale in Duomo a Como, le celebrazioni presiedute dal cardinale Oscar Cantoni",
-      "url": "https://www.ciaocomo.it/2026/12/22/natale-in-duomo-a-como-le-celebrazioni-presiedute-dal-cardinale-oscar-cantoni/350615",
-      "summary": "La notte della Vigilia si aprirà con una veglia di preghiera accompagnata dalla Cappella Musicale della Cattedrale, prima della Messa pontificale di mezzanotte The post Natale in Duomo a Como, le celebrazioni presiedute dal cardinale Oscar Cantoni appeared first on CiaoComo .",
-      "published_at": "2026-12-22T09:00:23+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, infrange il finestrino di un’auto in viale Varese: denunciato un 36enne",
-      "url": "https://www.ciaocomo.it/2026/12/22/como-infrange-il-finestrino-di-unauto-in-viale-varese-denunciato-un-36enne/350935",
-      "summary": "L’uomo è stato sorpreso e trattenuto da un giovane di 23 anni fino all’intervento della Polizia Locale. Dagli accertamenti è emerso un provvedimento di allontanamento dal territorio nazionale rimasto inosservato The post Como, infrange il finestrino di un’auto in viale Varese: denunciato un 36enne appeared first on CiaoComo .",
-      "published_at": "2026-12-22T08:45:29+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Como, sfonda il finestrino di un’auto in viale Varese ma viene fermato da un passante",
-      "url": "https://comozero.it/attualita/como-sfonda-il-finestrino-di-unauto-in-viale-varese-ma-viene-fermato-da-un-passante",
-      "summary": "Un intervento rapido, avviato dalla prontezza di un passante e concluso con una denuncia a piede libero. È accaduto nella serata di lunedì 21 dicembre, intorno alle 19:50, lungo viale Varese, dove una pattuglia della Polizia Locale è stata fermata da un giovane italiano di 23 anni, che aveva già allertato il 112. Secondo la […] L'articolo Como, sfonda il finestrino di un’auto in viale Varese ma viene fermato da un passante proviene da ComoZero .",
-      "published_at": "2026-12-22T08:40:07+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Le musiche di Natale incontrano il tango ad Alzate Brianza",
-      "url": "https://www.ciaocomo.it/2026/12/22/le-musiche-di-natale-incontrano-il-tango-ad-alzate-brianza/350941",
-      "summary": "Protagonisti del concerto saranno il Bamas Tango Quintet, al termine auguri e brindisi di Natale in piazza The post Le musiche di Natale incontrano il tango ad Alzate Brianza appeared first on CiaoComo .",
-      "published_at": "2026-12-22T08:30:50+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "br"
-      ],
-      "territory_codes": [
-        "BR"
-      ]
-    },
-    {
-      "title": "Como, nuova ‘tassa Ztl’. L’ortofrutta: “Per le consegne devo pagare quasi 100 euro al mese. Se cambio furgone, di più”",
-      "url": "https://comozero.it/attualita/como-nuove-regole-ztl-lortofrutta-per-le-consegne-devo-pagare-quasi-100-euro-al-mese-se-cambio-furgone-di-piu",
-      "summary": "Ieri davamo conto della confusione che regna a causa delle nuove regole di accesso alla Ztl di Como introdotte dalla giunta Rapinese con delibera dello scorso agosto. In particolare, un tema che sta creando nervosismi e confusione tra corrieri e negozi è il nuovo balzello da 3 euro che è costretto a pagare chi fa […] L'articolo Como, nuova ‘tassa Ztl’. L’ortofrutta: “Per le consegne devo pagare quasi 100 euro al mese. Se cambio furgone, di più” proviene da ComoZero .",
-      "published_at": "2026-12-22T07:33:16+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Stop ai treni per 2 anni: l’elettrificazione della Como-Lecco è realtà da 9 giorni ma è “già un disastro con ritardi e disagi”",
-      "url": "https://comozero.it/attualita/stop-ai-treni-per-2-anni-lelettrificazione-della-como-lecco-e-realta-da-9-giorni-ma-e-gia-un-disastro-con-ritardi-e-disagi",
-      "summary": "“Sono salita ad Alzate e l’autista ha detto che dovevamo scendere perché sul bus non c’erano posti a sedere”. “Il primo giorno sono saltate fermate e c’erano autisti che non sapevano dove andare”. Sono solo due delle tante voci di pendolari che, da domenica 13 dicembre, con l’entrata in vigore dell’orario invernale di Trenord, stanno […] L'articolo Stop ai treni per 2 anni: l’elettrificazione della Como-Lecco è realtà da 9 giorni ma è “già un disastro con ritardi e disagi” proviene da ComoZero .",
-      "published_at": "2026-12-22T07:26:26+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "lc"
-      ],
-      "territory_codes": [
-        "CO",
-        "LC"
-      ]
-    },
-    {
-      "title": "In Irlanda con una borsa di studio Intecultura: candidature aperte",
-      "url": "https://www.piacenzasera.it/2026/12/in-irlanda-con-una-borsa-di-studio-intecultura-candidature-aperte/676093",
-      "summary": "L’iniziativa si rivolge a chi risiede o frequenta una scuola superiore nel Comune di Piacenza The post In Irlanda con una borsa di studio Intecultura: candidature aperte appeared first on piacenzasera.it .",
-      "published_at": "2026-12-22T07:00:23+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como, la lampada del caro estinto al cimitero da pagare: ecco cosa chiede il Comune con bollettino",
-      "url": "https://comozero.it/attualita/como-la-lampada-del-caro-estinto-da-pagare-al-cimitero-con-bollettino-ecco-cosa-chiede-il-comune",
-      "summary": "Il Comune di Como fa sapere ai “cittadini che è in corso la spedizione a scaglioni dei bollettini per il pagamento del canone delle lampade votive”. Nel dettaglio, spiega l’amministrazione cittadina: La data di pagamento varierà in base al periodo di ricezione: – per i bollettini spediti a dicembre, la scadenza per il pagamento è fissata […] L'articolo Como, la lampada del caro estinto al cimitero da pagare: ecco cosa chiede il Comune con bollettino proviene da ComoZero .",
-      "published_at": "2026-12-22T00:29:49+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il sigillo di Ghilardotti e la notte di festa dell’Atletica Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/il-sigillo-di-ghilardotti-e-la-notte-di-festa-dellatletica-piacenza/676114",
-      "summary": "A fare da ideale apripista al brindisi di fine anno era stato proprio Flavio Ghilardotti, protagonista domenica 13 dicembre alla 30ª edizione della Mezza Maratona di Reggio Emilia The post Il sigillo di Ghilardotti e la notte di festa dell’Atletica Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T22:06:05+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "br",
-        "piacenza",
-        "re"
-      ],
-      "territory_codes": [
-        "BR",
-        "PC",
-        "RE"
-      ]
-    },
-    {
-      "title": "La famiglia comasca De Santis aggiunge un gioiello da 30 milioni ai suoi hotel: acquisita una tenuta da sogno",
-      "url": "https://comozero.it/attualita/la-famiglia-comasca-de-santis-aggiunge-un-gioiello-da-30-milioni-ai-suoi-hotel-acquisita-una-tenuta-da-sogno",
-      "summary": "Cambio di proprietà ai vertici dell’hôtellerie di lusso italiana. L’Andana, Tenuta La Badiola, celebre resort situato a Castiglione della Pescaia nel cuore della Maremma Toscana, entra ufficialmente nell’orbita della famiglia De Santis. A riportarlo, l’autrevolissima testata pambianconews.com. L’asset ricettivo, che si estende su una superficie di 500 ettari, apparteneva da oltre vent’anni alla holding Terra […] L'articolo La famiglia comasca De Santis aggiunge un gioiello da 30 milioni ai suoi hotel: acquisita una tenuta da sogno proviene da ComoZero .",
-      "published_at": "2026-12-21T20:26:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Con Amici di Como ‘Un Dono a Natale’ porta 1.800 pacchi alimentari alle famiglie più fragili",
-      "url": "https://comozero.it/attualita/con-amici-di-como-un-dono-a-natale-porta-1-800-pacchi-alimentari-alle-famiglie-piu-fragili",
-      "summary": "Amici di Como festeggia il venticinquesimo anniversario incrementando l’iniziativa di solidarietà natalizia Per il settimo anno consecutivo Amici di Como rinnova il proprio impegno a favore delle fasce più deboli della comunità con “Un Dono a Natale”. In questi giorni si sta completando la distribuzione di 1.800 pacchi alimentari, contenenti prodotti di prima scelta, […] L'articolo Con Amici di Como ‘Un Dono a Natale’ porta 1.800 pacchi alimentari alle famiglie più fragili proviene da ComoZero .",
-      "published_at": "2026-12-21T20:17:44+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como: “L’infinitamente grande è in grado di occupare l’infinitamente piccolo”. Le parole del cardinale in ospedale, carezza per i cuori",
-      "url": "https://comozero.it/attualita/como-linfinitamente-grande-e-in-grado-di-occupare-linfinitamente-piccolo-le-parole-del-cardinale-in-ospedale-carezza-per-i-cuori",
-      "summary": "“La mia presenza qui in ospedale è un segno di vicinanza e stima per voi che operate a servizio dei malati, che mettete a disposizione degli altri le vostre competenze. Svolgete un servizio sociale, grazie. E non dimenticate che serve un tocco umano per raggiungere le persone, voi incontrate persone non macchine, fratelli e sorelle […] L'articolo Como: “L’infinitamente grande è in grado di occupare l’infinitamente piccolo”. Le parole del cardinale in ospedale, carezza per i cuori proviene da ComoZero .",
-      "published_at": "2026-12-21T19:36:40+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, il verde di quartiere cancellato per il Luna Park: 500 firme contro. E Patelli: “Si azzera un luogo sociale”",
-      "url": "https://comozero.it/attualita/oltre-500-firme-per-dire-no-al-luna-park-a-lazzago-ascoltate-la-nostra-voce-prima-di-decisioni-irreversibili",
-      "summary": "La protesta è scoppiata all’inizio di dicembre quando i residenti di via Venturino a Lazzago si sono mobilitati per dire un no tonante al progetto del Comune di Como da un milione di euro per trasformare l’area verde del quartiere nella nuova zona destinata a circhi e Luna Park ( da sottolineare come gli stessi […] L'articolo Como, il verde di quartiere cancellato per il Luna Park: 500 firme contro. E Patelli: “Si azzera un luogo sociale” proviene da ComoZero .",
-      "published_at": "2026-12-21T17:59:05+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, l’economia perde colpi: crescita sotto l’1% e margini in calo per 7 su 10, tra guerre e dazi Usa l’analisi di Confindustria (e perché lo stop con Lecco e Sondrio)",
-      "url": "https://comozero.it/economia/como-leconomia-perde-colpi-crescita-sotto-l1-e-margini-in-calo-per-7-su-10-tra-guerre-e-dazi-usa-lanalisi-di-confindustria-e-perche-lo-stop-con-lecco-e-sondrio",
-      "summary": "Tempo di bilanci 2026 per Confindustria Como. Oggi l’occasione per un momento di analisi e confronto sull’andamento dell’economia del territorio e sulle principali questioni che hanno caratterizzato il 2026. Al centro dell’incontro, il quadro congiunturale, le criticità strutturali che interessano il sistema produttivo comasco e i principali progetti strategici seguiti dall’Associazione nel corso dell’anno. Gianluca […] L'articolo Como, l’economia perde colpi: crescita sotto l’1% e margini in calo per 7 su 10, tra guerre e dazi Usa l’analisi di Confindustria (e perché lo stop con Lecco e Sondrio) proviene da ComoZero .",
-      "published_at": "2026-12-21T16:29:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "lc",
-        "so"
-      ],
-      "territory_codes": [
-        "CO",
-        "LC",
-        "SO"
-      ]
-    },
-    {
-      "title": "Como, caos tavolini e balzello di 3 euro per ogni consegna in Ztl: negozi in rivolta. “Rapinese cambi o sarà scontro”",
-      "url": "https://comozero.it/attualita/como-caos-tavolini-e-balzello-di-3-euro-per-ogni-consegna-in-ztl-negozi-in-rivolta-rapinese-cambi-o-sara-scontro",
-      "summary": "Si avvicina il 25 dicembre ma lo spirito natalizio in città non è a livelli altissimi. Soprattutto se si parla delle nuove regole di accesso alla Ztl a Como e del riordino dei tavolini dei locali, i pensierini non sono dei più adatti a finire sotto l’albero. Le nuove regole Ztl e il balzello sui […] L'articolo Como, caos tavolini e balzello di 3 euro per ogni consegna in Ztl: negozi in rivolta. “Rapinese cambi o sarà scontro” proviene da ComoZero .",
-      "published_at": "2026-12-21T16:19:44+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
