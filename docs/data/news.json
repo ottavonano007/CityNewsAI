@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-22T03:54:55.394625+00:00",
+  "generated_at": "2026-12-22T11:32:50.951503+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
+      "parsed": 5,
+      "inserted": 5,
+      "ok": true
+    },
+    {
+      "source": "CiaoComo",
       "parsed": 6,
       "inserted": 6,
       "ok": true
     },
     {
-      "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
-      "ok": true
-    },
-    {
       "source": "ComoZero",
-      "parsed": 11,
-      "inserted": 11,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,238 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, arrivano le feste: prendete nota, ecco come cambia la raccolta rifiuti in città",
+      "url": "https://comozero.it/attualita/como-arrivano-le-feste-prendete-nota-ecco-come-cambia-la-raccolta-rifiuti-in-citta",
+      "summary": "Durante le festività natalizie i servizi di igiene urbana gestiti da Aprica a Como seguiranno un calendario con alcune variazioni. Le modifiche riguarderanno la raccolta dei rifiuti, gli orari di apertura del Centro di Raccolta e dell’Ecosportello. La prima variazione riguarda venerdì 25 dicembre, giorno di Natale. La raccolta dei rifiuti sarà regolarmente effettuata, mentre […] L'articolo Como, arrivano le feste: prendete nota, ecco come cambia la raccolta rifiuti in città proviene da ComoZero .",
+      "published_at": "2026-12-22T11:26:05+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, raccolta rifiuti durante le festività: tutte le variazioni dei servizi Aprica",
+      "url": "https://www.ciaocomo.it/2026/12/22/como-raccolta-rifiuti-durante-le-festivita-tutte-le-variazioni-dei-servizi-aprica/350950",
+      "summary": "Raccolta regolare a Natale, Santo Stefano ed Epifania. Previsti anticipi e posticipi in alcuni quartieri della città in occasione di San Silvestro e Capodanno The post Como, raccolta rifiuti durante le festività: tutte le variazioni dei servizi Aprica appeared first on CiaoComo .",
+      "published_at": "2026-12-22T11:16:02+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Calypso protagonista nel nuoto pinnato alla Christmas Cup di Lignano nell’apnea a Pavia",
+      "url": "https://www.piacenzasera.it/2026/12/calypso-protagonista-nel-nuoto-pinnato-alla-christmas-cup-di-lignano-nellapnea-a-pavia/676150",
+      "summary": "Tra i risultati ottenuti spicca il quarto posto di Alessandro Vedovelli nei 200 metri pinne, conclusi con il tempo di 1'44\"70 The post Calypso protagonista nel nuoto pinnato alla Christmas Cup di Lignano nell’apnea a Pavia appeared first on piacenzasera.it .",
+      "published_at": "2026-12-22T11:11:55+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "pv"
+      ],
+      "territory_codes": [
+        "PV"
+      ]
+    },
+    {
+      "title": "Como, il cardinale Oscar Cantoni in Questura per gli auguri di Natale alla Polizia di Stato",
+      "url": "https://www.ciaocomo.it/2026/12/22/como-il-cardinale-oscar-cantoni-in-questura-per-gli-auguri-di-natale-alla-polizia-di-stato/350937",
+      "summary": "Il vescovo ha espresso vicinanza e riconoscenza agli agenti per il loro impegno quotidiano al servizio della collettività, in un contesto sociale ed economico sempre più complesso The post Como, il cardinale Oscar Cantoni in Questura per gli auguri di Natale alla Polizia di Stato appeared first on CiaoComo .",
+      "published_at": "2026-12-22T10:26:52+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Vertenza Sda Courier Piacenza, raggiunto l’accordo per 230 lavoratori",
+      "url": "https://www.piacenzasera.it/2026/12/vertenza-sda-courier-piacenza-raggiunto-laccordo-per-230-lavoratori/676129",
+      "summary": "Riconosciute le differenze retributive e un’indennità di mille euro per il disagio legato al cambio di appalto The post Vertenza Sda Courier Piacenza, raggiunto l’accordo per 230 lavoratori appeared first on piacenzasera.it .",
+      "published_at": "2026-12-22T10:20:46+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Raccolti 23mila euro per Casa di Iris e Progetto Vita: Piacenza fa squadra",
+      "url": "https://www.piacenzasera.it/2026/12/raccolti-23mila-euro-per-casa-di-iris-e-progetto-vita-piacenza-fa-squadra/676127",
+      "summary": "Oltre 400 ospiti alla sesta edizione della cena benefica di Piacenza Expo The post Raccolti 23mila euro per Casa di Iris e Progetto Vita: Piacenza fa squadra appeared first on piacenzasera.it .",
+      "published_at": "2026-12-22T10:15:55+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Natale, il grazie del vescovo Cantoni agli agenti di Como: “Vicinanza per il vostro impegno”",
+      "url": "https://comozero.it/attualita/natale-il-grazie-del-vescovo-cantoni-agli-agenti-di-como-vicinanza-per-il-vostro-impegno",
+      "summary": "Il vescovo di Como, cardinale Oscar Cantoni, ha fatto visita questa mattina alla Questura per rivolgere gli auguri di Natale al personale della Polizia di Stato. Ad accoglierlo nella sala “Sabrina Pagliarani” c’erano il questore, i funzionari e una rappresentanza degli agenti in servizio nei diversi uffici e nelle Specialità. Nel corso dell’incontro, il porporato […] L'articolo Natale, il grazie del vescovo Cantoni agli agenti di Como: “Vicinanza per il vostro impegno” proviene da ComoZero .",
+      "published_at": "2026-12-22T10:00:44+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale all’ospedale Sant’Anna, il cardinale Cantoni: «Nella cura dei malati non dimenticate il tocco umano»",
+      "url": "https://www.ciaocomo.it/2026/12/22/natale-allospedale-santanna-il-cardinale-cantoni-nella-cura-dei-malati-non-dimenticate-il-tocco-umano/350929",
+      "summary": "Il vescovo di Como ha espresso vicinanza e gratitudine agli operatori sanitari, ricordando il valore dell’incontro con le persone più fragili The post Natale all’ospedale Sant’Anna, il cardinale Cantoni: «Nella cura dei malati non dimenticate il tocco umano» appeared first on CiaoComo .",
+      "published_at": "2026-12-22T10:00:03+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dopo gli addii, un imprenditore segretario del Partito Liberaldemocratico comasco e nuova guida in Lombardia",
+      "url": "https://comozero.it/politica/dopo-gli-addii-un-imprenditore-segretario-del-partito-liberaldemocratico-comasco-e-nuova-guida-in-lombardia",
+      "summary": "Dopo la raffica di dimissioni e le polemiche, nuovo segretario provinciale del Partito Liberaldemocratico a Como, in Lombardia e in altre province della regione. La Direzione nazionale ha affidato la guida del PLD lombardo a Emanuele Zobbio, 45 anni, di Concesio (BS), attuale segretario provinciale di Brescia e responsabile nazionale Sport del partito, con il […] L'articolo Dopo gli addii, un imprenditore segretario del Partito Liberaldemocratico comasco e nuova guida in Lombardia proviene da ComoZero .",
+      "published_at": "2026-12-22T09:55:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "bs",
+        "como"
+      ],
+      "territory_codes": [
+        "BS",
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale in Duomo a Como, le celebrazioni presiedute dal cardinale Oscar Cantoni",
+      "url": "https://www.ciaocomo.it/2026/12/22/natale-in-duomo-a-como-le-celebrazioni-presiedute-dal-cardinale-oscar-cantoni/350615",
+      "summary": "La notte della Vigilia si aprirà con una veglia di preghiera accompagnata dalla Cappella Musicale della Cattedrale, prima della Messa pontificale di mezzanotte The post Natale in Duomo a Como, le celebrazioni presiedute dal cardinale Oscar Cantoni appeared first on CiaoComo .",
+      "published_at": "2026-12-22T09:00:23+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, infrange il finestrino di un’auto in viale Varese: denunciato un 36enne",
+      "url": "https://www.ciaocomo.it/2026/12/22/como-infrange-il-finestrino-di-unauto-in-viale-varese-denunciato-un-36enne/350935",
+      "summary": "L’uomo è stato sorpreso e trattenuto da un giovane di 23 anni fino all’intervento della Polizia Locale. Dagli accertamenti è emerso un provvedimento di allontanamento dal territorio nazionale rimasto inosservato The post Como, infrange il finestrino di un’auto in viale Varese: denunciato un 36enne appeared first on CiaoComo .",
+      "published_at": "2026-12-22T08:45:29+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "VA"
+      ]
+    },
+    {
+      "title": "Como, sfonda il finestrino di un’auto in viale Varese ma viene fermato da un passante",
+      "url": "https://comozero.it/attualita/como-sfonda-il-finestrino-di-unauto-in-viale-varese-ma-viene-fermato-da-un-passante",
+      "summary": "Un intervento rapido, avviato dalla prontezza di un passante e concluso con una denuncia a piede libero. È accaduto nella serata di lunedì 21 dicembre, intorno alle 19:50, lungo viale Varese, dove una pattuglia della Polizia Locale è stata fermata da un giovane italiano di 23 anni, che aveva già allertato il 112. Secondo la […] L'articolo Como, sfonda il finestrino di un’auto in viale Varese ma viene fermato da un passante proviene da ComoZero .",
+      "published_at": "2026-12-22T08:40:07+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "VA"
+      ]
+    },
+    {
+      "title": "Le musiche di Natale incontrano il tango ad Alzate Brianza",
+      "url": "https://www.ciaocomo.it/2026/12/22/le-musiche-di-natale-incontrano-il-tango-ad-alzate-brianza/350941",
+      "summary": "Protagonisti del concerto saranno il Bamas Tango Quintet, al termine auguri e brindisi di Natale in piazza The post Le musiche di Natale incontrano il tango ad Alzate Brianza appeared first on CiaoComo .",
+      "published_at": "2026-12-22T08:30:50+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "br"
+      ],
+      "territory_codes": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Como, nuova ‘tassa Ztl’. L’ortofrutta: “Per le consegne devo pagare quasi 100 euro al mese. Se cambio furgone, di più”",
+      "url": "https://comozero.it/attualita/como-nuove-regole-ztl-lortofrutta-per-le-consegne-devo-pagare-quasi-100-euro-al-mese-se-cambio-furgone-di-piu",
+      "summary": "Ieri davamo conto della confusione che regna a causa delle nuove regole di accesso alla Ztl di Como introdotte dalla giunta Rapinese con delibera dello scorso agosto. In particolare, un tema che sta creando nervosismi e confusione tra corrieri e negozi è il nuovo balzello da 3 euro che è costretto a pagare chi fa […] L'articolo Como, nuova ‘tassa Ztl’. L’ortofrutta: “Per le consegne devo pagare quasi 100 euro al mese. Se cambio furgone, di più” proviene da ComoZero .",
+      "published_at": "2026-12-22T07:33:16+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Stop ai treni per 2 anni: l’elettrificazione della Como-Lecco è realtà da 9 giorni ma è “già un disastro con ritardi e disagi”",
+      "url": "https://comozero.it/attualita/stop-ai-treni-per-2-anni-lelettrificazione-della-como-lecco-e-realta-da-9-giorni-ma-e-gia-un-disastro-con-ritardi-e-disagi",
+      "summary": "“Sono salita ad Alzate e l’autista ha detto che dovevamo scendere perché sul bus non c’erano posti a sedere”. “Il primo giorno sono saltate fermate e c’erano autisti che non sapevano dove andare”. Sono solo due delle tante voci di pendolari che, da domenica 13 dicembre, con l’entrata in vigore dell’orario invernale di Trenord, stanno […] L'articolo Stop ai treni per 2 anni: l’elettrificazione della Como-Lecco è realtà da 9 giorni ma è “già un disastro con ritardi e disagi” proviene da ComoZero .",
+      "published_at": "2026-12-22T07:26:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "lc"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC"
+      ]
+    },
+    {
+      "title": "In Irlanda con una borsa di studio Intecultura: candidature aperte",
+      "url": "https://www.piacenzasera.it/2026/12/in-irlanda-con-una-borsa-di-studio-intecultura-candidature-aperte/676093",
+      "summary": "L’iniziativa si rivolge a chi risiede o frequenta una scuola superiore nel Comune di Piacenza The post In Irlanda con una borsa di studio Intecultura: candidature aperte appeared first on piacenzasera.it .",
+      "published_at": "2026-12-22T07:00:23+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Como, la lampada del caro estinto al cimitero da pagare: ecco cosa chiede il Comune con bollettino",
       "url": "https://comozero.it/attualita/como-la-lampada-del-caro-estinto-da-pagare-al-cimitero-con-bollettino-ecco-cosa-chiede-il-comune",
@@ -57,20 +289,6 @@
         "BR",
         "PC",
         "RE"
-      ]
-    },
-    {
-      "title": "Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi Giovani",
-      "url": "https://www.piacenzasera.it/2026/12/sostenibilita-inclusione-rigenerazione-urbana-i-progetti-vincitori-dei-bandi-comunali/676106",
-      "summary": "Due gli avvisi pubblici: Piacenza 2030 - Giovane Città Futura\" e \"UAU PC! - Urban Art Unites Piacenza The post Sostenibilità, inclusione, rigenerazione urbana: i progetti vincitori dei bandi Giovani appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T21:51:49+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -116,20 +334,6 @@
       ]
     },
     {
-      "title": "D’Amo e i Racconti partigiani di Caproni “Esempio di narrativa antieroica della Resistenza”",
-      "url": "https://www.piacenzasera.it/2026/12/damo-e-i-racconti-partigiani-di-caproni-esempio-di-narrativa-antieroica-della-resistenza/676097",
-      "summary": "L’associazione culturale piacentina Cittàcomune a palazzo Ghizzoni Nasali ha promosso un incontro dedicato ai “Racconti partigiani” di Caproni The post D’Amo e i Racconti partigiani di Caproni “Esempio di narrativa antieroica della Resistenza” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T18:23:14+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, il verde di quartiere cancellato per il Luna Park: 500 firme contro. E Patelli: “Si azzera un luogo sociale”",
       "url": "https://comozero.it/attualita/oltre-500-firme-per-dire-no-al-luna-park-a-lazzago-ascoltate-la-nostra-voce-prima-di-decisioni-irreversibili",
       "summary": "La protesta è scoppiata all’inizio di dicembre quando i residenti di via Venturino a Lazzago si sono mobilitati per dire un no tonante al progetto del Comune di Como da un milione di euro per trasformare l’area verde del quartiere nella nuova zona destinata a circhi e Luna Park ( da sottolineare come gli stessi […] L'articolo Como, il verde di quartiere cancellato per il Luna Park: 500 firme contro. E Patelli: “Si azzera un luogo sociale” proviene da ComoZero .",
@@ -141,92 +345,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Il «De Santis touch» arriva in Toscana: la famiglia comasca acquista il resort 5 stelle L’Andana in Maremma",
-      "url": "https://www.ciaocomo.it/2026/12/21/il-de-santis-touch-arriva-in-toscana-la-famiglia-comasca-acquista-il-resort-5-stelle-landana-in-maremma/350910",
-      "summary": "Un resort che si estende su 500 ettari tra boschi, colline, vigneti e uliveti è questa la nuova avventura nell'accoglienza di lusso per Paolo De Santis e la sua famiglia The post Il «De Santis touch» arriva in Toscana: la famiglia comasca acquista il resort 5 stelle L’Andana in Maremma appeared first on CiaoComo .",
-      "published_at": "2026-12-21T17:54:37+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A Giulia, Cesare e Anita le borse di studio “Rondine” per imparare a costruire la pace",
-      "url": "https://www.piacenzasera.it/2026/12/a-giulia-cesare-e-anita-le-borse-di-studio-rondine-per-imparare-a-costruire-la-pace/676101",
-      "summary": "Grazie alla visione del Metodo Rondine, il percorso formativo promosso dalla Cittadella della Pace, in provincia di Arezzo, che a Piacenza ha trovato negli anni un seguito sempre più rilevante The post A Giulia, Cesare e Anita le borse di studio “Rondine” per imparare a costruire la pace appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T17:39:15+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "ar",
-        "piacenza"
-      ],
-      "territory_codes": [
-        "AR",
-        "PC"
-      ]
-    },
-    {
-      "title": "Murelli (Lega) “Contro la violenza economica servono conti correnti gratuiti. Al lavoro sul Milleproroghe”",
-      "url": "https://www.piacenzasera.it/2026/12/murelli-lega-contro-la-violenza-economica-servono-conti-correnti-gratuiti-al-lavoro-sul-milleproroghe/676098",
-      "summary": "La senatrice piacentina \"Non possiamo tutelare l’indipendenza economica delle donne introducendo nuovi oneri a carico dei lavoratori e delle famiglie\" The post Murelli (Lega) “Contro la violenza economica servono conti correnti gratuiti. Al lavoro sul Milleproroghe” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T17:27:20+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "“Un Dono a Natale”, 1.800 pacchi alimentari per le famiglie in difficoltà del territorio comasco",
-      "url": "https://www.ciaocomo.it/2026/12/21/un-dono-a-natale-1-800-pacchi-alimentari-per-le-famiglie-in-difficolta-del-territorio-comasco/350914",
-      "summary": "Nel venticinquesimo anniversario di Amici di Como cresce l’iniziativa solidale nata durante l’emergenza sanitaria del 2020, grazie al contributo di imprenditori, volontari e realtà associative The post “Un Dono a Natale”, 1.800 pacchi alimentari per le famiglie in difficoltà del territorio comasco appeared first on CiaoComo .",
-      "published_at": "2026-12-21T17:14:03+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Andrea Bocelli in concerto sul lago di Como il 19 giugno 2027",
-      "url": "https://www.ciaocomo.it/2026/12/21/andrea-bocelli-in-concerto-sul-lago-di-como-il-19-giugno-2027/350905",
-      "summary": "Il concerto evento nel Teatro dell’Acqua davanti a Villa Olmo. La data da segnare è 19 giugno, da domani via alle prevendite dei biglietti The post Andrea Bocelli in concerto sul lago di Como il 19 giugno 2027 appeared first on CiaoComo .",
-      "published_at": "2026-12-21T17:00:02+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Brugneto, Tarasconi “Non credo nella soluzione legale, serve accordo equilibrato”",
-      "url": "https://www.piacenzasera.it/2026/12/brugneto-tarasconi-non-credo-nella-soluzione-legale-serve-accordo-equilibrato/676050",
-      "summary": "Tarasconi in aula ha risposto alle sollecitazioni del consigliere di Alternativa per Piacenza Stefano Cugini, che ha sollevato il tema The post Brugneto, Tarasconi “Non credo nella soluzione legale, serve accordo equilibrato” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-21T16:36:21+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -252,118 +370,6 @@
       "url": "https://comozero.it/attualita/como-caos-tavolini-e-balzello-di-3-euro-per-ogni-consegna-in-ztl-negozi-in-rivolta-rapinese-cambi-o-sara-scontro",
       "summary": "Si avvicina il 25 dicembre ma lo spirito natalizio in città non è a livelli altissimi. Soprattutto se si parla delle nuove regole di accesso alla Ztl a Como e del riordino dei tavolini dei locali, i pensierini non sono dei più adatti a finire sotto l’albero. Le nuove regole Ztl e il balzello sui […] L'articolo Como, caos tavolini e balzello di 3 euro per ogni consegna in Ztl: negozi in rivolta. “Rapinese cambi o sarà scontro” proviene da ComoZero .",
       "published_at": "2026-12-21T16:19:44+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale in provincia, la magia delle Feste",
-      "url": "https://www.ciaocomo.it/2026/12/21/natale-in-provincia-la-magia-delle-feste/350817",
-      "summary": "Piste del ghiaccio da tutte le parti, eventi collaterali sul territorio comasco. Leggete qui il dettaglio aggiornato The post Natale in provincia, la magia delle Feste appeared first on CiaoComo .",
-      "published_at": "2026-12-21T16:00:59+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La mini rivoluzione da 2 milioni del piazzale San Gottardo a Como: scelti i progettisti e c’è il cronoprogramma",
-      "url": "https://comozero.it/ambiente/la-mini-rivoluzione-da-2-milioni-del-piazzale-san-gottardo-a-como-scelti-i-progettisti-e-ce-il-cronoprogramma",
-      "summary": "Il Comune di Como accelera sulla riqualificazione del nodo ferroviario di Como San Giovanni da 2 milioni di euro: Palazzo Cernezzi ha affidato la progettazione alla società Bimetrica s.r.l. di Erba. L’intervento rientra nel bando regionale “Iniziativa Multimodale Urbano” e punta a sciogliere i nodi strutturali che oggi penalizzano l’intermodalità tra treni, autobus, bici e […] L'articolo La mini rivoluzione da 2 milioni del piazzale San Gottardo a Como: scelti i progettisti e c’è il cronoprogramma proviene da ComoZero .",
-      "published_at": "2026-12-21T15:57:10+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Protezione civile, oltre 562mila euro al Comasco per nuovi mezzi e attrezzature",
-      "url": "https://www.ciaocomo.it/2026/12/21/protezione-civile-oltre-562mila-euro-al-comasco-per-nuovi-mezzi-e-attrezzature/350897",
-      "summary": "Finanziate le domande di otto Comuni e della Comunità Montana Valli del Lario e del Ceresio per il potenziamento delle strutture operative The post Protezione civile, oltre 562mila euro al Comasco per nuovi mezzi e attrezzature appeared first on CiaoComo .",
-      "published_at": "2026-12-21T15:13:53+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Sicurezza sui treni lombardi, accordo da 21 milioni: più controlli anche nel Comasco",
-      "url": "https://www.ciaocomo.it/2026/12/21/sicurezza-sui-treni-lombardi-accordo-da-21-milioni-piu-controlli-anche-nel-comasco/350885",
-      "summary": "Entro la primavera arriveranno circa 100 nuovi operatori di FS Security, che si aggiungeranno ai 140 già in servizio in Lombardia. Vigilanza sui convogli Trenord 24 ore su 24 The post Sicurezza sui treni lombardi, accordo da 21 milioni: più controlli anche nel Comasco appeared first on CiaoComo .",
-      "published_at": "2026-12-21T14:19:26+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Grandate, Europa Verde torna sul caso dei pini abbattuti alla rotonda dell’Iper",
-      "url": "https://www.ciaocomo.it/2026/12/21/grandate-europa-verde-torna-sul-caso-dei-pini-abbattuti-alla-rotonda-delliper/350882",
-      "summary": "Alleanza Verdi e Sinistra Como chiede la pubblicazione del progetto esecutivo e chiarimenti sulle conseguenze dei lavori per le alberature superstiti The post Grandate, Europa Verde torna sul caso dei pini abbattuti alla rotonda dell’Iper appeared first on CiaoComo .",
-      "published_at": "2026-12-21T13:56:17+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Spaccio col botto sul Lago di Como, il pusher con 37 chili di fuochi e candelotti illegali oltre a 750 grammi di droghe varie (video)",
-      "url": "https://comozero.it/cronaca/spaccio-col-botto-sul-lago-di-como-il-pusher-con-37-chili-di-fuochi-e-candelotti-illegali-oltre-a-750-grammi-di-droghe-varie-video",
-      "summary": "118 ‘manufatti esplodenti’ e 299 candelotti custoditi in un ripostiglio nell’abitazione della compagna. Gli artificieri hanno accertato la particolare pericolosità del materiale. Circa 37 chilogrammi di materiale esplodente artigianale nascosti in un ripostiglio, insieme a droga e migliaia di euro in contanti. È quanto hanno trovato gli agenti della Polizia di Stato durante una perquisizione […] L'articolo Spaccio col botto sul Lago di Como, il pusher con 37 chili di fuochi e candelotti illegali oltre a 750 grammi di droghe varie (video) proviene da ComoZero .",
-      "published_at": "2026-12-21T13:15:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, quarto avviso della Polizia locale ai residenti della Ztl: permessi di accesso in scadenza il 31 dicembre, cosa fare (e si pagano 19 euro l’anno)",
-      "url": "https://comozero.it/attualita/como-quarto-avviso-della-polizia-locale-ai-residenti-della-ztl-permessi-di-accesso-in-scadenza-il-31-dicembre-cosa-fare-e-si-pagano-19-euro-lanno",
-      "summary": "Non si può assolutamente accusare il Comune e la Polizia Locale di non aver sollecitato i residenti. Dal municipio in queste ore è arrivato il quarto avviso da inizio dicembre che ricorda le novità introdotte dall’ordinanza dello scorso 25 agosto circa i permessi di transito in Ztl. Ecco la missiva che riguarda i residenti con […] L'articolo Como, quarto avviso della Polizia locale ai residenti della Ztl: permessi di accesso in scadenza il 31 dicembre, cosa fare (e si pagano 19 euro l’anno) proviene da ComoZero .",
-      "published_at": "2026-12-21T12:34:50+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Aziende comasche, un’occasione per aprirsi all’Europa: il Jean Monnet cerca partner per Erasmus+",
-      "url": "https://comozero.it/attualita/aziende-comasche-unoccasione-per-aprirsi-alleuropa-il-jean-monnet-cerca-partner-per-erasmus",
-      "summary": "Dal Comasco all’Europa, 24 studenti pronti a partire. E ora il Jean Monnet cerca aziende disposte a ospitare giovani stranieri Un finanziamento europeo di oltre 72mila euro, 24 studenti pronti a vivere un’esperienza professionale all’estero e una rete di aziende del territorio da ampliare. La scuola incontra il mondo del lavoro e guarda oltre i […] L'articolo Aziende comasche, un’occasione per aprirsi all’Europa: il Jean Monnet cerca partner per Erasmus+ proviene da ComoZero .",
-      "published_at": "2026-12-21T11:46:19+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
