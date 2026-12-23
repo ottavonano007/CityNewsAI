@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:17:47.747939+00:00",
+  "generated_at": "2026-12-23T00:27:57.579958+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "Il colosso da 14 miliardi di dollari dice addio a Como: paura per 63 lavoratori, c’è chi vuole salvarli",
+      "url": "https://comozero.it/attualita/il-colosso-da-14-miliardi-di-dollari-dice-addio-a-como-paura-per-63-lavoratori-ce-chi-vuole-salvarli",
+      "summary": "La chiusura degli stabilimenti italiani lascia senza lavoro anche tecnici e ingegneri specializzati nello sviluppo di sistemi di ricarica per auto elettriche e ibride. Avviato un percorso con Centro per l’Impiego, sindacati ed enti accreditati per favorire il ricollocamento. Sono 63 i lavoratori di BorgWarner (bilancio 2025 con ricavi netti pari a 14.316 milioni di […] L'articolo Il colosso da 14 miliardi di dollari dice addio a Como: paura per 63 lavoratori, c’è chi vuole salvarli proviene da ComoZero .",
+      "published_at": "2026-12-22T22:05:23+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Turismo in Lombardia superstar: nel 2026 a Como boom da 5 milioni. E per San Silvestro laghi occupati al 70%",
+      "url": "https://comozero.it/attualita/turismo-in-lombardia-superstar-nel-2026-a-como-boom-da-5-milioni-e-per-san-silvestro-laghi-occupati-al-70",
+      "summary": "Il turismo lombardo ha già superato il record del 2025. A novembre, sono state registrbeare 57.108.052 presenze, oltrepassando i 56,7 milioni di pernottamenti registrati nell’intero anno precedente. Le ultime stime indicano una chiusura del 2026 a quota 61,7 milioni, con una crescita dell’8,8 per cento. A trainare il settore è soprattutto la domanda internazionale. Nei […] L'articolo Turismo in Lombardia superstar: nel 2026 a Como boom da 5 milioni. E per San Silvestro laghi occupati al 70% proviene da ComoZero .",
+      "published_at": "2026-12-22T21:09:00+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La musica di Natale per chi non ha casa: concerto e raccolta fondi a Como nella basilica cuore del centro storico",
+      "url": "https://comozero.it/solidarieta-e-sociale/como-concerto-natale-san-fedele-piano-freddo-2026",
+      "summary": "[Copertina: archivio] Domani, mercoledì 23 dicembre, alle 16 l’Orchestra da Camera di Como Franz Terraneo si esibisce nella basilica. Ingresso libero: le offerte saranno destinate al dormitorio invernale di via Borgovico e alla campagna «Piano Freddo: C’è posto» La musica di Mozart, le pastorali di Torelli e Manfredini e, soprattutto, un’occasione concreta per aiutare chi […] L'articolo La musica di Natale per chi non ha casa: concerto e raccolta fondi a Como nella basilica cuore del centro storico proviene da ComoZero .",
+      "published_at": "2026-12-22T21:00:20+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Aggressioni, molestie e discriminazioni sul lavoro: Como fa squadra per la prevenzione",
       "url": "https://comozero.it/attualita/aggressioni-molestie-e-discriminazioni-sul-lavoro-como-fa-squadra-per-la-prevenzione",
@@ -262,62 +304,6 @@
       "url": "https://comozero.it/attualita/a-como-sanzioni-per-chi-ha-contestato-mussolini-in-biblioteca-levata-di-scudi-lantifascismo-non-e-unopinione-ma-un-valore-della-repubblica",
       "summary": "Come noto, alcuni manifestanti che hanno protestato contro la presentazione in biblioteca a Como del libro del pronipote di Mussolini sono stati denunciati. In queste ore intervengono Anpi, Arci, Auser, Avs (Sinistra italiana ed Europa verde), Cgil, Federconsumatori, M5s, Pd a Sunia con una Nota. La pubblichiamo integralmente: Solidarietà a chi rischia pesanti sanzioni per […] L'articolo A Como sanzioni per chi ha contestato Mussolini in Biblioteca, levata di scudi: “L’antifascismo non è un’opinione ma un valore della Repubblica” proviene da ComoZero .",
       "published_at": "2026-12-22T12:01:11+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Elezioni 2027, Don Giusto affonda: “Como istituzionalmente abbruttita, caduta in basso come mai nella storia”",
-      "url": "https://comozero.it/politica/elezioni-2027-don-giusto-affonda-como-istituzionalmente-abbruttita-caduta-in-basso-come-mai-nella-storia",
-      "summary": "Che le riflessioni di don Giusto della Valle, parroco di Rebbio e Camerlata, siano spesso destinate a far discutere non è certo cosa che si scopre oggi. L’editoriale di Natale, sul periodico della parrocchia ‘Il Focolare’, non smentisce la tradizione, anzi. Il testo si apre con la storia ‘Gesù Bambina’, la piccola Asenat di 5 […] L'articolo Elezioni 2027, Don Giusto affonda: “Como istituzionalmente abbruttita, caduta in basso come mai nella storia” proviene da ComoZero .",
-      "published_at": "2026-12-22T11:55:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Soldi alla formazione, scoppia il caso Lombardia. A Como fermissima posizione di Padre Marangon: “A rischio migliaia di giovani”",
-      "url": "https://comozero.it/attualita/soldi-alla-formazione-scoppia-il-caso-lombardia-a-como-fermissima-posizione-di-padre-marangon-a-rischio-migliaia-di-giovani",
-      "summary": "Il Cfp di Albate rilancia la preoccupazione di Aef Lombardia sul riparto delle risorse per il sistema duale. Padre Lorenzo Marangon: «Non si penalizzino le realtà che da anni garantiscono formazione e accompagnamento al lavoro» Revisione dei criteri di ripartizione delle risorse statali per la formazione professionale regionale, la preoccupazione riguarda anche il territorio comasco. […] L'articolo Soldi alla formazione, scoppia il caso Lombardia. A Como fermissima posizione di Padre Marangon: “A rischio migliaia di giovani” proviene da ComoZero .",
-      "published_at": "2026-12-22T11:34:02+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, arrivano le feste: prendete nota, ecco come cambia la raccolta rifiuti in città",
-      "url": "https://comozero.it/attualita/como-arrivano-le-feste-prendete-nota-ecco-come-cambia-la-raccolta-rifiuti-in-citta",
-      "summary": "Durante le festività natalizie i servizi di igiene urbana gestiti da Aprica a Como seguiranno un calendario con alcune variazioni. Le modifiche riguarderanno la raccolta dei rifiuti, gli orari di apertura del Centro di Raccolta e dell’Ecosportello. La prima variazione riguarda venerdì 25 dicembre, giorno di Natale. La raccolta dei rifiuti sarà regolarmente effettuata, mentre […] L'articolo Como, arrivano le feste: prendete nota, ecco come cambia la raccolta rifiuti in città proviene da ComoZero .",
-      "published_at": "2026-12-22T11:26:05+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale, il grazie del vescovo Cantoni agli agenti di Como: “Vicinanza per il vostro impegno”",
-      "url": "https://comozero.it/attualita/natale-il-grazie-del-vescovo-cantoni-agli-agenti-di-como-vicinanza-per-il-vostro-impegno",
-      "summary": "Il vescovo di Como, cardinale Oscar Cantoni, ha fatto visita questa mattina alla Questura per rivolgere gli auguri di Natale al personale della Polizia di Stato. Ad accoglierlo nella sala “Sabrina Pagliarani” c’erano il questore, i funzionari e una rappresentanza degli agenti in servizio nei diversi uffici e nelle Specialità. Nel corso dell’incontro, il porporato […] L'articolo Natale, il grazie del vescovo Cantoni agli agenti di Como: “Vicinanza per il vostro impegno” proviene da ComoZero .",
-      "published_at": "2026-12-22T10:00:44+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
