@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:27:57.579958+00:00",
+  "generated_at": "2026-12-23T07:13:25.704722+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Cabiate, incendio in un’abitazione: due morti e tre feriti",
+      "url": "https://www.ciaocomo.it/2026/12/23/cabiate-incendio-in-unabitazione-due-morti-e-tre-feriti/350996",
+      "summary": "Vigili del Fuoco di Como e Monza e Brianza impegnati dall’alba in via Giacomo Matteotti. In corso gli accertamenti sulle cause del rogo The post Cabiate, incendio in un’abitazione: due morti e tre feriti appeared first on CiaoComo .",
+      "published_at": "2026-12-23T07:00:39+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Tragedia in provincia di Como: la casa va a fuoco, due morti e tre feriti",
+      "url": "https://comozero.it/attualita/tragedia-in-provincia-di-como-la-casa-va-a-fuoco-due-morti-e-tre-feriti",
+      "summary": "Un violento incendio è divampato all’alba di oggi, mercoledì 23 dicembre, in un’abitazione di Cabiate, in provincia di Como, trasformando il risveglio del paese in una tragedia. Il bilancio è drammatico: due donne di 80 anni sono morte e altre tre sono rimaste ferite: un giovane di 27 anni, una donna di 57 e una […] L'articolo Tragedia in provincia di Como: la casa va a fuoco, due morti e tre feriti proviene da ComoZero .",
+      "published_at": "2026-12-23T06:30:19+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Il colosso da 14 miliardi di dollari dice addio a Como: paura per 63 lavoratori, c’è chi vuole salvarli",
       "url": "https://comozero.it/attualita/il-colosso-da-14-miliardi-di-dollari-dice-addio-a-como-paura-per-63-lavoratori-ce-chi-vuole-salvarli",
@@ -290,20 +318,6 @@
       "url": "https://comozero.it/attualita/a-como-la-scuola-da-abbattere-per-un-autosilo-il-discorso-di-natale-ai-bimbi-siete-qui-per-crescere-non-per-combattere-vi-rassicuro-il-ricorso-e-ben-impostato",
       "summary": "Auguri di Natale particolari alla scuola Corridoni. Ieri nella chiesa di Santa Brigida, alla presenza di 600 persone, si è svolto il concerto di Natale delle scuole Corridoni e Foscolo. Per l’occasione sono arrivate le lettere del Ministro Locatelli e dal Sottosegretario Frassinetti. E nel discorso del Presidente del Consiglio d’Istituto Simone Molteni si sono […] L'articolo A Como la scuola da abbattere per un autosilo, il discorso di Natale ai bimbi: “Siete qui per crescere, non per combattere. Vi rassicuro, il ricorso è ben impostato” proviene da ComoZero .",
       "published_at": "2026-12-22T12:16:04+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A Como sanzioni per chi ha contestato Mussolini in Biblioteca, levata di scudi: “L’antifascismo non è un’opinione ma un valore della Repubblica”",
-      "url": "https://comozero.it/attualita/a-como-sanzioni-per-chi-ha-contestato-mussolini-in-biblioteca-levata-di-scudi-lantifascismo-non-e-unopinione-ma-un-valore-della-repubblica",
-      "summary": "Come noto, alcuni manifestanti che hanno protestato contro la presentazione in biblioteca a Como del libro del pronipote di Mussolini sono stati denunciati. In queste ore intervengono Anpi, Arci, Auser, Avs (Sinistra italiana ed Europa verde), Cgil, Federconsumatori, M5s, Pd a Sunia con una Nota. La pubblichiamo integralmente: Solidarietà a chi rischia pesanti sanzioni per […] L'articolo A Como sanzioni per chi ha contestato Mussolini in Biblioteca, levata di scudi: “L’antifascismo non è un’opinione ma un valore della Repubblica” proviene da ComoZero .",
-      "published_at": "2026-12-22T12:01:11+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
