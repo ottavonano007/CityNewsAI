@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:49:36.623871+00:00",
+  "generated_at": "2026-12-24T16:28:39.919035+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 14,
-      "inserted": 14,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -28,12 +28,172 @@
   ],
   "articles": [
     {
+      "title": "Applausi per Bignamini e l’Orchestra Votto al concerto del Nicolini",
+      "url": "https://www.piacenzasera.it/2026/12/applausi-per-bignamini-e-lorchestra-votto-al-concerto-del-nicolini/676426",
+      "summary": "Protagonista della serata è stata l’Orchestra Sinfonica “Antonino Votto” del Conservatorio di Piacenza The post Applausi per Bignamini e l’Orchestra Votto al concerto del Nicolini appeared first on piacenzasera.it .",
+      "published_at": "2026-12-24T15:02:33+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Provincia di Como, un’auto e un furgone coinvolti in un incidente",
+      "url": "https://comozero.it/attualita/provincia-di-como-unauto-e-un-furgone-coinvolti-in-un-incidente",
+      "summary": "Intervento di soccorso tecnico urgente nel primo pomeriggio di oggi, intorno alle 14, ad Andrate, frazione di Fino Mornasco. Un’auto e un furgone sono rimasti coinvolti in un incidente stradale lungo via Valle Mulini, la cui dinamica è ora al vaglio delle forze dell’ordine. Sul posto è intervenuta tempestivamente una squadra dei Vigili del Fuoco […] L'articolo Provincia di Como, un’auto e un furgone coinvolti in un incidente proviene da ComoZero .",
+      "published_at": "2026-12-24T15:00:02+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, il “giustiziere delle strisce blu” torna a colpire ed è subito Natale",
+      "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-torna-a-colpire-ed-e-subito-natale",
+      "summary": "Torna a colpire il “giustiziere delle strisce blu”. La sequenza era iniziata con una citazione latina, per poi proseguire a distanza di pochi giorni con una rilettura di Paint It Black dei Rolling Stones abbinata alla Linea di Osvaldo Cavandoli, fino al simbolico passaggio di consegne affidato a tempera bianca e pennello per la futura […] L'articolo Como, il “giustiziere delle strisce blu” torna a colpire ed è subito Natale proviene da ComoZero .",
+      "published_at": "2026-12-24T13:30:00+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "lt"
+      ],
+      "territory_codes": [
+        "CO",
+        "LT"
+      ]
+    },
+    {
+      "title": "Como e lo sgombero nell’ex stamperia. Cosenza: “Una città si misura anche da come tratta chi non ha nulla”",
+      "url": "https://comozero.it/attualita/como-e-lo-sgombero-nellex-stamperia-cosenza-una-citta-si-misura-anche-da-come-tratta-chi-non-ha-nulla",
+      "summary": "Giusto ieri davamo la notizia dell‘occupazione abusiva dell’ex stamperia Napoleona con la denuncia di otto persone ddopo che era stata accertata la presenza, al secondo piano dell’edificio, di un’area adibita a dormitorio. Un’emergenza, quella dei senza tetto, che si fa sentire da tempo e specie nei mesi freddi. Sul tema è intervenuto Beppe Cosenza, candidato […] L'articolo Como e lo sgombero nell’ex stamperia. Cosenza: “Una città si misura anche da come tratta chi non ha nulla” proviene da ComoZero .",
+      "published_at": "2026-12-24T10:12:33+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "ATS Insubria e Rotary, accordo per promuovere la salute e la prevenzione nelle province di Como e Varese",
+      "url": "https://www.ciaocomo.it/2026/12/24/ats-insubria-e-rotary-accordo-per-promuovere-la-salute-e-la-prevenzione-nelle-province-di-como-e-varese/351091",
+      "summary": "Particolare attenzione sarà dedicata ai giovani, al benessere dei lavoratori e alla diffusione di iniziative per la prevenzione dei problemi della vista, dell’udito e del diabete The post ATS Insubria e Rotary, accordo per promuovere la salute e la prevenzione nelle province di Como e Varese appeared first on CiaoComo .",
+      "published_at": "2026-12-24T10:00:26+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "VA"
+      ]
+    },
+    {
+      "title": "Tavernerio, oltre mille persone in discoteca per una capienza di 245: licenza sospesa per 15 giorni ai gestori del locale",
+      "url": "https://www.ciaocomo.it/2026/12/24/tavernerio-oltre-mille-persone-in-discoteca-con-una-capienza-di-245-licenza-sospesa-per-15-giorni/351094",
+      "summary": "Il provvedimento del questore di Como Ferri dopo un controllo congiunto della Polizia di Stato e della Guardia di Finanza. Riscontrate criticità anche nell’area destinata al parcheggio. The post Tavernerio, oltre mille persone in discoteca per una capienza di 245: licenza sospesa per 15 giorni ai gestori del locale appeared first on CiaoComo .",
+      "published_at": "2026-12-24T09:52:15+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale e Capodanno, il Comune di Piacenza vieta i “botti” “Prima la sicurezza”",
+      "url": "https://www.piacenzasera.it/2026/12/natale-e-capodanno-il-comune-di-piacenza-vieta-i-botti-prima-la-sicurezza/676413",
+      "summary": "Le violazioni comportano sanzioni amministrative da 25 a 500 euro: a vigilare sull’osservanza del divieto sarà la Polizia locale The post Natale e Capodanno, il Comune di Piacenza vieta i “botti” “Prima la sicurezza” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-24T09:39:57+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Rinasce il Touring sul Balcone d’Italia: cercasi gestore per l’albergo sospeso tra tre laghi e le Alpi",
+      "url": "https://comozero.it/attualita/bozze-rinasce-il-touring-sul-balcone-ditalia-cercasi-gestore-per-lalbergo-sospeso-tra-tre-laghi-e-le-alpi",
+      "summary": "Svegliarsi a 1.320 metri di quota, con lo sguardo che si perde tra le acque blu del Lago e le vette alpine. Nelle giornate più terse, l’orizzonte si apre ancora di più, regalando uno dei panorami più straordinari d’Europa: il Lago di Como e il Lago Maggiore in un solo colpo d’occhio. È questa la […] L'articolo Rinasce il Touring sul Balcone d’Italia: cercasi gestore per l’albergo sospeso tra tre laghi e le Alpi proviene da ComoZero .",
+      "published_at": "2026-12-24T09:33:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Navigazione Laghi, 132 posti di lavoro per la stagione 2027: 61 sul lago di Como",
+      "url": "https://www.ciaocomo.it/2026/12/24/navigazione-laghi-132-posti-di-lavoro-per-la-stagione-2027-61-sul-lago-di-como/351083",
+      "summary": "Pubblicati sei bandi di concorso per l’assunzione di personale navigante e amministrativo a tempo determinato. Candidature entro il 5 gennaio The post Navigazione Laghi, 132 posti di lavoro per la stagione 2027: 61 sul lago di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-24T09:00:50+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Natale Con Chi Vuoi, due serate di musica dal vivo al Joshua Blues Club di Albate",
+      "url": "https://www.ciaocomo.it/2026/12/24/natale-con-chi-vuoi-due-serate-di-musica-dal-vivo-al-joshua-blues-club-di-albate/351006",
+      "summary": "La scena musicale comasca si dà appuntamento per la sedicesima edizione della manifestazione, con esibizioni acustiche ed elettriche su due palchi The post Natale Con Chi Vuoi, due serate di musica dal vivo al Joshua Blues Club di Albate appeared first on CiaoComo .",
+      "published_at": "2026-12-24T08:30:40+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "Como e la sfida natalizia del Palio del Baradello. Colombo: “FdI è in campagna elettorale. Però sarebbe meglio informarsi”",
       "url": "https://comozero.it/attualita/como-e-la-sfida-natalizia-del-palio-del-baradello-colombo-fdi-e-in-campagna-elettorale-pero-sarebbe-meglio-informarsi",
       "summary": "Sotto l’albero quest’anno è spuntata la polemica sul Palio del Baradello. Dopo l’attacco del vicepresidente dell’associazione Giuseppe Devotella che denuncia “promesse non mantenute da parte dell’Amministrazione”, e la parziale retromarcia fatta dai Cavalieri del Palio, la disfida medievale passa da Palazzo Cernezzi. E attraverso un durissimo video a firma Alessandro Rapinese e Enrico Colombo (assessore alla […] L'articolo Como e la sfida natalizia del Palio del Baradello. Colombo: “FdI è in campagna elettorale. Però sarebbe meglio informarsi” proviene da ComoZero .",
       "published_at": "2026-12-24T08:01:10+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Limido Comasco, 155mila euro per la scuola primaria “Alcide De Gasperi”: via libera della Camera",
+      "url": "https://www.ciaocomo.it/2026/12/24/limido-comasco-155mila-euro-per-la-scuola-primaria-alcide-de-gasperi-via-libera-della-camera/351081",
+      "summary": "L’Amministrazione comunale annuncia l’accoglimento della richiesta di finanziamento statale per un edificio scolastico che da anni presenta criticità manutentive The post Limido Comasco, 155mila euro per la scuola primaria “Alcide De Gasperi”: via libera della Camera appeared first on CiaoComo .",
+      "published_at": "2026-12-24T07:30:52+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
@@ -100,20 +260,6 @@
       ]
     },
     {
-      "title": "Piacenza, si ferma anche Putzolu: lesione muscolare, un mese di stop",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-si-ferma-anche-putzolu-lesione-muscolare-un-mese-di-stop/676379",
-      "summary": "Dopo il grave infortunio di Niccolò Mazzantini, altra tegola in casa Piacenza Calcio The post Piacenza, si ferma anche Putzolu: lesione muscolare, un mese di stop appeared first on piacenzasera.it .",
-      "published_at": "2026-12-23T18:28:51+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Nomine sanità in Lombardia: tutti i nomi dei dirigenti per Como e le altre province",
       "url": "https://comozero.it/sanita/nomine-sanita-in-lombardia-tutti-i-nomi-dei-dirigenti-per-como-e-le-altre-province",
       "summary": "Il presidente della Regione Lombardia, Attilio Fontana, di concerto con l’assessore al Welfare, Guido Bertolaso, ha definito, nel corso della seduta della Giunta regionale, le nomine dei direttori generali delle Agenzie di tutela della salute (Ats), delle Aziende sociosanitarie territoriali (Asst), degli Istituti di ricovero e cura a carattere scientifico (Irccs), dell’Agenzia regionale emergenza urgenza […] L'articolo Nomine sanità in Lombardia: tutti i nomi dei dirigenti per Como e le altre province proviene da ComoZero .",
@@ -125,20 +271,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Smog, restano in vigore le misure emergenziali a Piacenza: anche a Natale stop ai diesel Euro 5",
-      "url": "https://www.piacenzasera.it/2026/12/smog-restano-in-vigore-le-misure-emergenziali-a-piacenza-anche-a-natale-stop-ai-diesel-euro-5/676374",
-      "summary": "I provvedimenti, in vigore giovedì 24 e venerdì 25 dicembre, sono da ritenersi validi, salvo una riduzione delle emissioni nocive, anche sabato 26, domenica 27 e lunedì 28 dicembre The post Smog, restano in vigore le misure emergenziali a Piacenza: anche a Natale stop ai diesel Euro 5 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-23T17:47:42+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -156,9 +288,9 @@
       ]
     },
     {
-      "title": "Il presepe della Tremezzina alla Farnesina, l’incontro con Mattarella e Tajani",
+      "title": "Il bellissimo presepe della Tremezzina arriva fino alla Farnesina, l’incontro con Mattarella e Tajani",
       "url": "https://www.ciaocomo.it/2026/12/23/il-presepe-della-tremezzina-alla-farnesina-lincontro-con-mattarella-e-tajani/351060",
-      "summary": "I presepisti della Tremezzina protagonisti nei palazzi della politica di Roma The post Il presepe della Tremezzina alla Farnesina, l’incontro con Mattarella e Tajani appeared first on CiaoComo .",
+      "summary": "I presepisti della Tremezzina protagonisti nei palazzi della politica di Roma The post Il bellissimo presepe della Tremezzina arriva fino alla Farnesina, l’incontro con Mattarella e Tajani appeared first on CiaoComo .",
       "published_at": "2026-12-23T17:00:33+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -167,20 +299,6 @@
       ],
       "territory_codes": [
         "RM"
-      ]
-    },
-    {
-      "title": "Como, occupazione abusiva all’ex stamperia Napoleona: otto persone denunciate",
-      "url": "https://www.ciaocomo.it/2026/12/23/como-occupazione-abusiva-allex-stamperia-napoleona-otto-persone-denunciate/351050",
-      "summary": "Controlli della Polizia Locale anche nei pressi della Biblioteca comunale e del Santuario del Crocifisso: sequestrati due coltelli e una cesoia, emessi nove ordini di allontanamento The post Como, occupazione abusiva all’ex stamperia Napoleona: otto persone denunciate appeared first on CiaoComo .",
-      "published_at": "2026-12-23T16:56:54+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
@@ -198,124 +316,10 @@
       ]
     },
     {
-      "title": "La libreria che si snoda sul muro del soggiorno: trent’anni di Bookworm, tra Tel Aviv, Como e Milano",
-      "url": "https://www.ciaocomo.it/2026/12/23/la-libreria-che-si-snoda-sul-muro-del-soggiorno-trentanni-di-bookworm-tra-tel-aviv-como-e-milano/351047",
-      "summary": "Dal 1994 al 1999 Ron Arad scelse Como come sede del suo studio di progettazione e produzione, intrecciando la sua creatività visionaria con l’eccellenza manifatturiera italiana The post La libreria che si snoda sul muro del soggiorno: trent’anni di Bookworm, tra Tel Aviv, Como e Milano appeared first on CiaoComo .",
-      "published_at": "2026-12-23T16:40:59+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
-      ]
-    },
-    {
       "title": "Como, i Cavalieri del Palio del Baradello: “Basiti da Devotella, parla a titolo personale e ci dissociamo”",
       "url": "https://comozero.it/attualita/como-i-cavalieri-del-palio-del-baradello-basiti-da-devotella-parla-a-titolo-personale-e-ci-dissociamo",
       "summary": "Da un lato lo sfogo di Giuseppe Devotella di cui abbiamo dato conto questa mattina. Dall’altro, nel volgere di poche ore, una nota di segno opposto – e dai toni tutt’altro che teneri nei confronti di quello sfogo – da parte del Consiglio Direttivo dell’Associazione Cavalieri Palio del Baradello APS. Pubblichiamo il testo inviato alla […] L'articolo Como, i Cavalieri del Palio del Baradello: “Basiti da Devotella, parla a titolo personale e ci dissociamo” proviene da ComoZero .",
       "published_at": "2026-12-23T15:43:07+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "I medici per la continuità assistenziale in provincia di Como durante le feste di Natale: giorni, orari e numeri di telefono",
-      "url": "https://comozero.it/sanita/i-medici-per-la-continuita-assistenziale-in-provincia-di-como-durante-le-feste-di-natale-giorni-orari-e-numeri-di-telefono",
-      "summary": "In corrispondenza della festività del Natale la Continuità Assistenziale in provincia di Como sarà attiva dalle ore 19 del 23/12 alle ore 8 del 28/12. Per accedere al servizio, gratuito, si deve chiamare, negli stessi orari indicati, il numero 116 117. L’offerta è arricchita dall’Ambulatorio Pediatrico che sarà attivo il 24 dicembre nella sede di […] L'articolo I medici per la continuità assistenziale in provincia di Como durante le feste di Natale: giorni, orari e numeri di telefono proviene da ComoZero .",
-      "published_at": "2026-12-23T14:03:17+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, arrivano i nuovi giochi da mezzo milione di euro ai giardini a lago: scelta l’azienda",
-      "url": "https://comozero.it/attualita/como-arrivano-i-nuovi-giochi-da-mezzo-milione-di-euro-ai-giardini-a-lago-scelta-lazienda",
-      "summary": "Il Comune di Como, infatti, ha aggiudicato l’appalto in oggetto alla società milanese Giochisport Group Progress. Davvero maxi l’importo contrattuale per la posa delle attrezzature ludiche: 500mila euro oltre Iva del 22% per un quadro economico complessivo di 610mila euro. Quando iniziano i lavori e riapertura dei giardini a lago Nei documenti dell’aggiudicazione non viene […] L'articolo Como, arrivano i nuovi giochi da mezzo milione di euro ai giardini a lago: scelta l’azienda proviene da ComoZero .",
-      "published_at": "2026-12-23T13:08:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Nasce Alta Moda Italia, il presidente è l’imprenditore comasco Beppe Pisani: “Incarico prezioso e impegnativo”",
-      "url": "https://comozero.it/attualita/nasce-alta-moda-italia-e-il-presidente-limprenditore-comasco-beppe-pisani-incarico-prezioso-e-impegnativo",
-      "summary": "Nasce ufficialmente Associazione Alta Moda Italia (AMI), una nuova realtà culturale senza scopo di lucro fondata con l’obiettivo di salvaguardare, valorizzare e promuovere il patrimonio dell’Alta Moda italiana maschile e femminile, insieme all’artigianato tessile e manifatturiero d’autore. E al vertice c’è un comasco, l’imprenditore tessile Beppe Pisani, storico fondatore dell’azienda comasca Serikos. Al centro della […] L'articolo Nasce Alta Moda Italia, il presidente è l’imprenditore comasco Beppe Pisani: “Incarico prezioso e impegnativo” proviene da ComoZero .",
-      "published_at": "2026-12-23T11:41:49+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Lo sfogo di Devotella: “Il Comune celebra il Natale ma esclude il Palio del Baradello e la storia di Como”",
-      "url": "https://comozero.it/attualita/affondo-di-devotella-il-comune-celebra-il-natale-ma-esclude-il-palio-del-baradello-e-la-storia-di-como",
-      "summary": "“Il Comune di Como celebra il Natale ma dimentica la storia della città”. E in particolare il Palio del Baradello come denuncia con una dura nota il già vicepresidente Giuseppe Devotella (nella foto, in primo piano con il gonfalone). Di seguito, il testo del j’accuse rivolto verso l’amministrazione. Il Palio del Baradello escluso dalle manifestazioni […] L'articolo Lo sfogo di Devotella: “Il Comune celebra il Natale ma esclude il Palio del Baradello e la storia di Como” proviene da ComoZero .",
-      "published_at": "2026-12-23T09:15:21+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Quanto si spende a Como (piuttosto poco) e in Lombardia per pranzi e cene di Natale: i dati di Confesercenti",
-      "url": "https://comozero.it/attualita/quanto-si-spende-a-como-piuttosto-poco-e-in-lombardia-per-le-feste-di-natale-i-dati-di-confesercenti",
-      "summary": "Le feste sono ormai alle porte. Dalla cena della Vigilia al pranzo di Santo Stefano, passando per quello di Natale, gli italiani spenderanno complessivamente oltre 3 miliardi di euro, tra acquisti di prodotti alimentari e consumazioni al ristorante. Con un budget medio di 105,5 euro a persona, ma con differenze anche molto marcate da un […] L'articolo Quanto si spende a Como (piuttosto poco) e in Lombardia per pranzi e cene di Natale: i dati di Confesercenti proviene da ComoZero .",
-      "published_at": "2026-12-23T08:14:56+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Ordinanza notte di Capodanno a Como: vietati bicchieri e bottiglie di vetro negli spazi pubblici. Le regole per i locali",
-      "url": "https://comozero.it/attualita/ordinanza-notte-di-capodanno-a-como-vietati-bicchieri-e-bottiglie-di-vetro-negli-spazi-pubblici-le-regole-per-i-locali",
-      "summary": "Per la notte di San Silvestro il Comune di Como stringe le maglie sulla sicurezza: stop a qualsiasi contenitore in vetro in strada e nei luoghi pubblici, con regole precise anche per bar e locali. In vista dei festeggiamenti per l’arrivo del 2027 (qui il programma), il Comune di Como ha firmato un’ordinanza che – […] L'articolo Ordinanza notte di Capodanno a Como: vietati bicchieri e bottiglie di vetro negli spazi pubblici. Le regole per i locali proviene da ComoZero .",
-      "published_at": "2026-12-23T07:48:27+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Tragedia in provincia di Como: la casa va a fuoco, morte tre donne",
-      "url": "https://comozero.it/attualita/tragedia-in-provincia-di-como-la-casa-va-a-fuoco-due-morti-e-tre-feriti",
-      "summary": "Un violento incendio è divampato all’alba di oggi, mercoledì 23 dicembre, in un’abitazione di Cabiate, in provincia di Como, trasformando il risveglio del paese in una tragedia. Il bilancio è drammatico: sono morte subito Antonietta Corrias, 85 anni di Seregno e Pierina Marelli, 89enne di Concorezzo. È poi deceduta nel pomeriggio Antonietta Fratus, 80enne di Cesano […] L'articolo Tragedia in provincia di Como: la casa va a fuoco, morte tre donne proviene da ComoZero .",
-      "published_at": "2026-12-23T06:30:19+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
