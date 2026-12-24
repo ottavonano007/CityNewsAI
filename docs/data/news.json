@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T01:26:45.741326+00:00",
+  "generated_at": "2026-12-24T08:49:36.623871+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como e la sfida natalizia del Palio del Baradello. Colombo: “FdI è in campagna elettorale. Però sarebbe meglio informarsi”",
+      "url": "https://comozero.it/attualita/como-e-la-sfida-natalizia-del-palio-del-baradello-colombo-fdi-e-in-campagna-elettorale-pero-sarebbe-meglio-informarsi",
+      "summary": "Sotto l’albero quest’anno è spuntata la polemica sul Palio del Baradello. Dopo l’attacco del vicepresidente dell’associazione Giuseppe Devotella che denuncia “promesse non mantenute da parte dell’Amministrazione”, e la parziale retromarcia fatta dai Cavalieri del Palio, la disfida medievale passa da Palazzo Cernezzi. E attraverso un durissimo video a firma Alessandro Rapinese e Enrico Colombo (assessore alla […] L'articolo Como e la sfida natalizia del Palio del Baradello. Colombo: “FdI è in campagna elettorale. Però sarebbe meglio informarsi” proviene da ComoZero .",
+      "published_at": "2026-12-24T08:01:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Musica, arte, la tradizione dei presepi: cosa fare a Piacenza nel week end di Natale",
       "url": "https://www.piacenzasera.it/2026/12/musica-arte-la-tradizione-dei-presepi-cosa-fare-a-piacenza-nel-week-end-di-natale/676352",
@@ -139,20 +153,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Manifestazione per Gaza davanti a palazzo Mercanti “Il Governo intervenga con aiuti umanitari”",
-      "url": "https://www.piacenzasera.it/2026/12/manifestazione-per-gaza-davanti-a-palazzo-mercanti-il-governo-intervenga-con-aiuti-umanitari/676369",
-      "summary": "E' l'invito lanciato da Europe for Peace Piacenza a sostegno dell’appello di Raniero La Valle, Andrea Riccardi e Gustavo Zagrebelsky The post Manifestazione per Gaza davanti a palazzo Mercanti “Il Governo intervenga con aiuti umanitari” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-23T17:02:28+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -323,22 +323,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Michelini e l’analisi in 7 punti (da cittadino in attesa) sulla candidatura di Giuseppe Cosenza a sindaco di Como",
-      "url": "https://comozero.it/punti-di-vista/michelini-e-lanalisi-in-7-punti-da-cittadino-in-attesa-sulla-candidatura-di-giuseppe-cosenza-a-sindaco-di-como",
-      "summary": "Sulla recente presentazione ufficiale del candidato sindaco del centrosinistra per Como, Giuseppe Cosenza, ospitiamo una lunga riflessione del professor Luca Michelini, che – almeno sul punto del ‘popolo dell’Astra’ – propone una visione piuttosto differente di quella pubblicata da Emanuele Caso lo scorso 21 dicembre. Di seguito il testo integrale (per repliche, interventi e contributi […] L'articolo Michelini e l’analisi in 7 punti (da cittadino in attesa) sulla candidatura di Giuseppe Cosenza a sindaco di Como proviene da ComoZero .",
-      "published_at": "2026-12-23T06:17:06+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
