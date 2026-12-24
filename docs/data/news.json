@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T20:39:40.694777+00:00",
+  "generated_at": "2026-12-24T01:26:45.741326+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Musica, arte, la tradizione dei presepi: cosa fare a Piacenza nel week end di Natale",
+      "url": "https://www.piacenzasera.it/2026/12/musica-arte-la-tradizione-dei-presepi-cosa-fare-a-piacenza-nel-week-end-di-natale/676352",
+      "summary": "Tanti appuntamenti in città e provincia nel fine settimana con le festività di Natale e Santo Stefano The post Musica, arte, la tradizione dei presepi: cosa fare a Piacenza nel week end di Natale appeared first on piacenzasera.it .",
+      "published_at": "2026-12-23T23:00:46+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Incanto di Natale a Como, i bimbi portano gli auguri e il quartiere li abbraccia: c’è amore gentile e prezioso",
+      "url": "https://comozero.it/attualita/commovente-a-como-i-bimbi-portano-gli-auguri-e-il-quartiere-li-abbraccia-ce-amore-gentile-e-prezioso-a-natale",
+      "summary": "C’è qualcosa del Canto di Natale di Charles Dickens (il finale, ovviamente) in questa piccola storia che arriva da Ponte Chiasso. Niente fantasmi, ma bambini veri e bellissimi, biglietti d’auguri, sorrisi e qualche dolce regalato per ricambiare un pensiero gentile. Un gruppo di piccoli alunni della scuola dell’infanzia, accompagnati dalle maestre, ha percorso le vie […] L'articolo Incanto di Natale a Como, i bimbi portano gli auguri e il quartiere li abbraccia: c’è amore gentile e prezioso proviene da ComoZero .",
+      "published_at": "2026-12-23T22:55:25+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Centrosinistra, Alberici dopo Michelini: “La candidatura di Cosenza sintesi efficace, non somma di sigle”",
       "url": "https://comozero.it/punti-di-vista/centrosinistra-alberici-dopo-michelini-la-candidatura-di-cosenza-sintesi-efficace-non-somma-di-sigle",
@@ -100,9 +128,9 @@
       ]
     },
     {
-      "title": "Incendio di Cabiate, la Cgil chiede più controlli sulla sicurezza delle strutture per anziani",
+      "title": "Incendio di Cabiate, la Cgil chiede più controlli sulla sicurezza delle strutture per anziani: la sua nota di oggi",
       "url": "https://www.ciaocomo.it/2026/12/23/incendio-di-cabiate-la-cgil-chiede-piu-controlli-sulla-sicurezza-delle-strutture-per-anziani/351053",
-      "summary": "I sindacati denunciano la carenza di posti letto nel Comasco, l’aumento delle rette a carico delle famiglie e le criticità nelle condizioni di lavoro del personale The post Incendio di Cabiate, la Cgil chiede più controlli sulla sicurezza delle strutture per anziani appeared first on CiaoComo .",
+      "summary": "I sindacati denunciano la carenza di posti letto nel Comasco, l’aumento delle rette a carico delle famiglie e le criticità nelle condizioni di lavoro del personale The post Incendio di Cabiate, la Cgil chiede più controlli sulla sicurezza delle strutture per anziani: la sua nota di oggi appeared first on CiaoComo .",
       "published_at": "2026-12-23T17:03:38+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -200,34 +228,6 @@
       ]
     },
     {
-      "title": "Dialogo tra talento e IA, anche un imprenditore nel presepe: la statuina donata al Vescovo",
-      "url": "https://www.piacenzasera.it/2026/12/dialogo-tra-talento-e-ia-anche-un-imprenditore-nel-presepe-la-statuina-donata-al-vescovo/676314",
-      "summary": "Alla consegna erano presenti Roberto Gallizioli, direttore della Coldiretti di Piacenza, e, per Upa Federimpresa di Confartigianato, il vicepresidente Giancarlo Gerosa. The post Dialogo tra talento e IA, anche un imprenditore nel presepe: la statuina donata al Vescovo appeared first on piacenzasera.it .",
-      "published_at": "2026-12-23T14:57:29+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Dalla selva alla luce: durante le feste aperture straordinarie a XNL Piacenza",
-      "url": "https://www.piacenzasera.it/2026/12/dalla-selva-alla-luce-durante-le-feste-aperture-straordinarie-a-xnl-piacenza/676310",
-      "summary": "Viaggio tra Inferno, Purgatorio e Paradiso, accostandosi alle 45 importanti opere esposte e attraversando il suggestivo percorso multimediale The post Dalla selva alla luce: durante le feste aperture straordinarie a XNL Piacenza appeared first on piacenzasera.it .",
-      "published_at": "2026-12-23T14:49:00+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "I medici per la continuità assistenziale in provincia di Como durante le feste di Natale: giorni, orari e numeri di telefono",
       "url": "https://comozero.it/sanita/i-medici-per-la-continuita-assistenziale-in-provincia-di-como-durante-le-feste-di-natale-giorni-orari-e-numeri-di-telefono",
       "summary": "In corrispondenza della festività del Natale la Continuità Assistenziale in provincia di Como sarà attiva dalle ore 19 del 23/12 alle ore 8 del 28/12. Per accedere al servizio, gratuito, si deve chiamare, negli stessi orari indicati, il numero 116 117. L’offerta è arricchita dall’Ambulatorio Pediatrico che sarà attivo il 24 dicembre nella sede di […] L'articolo I medici per la continuità assistenziale in provincia di Como durante le feste di Natale: giorni, orari e numeri di telefono proviene da ComoZero .",
@@ -281,22 +281,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Natale, a Como 80 euro a persona per la tavola delle feste",
-      "url": "https://www.ciaocomo.it/2026/12/23/natale-a-como-80-euro-a-persona-per-la-tavola-delle-feste/351007",
-      "summary": "La provincia è quartultima in Lombardia per spesa alimentare, con un budget inferiore di oltre 30 euro rispetto a Milano The post Natale, a Como 80 euro a persona per la tavola delle feste appeared first on CiaoComo .",
-      "published_at": "2026-12-23T08:56:25+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
       ]
     },
     {
@@ -355,20 +339,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Il colosso da 14 miliardi di dollari dice addio a Como: paura per 63 lavoratori, c’è chi vuole salvarli",
-      "url": "https://comozero.it/attualita/il-colosso-da-14-miliardi-di-dollari-dice-addio-a-como-paura-per-63-lavoratori-ce-chi-vuole-salvarli",
-      "summary": "La chiusura degli stabilimenti italiani lascia senza lavoro anche tecnici e ingegneri specializzati nello sviluppo di sistemi di ricarica per auto elettriche e ibride. Avviato un percorso con Centro per l’Impiego, sindacati ed enti accreditati per favorire il ricollocamento. Sono 63 i lavoratori di BorgWarner (bilancio 2025 con ricavi netti pari a 14.316 milioni di […] L'articolo Il colosso da 14 miliardi di dollari dice addio a Como: paura per 63 lavoratori, c’è chi vuole salvarli proviene da ComoZero .",
-      "published_at": "2026-12-22T22:05:23+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
