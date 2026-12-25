@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T02:33:08.044309+00:00",
+  "generated_at": "2026-12-25T10:26:39.997247+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Vigilia di Natale con i mezzi dei vigili del fuoco in centro Como: incendio al tetto di una abitazione",
+      "url": "https://www.ciaocomo.it/2026/12/24/vigilia-di-natale-con-i-mezzi-dei-vigili-del-fuoco-in-centro-como-incendio-al-tetto-di-una-abitazione/351106",
+      "summary": "E' successo in serata mentre stavano per chiudere i negozi dello shopping. I vigili sul tetto per domare il rogo: probabile surriscaldamento della canna fumaria. The post Vigilia di Natale con i mezzi dei vigili del fuoco in centro Como: incendio al tetto di una abitazione appeared first on CiaoComo .",
+      "published_at": "2026-12-24T21:15:51+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como e lo sgombero dei senzatetto. Gaddi: “Invece che gettare via le loro cose forse il Comune doveva portare una fetta di panettone”",
       "url": "https://comozero.it/attualita/como-e-lo-sgombero-dei-senzatetto-gaddi-invece-che-gettare-via-le-loro-cose-forse-il-comune-doveva-portare-una-fetta-di-panettone",
@@ -85,6 +99,24 @@
       "territory_codes": [
         "CO",
         "LT"
+      ]
+    },
+    {
+      "title": "Gli sgomberi di via Napoleona ed in viale Varese, Cosenza:”Dove sono andate quelle persone ? Problema solo spostato”",
+      "url": "https://www.ciaocomo.it/2026/12/24/gli-sgomberi-di-via-napoleona-ed-in-viale-varesedove-sono-andate-quelle-persone-problema-solo-spostato/351109",
+      "summary": "Le parole del candidato del centrosinistra alle elezioni di Como 2027:\"Dopo tanti anni di amministrazione posso dire che il problema che non si governa torna sempre e molto più grande...\" The post Gli sgomberi di via Napoleona ed in viale Varese, Cosenza:”Dove sono andate quelle persone ? Problema solo spostato” appeared first on CiaoComo .",
+      "published_at": "2026-12-24T12:36:03+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "cs",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS",
+        "VA"
       ]
     },
     {
@@ -204,34 +236,6 @@
       ]
     },
     {
-      "title": "Limido Comasco, 155mila euro per la scuola primaria “Alcide De Gasperi”: via libera della Camera",
-      "url": "https://www.ciaocomo.it/2026/12/24/limido-comasco-155mila-euro-per-la-scuola-primaria-alcide-de-gasperi-via-libera-della-camera/351081",
-      "summary": "L’Amministrazione comunale annuncia l’accoglimento della richiesta di finanziamento statale per un edificio scolastico che da anni presenta criticità manutentive The post Limido Comasco, 155mila euro per la scuola primaria “Alcide De Gasperi”: via libera della Camera appeared first on CiaoComo .",
-      "published_at": "2026-12-24T07:30:52+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Musica, arte, la tradizione dei presepi: cosa fare a Piacenza nel week end di Natale",
-      "url": "https://www.piacenzasera.it/2026/12/musica-arte-la-tradizione-dei-presepi-cosa-fare-a-piacenza-nel-week-end-di-natale/676352",
-      "summary": "Tanti appuntamenti in città e provincia nel fine settimana con le festività di Natale e Santo Stefano The post Musica, arte, la tradizione dei presepi: cosa fare a Piacenza nel week end di Natale appeared first on piacenzasera.it .",
-      "published_at": "2026-12-23T23:00:46+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Incanto di Natale a Como, i bimbi portano gli auguri e il quartiere li abbraccia: c’è amore gentile e prezioso",
       "url": "https://comozero.it/attualita/commovente-a-como-i-bimbi-portano-gli-auguri-e-il-quartiere-li-abbraccia-ce-amore-gentile-e-prezioso-a-natale",
       "summary": "C’è qualcosa del Canto di Natale di Charles Dickens (il finale, ovviamente) in questa piccola storia che arriva da Ponte Chiasso. Niente fantasmi, ma bambini veri e bellissimi, biglietti d’auguri, sorrisi e qualche dolce regalato per ricambiare un pensiero gentile. Un gruppo di piccoli alunni della scuola dell’infanzia, accompagnati dalle maestre, ha percorso le vie […] L'articolo Incanto di Natale a Como, i bimbi portano gli auguri e il quartiere li abbraccia: c’è amore gentile e prezioso proviene da ComoZero .",
@@ -287,34 +291,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Incendio di Cabiate, la Cgil chiede più controlli sulla sicurezza delle strutture per anziani: la sua nota di oggi",
-      "url": "https://www.ciaocomo.it/2026/12/23/incendio-di-cabiate-la-cgil-chiede-piu-controlli-sulla-sicurezza-delle-strutture-per-anziani/351053",
-      "summary": "I sindacati denunciano la carenza di posti letto nel Comasco, l’aumento delle rette a carico delle famiglie e le criticità nelle condizioni di lavoro del personale The post Incendio di Cabiate, la Cgil chiede più controlli sulla sicurezza delle strutture per anziani: la sua nota di oggi appeared first on CiaoComo .",
-      "published_at": "2026-12-23T17:03:38+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il bellissimo presepe della Tremezzina arriva fino alla Farnesina, l’incontro con Mattarella e Tajani",
-      "url": "https://www.ciaocomo.it/2026/12/23/il-presepe-della-tremezzina-alla-farnesina-lincontro-con-mattarella-e-tajani/351060",
-      "summary": "I presepisti della Tremezzina protagonisti nei palazzi della politica di Roma The post Il bellissimo presepe della Tremezzina arriva fino alla Farnesina, l’incontro con Mattarella e Tajani appeared first on CiaoComo .",
-      "published_at": "2026-12-23T17:00:33+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "rm"
-      ],
-      "territory_codes": [
-        "RM"
       ]
     },
     {
