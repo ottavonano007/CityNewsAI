@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:26:39.997247+00:00",
+  "generated_at": "2026-12-25T17:42:58.247878+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -28,9 +28,39 @@
   ],
   "articles": [
     {
-      "title": "Vigilia di Natale con i mezzi dei vigili del fuoco in centro Como: incendio al tetto di una abitazione",
+      "title": "Un Natale da non credere: in alto lago punte massime di 21 gradi, il “favonio” ha portato quasi la primavera",
+      "url": "https://www.ciaocomo.it/2026/12/25/un-natale-da-non-credere-in-alto-lago-punte-massime-di-21-gradi-il-favonio-ha-portato-quasi-la-primavera/351115",
+      "summary": "Arriva la conferma dagli esperti di Meteorologia Comasca: un meteo decisamente anomalo in queste ore. Cielo azzurro, sembra quasi un'altra stagione... The post Un Natale da non credere: in alto lago punte massime di 21 gradi, il “favonio” ha portato quasi la primavera appeared first on CiaoComo .",
+      "published_at": "2026-12-25T14:03:08+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Capodanno al Teatro Sociale di Como con “Lo Schiaccianoci” e la cena di gala sul palcoscenico",
+      "url": "https://www.ciaocomo.it/2026/12/25/capodanno-al-teatro-sociale-di-como-con-lo-schiaccianoci-e-la-cena-di-gala-sul-palcoscenico/351028",
+      "summary": "Il Balletto di Siena interpreterà il capolavoro di Čajkovskij nel riallestimento coreografico firmato da Marco Batti, per l’ultimo appuntamento teatrale dell’anno The post Capodanno al Teatro Sociale di Como con “Lo Schiaccianoci” e la cena di gala sul palcoscenico appeared first on CiaoComo .",
+      "published_at": "2026-12-25T12:00:42+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como",
+        "si"
+      ],
+      "territory_codes": [
+        "CO",
+        "SI"
+      ]
+    },
+    {
+      "title": "Vigilia di Natale con i vigili del fuoco in centro Como: incendio al tetto di una abitazione, 22 persone sfollate",
       "url": "https://www.ciaocomo.it/2026/12/24/vigilia-di-natale-con-i-mezzi-dei-vigili-del-fuoco-in-centro-como-incendio-al-tetto-di-una-abitazione/351106",
-      "summary": "E' successo in serata mentre stavano per chiudere i negozi dello shopping. I vigili sul tetto per domare il rogo: probabile surriscaldamento della canna fumaria. The post Vigilia di Natale con i mezzi dei vigili del fuoco in centro Como: incendio al tetto di una abitazione appeared first on CiaoComo .",
+      "summary": "E' successo in serata mentre stavano per chiudere i negozi dello shopping. I vigili sul tetto per domare il rogo: probabile surriscaldamento della canna fumaria. The post Vigilia di Natale con i vigili del fuoco in centro Como: incendio al tetto di una abitazione, 22 persone sfollate appeared first on CiaoComo .",
       "published_at": "2026-12-24T21:15:51+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -55,6 +85,20 @@
       "territory_codes": [
         "CO",
         "CS"
+      ]
+    },
+    {
+      "title": "Prove generali del concerto di Andrea Bocelli sul lago a prezzo agevolato per i residenti di Como il 18 giugno",
+      "url": "https://www.ciaocomo.it/2026/12/24/prove-generali-del-concerto-di-andrea-bocelli-sul-lago-a-prezzo-agevolato-per-i-residenti-di-como-il-18-giugno/351117",
+      "summary": "Lo rende noto l'amministrazione comunale d'intesa con gli organizzatori: serata a tariffe agevolate per chi abita a Como, gratuito per i ragazzi Under 25 e gli allievi del Conservatorio e del Liceo musicale. The post Prove generali del concerto di Andrea Bocelli sul lago a prezzo agevolato per i residenti di Como il 18 giugno appeared first on CiaoComo .",
+      "published_at": "2026-12-24T15:54:11+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -136,36 +180,6 @@
       ]
     },
     {
-      "title": "ATS Insubria e Rotary, accordo per promuovere la salute e la prevenzione nelle province di Como e Varese",
-      "url": "https://www.ciaocomo.it/2026/12/24/ats-insubria-e-rotary-accordo-per-promuovere-la-salute-e-la-prevenzione-nelle-province-di-como-e-varese/351091",
-      "summary": "Particolare attenzione sarà dedicata ai giovani, al benessere dei lavoratori e alla diffusione di iniziative per la prevenzione dei problemi della vista, dell’udito e del diabete The post ATS Insubria e Rotary, accordo per promuovere la salute e la prevenzione nelle province di Como e Varese appeared first on CiaoComo .",
-      "published_at": "2026-12-24T10:00:26+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Tavernerio, oltre mille persone in discoteca per una capienza di 245: licenza sospesa per 15 giorni ai gestori del locale",
-      "url": "https://www.ciaocomo.it/2026/12/24/tavernerio-oltre-mille-persone-in-discoteca-con-una-capienza-di-245-licenza-sospesa-per-15-giorni/351094",
-      "summary": "Il provvedimento del questore di Como Ferri dopo un controllo congiunto della Polizia di Stato e della Guardia di Finanza. Riscontrate criticità anche nell’area destinata al parcheggio. The post Tavernerio, oltre mille persone in discoteca per una capienza di 245: licenza sospesa per 15 giorni ai gestori del locale appeared first on CiaoComo .",
-      "published_at": "2026-12-24T09:52:15+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Natale e Capodanno, il Comune di Piacenza vieta i “botti” “Prima la sicurezza”",
       "url": "https://www.piacenzasera.it/2026/12/natale-e-capodanno-il-comune-di-piacenza-vieta-i-botti-prima-la-sicurezza/676413",
       "summary": "Le violazioni comportano sanzioni amministrative da 25 a 500 euro: a vigilare sull’osservanza del divieto sarà la Polizia locale The post Natale e Capodanno, il Comune di Piacenza vieta i “botti” “Prima la sicurezza” appeared first on piacenzasera.it .",
@@ -186,34 +200,6 @@
       "published_at": "2026-12-24T09:33:15+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Navigazione Laghi, 132 posti di lavoro per la stagione 2027: 61 sul lago di Como",
-      "url": "https://www.ciaocomo.it/2026/12/24/navigazione-laghi-132-posti-di-lavoro-per-la-stagione-2027-61-sul-lago-di-como/351083",
-      "summary": "Pubblicati sei bandi di concorso per l’assunzione di personale navigante e amministrativo a tempo determinato. Candidature entro il 5 gennaio The post Navigazione Laghi, 132 posti di lavoro per la stagione 2027: 61 sul lago di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-24T09:00:50+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Natale Con Chi Vuoi, due serate di musica dal vivo al Joshua Blues Club di Albate",
-      "url": "https://www.ciaocomo.it/2026/12/24/natale-con-chi-vuoi-due-serate-di-musica-dal-vivo-al-joshua-blues-club-di-albate/351006",
-      "summary": "La scena musicale comasca si dà appuntamento per la sedicesima edizione della manifestazione, con esibizioni acustiche ed elettriche su due palchi The post Natale Con Chi Vuoi, due serate di musica dal vivo al Joshua Blues Club di Albate appeared first on CiaoComo .",
-      "published_at": "2026-12-24T08:30:40+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
       "territory_ids": [
         "como"
       ],
