@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T17:42:58.247878+00:00",
+  "generated_at": "2026-12-25T22:51:10.641569+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 1,
+      "inserted": 1,
       "ok": true
     },
     {
@@ -27,6 +27,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Pluricondannato scarcerato e accompagnato al Cpr di Gorizia nel giorno di Natale",
+      "url": "https://www.piacenzasera.it/2026/12/espulsione/676456",
+      "summary": "A suo carico risultano parecchie condanne, in particolare per reati in materia di stupefacenti. The post Pluricondannato scarcerato e accompagnato al Cpr di Gorizia nel giorno di Natale appeared first on piacenzasera.it .",
+      "published_at": "2026-12-25T17:58:34+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "go"
+      ],
+      "territory_codes": [
+        "GO"
+      ]
+    },
     {
       "title": "Un Natale da non credere: in alto lago punte massime di 21 gradi, il “favonio” ha portato quasi la primavera",
       "url": "https://www.ciaocomo.it/2026/12/25/un-natale-da-non-credere-in-alto-lago-punte-massime-di-21-gradi-il-favonio-ha-portato-quasi-la-primavera/351115",
@@ -102,20 +116,6 @@
       ]
     },
     {
-      "title": "Applausi per Bignamini e l’Orchestra Votto al concerto del Nicolini",
-      "url": "https://www.piacenzasera.it/2026/12/applausi-per-bignamini-e-lorchestra-votto-al-concerto-del-nicolini/676426",
-      "summary": "Protagonista della serata è stata l’Orchestra Sinfonica “Antonino Votto” del Conservatorio di Piacenza The post Applausi per Bignamini e l’Orchestra Votto al concerto del Nicolini appeared first on piacenzasera.it .",
-      "published_at": "2026-12-24T15:02:33+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Provincia di Como, un’auto e un furgone coinvolti in un incidente",
       "url": "https://comozero.it/attualita/provincia-di-como-unauto-e-un-furgone-coinvolti-in-un-incidente",
       "summary": "Intervento di soccorso tecnico urgente nel primo pomeriggio di oggi, intorno alle 14, ad Andrate, frazione di Fino Mornasco. Un’auto e un furgone sono rimasti coinvolti in un incidente stradale lungo via Valle Mulini, la cui dinamica è ora al vaglio delle forze dell’ordine. Sul posto è intervenuta tempestivamente una squadra dei Vigili del Fuoco […] L'articolo Provincia di Como, un’auto e un furgone coinvolti in un incidente proviene da ComoZero .",
@@ -177,20 +177,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Natale e Capodanno, il Comune di Piacenza vieta i “botti” “Prima la sicurezza”",
-      "url": "https://www.piacenzasera.it/2026/12/natale-e-capodanno-il-comune-di-piacenza-vieta-i-botti-prima-la-sicurezza/676413",
-      "summary": "Le violazioni comportano sanzioni amministrative da 25 a 500 euro: a vigilare sull’osservanza del divieto sarà la Polizia locale The post Natale e Capodanno, il Comune di Piacenza vieta i “botti” “Prima la sicurezza” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-24T09:39:57+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
