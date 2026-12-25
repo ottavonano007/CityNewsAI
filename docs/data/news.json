@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:58:06.519157+00:00",
+  "generated_at": "2026-12-25T02:33:08.044309+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 11,
-      "inserted": 11,
+      "parsed": 10,
+      "inserted": 10,
       "ok": true
     },
     {
@@ -315,20 +315,6 @@
       ],
       "territory_codes": [
         "RM"
-      ]
-    },
-    {
-      "title": "Como, 8 denunciati nel dormitorio abusivo e 9 allontanamenti al Crocifisso. In Biblioteca tagliava piante col coltello, denunciato",
-      "url": "https://comozero.it/attualita/como-8-denunciati-nel-dormitorio-abusivo-e-9-allontanamenti-al-crocifisso-in-biblioteca-tagliava-piante-col-coltello-denunciato",
-      "summary": "Prosegue l’attività di controllo del territorio da parte della Polizia Locale di Como, con una serie di interventi di sicurezza urbana effettuati tra il 16 e il 23 dicembre 2026, che hanno interessato immobili occupati abusivamente, aree e spazi pubblici. Occupazione abusiva dell’ex stamperia Napoleona: otto persone denunciate Nella mattinata del 18 dicembre, gli operatori […] L'articolo Como, 8 denunciati nel dormitorio abusivo e 9 allontanamenti al Crocifisso. In Biblioteca tagliava piante col coltello, denunciato proviene da ComoZero .",
-      "published_at": "2026-12-23T16:45:03+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
