@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:57:58.215314+00:00",
+  "generated_at": "2026-12-26T09:53:50.277441+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,78 @@
     }
   ],
   "articles": [
+    {
+      "title": "Spaccio nei boschi di Fino Mornasco, arrestato un 21enne straniero alla vigilia di Natale: addosso droga e contanti",
+      "url": "https://www.ciaocomo.it/2026/12/26/spaccio-nei-boschi-di-fino-mornasco-arrestato-un-21enne-alla-vigilia-di-natale/351136",
+      "summary": "Sequestrati circa 40 grammi di cocaina ed eroina e 570 euro. Proseguiranno nei prossimi giorni i controlli dei carabinieri nelle aree boschive del Comasco The post Spaccio nei boschi di Fino Mornasco, arrestato un 21enne straniero alla vigilia di Natale: addosso droga e contanti appeared first on CiaoComo .",
+      "published_at": "2026-12-26T09:07:22+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Ztl Como, divieti alle bici in centro storico: ok a 63mila euro di cartelli ma serviranno 6 mesi",
+      "url": "https://comozero.it/attualita/ztl-como-divieti-alle-bici-in-centro-storico-ok-a-63mila-euro-di-cartelli-ma-serviranno-6-mesi",
+      "summary": "Via libera della Giunta comunale di Como al progetto esecutivo per la nuova segnaletica nella città murata, un intervento da 62.000 euro finanziato interamente con i fondi dei frontalieri. La delibera approvata all’unanimità il 23 dicembre 2026 dà il via al piano che adegua i cartelli all’ordinanza viabilistica del 25 agosto 2026, ridisegnando i confini […] L'articolo Ztl Como, divieti alle bici in centro storico: ok a 63mila euro di cartelli ma serviranno 6 mesi proviene da ComoZero .",
+      "published_at": "2026-12-26T08:38:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como dice addio a Tonina Santi: una intera vita al fianco delle donne per emancipazione, diritti e parità",
+      "url": "https://comozero.it/attualita/como-dice-addio-a-tonina-santi-una-intera-vita-al-fianco-delle-donne-per-emancipazione-diritti-e-parita",
+      "summary": "Si è spenta in queste ore Tonina Santi, nata a Meldola (Forlì-Cesena) il 30 agosto 1936 e residente da tempo a Carate Urio, sul Lago di Como. Con lei scompare una protagonista del movimento femminile e delle battaglie per i diritti sul lavoro che, per decenni, ha contribuito a tradurre l’uguaglianza di genere in strumenti […] L'articolo Como dice addio a Tonina Santi: una intera vita al fianco delle donne per emancipazione, diritti e parità proviene da ComoZero .",
+      "published_at": "2026-12-26T05:13:47+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "fc"
+      ],
+      "territory_codes": [
+        "CO",
+        "FC"
+      ]
+    },
+    {
+      "title": "Como, tra l’autosilo e la strada più trafficata della città ecco la via diventata discarica a cielo aperto",
+      "url": "https://comozero.it/attualita/como-tra-lautosilo-e-la-strada-piu-trafficata-della-citta-ecco-la-via-diventata-discarica-a-cielo-aperto",
+      "summary": "Una vera e propria discarica a cielo aperto a poca distanza dalla principale strada di ingresso e uscita per Como, la Napoleona. Siamo appena sotto, per l’esatteza, in via Mulini dove a circa metà dell’arteria che da Camerlata conduce verso il centro città si trova anche l’inconfondibile autosilo circolare. Ebbene, le immagini che vedete ‘coprono’ […] L'articolo Como, tra l’autosilo e la strada più trafficata della città ecco la via diventata discarica a cielo aperto proviene da ComoZero .",
+      "published_at": "2026-12-26T05:03:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Nel centro storico di Como apre il locale tutto dedicato ai Tiramisù da passeggio",
+      "url": "https://comozero.it/attualita/nel-centro-storico-di-como-apre-il-locale-tutto-dedicato-ai-tiramisu-da-passeggio",
+      "summary": "Il centro storico di Como si prepara ad accogliere una nuova insegna dedicata alla pasticceria monoprodotto. Oggi, 26 dicembre 2026, al civico 48 di via Vittorio Emanuele II, aprirà ufficialmente i battenti un nuovo punto vendita di Spùn Tiramisù, il format italiano che ha reinterpretato uno dei dolci più classici della tradizione in chiave street […] L'articolo Nel centro storico di Como apre il locale tutto dedicato ai Tiramisù da passeggio proviene da ComoZero .",
+      "published_at": "2026-12-26T04:57:28+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Pluricondannato scarcerato e accompagnato al Cpr di Gorizia nel giorno di Natale",
       "url": "https://www.piacenzasera.it/2026/12/espulsione/676456",
@@ -102,20 +174,6 @@
       ]
     },
     {
-      "title": "Prove generali del concerto di Andrea Bocelli sul lago a prezzo agevolato per i residenti di Como il 18 giugno",
-      "url": "https://www.ciaocomo.it/2026/12/24/prove-generali-del-concerto-di-andrea-bocelli-sul-lago-a-prezzo-agevolato-per-i-residenti-di-como-il-18-giugno/351117",
-      "summary": "Lo rende noto l'amministrazione comunale d'intesa con gli organizzatori: serata a tariffe agevolate per chi abita a Como, gratuito per i ragazzi Under 25 e gli allievi del Conservatorio e del Liceo musicale. The post Prove generali del concerto di Andrea Bocelli sul lago a prezzo agevolato per i residenti di Como il 18 giugno appeared first on CiaoComo .",
-      "published_at": "2026-12-24T15:54:11+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Provincia di Como, un’auto e un furgone coinvolti in un incidente",
       "url": "https://comozero.it/attualita/provincia-di-como-unauto-e-un-furgone-coinvolti-in-un-incidente",
       "summary": "Intervento di soccorso tecnico urgente nel primo pomeriggio di oggi, intorno alle 14, ad Andrate, frazione di Fino Mornasco. Un’auto e un furgone sono rimasti coinvolti in un incidente stradale lungo via Valle Mulini, la cui dinamica è ora al vaglio delle forze dell’ordine. Sul posto è intervenuta tempestivamente una squadra dei Vigili del Fuoco […] L'articolo Provincia di Como, un’auto e un furgone coinvolti in un incidente proviene da ComoZero .",
@@ -143,24 +201,6 @@
       "territory_codes": [
         "CO",
         "LT"
-      ]
-    },
-    {
-      "title": "Gli sgomberi di via Napoleona ed in viale Varese, Cosenza:”Dove sono andate quelle persone ? Problema solo spostato”",
-      "url": "https://www.ciaocomo.it/2026/12/24/gli-sgomberi-di-via-napoleona-ed-in-viale-varesedove-sono-andate-quelle-persone-problema-solo-spostato/351109",
-      "summary": "Le parole del candidato del centrosinistra alle elezioni di Como 2027:\"Dopo tanti anni di amministrazione posso dire che il problema che non si governa torna sempre e molto più grande...\" The post Gli sgomberi di via Napoleona ed in viale Varese, Cosenza:”Dove sono andate quelle persone ? Problema solo spostato” appeared first on CiaoComo .",
-      "published_at": "2026-12-24T12:36:03+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "cs",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS",
-        "VA"
       ]
     },
     {
@@ -198,64 +238,6 @@
       "url": "https://comozero.it/attualita/como-e-la-sfida-natalizia-del-palio-del-baradello-colombo-fdi-e-in-campagna-elettorale-pero-sarebbe-meglio-informarsi",
       "summary": "Sotto l’albero quest’anno è spuntata la polemica sul Palio del Baradello. Dopo l’attacco del vicepresidente dell’associazione Giuseppe Devotella che denuncia “promesse non mantenute da parte dell’Amministrazione”, e la parziale retromarcia fatta dai Cavalieri del Palio, la disfida medievale passa da Palazzo Cernezzi. E attraverso un durissimo video a firma Alessandro Rapinese e Enrico Colombo (assessore alla […] L'articolo Como e la sfida natalizia del Palio del Baradello. Colombo: “FdI è in campagna elettorale. Però sarebbe meglio informarsi” proviene da ComoZero .",
       "published_at": "2026-12-24T08:01:10+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Incanto di Natale a Como, i bimbi portano gli auguri e il quartiere li abbraccia: c’è amore gentile e prezioso",
-      "url": "https://comozero.it/attualita/commovente-a-como-i-bimbi-portano-gli-auguri-e-il-quartiere-li-abbraccia-ce-amore-gentile-e-prezioso-a-natale",
-      "summary": "C’è qualcosa del Canto di Natale di Charles Dickens (il finale, ovviamente) in questa piccola storia che arriva da Ponte Chiasso. Niente fantasmi, ma bambini veri e bellissimi, biglietti d’auguri, sorrisi e qualche dolce regalato per ricambiare un pensiero gentile. Un gruppo di piccoli alunni della scuola dell’infanzia, accompagnati dalle maestre, ha percorso le vie […] L'articolo Incanto di Natale a Como, i bimbi portano gli auguri e il quartiere li abbraccia: c’è amore gentile e prezioso proviene da ComoZero .",
-      "published_at": "2026-12-23T22:55:25+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Centrosinistra, Alberici dopo Michelini: “La candidatura di Cosenza sintesi efficace, non somma di sigle”",
-      "url": "https://comozero.it/punti-di-vista/centrosinistra-alberici-dopo-michelini-la-candidatura-di-cosenza-sintesi-efficace-non-somma-di-sigle",
-      "summary": "Come spesso accade, anche oggi il contributo del professore Luca Michelini sulla politica locale ha suscitato discussioni e spunti. In questo caso, la sua analisi in 7 punti chiave sulla candidatura a sindaco di Giuseppe Cosenza per il centrosinistra ha portato Silvia Alberici, referente del Movimento Cinque Stelle per la provincia di Como (al centro […] L'articolo Centrosinistra, Alberici dopo Michelini: “La candidatura di Cosenza sintesi efficace, non somma di sigle” proviene da ComoZero .",
-      "published_at": "2026-12-23T19:34:03+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Bufera permessi Ztl, Minniti: “Il Comune di Como lascia famiglie, insegnanti e persone con disabilità nell’incertezza”",
-      "url": "https://comozero.it/attualita/bufera-permessi-ztl-minniti-il-comune-di-como-lascia-famiglie-insegnanti-e-persone-con-disabilita-nellincertezza",
-      "summary": "Non ci sono soltanto le polemiche dei commercianti per le nuove regole della Ztl e il balzello da 3 euro che peserà soprattutto sui corrieri delle consegne. Anche sul fronte delle persone più fragili, le norme introdotte dalla giunta Rapinese stanno suscitando proteste. Proprio su questo tema, la vicepresidente di Nova Como, Teresa Minniti, in […] L'articolo Bufera permessi Ztl, Minniti: “Il Comune di Como lascia famiglie, insegnanti e persone con disabilità nell’incertezza” proviene da ComoZero .",
-      "published_at": "2026-12-23T18:38:50+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Nomine sanità in Lombardia: tutti i nomi dei dirigenti per Como e le altre province",
-      "url": "https://comozero.it/sanita/nomine-sanita-in-lombardia-tutti-i-nomi-dei-dirigenti-per-como-e-le-altre-province",
-      "summary": "Il presidente della Regione Lombardia, Attilio Fontana, di concerto con l’assessore al Welfare, Guido Bertolaso, ha definito, nel corso della seduta della Giunta regionale, le nomine dei direttori generali delle Agenzie di tutela della salute (Ats), delle Aziende sociosanitarie territoriali (Asst), degli Istituti di ricovero e cura a carattere scientifico (Irccs), dell’Agenzia regionale emergenza urgenza […] L'articolo Nomine sanità in Lombardia: tutti i nomi dei dirigenti per Como e le altre province proviene da ComoZero .",
-      "published_at": "2026-12-23T17:56:00+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
