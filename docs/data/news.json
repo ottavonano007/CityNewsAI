@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T16:21:23.638092+00:00",
+  "generated_at": "2026-12-26T20:51:31.367400+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 3,
+      "inserted": 3,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Le foto e la perizia devastante su 21 anni di abbandono e degrado del cinema-teatro che fu il gioiello di Como",
+      "url": "https://comozero.it/attualita/le-foto-e-la-perizia-devastante-su-21-anni-di-abbandono-e-degrado-del-cinema-teatro-che-fu-il-gioiello-di-como",
+      "summary": "Il Comune di Como ha appena rimesso all’asta per la terza volta lo storico cineteatro Politeama di piazza Cacciatori delle Alpi – chiuso dal 2005 – con una base intorno ai 4,4 milioni di euro. L’ultima perizia disponibile sullo stato del complesso resta la relazione tecnica redatta nel febbraio 2023 dal geometra Umberto Cappelletti e […] L'articolo Le foto e la perizia devastante su 21 anni di abbandono e degrado del cinema-teatro che fu il gioiello di Como proviene da ComoZero .",
+      "published_at": "2026-12-26T19:23:46+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Natale sequestrato da interessi commerciali” L’appello al rispetto del vescovo",
+      "url": "https://www.piacenzasera.it/2026/12/natale-sequestrato-da-interessi-commerciali-lappello-al-rispetto-del-vescovo/676487",
+      "summary": "Sono diversi i temi toccati dal vescovo di Piacenza Adriano Cevolotto nelle omelie pronunciate durante le messe di questi giorni The post “Natale sequestrato da interessi commerciali” L’appello al rispetto del vescovo appeared first on piacenzasera.it .",
+      "published_at": "2026-12-26T18:01:42+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Como, l’organizzatore dell’evento con Mussolini cancellato dalle proteste: “Lo rifaremo, diritti di espressione calpestati”",
       "url": "https://comozero.it/attualita/como-lorganizzatore-dellevento-con-mussolini-cancellato-dalle-proteste-lo-rifaremo-diritti-di-espressione-calpestati",
@@ -273,20 +301,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Rinasce il Touring sul Balcone d’Italia: cercasi gestore per l’albergo sospeso tra tre laghi e le Alpi",
-      "url": "https://comozero.it/attualita/bozze-rinasce-il-touring-sul-balcone-ditalia-cercasi-gestore-per-lalbergo-sospeso-tra-tre-laghi-e-le-alpi",
-      "summary": "Svegliarsi a 1.320 metri di quota, con lo sguardo che si perde tra le acque blu del Lago e le vette alpine. Nelle giornate più terse, l’orizzonte si apre ancora di più, regalando uno dei panorami più straordinari d’Europa: il Lago di Como e il Lago Maggiore in un solo colpo d’occhio. È questa la […] L'articolo Rinasce il Touring sul Balcone d’Italia: cercasi gestore per l’albergo sospeso tra tre laghi e le Alpi proviene da ComoZero .",
-      "published_at": "2026-12-24T09:33:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
