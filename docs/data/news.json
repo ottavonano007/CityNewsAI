@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T09:53:50.277441+00:00",
+  "generated_at": "2026-12-26T16:21:23.638092+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 1,
-      "inserted": 1,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 10,
-      "inserted": 10,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -27,6 +27,76 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, l’organizzatore dell’evento con Mussolini cancellato dalle proteste: “Lo rifaremo, diritti di espressione calpestati”",
+      "url": "https://comozero.it/attualita/como-lorganizzatore-dellevento-con-mussolini-cancellato-dalle-proteste-lo-rifaremo-diritti-di-espressione-calpestati",
+      "summary": "Non si spengono eco e prese di posizione dopo quanto accaduto alla Biblioteca comunale di Como lo scorso 11 dicembre. Quel giorno, su invito personale e organizzazione di Mario Gualco (nella foto), era in programma la conferenza di Caio Giulio Cesare Mussolini, pronipote del duce, per presentare il suo libro dichiaratamente revisionista dal titolo “Mussolini […] L'articolo Como, l’organizzatore dell’evento con Mussolini cancellato dalle proteste: “Lo rifaremo, diritti di espressione calpestati” proviene da ComoZero .",
+      "published_at": "2026-12-26T15:24:05+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Due persone prive di sensi nella baita in provincia di Como per monossido di carbonio",
+      "url": "https://comozero.it/attualita/due-persone-prive-di-sensi-nella-baita-in-provincia-di-como-per-monossido-di-carbonio",
+      "summary": "Griante – Allarme monossido di carbonio oggi pomeriggio, sabato 26 dicembre, in località Profondo, nel comune di Griante. L’allerta è scattata intorno alle 13.50 dopo la richiesta di aiuto arrivata al 118 per due persone trovate prive di sensi all’interno di un’abitazione, una baita della zona. ​L’intervento dei vigili del fuoco e del 118 ​Sul […] L'articolo Due persone prive di sensi nella baita in provincia di Como per monossido di carbonio proviene da ComoZero .",
+      "published_at": "2026-12-26T13:53:50+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Non sono bastati 60 giorni per scegliere il vincitore tra i grandi sfidanti: per la piscina Sinigaglia scatta la proroga",
+      "url": "https://comozero.it/attualita/non-sono-bastati-60-giorni-per-scegliere-il-vincitore-tra-i-grandi-sfidanti-per-la-piscina-sinigaglia-scatta-la-proroga",
+      "summary": "La Piscina Sinigaglia di Como resta aperta e attiva anche a gennaio 2027. Con una determina firmata il 23 dicembre 2026, il Comune ha deciso di prorogare per un mese l’attuale gestione affidata a Como Servizi Urbani S.r.l. (CSU), evitando così uno stop improvviso dell’impianto mentre si chiude la gara per il nuovo gestore e […] L'articolo Non sono bastati 60 giorni per scegliere il vincitore tra i grandi sfidanti: per la piscina Sinigaglia scatta la proroga proviene da ComoZero .",
+      "published_at": "2026-12-26T13:19:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "La S.Bernardo Cantù all’esame di Roma domani a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene”",
+      "url": "https://www.ciaocomo.it/2026/12/26/s-bernardo-allesame-di-roma-domani-a-mezzogiorno-coach-brottopriorita-alla-difesa-per-fare-bene/351145",
+      "summary": "L'allenatore analizza la gara di domani a mezzogiorno:\"Arriviamo alla partita senza due elementi importanti come Moretti e Moraschini: sono sicuro che chi scenderà in campo sarà pronto a giocare anche per loro”. The post La S.Bernardo Cantù all’esame di Roma domani a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene” appeared first on CiaoComo .",
+      "published_at": "2026-12-26T11:04:25+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "rm"
+      ],
+      "territory_codes": [
+        "RM"
+      ]
+    },
+    {
+      "title": "Natale a Piacenza per la cantante Nina Zilli: pranzo di famiglia da Faccini",
+      "url": "https://www.piacenzasera.it/2026/12/natale-a-piacenza-per-la-cantante-nina-zilli-pranzo-di-famiglia-da-faccini/676477",
+      "summary": "La cantante piacentina ha festeggiato il Natale con la famiglia nel ristorante Da Faccini a Castellarquato The post Natale a Piacenza per la cantante Nina Zilli: pranzo di famiglia da Faccini appeared first on piacenzasera.it .",
+      "published_at": "2026-12-26T10:13:21+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Spaccio nei boschi di Fino Mornasco, arrestato un 21enne straniero alla vigilia di Natale: addosso droga e contanti",
       "url": "https://www.ciaocomo.it/2026/12/26/spaccio-nei-boschi-di-fino-mornasco-arrestato-un-21enne-alla-vigilia-di-natale/351136",
@@ -144,20 +214,6 @@
       ]
     },
     {
-      "title": "Vigilia di Natale con i vigili del fuoco in centro Como: incendio al tetto di una abitazione, 22 persone sfollate",
-      "url": "https://www.ciaocomo.it/2026/12/24/vigilia-di-natale-con-i-mezzi-dei-vigili-del-fuoco-in-centro-como-incendio-al-tetto-di-una-abitazione/351106",
-      "summary": "E' successo in serata mentre stavano per chiudere i negozi dello shopping. I vigili sul tetto per domare il rogo: probabile surriscaldamento della canna fumaria. The post Vigilia di Natale con i vigili del fuoco in centro Como: incendio al tetto di una abitazione, 22 persone sfollate appeared first on CiaoComo .",
-      "published_at": "2026-12-24T21:15:51+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como e lo sgombero dei senzatetto. Gaddi: “Invece che gettare via le loro cose forse il Comune doveva portare una fetta di panettone”",
       "url": "https://comozero.it/attualita/como-e-lo-sgombero-dei-senzatetto-gaddi-invece-che-gettare-via-le-loro-cose-forse-il-comune-doveva-portare-una-fetta-di-panettone",
       "summary": "Lo sgombero dell’ex stamperia Napoleona e di chi dormiva sotto il porticato del Crocifisso ha scatenato diverse reazioni. Dopo l’intervento del candidato sindaco del centrosinistra Beppe Cosenza, arriva – attraverso un video su Fb – la presa di posizione del consigliere regionale di Forza Italia, Sergio Gaddi che rilancia la necessità – più volte sostenuta […] L'articolo Como e lo sgombero dei senzatetto. Gaddi: “Invece che gettare via le loro cose forse il Comune doveva portare una fetta di panettone” proviene da ComoZero .",
@@ -224,20 +280,6 @@
       "url": "https://comozero.it/attualita/bozze-rinasce-il-touring-sul-balcone-ditalia-cercasi-gestore-per-lalbergo-sospeso-tra-tre-laghi-e-le-alpi",
       "summary": "Svegliarsi a 1.320 metri di quota, con lo sguardo che si perde tra le acque blu del Lago e le vette alpine. Nelle giornate più terse, l’orizzonte si apre ancora di più, regalando uno dei panorami più straordinari d’Europa: il Lago di Como e il Lago Maggiore in un solo colpo d’occhio. È questa la […] L'articolo Rinasce il Touring sul Balcone d’Italia: cercasi gestore per l’albergo sospeso tra tre laghi e le Alpi proviene da ComoZero .",
       "published_at": "2026-12-24T09:33:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como e la sfida natalizia del Palio del Baradello. Colombo: “FdI è in campagna elettorale. Però sarebbe meglio informarsi”",
-      "url": "https://comozero.it/attualita/como-e-la-sfida-natalizia-del-palio-del-baradello-colombo-fdi-e-in-campagna-elettorale-pero-sarebbe-meglio-informarsi",
-      "summary": "Sotto l’albero quest’anno è spuntata la polemica sul Palio del Baradello. Dopo l’attacco del vicepresidente dell’associazione Giuseppe Devotella che denuncia “promesse non mantenute da parte dell’Amministrazione”, e la parziale retromarcia fatta dai Cavalieri del Palio, la disfida medievale passa da Palazzo Cernezzi. E attraverso un durissimo video a firma Alessandro Rapinese e Enrico Colombo (assessore alla […] L'articolo Como e la sfida natalizia del Palio del Baradello. Colombo: “FdI è in campagna elettorale. Però sarebbe meglio informarsi” proviene da ComoZero .",
-      "published_at": "2026-12-24T08:01:10+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
