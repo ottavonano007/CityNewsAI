@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T07:10:49.087945+00:00",
+  "generated_at": "2026-12-27T14:31:30.435664+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,146 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como e Ztl: 62mila euro per la segnaletica anti bici. Falanga: “Rivedere il provvedimento e investire in mobilità sostenibile?”",
+      "url": "https://comozero.it/attualita/como-e-ztl-62mila-euro-per-la-segnaletica-anti-bici-falanga-rivedere-il-provvedimento-e-investire-in-mobilita-sostenibile",
+      "summary": "Come raccontavamo solo poche ore, sta facendo discutere il via libera della Giunta comunale di Como al progetto esecutivo per la nuova segnaletica nella città murata, un intervento da 62.000 euro finanziato interamente con i fondi dei frontalieri. Lavori utili a ridisegnare i confini della ZTL e delle due aree pedonali dove si potrà passare, […] L'articolo Como e Ztl: 62mila euro per la segnaletica anti bici. Falanga: “Rivedere il provvedimento e investire in mobilità sostenibile?” proviene da ComoZero .",
+      "published_at": "2026-12-27T14:16:50+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, lavori in viale Giulio Cesare: 6 giorni di cantieri e restringimenti. Ecco tutte le informazioni",
+      "url": "https://comozero.it/attualita/como-lavori-in-viale-giulio-cesare-6-giorni-di-cantieri-e-restringimenti-ecco-tutte-le-informazioni",
+      "summary": "Scatteranno domani, lunedì 28 dicembre, le modifiche alla viabilità in viale Giulio Cesare a Como, disposte dal Comune per consentire la riqualificazione del verde pubblico. Il cantiere resterà aperto per sei giorni in totale, con possibili rallentamenti in entrambe le direzioni di marcia e nell’area della rotatoria tra via Mentana e via Magenta. Date e […] L'articolo Como, lavori in viale Giulio Cesare: 6 giorni di cantieri e restringimenti. Ecco tutte le informazioni proviene da ComoZero .",
+      "published_at": "2026-12-27T13:24:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, quattro matinée d’organo in Duomo per accompagnare gli ultimi giorni dell’anno",
+      "url": "https://www.ciaocomo.it/2026/12/27/como-quattro-matinee-dorgano-in-duomo-per-accompagnare-gli-ultimi-giorni-dellanno/351163",
+      "summary": "La musica sacra incontra la spiritualità nell'iniziativa aperta a cittadini e visitatori, con la preghiera dell’Angelus a mezzogiorno The post Como, quattro matinée d’organo in Duomo per accompagnare gli ultimi giorni dell’anno appeared first on CiaoComo .",
+      "published_at": "2026-12-27T13:00:31+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Palio del Baradello, è ancora scontro. Devotella: “Le tradizioni di Como sempre più a misura di turista”",
+      "url": "https://comozero.it/attualita/palio-del-baradello-e-ancora-scontro-devotella-le-tradizioni-di-como-sempre-piu-a-misura-di-turista",
+      "summary": "Il botta e risposta sul Palio del Baradello, scoppiato poco prima di Natale, ha avuto solo una brevissima tregua. Ecco infatti che dopo l’attacco del vicepresidente dell’associazione Giuseppe Devotella che denunciava “promesse non mantenute da parte dell’Amministrazione”, e la parziale retromarcia fatta dai Cavalieri del Palio, erano arrivate le parole del sindaco Alessandro Rapinese e dell’assessore […] L'articolo Palio del Baradello, è ancora scontro. Devotella: “Le tradizioni di Como sempre più a misura di turista” proviene da ComoZero .",
+      "published_at": "2026-12-27T11:28:43+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Provincia di Como, fiamme in un appartamento: muore una donna",
+      "url": "https://comozero.it/attualita/provincia-di-como-fiamme-in-un-appartamento-muore-una-donna",
+      "summary": "Tragedia nella mattinata di oggi, domenica 27 dicembre 2026, a Solbiate con Cagno, dove un incendio divampato all’interno di un appartamento in via Manzoni è costato la vita a una donna. Secondo le prime informazioni, la vittima sarebbe un’anziana, morta a causa delle gravi ustioni riportate tra le mura domestiche. L’allarme è scattato in mattinata […] L'articolo Provincia di Como, fiamme in un appartamento: muore una donna proviene da ComoZero .",
+      "published_at": "2026-12-27T11:17:32+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, un viaggio nelle musiche di Ennio Morricone con l’Ensemble Symphony Orchestra al Teatro Sociale",
+      "url": "https://www.ciaocomo.it/2026/12/27/como-un-viaggio-nelle-musiche-di-ennio-morricone-con-lensemble-symphony-orchestra-al-teatro-sociale/350965",
+      "summary": "Il 29 dicembre il terzo capitolo del progetto diretto dal maestro Giacomo Loprieno, con nuove pagine del repertorio del compositore e le interpretazioni di solisti e ospiti speciali The post Como, un viaggio nelle musiche di Ennio Morricone con l’Ensemble Symphony Orchestra al Teatro Sociale appeared first on CiaoComo .",
+      "published_at": "2026-12-27T11:00:06+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Bivacco abusivo smantellato nei boschi di Gironico: sequestrate 225 munizioni",
+      "url": "https://comozero.it/attualita/bivacco-abusivo-smantellato-nei-boschi-di-gironico-sequestrate-225-munizioni",
+      "summary": "Un riparo di fortuna nascosto tra la vegetazione, presumibilmente utilizzato come base logistica per attività illecite. È il bilancio del blitz messo a segno dai carabinieri nella mattinata di Santo Stefano nei boschi di Gironico. A individuare e smantellare l’accampamento sono stati i militari della stazione di Olgiate Comasco, affiancati dagli specialisti dello Squadrone Eliportato […] L'articolo Bivacco abusivo smantellato nei boschi di Gironico: sequestrate 225 munizioni proviene da ComoZero .",
+      "published_at": "2026-12-27T09:52:31+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, controlli notturni contro le stragi del sabato sera: 2 denunciati per guida in stato d’ebbrezza",
+      "url": "https://comozero.it/attualita/como-controlli-notturni-contro-le-stragi-del-sabato-sera-2-denunciati-per-guida-in-stato-debbrezza",
+      "summary": "Non si fermano neppure durante le festività natalizie i controlli dell’Arma dei Carabinieri per la sicurezza stradale nel Comasco. Nella notte appena trascorsa, i militari della Sezione Radiomobile del Nucleo Operativo e Radiomobile della Compagnia di Como hanno effettuato un servizio mirato lungo le principali arterie cittadine, con l’obiettivo di contrastare il fenomeno delle cosiddette […] L'articolo Como, controlli notturni contro le stragi del sabato sera: 2 denunciati per guida in stato d’ebbrezza proviene da ComoZero .",
+      "published_at": "2026-12-27T08:36:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, al volante con un tasso alcolemico oltre i limiti: due denunce nella notte",
+      "url": "https://www.ciaocomo.it/2026/12/27/como-al-volante-con-un-tasso-alcolemico-oltre-i-limiti-due-denunce-nella-notte/351159",
+      "summary": "Il bilancio annuale della Sezione Radiomobile dei Carabinieri: 35 persone denunciate e cinque sanzionate per guida in stato di ebbrezza The post Como, al volante con un tasso alcolemico oltre i limiti: due denunce nella notte appeared first on CiaoComo .",
+      "published_at": "2026-12-27T08:33:43+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, saldi invernali dal 5 gennaio: niente sconti nel primo weekend dell’anno",
+      "url": "https://comozero.it/attualita/como-saldi-invernali-dal-5-gennaio-niente-sconti-nel-primo-weekend-dellanno",
+      "summary": "Archiviate le feste di Natale, l’attenzione si sposta sui saldi invernali 2027. A Como e in tutta la Lombardia gli sconti di fine stagione scatteranno martedì 5 gennaio, alla vigilia dell’Epifania per chiudersi il 5 marzo. Il calendario ufficiale A fissare le date è Regione Lombardia, in base a una regola precisa stabilita nel 2011: […] L'articolo Como, saldi invernali dal 5 gennaio: niente sconti nel primo weekend dell’anno proviene da ComoZero .",
+      "published_at": "2026-12-27T07:22:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Le foto e la perizia devastante su 21 anni di abbandono e degrado del cinema-teatro che fu il gioiello di Como",
       "url": "https://comozero.it/attualita/le-foto-e-la-perizia-devastante-su-21-anni-di-abbandono-e-degrado-del-cinema-teatro-che-fu-il-gioiello-di-como",
@@ -98,9 +238,9 @@
       ]
     },
     {
-      "title": "La S.Bernardo Cantù all’esame di Roma domani a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene”",
+      "title": "La S.Bernardo Cantù all’esame di Roma domenica a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene”",
       "url": "https://www.ciaocomo.it/2026/12/26/s-bernardo-allesame-di-roma-domani-a-mezzogiorno-coach-brottopriorita-alla-difesa-per-fare-bene/351145",
-      "summary": "L'allenatore analizza la gara di domani a mezzogiorno:\"Arriviamo alla partita senza due elementi importanti come Moretti e Moraschini: sono sicuro che chi scenderà in campo sarà pronto a giocare anche per loro”. The post La S.Bernardo Cantù all’esame di Roma domani a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene” appeared first on CiaoComo .",
+      "summary": "L'allenatore analizza la gara di domani a mezzogiorno:\"Arriviamo alla partita senza due elementi importanti come Moretti e Moraschini: sono sicuro che chi scenderà in campo sarà pronto a giocare anche per loro”. The post La S.Bernardo Cantù all’esame di Roma domenica a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene” appeared first on CiaoComo .",
       "published_at": "2026-12-26T11:04:25+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -123,20 +263,6 @@
       ],
       "territory_codes": [
         "PC"
-      ]
-    },
-    {
-      "title": "Spaccio nei boschi di Fino Mornasco, arrestato un 21enne straniero alla vigilia di Natale: addosso droga e contanti",
-      "url": "https://www.ciaocomo.it/2026/12/26/spaccio-nei-boschi-di-fino-mornasco-arrestato-un-21enne-alla-vigilia-di-natale/351136",
-      "summary": "Sequestrati circa 40 grammi di cocaina ed eroina e 570 euro. Proseguiranno nei prossimi giorni i controlli dei carabinieri nelle aree boschive del Comasco The post Spaccio nei boschi di Fino Mornasco, arrestato un 21enne straniero alla vigilia di Natale: addosso droga e contanti appeared first on CiaoComo .",
-      "published_at": "2026-12-26T09:07:22+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
@@ -167,140 +293,6 @@
       "territory_codes": [
         "CO",
         "FC"
-      ]
-    },
-    {
-      "title": "Como, tra l’autosilo e la strada più trafficata della città ecco la via diventata discarica a cielo aperto",
-      "url": "https://comozero.it/attualita/como-tra-lautosilo-e-la-strada-piu-trafficata-della-citta-ecco-la-via-diventata-discarica-a-cielo-aperto",
-      "summary": "Una vera e propria discarica a cielo aperto a poca distanza dalla principale strada di ingresso e uscita per Como, la Napoleona. Siamo appena sotto, per l’esatteza, in via Mulini dove a circa metà dell’arteria che da Camerlata conduce verso il centro città si trova anche l’inconfondibile autosilo circolare. Ebbene, le immagini che vedete ‘coprono’ […] L'articolo Como, tra l’autosilo e la strada più trafficata della città ecco la via diventata discarica a cielo aperto proviene da ComoZero .",
-      "published_at": "2026-12-26T05:03:26+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Nel centro storico di Como apre il locale tutto dedicato ai Tiramisù da passeggio",
-      "url": "https://comozero.it/attualita/nel-centro-storico-di-como-apre-il-locale-tutto-dedicato-ai-tiramisu-da-passeggio",
-      "summary": "Il centro storico di Como si prepara ad accogliere una nuova insegna dedicata alla pasticceria monoprodotto. Oggi, 26 dicembre 2026, al civico 48 di via Vittorio Emanuele II, aprirà ufficialmente i battenti un nuovo punto vendita di Spùn Tiramisù, il format italiano che ha reinterpretato uno dei dolci più classici della tradizione in chiave street […] L'articolo Nel centro storico di Como apre il locale tutto dedicato ai Tiramisù da passeggio proviene da ComoZero .",
-      "published_at": "2026-12-26T04:57:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Pluricondannato scarcerato e accompagnato al Cpr di Gorizia nel giorno di Natale",
-      "url": "https://www.piacenzasera.it/2026/12/espulsione/676456",
-      "summary": "A suo carico risultano parecchie condanne, in particolare per reati in materia di stupefacenti. The post Pluricondannato scarcerato e accompagnato al Cpr di Gorizia nel giorno di Natale appeared first on piacenzasera.it .",
-      "published_at": "2026-12-25T17:58:34+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "go"
-      ],
-      "territory_codes": [
-        "GO"
-      ]
-    },
-    {
-      "title": "Un Natale da non credere: in alto lago punte massime di 21 gradi, il “favonio” ha portato quasi la primavera",
-      "url": "https://www.ciaocomo.it/2026/12/25/un-natale-da-non-credere-in-alto-lago-punte-massime-di-21-gradi-il-favonio-ha-portato-quasi-la-primavera/351115",
-      "summary": "Arriva la conferma dagli esperti di Meteorologia Comasca: un meteo decisamente anomalo in queste ore. Cielo azzurro, sembra quasi un'altra stagione... The post Un Natale da non credere: in alto lago punte massime di 21 gradi, il “favonio” ha portato quasi la primavera appeared first on CiaoComo .",
-      "published_at": "2026-12-25T14:03:08+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Capodanno al Teatro Sociale di Como con “Lo Schiaccianoci” e la cena di gala sul palcoscenico",
-      "url": "https://www.ciaocomo.it/2026/12/25/capodanno-al-teatro-sociale-di-como-con-lo-schiaccianoci-e-la-cena-di-gala-sul-palcoscenico/351028",
-      "summary": "Il Balletto di Siena interpreterà il capolavoro di Čajkovskij nel riallestimento coreografico firmato da Marco Batti, per l’ultimo appuntamento teatrale dell’anno The post Capodanno al Teatro Sociale di Como con “Lo Schiaccianoci” e la cena di gala sul palcoscenico appeared first on CiaoComo .",
-      "published_at": "2026-12-25T12:00:42+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "si"
-      ],
-      "territory_codes": [
-        "CO",
-        "SI"
-      ]
-    },
-    {
-      "title": "Como e lo sgombero dei senzatetto. Gaddi: “Invece che gettare via le loro cose forse il Comune doveva portare una fetta di panettone”",
-      "url": "https://comozero.it/attualita/como-e-lo-sgombero-dei-senzatetto-gaddi-invece-che-gettare-via-le-loro-cose-forse-il-comune-doveva-portare-una-fetta-di-panettone",
-      "summary": "Lo sgombero dell’ex stamperia Napoleona e di chi dormiva sotto il porticato del Crocifisso ha scatenato diverse reazioni. Dopo l’intervento del candidato sindaco del centrosinistra Beppe Cosenza, arriva – attraverso un video su Fb – la presa di posizione del consigliere regionale di Forza Italia, Sergio Gaddi che rilancia la necessità – più volte sostenuta […] L'articolo Como e lo sgombero dei senzatetto. Gaddi: “Invece che gettare via le loro cose forse il Comune doveva portare una fetta di panettone” proviene da ComoZero .",
-      "published_at": "2026-12-24T18:56:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Provincia di Como, un’auto e un furgone coinvolti in un incidente",
-      "url": "https://comozero.it/attualita/provincia-di-como-unauto-e-un-furgone-coinvolti-in-un-incidente",
-      "summary": "Intervento di soccorso tecnico urgente nel primo pomeriggio di oggi, intorno alle 14, ad Andrate, frazione di Fino Mornasco. Un’auto e un furgone sono rimasti coinvolti in un incidente stradale lungo via Valle Mulini, la cui dinamica è ora al vaglio delle forze dell’ordine. Sul posto è intervenuta tempestivamente una squadra dei Vigili del Fuoco […] L'articolo Provincia di Como, un’auto e un furgone coinvolti in un incidente proviene da ComoZero .",
-      "published_at": "2026-12-24T15:00:02+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, il “giustiziere delle strisce blu” torna a colpire ed è subito Natale",
-      "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-torna-a-colpire-ed-e-subito-natale",
-      "summary": "Torna a colpire il “giustiziere delle strisce blu”. La sequenza era iniziata con una citazione latina, per poi proseguire a distanza di pochi giorni con una rilettura di Paint It Black dei Rolling Stones abbinata alla Linea di Osvaldo Cavandoli, fino al simbolico passaggio di consegne affidato a tempera bianca e pennello per la futura […] L'articolo Como, il “giustiziere delle strisce blu” torna a colpire ed è subito Natale proviene da ComoZero .",
-      "published_at": "2026-12-24T13:30:00+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "lt"
-      ],
-      "territory_codes": [
-        "CO",
-        "LT"
-      ]
-    },
-    {
-      "title": "Como e lo sgombero nell’ex stamperia. Cosenza: “Una città si misura anche da come tratta chi non ha nulla”",
-      "url": "https://comozero.it/attualita/como-e-lo-sgombero-nellex-stamperia-cosenza-una-citta-si-misura-anche-da-come-tratta-chi-non-ha-nulla",
-      "summary": "Giusto ieri davamo la notizia dell‘occupazione abusiva dell’ex stamperia Napoleona con la denuncia di otto persone ddopo che era stata accertata la presenza, al secondo piano dell’edificio, di un’area adibita a dormitorio. Un’emergenza, quella dei senza tetto, che si fa sentire da tempo e specie nei mesi freddi. Sul tema è intervenuto Beppe Cosenza, candidato […] L'articolo Como e lo sgombero nell’ex stamperia. Cosenza: “Una città si misura anche da come tratta chi non ha nulla” proviene da ComoZero .",
-      "published_at": "2026-12-24T10:12:33+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
