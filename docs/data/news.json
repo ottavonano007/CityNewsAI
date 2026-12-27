@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-27T14:31:30.435664+00:00",
+  "generated_at": "2026-12-27T19:44:02.096984+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 2,
-      "inserted": 2,
+      "parsed": 1,
+      "inserted": 1,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 14,
+      "inserted": 14,
       "ok": true
     },
     {
@@ -28,9 +28,83 @@
   ],
   "articles": [
     {
+      "title": "Como, prorogato per tutto il 2027 il cantiere in via per San Fermo: senso unico alternato fino alle 17",
+      "url": "https://comozero.it/attualita/como-prorogato-per-tutto-il-2027-il-cantiere-in-via-per-san-fermo-senso-unico-alternato-fino-alle-17",
+      "summary": "Il nuovo anno porta con sé la conferma di una delle principali criticità viabilistiche per la città. Il Comune di Como ha ufficializzato la proroga per un intero anno del cantiere in via per San Fermo della Battaglia, nell’area adiacente al viadotto autostradale. Secondo quanto stabilito dall’ordinanza di Palazzo Cernezzi, dal 7 gennaio al 31 […] L'articolo Como, prorogato per tutto il 2027 il cantiere in via per San Fermo: senso unico alternato fino alle 17 proviene da ComoZero .",
+      "published_at": "2026-12-27T18:00:09+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "fm"
+      ],
+      "territory_codes": [
+        "CO",
+        "FM"
+      ]
+    },
+    {
+      "title": "Longone al Segrino, grave schianto tra auto in via Diaz nel pomeriggio: tre feriti, perde la vita una donna di 84 anni",
+      "url": "https://www.ciaocomo.it/2026/12/27/longone-al-segrino-grave-incidente-in-via-diaz-tre-feriti-una-donna-in-arresto-cardiaco/351173",
+      "summary": "Imponente mobilitazione dei soccorsi, sul posto anche l’elicottero del 118, atterrato in un prato vicino alla strada The post Longone al Segrino, grave schianto tra auto in via Diaz nel pomeriggio: tre feriti, perde la vita una donna di 84 anni appeared first on CiaoComo .",
+      "published_at": "2026-12-27T16:37:54+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "po"
+      ],
+      "territory_codes": [
+        "PO"
+      ]
+    },
+    {
+      "title": "Nessi, Tassone e Rapinese guidano la classifica dei redditi in Comune (tutti sopra i 200mila euro). Ecco tutte le cifre",
+      "url": "https://comozero.it/attualita/nessi-tassone-e-rapinese-guidano-la-classifica-dei-redditi-in-comune-tutti-sopra-i-200mila-euro-ecco-tutte-le-cifre",
+      "summary": "C’è chi supera agilmente la soglia dei 200mila euro e chi, invece, mette nero su bianco di non percepire alcun reddito proprio. Le dichiarazioni presentate nel 2026 (relative all’anno d’imposta 2025) e pubblicate sul sito del Comune di Como fotografano un divario netto tra le tasche degli amministratori di Palazzo Cernezzi. I dati presi in […] L'articolo Nessi, Tassone e Rapinese guidano la classifica dei redditi in Comune (tutti sopra i 200mila euro). Ecco tutte le cifre proviene da ComoZero .",
+      "published_at": "2026-12-27T16:30:11+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Longone al Segrino, violento scontro tra 2 auto: 4 donne ferite, una è grave",
+      "url": "https://comozero.it/attualita/longone-al-segrino-violento-scontro-tra-2-auto-4-donne-ferite-una-e-grave",
+      "summary": "Grave incidente intorno alle 14.45 in via Diaz, a ridosso del confine con Erba, tra due auto. A bordo quattro donne (29, 66, 83 e 92 anni); l’83enne sarebbe in fin di vita. Sul posto elisoccorso da Como, automedica e ambulanze di Lariosoccorso Erba, Croce Verde Bosisio Parini e Croce Rossa Asso. I Vigili del […] L'articolo Longone al Segrino, violento scontro tra 2 auto: 4 donne ferite, una è grave proviene da ComoZero .",
+      "published_at": "2026-12-27T15:27:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Elezioni Como, dai socialisti il monito di Cosenza: “Protagonismi e divisioni sul nulla, ho le avvisaglie. Basta”",
+      "url": "https://comozero.it/politica/elezioni-como-dai-socialisti-il-monito-di-cosenza-protagonismi-e-divisioni-sul-nulla-ho-le-avvisaglie-basta",
+      "summary": "Dove c’è socialismo, c’è notizia. E anche oggi, domenica 27 dicembre, arriva la conferma. Sarà la presenza nella stessa sala di tante vecchie volpi della politica, sarà il clima per certi aspetti d’altri tempi, sarà il conto alla rovescia verso le elezioni a Como nella primavera 2027, ma la visita alla storica comunità socialista comasca […] L'articolo Elezioni Como, dai socialisti il monito di Cosenza: “Protagonismi e divisioni sul nulla, ho le avvisaglie. Basta” proviene da ComoZero .",
+      "published_at": "2026-12-27T15:13:14+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
       "title": "Como e Ztl: 62mila euro per la segnaletica anti bici. Falanga: “Rivedere il provvedimento e investire in mobilità sostenibile?”",
       "url": "https://comozero.it/attualita/como-e-ztl-62mila-euro-per-la-segnaletica-anti-bici-falanga-rivedere-il-provvedimento-e-investire-in-mobilita-sostenibile",
-      "summary": "Come raccontavamo solo poche ore, sta facendo discutere il via libera della Giunta comunale di Como al progetto esecutivo per la nuova segnaletica nella città murata, un intervento da 62.000 euro finanziato interamente con i fondi dei frontalieri. Lavori utili a ridisegnare i confini della ZTL e delle due aree pedonali dove si potrà passare, […] L'articolo Como e Ztl: 62mila euro per la segnaletica anti bici. Falanga: “Rivedere il provvedimento e investire in mobilità sostenibile?” proviene da ComoZero .",
+      "summary": "Come raccontavamo solo poche ore fa, sta facendo discutere il via libera della Giunta comunale di Como al progetto esecutivo per la nuova segnaletica nella città murata, un intervento da 62.000 euro finanziato interamente con i fondi dei frontalieri. Lavori utili a ridisegnare i confini della ZTL e delle due aree pedonali dove si potrà […] L'articolo Como e Ztl: 62mila euro per la segnaletica anti bici. Falanga: “Rivedere il provvedimento e investire in mobilità sostenibile?” proviene da ComoZero .",
       "published_at": "2026-12-27T14:16:50+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -39,6 +113,36 @@
       ],
       "territory_codes": [
         "CO"
+      ]
+    },
+    {
+      "title": "Coppa Italia, Gas Sales ospita al Palabanca i quarti di finale con Modena",
+      "url": "https://www.piacenzasera.it/2026/12/coppa-italia-gas-sales-ospita-al-palabanca-i-quarti-di-finale-con-modena/676529",
+      "summary": "Sfida da dentro o fuori, che mette in palio il passaggio alla Final Four della competizione in programma a Roma il 6 e 7 febbraio 2027 The post Coppa Italia, Gas Sales ospita al Palabanca i quarti di finale con Modena appeared first on piacenzasera.it .",
+      "published_at": "2026-12-27T14:00:59+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mo",
+        "rm"
+      ],
+      "territory_codes": [
+        "MO",
+        "RM"
+      ]
+    },
+    {
+      "title": "Niente da fare per la S.Bernardo Cantù: non basta un grande Udom, sconfitta anche a Roma con un Mannion cecchino",
+      "url": "https://www.ciaocomo.it/2026/12/27/niente-da-fare-per-la-s-bernardo-cantu-non-basta-udom-sconfitta-anche-a-roma-con-mannion-cecchino/351172",
+      "summary": "Due tempi su eccellenti livelli, poi un calo. Asento Moretti e Moraschini, scarso impatto dei lunghi sulla gara. Udom protagonista, ma non basta. La sintesi. The post Niente da fare per la S.Bernardo Cantù: non basta un grande Udom, sconfitta anche a Roma con un Mannion cecchino appeared first on CiaoComo .",
+      "published_at": "2026-12-27T13:35:24+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "rm"
+      ],
+      "territory_codes": [
+        "RM"
       ]
     },
     {
@@ -60,6 +164,20 @@
       "url": "https://www.ciaocomo.it/2026/12/27/como-quattro-matinee-dorgano-in-duomo-per-accompagnare-gli-ultimi-giorni-dellanno/351163",
       "summary": "La musica sacra incontra la spiritualità nell'iniziativa aperta a cittadini e visitatori, con la preghiera dell’Angelus a mezzogiorno The post Como, quattro matinée d’organo in Duomo per accompagnare gli ultimi giorni dell’anno appeared first on CiaoComo .",
       "published_at": "2026-12-27T13:00:31+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Altro tragico incendio nel comasco: usa l’alcool per accendere la stufa e scoppia il rogo, morta 90enne a Solbiate con Cagno",
+      "url": "https://www.ciaocomo.it/2026/12/27/altro-tragico-incendio-nel-comasco-usa-lalcool-per-accendere-la-stufa-e-scoppia-il-rogo-morta-90enne-a-solbiate-con-cagno/351168",
+      "summary": "La vittima, che viveva da sola, è una 90enne del paese. Choc dei residenti e del sindaco Broggi, informato dell'accaduto in queste ore. La prima ricostruzione. The post Altro tragico incendio nel comasco: usa l’alcool per accendere la stufa e scoppia il rogo, morta 90enne a Solbiate con Cagno appeared first on CiaoComo .",
+      "published_at": "2026-12-27T11:35:38+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -140,9 +258,9 @@
       ]
     },
     {
-      "title": "Como, al volante con un tasso alcolemico oltre i limiti: due denunce nella notte",
+      "title": "Como, al volante con un tasso alcolico oltre i limiti: due denunce nella notte da parte dei carabinieri, donna vicina al coma etilico",
       "url": "https://www.ciaocomo.it/2026/12/27/como-al-volante-con-un-tasso-alcolemico-oltre-i-limiti-due-denunce-nella-notte/351159",
-      "summary": "Il bilancio annuale della Sezione Radiomobile dei Carabinieri: 35 persone denunciate e cinque sanzionate per guida in stato di ebbrezza The post Como, al volante con un tasso alcolemico oltre i limiti: due denunce nella notte appeared first on CiaoComo .",
+      "summary": "Il bilancio annuale della Sezione Radiomobile dei militari: 35 persone denunciate e cinque sanzionate per guida in stato di ebbrezza The post Como, al volante con un tasso alcolico oltre i limiti: due denunce nella notte da parte dei carabinieri, donna vicina al coma etilico appeared first on CiaoComo .",
       "published_at": "2026-12-27T08:33:43+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -182,20 +300,6 @@
       ]
     },
     {
-      "title": "“Natale sequestrato da interessi commerciali” L’appello al rispetto del vescovo",
-      "url": "https://www.piacenzasera.it/2026/12/natale-sequestrato-da-interessi-commerciali-lappello-al-rispetto-del-vescovo/676487",
-      "summary": "Sono diversi i temi toccati dal vescovo di Piacenza Adriano Cevolotto nelle omelie pronunciate durante le messe di questi giorni The post “Natale sequestrato da interessi commerciali” L’appello al rispetto del vescovo appeared first on piacenzasera.it .",
-      "published_at": "2026-12-26T18:01:42+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, l’organizzatore dell’evento con Mussolini cancellato dalle proteste: “Lo rifaremo, diritti di espressione calpestati”",
       "url": "https://comozero.it/attualita/como-lorganizzatore-dellevento-con-mussolini-cancellato-dalle-proteste-lo-rifaremo-diritti-di-espressione-calpestati",
       "summary": "Non si spengono eco e prese di posizione dopo quanto accaduto alla Biblioteca comunale di Como lo scorso 11 dicembre. Quel giorno, su invito personale e organizzazione di Mario Gualco (nella foto), era in programma la conferenza di Caio Giulio Cesare Mussolini, pronipote del duce, per presentare il suo libro dichiaratamente revisionista dal titolo “Mussolini […] L'articolo Como, l’organizzatore dell’evento con Mussolini cancellato dalle proteste: “Lo rifaremo, diritti di espressione calpestati” proviene da ComoZero .",
@@ -221,78 +325,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Non sono bastati 60 giorni per scegliere il vincitore tra i grandi sfidanti: per la piscina Sinigaglia scatta la proroga",
-      "url": "https://comozero.it/attualita/non-sono-bastati-60-giorni-per-scegliere-il-vincitore-tra-i-grandi-sfidanti-per-la-piscina-sinigaglia-scatta-la-proroga",
-      "summary": "La Piscina Sinigaglia di Como resta aperta e attiva anche a gennaio 2027. Con una determina firmata il 23 dicembre 2026, il Comune ha deciso di prorogare per un mese l’attuale gestione affidata a Como Servizi Urbani S.r.l. (CSU), evitando così uno stop improvviso dell’impianto mentre si chiude la gara per il nuovo gestore e […] L'articolo Non sono bastati 60 giorni per scegliere il vincitore tra i grandi sfidanti: per la piscina Sinigaglia scatta la proroga proviene da ComoZero .",
-      "published_at": "2026-12-26T13:19:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La S.Bernardo Cantù all’esame di Roma domenica a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene”",
-      "url": "https://www.ciaocomo.it/2026/12/26/s-bernardo-allesame-di-roma-domani-a-mezzogiorno-coach-brottopriorita-alla-difesa-per-fare-bene/351145",
-      "summary": "L'allenatore analizza la gara di domani a mezzogiorno:\"Arriviamo alla partita senza due elementi importanti come Moretti e Moraschini: sono sicuro che chi scenderà in campo sarà pronto a giocare anche per loro”. The post La S.Bernardo Cantù all’esame di Roma domenica a mezzogiorno, coach Brotto:”Priorità alla difesa per fare bene” appeared first on CiaoComo .",
-      "published_at": "2026-12-26T11:04:25+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "rm"
-      ],
-      "territory_codes": [
-        "RM"
-      ]
-    },
-    {
-      "title": "Natale a Piacenza per la cantante Nina Zilli: pranzo di famiglia da Faccini",
-      "url": "https://www.piacenzasera.it/2026/12/natale-a-piacenza-per-la-cantante-nina-zilli-pranzo-di-famiglia-da-faccini/676477",
-      "summary": "La cantante piacentina ha festeggiato il Natale con la famiglia nel ristorante Da Faccini a Castellarquato The post Natale a Piacenza per la cantante Nina Zilli: pranzo di famiglia da Faccini appeared first on piacenzasera.it .",
-      "published_at": "2026-12-26T10:13:21+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Ztl Como, divieti alle bici in centro storico: ok a 63mila euro di cartelli ma serviranno 6 mesi",
-      "url": "https://comozero.it/attualita/ztl-como-divieti-alle-bici-in-centro-storico-ok-a-63mila-euro-di-cartelli-ma-serviranno-6-mesi",
-      "summary": "Via libera della Giunta comunale di Como al progetto esecutivo per la nuova segnaletica nella città murata, un intervento da 62.000 euro finanziato interamente con i fondi dei frontalieri. La delibera approvata all’unanimità il 23 dicembre 2026 dà il via al piano che adegua i cartelli all’ordinanza viabilistica del 25 agosto 2026, ridisegnando i confini […] L'articolo Ztl Como, divieti alle bici in centro storico: ok a 63mila euro di cartelli ma serviranno 6 mesi proviene da ComoZero .",
-      "published_at": "2026-12-26T08:38:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como dice addio a Tonina Santi: una intera vita al fianco delle donne per emancipazione, diritti e parità",
-      "url": "https://comozero.it/attualita/como-dice-addio-a-tonina-santi-una-intera-vita-al-fianco-delle-donne-per-emancipazione-diritti-e-parita",
-      "summary": "Si è spenta in queste ore Tonina Santi, nata a Meldola (Forlì-Cesena) il 30 agosto 1936 e residente da tempo a Carate Urio, sul Lago di Como. Con lei scompare una protagonista del movimento femminile e delle battaglie per i diritti sul lavoro che, per decenni, ha contribuito a tradurre l’uguaglianza di genere in strumenti […] L'articolo Como dice addio a Tonina Santi: una intera vita al fianco delle donne per emancipazione, diritti e parità proviene da ComoZero .",
-      "published_at": "2026-12-26T05:13:47+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "fc"
-      ],
-      "territory_codes": [
-        "CO",
-        "FC"
       ]
     },
     {
