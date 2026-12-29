@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:51:34.029068+00:00",
+  "generated_at": "2026-12-29T09:30:23.051339+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 11,
-      "inserted": 11,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,152 @@
     }
   ],
   "articles": [
+    {
+      "title": "Provincia di Como, paga solo pochi articoli alle casse automatiche: denunciata",
+      "url": "https://comozero.it/attualita/provincia-di-como-paga-solo-pochi-articoli-alle-casse-automatiche-denunciata",
+      "summary": "Tenta di far passare per spesa regolare solo una minima parte dei prodotti prelevati dagli scaffali, saldando alle casse self-service articoli di scarso valore. Nel corso della mattinata di ieri, lunedì 28 dicembre, i Carabinieri della Stazione di Lurate Caccivio hanno denunciato una donna sorpresa a rubare al centro commerciale “Bennet” di Cassina Rizzardi. L’intervento […] L'articolo Provincia di Como, paga solo pochi articoli alle casse automatiche: denunciata proviene da ComoZero .",
+      "published_at": "2026-12-29T08:46:54+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Furti di profumi per oltre 3mila euro tra Como e Varese: arrestato con una maglia “truccata”",
+      "url": "https://comozero.it/attualita/furti-di-profumi-per-oltre-3mila-euro-tra-varese-e-como-arrestato-con-una-maglia-truccata",
+      "summary": "Avrebbe messo a segno due furti in profumeria nella stessa giornata, tra Varese e il Comasco, per un bottino complessivo stimato in oltre tremila euro. Nel pomeriggio di ieri, lunedì 28 dicembre, i Carabinieri della Stazione di Lurate Caccivio hanno arrestato in flagranza un uomo con l’accusa di furto aggravato al termine di un intervento […] L'articolo Furti di profumi per oltre 3mila euro tra Como e Varese: arrestato con una maglia “truccata” proviene da ComoZero .",
+      "published_at": "2026-12-29T08:35:48+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "VA"
+      ]
+    },
+    {
+      "title": "Statale Regina chiusa a Laglio: massi sulla carreggiata",
+      "url": "https://comozero.it/attualita/statale-regina-chiusa-a-laglio-massi-sulla-carreggiata",
+      "summary": "A Laglio, la strada statale 340 “Regina” è chiusa in direzione di Oria Valsolda, per la presenza di massi sulla carreggiata. Il traffico viene deviato sulla SP 71, garantendo la regolare circolazione. Sono in corso le verifiche tecniche da parte del personale Anas. Intanto riapre nella sola direzione di Como la galleria di Cernobbio per […] L'articolo Statale Regina chiusa a Laglio: massi sulla carreggiata proviene da ComoZero .",
+      "published_at": "2026-12-29T08:31:01+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Capodanno nei Club, dove si festeggia il 31 dicembre",
+      "url": "https://www.ciaocomo.it/2026/12/29/capodanno-nei-club-dove-si-festeggia-il-31-dicembre/351190",
+      "summary": "Le proposte dei locali a Como e provincia per lasciarsi alle spalle il 2026 e salutare l'arrivo del nuovo anno The post Capodanno nei Club, dove si festeggia il 31 dicembre appeared first on CiaoComo .",
+      "published_at": "2026-12-29T08:30:14+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Montano Lucino, nasconde 11 profumi in una maglia modificata: arrestato",
+      "url": "https://www.ciaocomo.it/2026/12/29/montano-lucino-nasconde-11-profumi-in-una-maglia-modificata-arrestato/351236",
+      "summary": "Dagli accertamenti dei Carabinieri è emerso un analogo furto commesso poche ore prima in una profumeria di Varese The post Montano Lucino, nasconde 11 profumi in una maglia modificata: arrestato appeared first on CiaoComo .",
+      "published_at": "2026-12-29T08:25:43+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "va"
+      ],
+      "territory_codes": [
+        "VA"
+      ]
+    },
+    {
+      "title": "La Regina resta chiusa, code sulla vecchia strada a lago in mattinata: verifiche in corso per valutare la riapertura",
+      "url": "https://www.ciaocomo.it/2026/12/29/la-regina-resta-chiusa-code-sulla-vecchia-strada-a-lago-in-mattinata-verifiche-in-corso-per-valutare-la-riapertura/351241",
+      "summary": "Breve riapertura della galleria di Cernobbio verso Como, lunghe code verso la vecchia regina, unica alternativa percorribile al momento. Grossi disagi per i pullman di Asf. The post La Regina resta chiusa, code sulla vecchia strada a lago in mattinata: verifiche in corso per valutare la riapertura appeared first on CiaoComo .",
+      "published_at": "2026-12-29T08:19:33+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "A pochi chilometri da Como 590 kg di botti nascosti nel frigo e dietro una stufa a pellet (accesa)",
+      "url": "https://comozero.it/attualita/a-pochi-chilometri-da-como-590-kg-di-botti-nascosti-nel-frigo-e-dietro-una-stufa-a-pellet-accesa",
+      "summary": "I finanzieri del Comando Provinciale della Guardia di Finanza di Varese hanno sequestrato 60.018 articoli pirotecnici, contenenti circa 590 chilogrammi di materiale esplodente, detenuti illegalmente in due esercizi commerciali a Saltrio e Cantello, privi delle necessarie autorizzazioni. Parte degli artifizi non risultava immediatamente identificabile ed era priva della prescritta marcatura CE. Particolarmente gravi le condizioni […] L'articolo A pochi chilometri da Como 590 kg di botti nascosti nel frigo e dietro una stufa a pellet (accesa) proviene da ComoZero .",
+      "published_at": "2026-12-29T07:59:50+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "va"
+      ],
+      "territory_codes": [
+        "CO",
+        "VA"
+      ]
+    },
+    {
+      "title": "Rompi tutto, divertiti. A Como arriva la Rage Room",
+      "url": "https://comozero.it/pubbliredazionale/rompi-tutto-divertiti-a-como-arriva-la-rage-room",
+      "summary": "Tu, i tuoi amici, una mazza in mano e la libertà di spaccare piatti, bicchieri, bottiglie e persino elettrodomestici, senza dovervi preoccupare delle conseguenze. Niente rimproveri, niente vicini che bussano alla porta e soprattutto niente cocci da raccogliere: a quello penserà lo staff. Sembra una scena surreale, eppure è esattamente quello che sarà possibile fare […] L'articolo Rompi tutto, divertiti. A Como arriva la Rage Room proviene da ComoZero .",
+      "published_at": "2026-12-29T07:43:54+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, 200mila euro per ristrutturare la mitica fontana di viale Geno",
+      "url": "https://comozero.it/attualita/como-200mila-euro-per-ristrutturare-la-mitica-fontana-di-viale-geno",
+      "summary": "La fontana di Viale Geno sarà ristrutturata. Il Comune di Como ha affidato l’intervento di manutenzione straordinaria alla Almar Elettrotecnica S.r.l., società di Como. Il famoso manufatto era fermo da tempo per l’usura dei componenti elettromeccanici e degli impianti a corredo. L’assegnazione è arrivata tramite affidamento diretto sulla piattaforma Sintel. L’impresa ha proposto un ribasso […] L'articolo Como, 200mila euro per ristrutturare la mitica fontana di viale Geno proviene da ComoZero .",
+      "published_at": "2026-12-29T07:24:41+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "fm"
+      ],
+      "territory_codes": [
+        "CO",
+        "FM"
+      ]
+    },
+    {
+      "title": "Sinistra Italiana “Basta aspettare, serve un programma condiviso per Piacenza”",
+      "url": "https://www.piacenzasera.it/2026/12/sinistra-italiana-basta-aspettare-serve-un-programma-condiviso-per-piacenza/676674",
+      "summary": "Per Sinistra Italiana restano \"irrisolti nodi fondamentali sui temi ambientali, sulla riconversione energetica e sulla necessaria moratoria sulla logistica\" The post Sinistra Italiana “Basta aspettare, serve un programma condiviso per Piacenza” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-29T06:57:42+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Como, restyling per il verde del lungolago: investimento da 190mila euro",
       "url": "https://comozero.it/attualita/como-restyling-per-il-verde-del-lungolago-investimento-da-quasi-190mila-euro",
@@ -85,20 +231,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Due decessi per malore, nei boschi di Ferriere e a Roveleto di Cadeo",
-      "url": "https://www.piacenzasera.it/2026/12/due-decessi-per-malore-nei-boschi-di-ferriere-e-a-roveleto-di-cadeo/676615",
-      "summary": "Due richieste di aiuto sono arrivate per persone colpite da malore in provincia di Piacenza The post Due decessi per malore, nei boschi di Ferriere e a Roveleto di Cadeo appeared first on piacenzasera.it .",
-      "published_at": "2026-12-28T15:15:42+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -202,20 +334,6 @@
       ]
     },
     {
-      "title": "“Como… che incanto!”, tutto il programma fino al 6 gennaio",
-      "url": "https://www.ciaocomo.it/2026/12/28/como-che-incanto-tutto-il-programma-fino-al-6-gennaio/351197",
-      "summary": "Pista del ghiaccio, mercatini, luci, musica e teatro: il programma dettagliato degli eventi fino al giorno dell'Epifania The post “Como… che incanto!”, tutto il programma fino al 6 gennaio appeared first on CiaoComo .",
-      "published_at": "2026-12-28T10:30:28+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, via ai lavori in viale Giulio Cesare, giù gli alberi (VIDEO)",
       "url": "https://comozero.it/attualita/como-via-ai-lavori-in-viale-giulio-cesare-giu-gli-alberi-video",
       "summary": "Puntuali, come da programma, sono scattati in mattinata i preventivati lavori in viale Giulio Cesare. Operai all’opera e alberi abbattuti. Si andrà avanti fino al 3 gennaio e poi anche il 4 e 5 gennaio. Cosa cambia per chi guida Direzione via Milano: chiusa la corsia di sinistra (quella accanto alle aiuole) nel tratto tra […] L'articolo Como, via ai lavori in viale Giulio Cesare, giù gli alberi (VIDEO) proviene da ComoZero .",
@@ -229,80 +347,6 @@
       "territory_codes": [
         "CO",
         "MI"
-      ]
-    },
-    {
-      "title": "Cinema, gli ultimi film del 2026 e i primi del 2027",
-      "url": "https://www.ciaocomo.it/2026/12/28/cinema-gli-ultimi-film-del-2026/351185",
-      "summary": "Proiezioni, prime visioni e cineforum in programma nei cinema cittadini: cosa offre il grande schermo a Como e dintorni The post Cinema, gli ultimi film del 2026 e i primi del 2027 appeared first on CiaoComo .",
-      "published_at": "2026-12-28T08:30:17+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, prorogato per tutto il 2027 il cantiere in via per San Fermo: senso unico alternato fino alle 17",
-      "url": "https://comozero.it/attualita/como-prorogato-per-tutto-il-2027-il-cantiere-in-via-per-san-fermo-senso-unico-alternato-fino-alle-17",
-      "summary": "Il nuovo anno porta con sé la conferma di una delle principali criticità viabilistiche per la città. Il Comune di Como ha ufficializzato la proroga per un intero anno del cantiere in via per San Fermo della Battaglia, nell’area adiacente al viadotto autostradale. Secondo quanto stabilito dall’ordinanza di Palazzo Cernezzi, dal 7 gennaio al 31 […] L'articolo Como, prorogato per tutto il 2027 il cantiere in via per San Fermo: senso unico alternato fino alle 17 proviene da ComoZero .",
-      "published_at": "2026-12-27T18:00:09+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
-      "title": "Nessi, Tassone e Rapinese guidano la classifica dei redditi in Comune (tutti sopra i 200mila euro). Ecco tutte le cifre",
-      "url": "https://comozero.it/attualita/nessi-tassone-e-rapinese-guidano-la-classifica-dei-redditi-in-comune-tutti-sopra-i-200mila-euro-ecco-tutte-le-cifre",
-      "summary": "C’è chi supera agilmente la soglia dei 200mila euro e chi, invece, mette nero su bianco di non percepire alcun reddito proprio. Le dichiarazioni presentate nel 2026 (relative all’anno d’imposta 2025) e pubblicate sul sito del Comune di Como fotografano un divario netto tra le tasche degli amministratori di Palazzo Cernezzi. I dati presi in […] L'articolo Nessi, Tassone e Rapinese guidano la classifica dei redditi in Comune (tutti sopra i 200mila euro). Ecco tutte le cifre proviene da ComoZero .",
-      "published_at": "2026-12-27T16:30:11+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Longone al Segrino, violento scontro tra 2 auto: 4 donne ferite, una è grave",
-      "url": "https://comozero.it/attualita/longone-al-segrino-violento-scontro-tra-2-auto-4-donne-ferite-una-e-grave",
-      "summary": "Grave incidente intorno alle 14.45 in via Diaz, a ridosso del confine con Erba, tra due auto. A bordo quattro donne (29, 66, 83 e 92 anni); l’83enne sarebbe in fin di vita. Sul posto elisoccorso da Como, automedica e ambulanze di Lariosoccorso Erba, Croce Verde Bosisio Parini e Croce Rossa Asso. I Vigili del […] L'articolo Longone al Segrino, violento scontro tra 2 auto: 4 donne ferite, una è grave proviene da ComoZero .",
-      "published_at": "2026-12-27T15:27:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Elezioni Como, dai socialisti il monito di Cosenza: “Protagonismi e divisioni sul nulla, ho le avvisaglie. Basta”",
-      "url": "https://comozero.it/politica/elezioni-como-dai-socialisti-il-monito-di-cosenza-protagonismi-e-divisioni-sul-nulla-ho-le-avvisaglie-basta",
-      "summary": "Dove c’è socialismo, c’è notizia. E anche oggi, domenica 27 dicembre, arriva la conferma. Sarà la presenza nella stessa sala di tante vecchie volpi della politica, sarà il clima per certi aspetti d’altri tempi, sarà il conto alla rovescia verso le elezioni a Como nella primavera 2027, ma la visita alla storica comunità socialista comasca […] L'articolo Elezioni Como, dai socialisti il monito di Cosenza: “Protagonismi e divisioni sul nulla, ho le avvisaglie. Basta” proviene da ComoZero .",
-      "published_at": "2026-12-27T15:13:14+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
       ]
     },
     {
