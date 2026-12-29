@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:45:24.230267+00:00",
+  "generated_at": "2026-12-29T01:51:34.029068+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 11,
+      "inserted": 11,
       "ok": true
     },
     {
@@ -27,6 +27,52 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, restyling per il verde del lungolago: investimento da 190mila euro",
+      "url": "https://comozero.it/attualita/como-restyling-per-il-verde-del-lungolago-investimento-da-quasi-190mila-euro",
+      "summary": "Circa 190mila euro per sistemare le aiuole e le aree verdi del lungolago di Como. Palazzo Cernezzi ha chiuso l’iter amministrativo e affidato l’incarico per la riqualificazione del verde nei tratti di piazza Cavour, Lungo Lario Trento e Trieste. Il Comune ha disposto l’affidamento diretto dell’appalto misto tramite la piattaforma Sintel di Aria Lombardia. Ad […] L'articolo Como, restyling per il verde del lungolago: investimento da 190mila euro proviene da ComoZero .",
+      "published_at": "2026-12-28T22:07:02+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "tn",
+        "ts"
+      ],
+      "territory_codes": [
+        "CO",
+        "TN",
+        "TS"
+      ]
+    },
+    {
+      "title": "Incidente minicar, non ce l’ha fatta il 15enne ferito. Il ricordo dei Lyons “Ragazzo unico e speciale”",
+      "url": "https://www.piacenzasera.it/2026/12/incidente-minicar-non-ce-lha-fatta-il-15enne-ferito-il-ricordo-dei-lyons-ragazzo-unico-e-speciale/676670",
+      "summary": "Troppo gravi i traumi riportati dal 15enne rimasto coinvolto nell'incidente con la minicar: era una giovane promessa del rugby piacentino The post Incidente minicar, non ce l’ha fatta il 15enne ferito. Il ricordo dei Lyons “Ragazzo unico e speciale” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-28T20:02:34+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Anche Piacenza si mobilita per Cuba: presidio in Piazza dopo l’attacco Usa",
+      "url": "https://www.piacenzasera.it/2026/12/anche-piacenza-si-mobilita-per-cuba-presidio-in-piazza-dopo-lattacco-usa/676660",
+      "summary": "Secondo quanto dichiarato dallo stesso Trump, gli Stati Uniti hanno bombardato il porto dell’Avana con un attacco definito \"di precisione\" The post Anche Piacenza si mobilita per Cuba: presidio in Piazza dopo l’attacco Usa appeared first on piacenzasera.it .",
+      "published_at": "2026-12-28T18:38:16+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
     {
       "title": "Como e i parcheggi per residenti: “Averne uno a 15 minuti da casa per 700 euro svuota il centro e lo riduce a vetrina”",
       "url": "https://comozero.it/attualita/como-e-i-parcheggi-per-residenti-averne-uno-a-15-minuti-da-casa-per-700-euro-svuota-il-centro-e-lo-riduce-a-vetrina",
@@ -46,20 +92,6 @@
       "url": "https://www.piacenzasera.it/2026/12/due-decessi-per-malore-nei-boschi-di-ferriere-e-a-roveleto-di-cadeo/676615",
       "summary": "Due richieste di aiuto sono arrivate per persone colpite da malore in provincia di Piacenza The post Due decessi per malore, nei boschi di Ferriere e a Roveleto di Cadeo appeared first on piacenzasera.it .",
       "published_at": "2026-12-28T15:15:42+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Il Piacenza riprende gli allenamenti, mercoledì test con il Crema",
-      "url": "https://www.piacenzasera.it/2026/12/il-piacenza-riprende-gli-allenamenti-mercoledi-test-con-il-crema/676611",
-      "summary": "Biancorossi al lavoro in vista della ripresa del campionato The post Il Piacenza riprende gli allenamenti, mercoledì test con il Crema appeared first on piacenzasera.it .",
-      "published_at": "2026-12-28T15:05:10+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -95,22 +127,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Gas Sales Bluenergy-Modena: derby emiliano di Coppa con in palio il sogno Final Four",
-      "url": "https://www.piacenzasera.it/2026/12/gas-sales-bluenergy-modena-derby-emiliano-di-coppa-con-in-palio-il-sogno-final-four/676609",
-      "summary": "Gara secca martedì al PalaBanca: chi vince vola alla Final Four che si giocherà a Roma il prossimo 6 e 7 febbraio, chi perde è fuori The post Gas Sales Bluenergy-Modena: derby emiliano di Coppa con in palio il sogno Final Four appeared first on piacenzasera.it .",
-      "published_at": "2026-12-28T14:52:26+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "mo",
-        "rm"
-      ],
-      "territory_codes": [
-        "MO",
-        "RM"
       ]
     },
     {
@@ -230,34 +246,6 @@
       ]
     },
     {
-      "title": "Meteo Como, settimana di Capodanno tra sole, freddo e qualche pioggia",
-      "url": "https://www.ciaocomo.it/2026/12/28/meteo-como-settimana-capodanno-2027/351217",
-      "summary": "The post Meteo Como, settimana di Capodanno tra sole, freddo e qualche pioggia appeared first on CiaoComo .",
-      "published_at": "2026-12-28T08:20:09+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“A Christmas Carol Musical”, il Natale di Charles Dickens in scena al Teatro Sociale di Como",
-      "url": "https://www.ciaocomo.it/2026/12/28/a-christmas-carol-musical-il-natale-di-charles-dickens-in-scena-al-teatro-sociale-di-como/351000",
-      "summary": "Un cast di oltre venti artisti, più di 150 costumi, musiche originali ed effetti speciali per il musical della Compagnia BIT, diretto da Melina Pellicano The post “A Christmas Carol Musical”, il Natale di Charles Dickens in scena al Teatro Sociale di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-28T07:00:24+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, prorogato per tutto il 2027 il cantiere in via per San Fermo: senso unico alternato fino alle 17",
       "url": "https://comozero.it/attualita/como-prorogato-per-tutto-il-2027-il-cantiere-in-via-per-san-fermo-senso-unico-alternato-fino-alle-17",
       "summary": "Il nuovo anno porta con sé la conferma di una delle principali criticità viabilistiche per la città. Il Comune di Como ha ufficializzato la proroga per un intero anno del cantiere in via per San Fermo della Battaglia, nell’area adiacente al viadotto autostradale. Secondo quanto stabilito dall’ordinanza di Palazzo Cernezzi, dal 7 gennaio al 31 […] L'articolo Como, prorogato per tutto il 2027 il cantiere in via per San Fermo: senso unico alternato fino alle 17 proviene da ComoZero .",
@@ -315,34 +303,6 @@
       "territory_codes": [
         "CO",
         "CS"
-      ]
-    },
-    {
-      "title": "Como e Ztl: 62mila euro per la segnaletica anti bici. Falanga: “Rivedere il provvedimento e investire in mobilità sostenibile?”",
-      "url": "https://comozero.it/attualita/como-e-ztl-62mila-euro-per-la-segnaletica-anti-bici-falanga-rivedere-il-provvedimento-e-investire-in-mobilita-sostenibile",
-      "summary": "Come raccontavamo solo poche ore fa, sta facendo discutere il via libera della Giunta comunale di Como al progetto esecutivo per la nuova segnaletica nella città murata, un intervento da 62.000 euro finanziato interamente con i fondi dei frontalieri. Lavori utili a ridisegnare i confini della ZTL e delle due aree pedonali dove si potrà […] L'articolo Como e Ztl: 62mila euro per la segnaletica anti bici. Falanga: “Rivedere il provvedimento e investire in mobilità sostenibile?” proviene da ComoZero .",
-      "published_at": "2026-12-27T14:16:50+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, lavori in viale Giulio Cesare: 6 giorni di cantieri e restringimenti. Ecco tutte le informazioni",
-      "url": "https://comozero.it/attualita/como-lavori-in-viale-giulio-cesare-6-giorni-di-cantieri-e-restringimenti-ecco-tutte-le-informazioni",
-      "summary": "Scatteranno domani, lunedì 28 dicembre, le modifiche alla viabilità in viale Giulio Cesare a Como, disposte dal Comune per consentire la riqualificazione del verde pubblico. Il cantiere resterà aperto per sei giorni in totale, con possibili rallentamenti in entrambe le direzioni di marcia e nell’area della rotatoria tra via Mentana e via Magenta. Date e […] L'articolo Como, lavori in viale Giulio Cesare: 6 giorni di cantieri e restringimenti. Ecco tutte le informazioni proviene da ComoZero .",
-      "published_at": "2026-12-27T13:24:59+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
       ]
     },
     {
