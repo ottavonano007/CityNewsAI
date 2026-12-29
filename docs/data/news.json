@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T17:58:06.187486+00:00",
+  "generated_at": "2026-12-29T23:34:33.915133+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -27,6 +27,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Modena passa al Palabanca: Gas Sales Bluenergy fuori dalla Coppa Italia (1-3)",
+      "url": "https://www.piacenzasera.it/2026/12/derby-emiliano-in-coppa-italia-in-campo-gas-sales-bluenergy-modena-diretta/676774",
+      "summary": "Si ferma subito il percorso in Coppa Italia della Gas Sales Bluenergy, superata per 3-1 al Palabanca da Modena che vola così alle Final Four The post Modena passa al Palabanca: Gas Sales Bluenergy fuori dalla Coppa Italia (1-3) appeared first on piacenzasera.it .",
+      "published_at": "2026-12-29T21:38:59+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mo"
+      ],
+      "territory_codes": [
+        "MO"
+      ]
+    },
+    {
+      "title": "Como, chiuso dalla vigilia di Natale il Carrefour di viale Giulio Cesare: ansia per il futuro di 20 famiglie",
+      "url": "https://comozero.it/attualita/como-chiuso-dalla-vigilia-di-natale-il-carrefour-di-viale-giulio-cesare-ansia-per-il-futuro-di-20-famiglie",
+      "summary": "Il Carrefour di viale Giulio Cesare a Como (nella foto d’archivio di due anni fa), chiuso dalla vigilia di Natale con venti famiglie nell’incertezza. “Riteniamo inaccettabile il silenzio di Valmarket. Le lavoratrici e i lavoratori meritano rispetto e risposte. Mentre per molti la vigilia di Natale rappresentava l’occasione per gli ultimi acquisti prima delle festività, […] L'articolo Como, chiuso dalla vigilia di Natale il Carrefour di viale Giulio Cesare: ansia per il futuro di 20 famiglie proviene da ComoZero .",
+      "published_at": "2026-12-29T18:05:24+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como, i Pronto Soccorso sotto pressione a fine anno: crescono gli accessi per l’influenza",
       "url": "https://comozero.it/attualita/como-i-pronto-soccorso-sotto-pressione-a-fine-anno-crescono-gli-accessi-per-linfluenza",
