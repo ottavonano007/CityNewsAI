@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:30:23.051339+00:00",
+  "generated_at": "2026-12-29T17:58:06.187486+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -27,6 +27,204 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, i Pronto Soccorso sotto pressione a fine anno: crescono gli accessi per l’influenza",
+      "url": "https://comozero.it/attualita/como-i-pronto-soccorso-sotto-pressione-a-fine-anno-crescono-gli-accessi-per-linfluenza",
+      "summary": "L’influenza si fa sentire anche in provincia di Como. Solo poche ore fa davamo il conto globale di ciò che sta accadendo nei Pronto Soccorso della Lombardia, ora ecco i numeri del territorio comasco. Secondo l’ultimo report di sorveglianza elaborato da Aria per Regione Lombardia , nella settimana 52 — corrispondente, per il 2026, al […] L'articolo Como, i Pronto Soccorso sotto pressione a fine anno: crescono gli accessi per l’influenza proviene da ComoZero .",
+      "published_at": "2026-12-29T17:03:20+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Capodanno a Como, vietati i contenitori in vetro dalle 20 alle 6. Nessun divieto straordinario per i botti",
+      "url": "https://www.ciaocomo.it/2026/12/29/capodanno-a-como-vietati-i-contenitori-in-vetro-dalle-20-alle-6-nessun-divieto-straordinario-per-i-botti/351277",
+      "summary": "L’ordinanza firmata dal sindaco Alessandro Rapinese interessa tutto il territorio comunale. Restano in vigore le norme nazionali in materia di sicurezza e utilizzo di materiale pirotecnico The post Capodanno a Como, vietati i contenitori in vetro dalle 20 alle 6. Nessun divieto straordinario per i botti appeared first on CiaoComo .",
+      "published_at": "2026-12-29T17:00:57+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Spazio Gloria, Como 1907 e Fondazione Como ETS finanziano i lavori per la riapertura",
+      "url": "https://www.ciaocomo.it/2026/12/29/spazio-gloria-como-1907-e-fondazione-como-ets-finanziano-i-lavori-per-la-riapertura/351275",
+      "summary": "Dopo il sostegno al Cinema Astra, il club lariano interviene a favore dello storico cinema di via Varesina, con l’obiettivo di riaprire la sala all’inizio del 2027 The post Spazio Gloria, Como 1907 e Fondazione Como ETS finanziano i lavori per la riapertura appeared first on CiaoComo .",
+      "published_at": "2026-12-29T16:30:55+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Il Calcio Como partecipa alla raccolta fondi per la riapertura del Gloria",
+      "url": "https://comozero.it/attualita/il-calco-como-partecipa-alla-raccolta-fondi-per-la-riapertura-del-gloria",
+      "summary": "Como 1907 e Fondazione Como ETS hanno deciso di intervenire in modo concreto per sostenere la riapertura dello Spazio Gloria. Situato in Via Varesina 72 e gestito dal 2007 dall’Associazione Circolo Arci Xanadù APS, lo Spazio Gloria rappresenta da quasi vent’anni un presidio culturale e sociale imprescindibile per la città di Como. Con una sala […] L'articolo Il Calcio Como partecipa alla raccolta fondi per la riapertura del Gloria proviene da ComoZero .",
+      "published_at": "2026-12-29T16:11:09+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "L’Assigeco chiude il 2026 contro Ferrara, Ghizzinardi “Gara complicata”",
+      "url": "https://www.piacenzasera.it/2026/12/lassigeco-chiude-il-2026-contro-ferrara-ghizzinardi-gara-complicata/676740",
+      "summary": "Cinque vittorie consecutive per i biancorossoblu, che mercoledì 30 dicembre affrontano il primo di due impegni casalinghi consecutivi ravvicinati The post L’Assigeco chiude il 2026 contro Ferrara, Ghizzinardi “Gara complicata” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-29T15:45:36+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "fe"
+      ],
+      "territory_codes": [
+        "FE"
+      ]
+    },
+    {
+      "title": "Capodanno e fuochi d’artificio a Como. Cosenza: “Più droni e musica, meno fuochi d’artificio”",
+      "url": "https://comozero.it/attualita/capodanno-e-fuochi-dartificio-a-como-cosenza-piu-droni-e-musica-meno-fuochi-dartificio",
+      "summary": "L’attività del futuro candidato del centrosinistra Beppe Cosenza è intensa, nonostante manchino diversi mesi all’appuntamento con le urne. Dopo la presa di posizione dei giorni scorsi in seguito agli sgomberi di senza tetto in città, Cosenza interviene su un tema da sempre dibattuto: i festeggiamenti per l’ultimo dell’anno e l’uso dei fuochi d’artificio. Ecco il […] L'articolo Capodanno e fuochi d’artificio a Como. Cosenza: “Più droni e musica, meno fuochi d’artificio” proviene da ComoZero .",
+      "published_at": "2026-12-29T15:40:44+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "Rap, scrittura, mediazione: laboratori e formazione in carcere con “Verso Itaca”",
+      "url": "https://www.piacenzasera.it/2026/12/carcere-di-piacenza-un-anno-di-laboratori-e-formazione-con-verso-itaca/676734",
+      "summary": "Il progetto “Territori per il reinserimento”, gestito dal Comune di Piacenza con il supporto organizzativo del Centro di Servizio per il Volontariato Emilia - Piacenza, si concluderà a fine dicembre The post Rap, scrittura, mediazione: laboratori e formazione in carcere con “Verso Itaca” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-29T15:35:20+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, Carrefour di viale Giulio Cesare chiuso dalla vigilia di Natale: venti lavoratori nell’incertezza",
+      "url": "https://www.ciaocomo.it/2026/12/29/como-carrefour-di-viale-giulio-cesare-chiuso-dalla-vigilia-di-natale-venti-lavoratori-nellincertezza/351273",
+      "summary": "La Filcams Cgil di Como denuncia il mancato confronto con Valmarket e chiede garanzie sulle retribuzioni, sull’occupazione e sui tempi di riapertura del supermercato The post Como, Carrefour di viale Giulio Cesare chiuso dalla vigilia di Natale: venti lavoratori nell’incertezza appeared first on CiaoComo .",
+      "published_at": "2026-12-29T15:30:06+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Mcm, Tagliaferri (FdI) “Regione faccia chiarezza sul futuro degli stabilimenti piacentini”",
+      "url": "https://www.piacenzasera.it/2026/12/mcm-tagliaferri-fdi-regione-faccia-chiarezza-sul-futuro-degli-stabilimenti-piacentini/676726",
+      "summary": "\"Occorre conoscere - afferma il consigliere regionale piacentino - le reali prospettive produttive, gli investimenti programmati e le garanzie offerte ai lavoratori\" The post Mcm, Tagliaferri (FdI) “Regione faccia chiarezza sul futuro degli stabilimenti piacentini” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-29T15:21:46+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Provincia di Como, Bongiasca disponibile a un nuovo mandato: San Martino e autosilo di via Borgovico restano le priorità",
+      "url": "https://www.ciaocomo.it/2026/12/29/provincia-di-como-bongiasca-disponibile-a-un-nuovo-mandato-san-martino-e-autosilo-di-via-borgovico-restano-le-priorita/351257",
+      "summary": "A Villa Saporiti il bilancio delle attività del 2026: dagli investimenti sulla rete stradale e sull’edilizia scolastica agli interventi della Polizia provinciale, passando per ambiente e occupazione The post Provincia di Como, Bongiasca disponibile a un nuovo mandato: San Martino e autosilo di via Borgovico restano le priorità appeared first on CiaoComo .",
+      "published_at": "2026-12-29T13:26:06+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "L’arte di Sergio Tagliabue al Sant’Anna, nove opere donate dagli eredi del pittore comasco",
+      "url": "https://www.ciaocomo.it/2026/12/29/larte-di-sergio-tagliabue-al-santanna-nove-opere-donate-dagli-eredi-del-pittore-comasco/351255",
+      "summary": "La direzione di Asst Lariana ha incontrato i familiari dell’artista. Nel 2027, in occasione del centenario della nascita, si ipotizza una mostra dedicata alla sua produzione The post L’arte di Sergio Tagliabue al Sant’Anna, nove opere donate dagli eredi del pittore comasco appeared first on CiaoComo .",
+      "published_at": "2026-12-29T12:29:20+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, si amplia il servizio Rapid parking: l’app che monitora i posti liberi in città",
+      "url": "https://comozero.it/attualita/como-si-amplia-il-servizio-rapid-parking-lapp-che-monitora-i-posti-liberi-in-citta",
+      "summary": "L’applicazione gratuita Como Rapid Parking che monitora in tempo reale la disponibilità dei posti negli autosili cittadini e nei parcheggi a raso lungo il perimetro della città murata si amplia. L’app, una volta scelto il punto di sosta, fornisce indicazioni stradali per raggiungerlo comodamente. Da dicembre 2026, il servizio si è ampliato: oltre agli autosili […] L'articolo Como, si amplia il servizio Rapid parking: l’app che monitora i posti liberi in città proviene da ComoZero .",
+      "published_at": "2026-12-29T11:15:55+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Provincia di Como, Bongiasca diretto: “Prontissimo a ricandidarmi. Sempre nei piani l’autosilo in via Borgovico e la rinascita del San Martino”",
+      "url": "https://comozero.it/attualita/provincia-di-como-bongiasca-diretto-prontissimo-a-ricandidarmi-sempre-nei-piani-lautosilo-in-via-borgovico-e-la-rinascita-del-san-martino",
+      "summary": "Fine anno come da tradizione a Villa Saporiti. Fiorenzo Bongiasca, presidente della Provincia di Como ha infatti riunito la stampa per fare il punto della situazione e valutare quanto è stato fatto nel 2026. Con un occhio ovviamente rivolto al futuro e un pizzico di emozione. E così ha ripercorso un anno ricco di lavori […] L'articolo Provincia di Como, Bongiasca diretto: “Prontissimo a ricandidarmi. Sempre nei piani l’autosilo in via Borgovico e la rinascita del San Martino” proviene da ComoZero .",
+      "published_at": "2026-12-29T11:15:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como Rapid Parking, anche il parcheggio Gallio nell’app che monitora i posti liberi in città",
+      "url": "https://www.ciaocomo.it/2026/12/29/como-rapid-parking-anche-il-parcheggio-gallio-nellapp-che-monitora-i-posti-liberi-in-citta/351249",
+      "summary": "Il servizio gratuito permette di consultare in tempo reale la disponibilità di 3.547 stalli. Fino all’Epifania è attiva anche la navetta natalizia di ASF Autolinee The post Como Rapid Parking, anche il parcheggio Gallio nell’app che monitora i posti liberi in città appeared first on CiaoComo .",
+      "published_at": "2026-12-29T09:23:08+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Provincia di Como, paga solo pochi articoli alle casse automatiche: denunciata",
       "url": "https://comozero.it/attualita/provincia-di-como-paga-solo-pochi-articoli-alle-casse-automatiche-denunciata",
@@ -58,9 +256,9 @@
       ]
     },
     {
-      "title": "Statale Regina chiusa a Laglio: massi sulla carreggiata",
+      "title": "Statale Regina riaperta in entrambi i sensi dopo la caduta massi",
       "url": "https://comozero.it/attualita/statale-regina-chiusa-a-laglio-massi-sulla-carreggiata",
-      "summary": "A Laglio, la strada statale 340 “Regina” è chiusa in direzione di Oria Valsolda, per la presenza di massi sulla carreggiata. Il traffico viene deviato sulla SP 71, garantendo la regolare circolazione. Sono in corso le verifiche tecniche da parte del personale Anas. Intanto riapre nella sola direzione di Como la galleria di Cernobbio per […] L'articolo Statale Regina chiusa a Laglio: massi sulla carreggiata proviene da ComoZero .",
+      "summary": "A Laglio, la strada statale 340 “Regina” è chiusa in direzione di Oria Valsolda, per la presenza di massi sulla carreggiata. Il traffico viene deviato sulla SP 71, garantendo la regolare circolazione. Sono in corso le verifiche tecniche da parte del personale Anas. Intanto riapre nella sola direzione di Como la galleria di Cernobbio per […] L'articolo Statale Regina riaperta in entrambi i sensi dopo la caduta massi proviene da ComoZero .",
       "published_at": "2026-12-29T08:31:01+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -76,34 +274,6 @@
       "url": "https://www.ciaocomo.it/2026/12/29/capodanno-nei-club-dove-si-festeggia-il-31-dicembre/351190",
       "summary": "Le proposte dei locali a Como e provincia per lasciarsi alle spalle il 2026 e salutare l'arrivo del nuovo anno The post Capodanno nei Club, dove si festeggia il 31 dicembre appeared first on CiaoComo .",
       "published_at": "2026-12-29T08:30:14+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Montano Lucino, nasconde 11 profumi in una maglia modificata: arrestato",
-      "url": "https://www.ciaocomo.it/2026/12/29/montano-lucino-nasconde-11-profumi-in-una-maglia-modificata-arrestato/351236",
-      "summary": "Dagli accertamenti dei Carabinieri è emerso un analogo furto commesso poche ore prima in una profumeria di Varese The post Montano Lucino, nasconde 11 profumi in una maglia modificata: arrestato appeared first on CiaoComo .",
-      "published_at": "2026-12-29T08:25:43+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "va"
-      ],
-      "territory_codes": [
-        "VA"
-      ]
-    },
-    {
-      "title": "La Regina resta chiusa, code sulla vecchia strada a lago in mattinata: verifiche in corso per valutare la riapertura",
-      "url": "https://www.ciaocomo.it/2026/12/29/la-regina-resta-chiusa-code-sulla-vecchia-strada-a-lago-in-mattinata-verifiche-in-corso-per-valutare-la-riapertura/351241",
-      "summary": "Breve riapertura della galleria di Cernobbio verso Como, lunghe code verso la vecchia regina, unica alternativa percorribile al momento. Grossi disagi per i pullman di Asf. The post La Regina resta chiusa, code sulla vecchia strada a lago in mattinata: verifiche in corso per valutare la riapertura appeared first on CiaoComo .",
-      "published_at": "2026-12-29T08:19:33+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
@@ -160,20 +330,6 @@
       ]
     },
     {
-      "title": "Sinistra Italiana “Basta aspettare, serve un programma condiviso per Piacenza”",
-      "url": "https://www.piacenzasera.it/2026/12/sinistra-italiana-basta-aspettare-serve-un-programma-condiviso-per-piacenza/676674",
-      "summary": "Per Sinistra Italiana restano \"irrisolti nodi fondamentali sui temi ambientali, sulla riconversione energetica e sulla necessaria moratoria sulla logistica\" The post Sinistra Italiana “Basta aspettare, serve un programma condiviso per Piacenza” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-29T06:57:42+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, restyling per il verde del lungolago: investimento da 190mila euro",
       "url": "https://comozero.it/attualita/como-restyling-per-il-verde-del-lungolago-investimento-da-quasi-190mila-euro",
       "summary": "Circa 190mila euro per sistemare le aiuole e le aree verdi del lungolago di Como. Palazzo Cernezzi ha chiuso l’iter amministrativo e affidato l’incarico per la riqualificazione del verde nei tratti di piazza Cavour, Lungo Lario Trento e Trieste. Il Comune ha disposto l’affidamento diretto dell’appalto misto tramite la piattaforma Sintel di Aria Lombardia. Ad […] L'articolo Como, restyling per il verde del lungolago: investimento da 190mila euro proviene da ComoZero .",
@@ -189,164 +345,6 @@
         "CO",
         "TN",
         "TS"
-      ]
-    },
-    {
-      "title": "Incidente minicar, non ce l’ha fatta il 15enne ferito. Il ricordo dei Lyons “Ragazzo unico e speciale”",
-      "url": "https://www.piacenzasera.it/2026/12/incidente-minicar-non-ce-lha-fatta-il-15enne-ferito-il-ricordo-dei-lyons-ragazzo-unico-e-speciale/676670",
-      "summary": "Troppo gravi i traumi riportati dal 15enne rimasto coinvolto nell'incidente con la minicar: era una giovane promessa del rugby piacentino The post Incidente minicar, non ce l’ha fatta il 15enne ferito. Il ricordo dei Lyons “Ragazzo unico e speciale” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-28T20:02:34+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Anche Piacenza si mobilita per Cuba: presidio in Piazza dopo l’attacco Usa",
-      "url": "https://www.piacenzasera.it/2026/12/anche-piacenza-si-mobilita-per-cuba-presidio-in-piazza-dopo-lattacco-usa/676660",
-      "summary": "Secondo quanto dichiarato dallo stesso Trump, gli Stati Uniti hanno bombardato il porto dell’Avana con un attacco definito \"di precisione\" The post Anche Piacenza si mobilita per Cuba: presidio in Piazza dopo l’attacco Usa appeared first on piacenzasera.it .",
-      "published_at": "2026-12-28T18:38:16+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como e i parcheggi per residenti: “Averne uno a 15 minuti da casa per 700 euro svuota il centro e lo riduce a vetrina”",
-      "url": "https://comozero.it/attualita/como-e-i-parcheggi-per-residenti-averne-uno-a-15-minuti-da-casa-per-700-euro-svuota-il-centro-e-lo-riduce-a-vetrina",
-      "summary": "Il tema è di quelli che da sempre fanno discutere: i parcheggi. Nel caso specifico i posti per residenti e le modalità di assegnazione. Già in passato più volte ne abbiamo parlato e ora ritorna d’attualità attraverso una lettera (firmata) di una residente che spiega la sua situazione dopo l’ultima assegnazione di stalli. Ecco il […] L'articolo Como e i parcheggi per residenti: “Averne uno a 15 minuti da casa per 700 euro svuota il centro e lo riduce a vetrina” proviene da ComoZero .",
-      "published_at": "2026-12-28T17:12:36+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, si avvicina il taglio del nastro del nuovo parcheggio: tariffe, orari e posti",
-      "url": "https://comozero.it/attualita/como-si-avvicina-il-taglio-del-nastro-del-nuovo-parcheggio-tariffe-orari-e-posti",
-      "summary": "Il taglio del nastro per il nuovo parcheggio a ridosso della stazione San Giovanni (nell’ex scalo merci), è ormai prossimo. Da Palazzo Cernezzi, intanto arriva il dettaglio su orari, tariffe e spazi. Eccoli nel dettaglio. Orari e tariffe: cosa cambia per gli utenti La struttura sarà aperta al pubblico 24 ore su 24, sette giorni […] L'articolo Como, si avvicina il taglio del nastro del nuovo parcheggio: tariffe, orari e posti proviene da ComoZero .",
-      "published_at": "2026-12-28T15:02:01+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Non era solo un compagno di tante battaglie ma un amico”. Il ricordo di Antonio Cavadini storico dirigente di Azione",
-      "url": "https://comozero.it/attualita/non-era-solo-un-compagno-di-tante-battaglie-ma-un-amico-il-ricordo-di-antonio-cavadini-storico-dirigente-di-azione",
-      "summary": "Antonio Cavadini, assessore per 5 anni ad Appiano Gentile e vice presidente della scuola di infanzia, nonché storico dirigente di Azione Como, è scomparso nella giornata di Santo Stefano, colto da un malore. Oggi arriva il messaggio di cordoglio di Carlo Bordoni, responsabile Organizzazione di Azione Como e membro della Segreteria Regionale. Ecco le sue parole: […] L'articolo “Non era solo un compagno di tante battaglie ma un amico”. Il ricordo di Antonio Cavadini storico dirigente di Azione proviene da ComoZero .",
-      "published_at": "2026-12-28T15:01:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Regio Insubrica, l’inverno non c’è più: 30 giorni di gelo e 12 centimetri di neve in media",
-      "url": "https://comozero.it/attualita/regio-insubrica-linverno-non-ce-piu-30-giorni-di-gelo-e-12-centimetri-di-neve-in-media",
-      "summary": "L’inverno a Varese non è più quello di una volta. Le giornate di gelo diminuiscono, la neve si fa sempre più rara e le piogge, quando arrivano, possono concentrarsi in pochi minuti, con un’intensità capace di mettere a dura prova il territorio. Non sono soltanto impressioni: a raccontare questa trasformazione sono i dati raccolti in […] L'articolo Regio Insubrica, l’inverno non c’è più: 30 giorni di gelo e 12 centimetri di neve in media proviene da ComoZero .",
-      "published_at": "2026-12-28T13:39:04+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "va"
-      ],
-      "territory_codes": [
-        "VA"
-      ]
-    },
-    {
-      "title": "Natale in provincia, le ultime iniziative delle Feste",
-      "url": "https://www.ciaocomo.it/2026/12/28/natale-in-provincia-le-ultime-iniziative-delle-feste/351198",
-      "summary": "Piste del ghiaccio da tutte le parti, eventi collaterali sul territorio comasco. Leggete qui il dettaglio aggiornato The post Natale in provincia, le ultime iniziative delle Feste appeared first on CiaoComo .",
-      "published_at": "2026-12-28T12:30:43+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como e l’addio a Tonina Santi. “Pioniera, fonte di ispirazione e maestra di impegno civile”",
-      "url": "https://comozero.it/attualita/como-e-laddio-a-tonina-santi-pioniera-fonte-di-ispirazione-e-maestra-di-impegno-civile",
-      "summary": "“Con profonda commozione e sincera gratitudine, a nome dell’Ufficio della Consigliera di Parità della Provincia di Como e mio personale, esprimo il più sentito cordoglio per la scomparsa di Tonina Santi.” Sono le parole, emozionate e commosse, di Federica Peraboni, Consigliera di Parità della Provincia di Como. “Per chi, come me, ha l’onore e la […] L'articolo Como e l’addio a Tonina Santi. “Pioniera, fonte di ispirazione e maestra di impegno civile” proviene da ComoZero .",
-      "published_at": "2026-12-28T11:03:19+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Da oggi il Como torna al lavoro dopo la pausa di Natale: da domenica (con il Lecce al Sinigaglia) tour de force importante",
-      "url": "https://www.ciaocomo.it/2026/12/28/da-oggi-il-como-torna-al-lavoro-dopo-la-pausa-di-natale-da-domenica-con-il-lecce-tour-de-force-importante/351213",
-      "summary": "Inizia anche il mercato: un attaccante da affiancare a Tasos e poi le \"lusinghe\" straniere per Baturina. Domanica si riparte dal Sinigaglia. The post Da oggi il Como torna al lavoro dopo la pausa di Natale: da domenica (con il Lecce al Sinigaglia) tour de force importante appeared first on CiaoComo .",
-      "published_at": "2026-12-28T10:54:07+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como",
-        "le"
-      ],
-      "territory_codes": [
-        "CO",
-        "LE"
-      ]
-    },
-    {
-      "title": "Ancora controlli dei carabinieri nel comasco: identificate 149 persone e 12 verifiche nei negozi dell’erbese",
-      "url": "https://www.ciaocomo.it/2026/12/28/controlli-straordinari-dei-carabinieri-nel-comasco-identificate-149-persone/351201",
-      "summary": "Operazioni concentrate in questa zona del territorio con 51 militari e il supporto del Nucleo Elicotteri di Orio al Serio. Il bilancio finale The post Ancora controlli dei carabinieri nel comasco: identificate 149 persone e 12 verifiche nei negozi dell’erbese appeared first on CiaoComo .",
-      "published_at": "2026-12-28T10:42:21+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, via ai lavori in viale Giulio Cesare, giù gli alberi (VIDEO)",
-      "url": "https://comozero.it/attualita/como-via-ai-lavori-in-viale-giulio-cesare-giu-gli-alberi-video",
-      "summary": "Puntuali, come da programma, sono scattati in mattinata i preventivati lavori in viale Giulio Cesare. Operai all’opera e alberi abbattuti. Si andrà avanti fino al 3 gennaio e poi anche il 4 e 5 gennaio. Cosa cambia per chi guida Direzione via Milano: chiusa la corsia di sinistra (quella accanto alle aiuole) nel tratto tra […] L'articolo Como, via ai lavori in viale Giulio Cesare, giù gli alberi (VIDEO) proviene da ComoZero .",
-      "published_at": "2026-12-28T09:15:37+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "mi"
-      ],
-      "territory_codes": [
-        "CO",
-        "MI"
       ]
     },
     {
