@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:18:06.860305+00:00",
+  "generated_at": "2026-12-30T15:05:03.059793+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,14 +9,14 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 7,
-      "inserted": 7,
+      "parsed": 8,
+      "inserted": 8,
       "ok": true
     },
     {
       "source": "ComoZero",
-      "parsed": 13,
-      "inserted": 13,
+      "parsed": 12,
+      "inserted": 12,
       "ok": true
     },
     {
@@ -28,17 +28,269 @@
   ],
   "articles": [
     {
-      "title": "Modena passa al Palabanca: Gas Sales Bluenergy fuori dalla Coppa Italia (1-3)",
-      "url": "https://www.piacenzasera.it/2026/12/derby-emiliano-in-coppa-italia-in-campo-gas-sales-bluenergy-modena-diretta/676774",
-      "summary": "Si ferma subito il percorso in Coppa Italia della Gas Sales Bluenergy, superata per 3-1 al Palabanca da Modena che vola così alle Final Four The post Modena passa al Palabanca: Gas Sales Bluenergy fuori dalla Coppa Italia (1-3) appeared first on piacenzasera.it .",
-      "published_at": "2026-12-29T21:38:59+00:00",
+      "title": "Como inaugura il 2027 in musica con il 38° Concerto di Capodanno della Banda Baradello",
+      "url": "https://www.ciaocomo.it/2026/12/30/como-inaugura-il-2027-in-musica-con-il-38-concerto-di-capodanno-della-banda-baradello/351308",
+      "summary": "Sul palco del Teatro Sociale l’orchestra di fiati diretta dal maestro Edoardo Piazzoli, con la voce di Fabrizio Settegrani e il corno delle Alpi di Stefano Pedratti The post Como inaugura il 2027 in musica con il 38° Concerto di Capodanno della Banda Baradello appeared first on CiaoComo .",
+      "published_at": "2026-12-30T14:07:25+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, incidente in via Brogeda: due feriti in codice giallo",
+      "url": "https://www.ciaocomo.it/2026/12/30/como-incidente-in-via-brogeda-due-feriti-in-codice-giallo/351300",
+      "summary": "Coinvolti un’auto e un autocarro, entrambi pesantemente danneggiati nella parte anteriore. Sul posto Vigili del Fuoco e personale sanitario The post Como, incidente in via Brogeda: due feriti in codice giallo appeared first on CiaoComo .",
+      "published_at": "2026-12-30T13:31:40+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Vaccinazioni influenza e covid, a Piacenza 15 Open Day programmati dall’Ausl",
+      "url": "https://www.piacenzasera.it/2026/12/vaccinazioni-influenza-e-covid-a-piacenza-15-open-day-programmati-dallausl/676850",
+      "summary": "In tutto sono 15 gli open day previsti a gennaio sul territorio piacentino e dedicati sia alla vaccinazione antinfluenzale che anti-Covid The post Vaccinazioni influenza e covid, a Piacenza 15 Open Day programmati dall’Ausl appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T13:15:45+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
-        "mo"
+        "piacenza"
       ],
       "territory_codes": [
-        "MO"
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, 110 chili di fuochi d’artificio sequestrati in un ristorante del centro: denunciato il gestore",
+      "url": "https://www.ciaocomo.it/2026/12/30/como-110-chili-di-fuochi-dartificio-sequestrati-in-un-ristorante-del-centro-denunciato-il-gestore/351298",
+      "summary": "Durante il controllo della Polizia di Stato sono stati individuati anche due lavoratori privi di regolare contratto The post Como, 110 chili di fuochi d’artificio sequestrati in un ristorante del centro: denunciato il gestore appeared first on CiaoComo .",
+      "published_at": "2026-12-30T12:35:42+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Un 2026 da incorniciare per il Piacenza Rugby, l’intervista a Claudio Forte",
+      "url": "https://www.piacenzasera.it/2026/12/un-2026-da-incorniciare-per-il-piacenza-rugby-lintervista-a-claudio-forte/676838",
+      "summary": "Va in archivio un 2026 ricco di soddisfazioni per un Piacenza rugby in una fase di forte crescita The post Un 2026 da incorniciare per il Piacenza Rugby, l’intervista a Claudio Forte appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T12:06:19+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Polveriera in ristorante in centro a Como: 110 chili di botti stipati senza precauzioni",
+      "url": "https://comozero.it/attualita/polveriera-in-ristorante-in-centro-a-como-110-chili-di-botti-stipati-senza-precauzioni",
+      "summary": "Sequestrati 110 chilogrammi di fuochi d’artificio e denunciato in stato di libertà un uomo di 59 anni, gestore di un’attività di ristorazione, accusato di omessa adozione delle cautele nella custodia di materie esplodenti. Il blitz nel ristorante-pizzeria Nel primo pomeriggio di ieri, gli agenti della Divisione Polizia Amministrativa e di Sicurezza, insieme ai colleghi della […] L'articolo Polveriera in ristorante in centro a Como: 110 chili di botti stipati senza precauzioni proviene da ComoZero .",
+      "published_at": "2026-12-30T11:58:26+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Blitz di Usb al negozio Unieuro “Salari più alti e stop al ricorso ai precari”",
+      "url": "https://www.piacenzasera.it/2026/12/blitz-di-usb-al-negozio-unieuro-salari-piu-alti-e-stop-al-ricorso-ai-precari/676837",
+      "summary": "Un gruppo di lavoratori ha formato un presidio davanti al negozio piacentino di via Emilia Pavese e successivamente è stato messo in atto un blitz The post Blitz di Usb al negozio Unieuro “Salari più alti e stop al ricorso ai precari” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T11:42:12+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "La piscina Sinigaglia va all’alleanza Como Nuoto-Como 1907: canone annuo da 78mila euro per 24 mesi",
+      "url": "https://comozero.it/attualita/la-piscina-sinigaglia-va-allalleanza-como-nuoto-como-1907-canone-annuo-da-78mila-euro",
+      "summary": "Sarà la cordata formata da Como Nuoto e Como 1907 a gestire la piscina comunale “Giuseppe Sinigaglia”. Con una determina dirigenziale firmata il 23 dicembre, è arrivata l’aggiudicazione definitiva della gara per l’affidamento dell’impianto, assegnato al raggruppamento temporaneo di imprese che vede l’Asd Como Nuoto come capofila (mandataria) e la società calcistica lariana come partner […] L'articolo La piscina Sinigaglia va all’alleanza Como Nuoto-Como 1907: canone annuo da 78mila euro per 24 mesi proviene da ComoZero .",
+      "published_at": "2026-12-30T11:28:10+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, raccolta rifiuti: le variazioni di Capodanno e dell’Epifania",
+      "url": "https://www.ciaocomo.it/2026/12/30/como-raccolta-rifiuti-le-variazioni-di-capodanno-e-dellepifania/351292",
+      "summary": "Modifiche agli orari di ritiro in diversi quartieri della città. Centro di Raccolta ed Ecosportello chiusi il primo e il 6 gennaio The post Como, raccolta rifiuti: le variazioni di Capodanno e dell’Epifania appeared first on CiaoComo .",
+      "published_at": "2026-12-30T11:10:12+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Truffatori scatenati tra città e provincia: 4 segnalazioni in poche ore. A Piacenza anziana derubata di 500 euro e dell’oro",
+      "url": "https://www.piacenzasera.it/2026/12/truffuatori-scatenati-tra-citta-e-provincia-4-segnalazioni-in-poche-ore-a-piacenza-anziana-derubata-di-500-euro-e-delloro/676832",
+      "summary": "Quattro segnalazioni in meno di quattro ore nel pomeriggio di martedì 29 dicembre, tra Gossolengo, Rivergaro e Piacenza. In tre casi il raggiro non è andato a segno The post Truffatori scatenati tra città e provincia: 4 segnalazioni in poche ore. A Piacenza anziana derubata di 500 euro e dell’oro appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T11:07:42+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Rifiuti a Como, ecco il calendario di Capodanno ed Epifania: gli orari della raccolta e le chiusure",
+      "url": "https://comozero.it/attualita/rifiuti-a-como-ecco-il-calendario-di-capodanno-ed-epifania-gli-orari-della-raccolta-e-le-chiusure",
+      "summary": "Cambiano orari e modalità per l’igiene urbana a Como in occasione delle prossime festività di fine e inizio anno. Aprica ha diffuso il calendario delle variazioni che interesseranno la raccolta dei rifiuti, il Centro di Raccolta e gli sportelli dedicati ai cittadini tra il 31 dicembre, il 1° gennaio e il giorno dell’Epifania. San Silvestro: […] L'articolo Rifiuti a Como, ecco il calendario di Capodanno ed Epifania: gli orari della raccolta e le chiusure proviene da ComoZero .",
+      "published_at": "2026-12-30T11:04:31+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Crans-Montana, un anno dopo la tragedia: il racconto degli elisoccorritori di Como in un docufilm",
+      "url": "https://www.ciaocomo.it/2026/12/30/crans-montana-un-anno-dopo-la-tragedia-il-racconto-degli-elisoccorritori-di-como-in-un-docufilm/351289",
+      "summary": "L’equipaggio comasco fu il primo a raggiungere l’ospedale di Sion. Le testimonianze dei sanitari impegnati nel trasferimento in Italia dei ragazzi feriti The post Crans-Montana, un anno dopo la tragedia: il racconto degli elisoccorritori di Como in un docufilm appeared first on CiaoComo .",
+      "published_at": "2026-12-30T10:08:13+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dal 2027 l’acqua di Como e Brunate sarà gestita da Como Acqua: cosa cambia per i cittadini",
+      "url": "https://comozero.it/attualita/dal-2027-lacqua-di-como-e-brunate-sara-gestita-da-como-acqua-cosa-cambia-per-i-cittadini",
+      "summary": "Como Acqua ha sottoscritto il contratto che sancisce l’acquisizione del ramo d’azienda idrico di LeReti S.p.A. relativo ai Comuni di Como e Brunate. L’accordo perfeziona un passaggio atteso che, a partire dal 1° gennaio 2027, porterà la società ad assumere direttamente la gestione del servizio acquedotto anche nei due centri lariani. Si tratta di un […] L'articolo Dal 2027 l’acqua di Como e Brunate sarà gestita da Como Acqua: cosa cambia per i cittadini proviene da ComoZero .",
+      "published_at": "2026-12-30T10:04:53+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Asst Lariana, due premi nazionali per la Geriatria: nel 2027 il congresso regionale a Como",
+      "url": "https://www.ciaocomo.it/2026/12/30/asst-lariana-due-premi-nazionali-per-la-geriatria-nel-2027-il-congresso-regionale-a-como/351285",
+      "summary": "Tra i progetti presentati, l'esperienza dell'Ambulatorio Anziano Fragile di Como e Cantù, che ha preso in carico 1.246 pazienti in quindici mesi The post Asst Lariana, due premi nazionali per la Geriatria: nel 2027 il congresso regionale a Como appeared first on CiaoComo .",
+      "published_at": "2026-12-30T09:30:48+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Capodanno a Como, lungolago chiuso al traffico e modifiche al trasporto pubblico",
+      "url": "https://www.ciaocomo.it/2026/12/30/capodanno-a-como-lungolago-chiuso-al-traffico-e-modifiche-al-trasporto-pubblico/351280",
+      "summary": "Il 31 dicembre il servizio urbano degli autobus terminerà alle 23. Il primo gennaio saranno attive soltanto le linee 1 e 6 The post Capodanno a Como, lungolago chiuso al traffico e modifiche al trasporto pubblico appeared first on CiaoComo .",
+      "published_at": "2026-12-30T09:04:54+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Campus Musicale Invernale, 110 giovani musicisti sul palco del Teatro Sociale di Como",
+      "url": "https://www.ciaocomo.it/2026/12/30/campus-musicale-invernale-110-giovani-musicisti-sul-palco-del-teatro-sociale-di-como/351242",
+      "summary": "La dodicesima edizione del progetto promosso dal Corpo Musicale di Lurago d’Erba rende omaggio ad Alessandro Volta nell’anno del bicentenario della sua morte The post Campus Musicale Invernale, 110 giovani musicisti sul palco del Teatro Sociale di Como appeared first on CiaoComo .",
+      "published_at": "2026-12-30T08:30:29+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Dalla ricerca alla cura dell’anziano fragile: premi e riconoscimenti per la Geriatria di Asst Lariana",
+      "url": "https://comozero.it/attualita/dalla-ricerca-alla-cura-dellanziano-fragile-premi-e-riconoscimenti-per-la-geriatria-di-asst-lariana",
+      "summary": "Dalla prevenzione della fragilità alla gestione delle cronicità, fino all’umanizzazione delle cure: è il bilancio dell’attività clinica e di ricerca della Geriatria di Asst Lariana presentata ai congressi della Società Italiana di Gerontologia e Geriatria (SIGG), sia nell’appuntamento regionale lombardo sia nel congresso nazionale di Napoli. Un percorso che ha portato due riconoscimenti nazionali, tre […] L'articolo Dalla ricerca alla cura dell’anziano fragile: premi e riconoscimenti per la Geriatria di Asst Lariana proviene da ComoZero .",
+      "published_at": "2026-12-30T08:27:21+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "na"
+      ],
+      "territory_codes": [
+        "NA"
+      ]
+    },
+    {
+      "title": "La rinascita dell’area “Ex Combattenti”: addio alla vecchia bocciofila, ecco il nuovo giardino culturale di Como",
+      "url": "https://comozero.it/attualita/la-rinascita-dellarea-ex-combattenti-addio-alla-vecchia-bocciofila-nasce-il-nuovo-giardino-culturale-di-como",
+      "summary": "Addio definitivo all’ex bocciofila di via Balestra e spazio a un polmone verde aperto alla città, pensato per ospitare concerti, spettacoli, presentazioni e momenti di convivialità. L’area esterna “Ex Combattenti” , la cui chiusura provocò molte polemiche – sarà oggetto, come deliberato dalla giunta Rapinese, di un investimento complessivo di 520mila euro. L’obiettivo è chiaro: […] L'articolo La rinascita dell’area “Ex Combattenti”: addio alla vecchia bocciofila, ecco il nuovo giardino culturale di Como proviene da ComoZero .",
+      "published_at": "2026-12-30T08:02:07+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como e il libro di Mussolini in biblioteca. Baggi: “Nessun diritto di dibattere pacificamente, nessuna giustificazione per il fascismo”",
+      "url": "https://comozero.it/attualita/como-e-il-libro-di-mussolini-in-biblioteca-baggi-nessun-diritto-di-dibattere-pacificamente-nessuna-giustificazione-per-il-fascismo",
+      "summary": "Una conferenza dove tutto è accaduto, nel cortile antistante la Biblioteca comunale di Como. E’ quella indetta, questa mattina alle 11.30, dal gruppo politico Como Popolare (composto da Rifondazione Comunista e Potere al Popolo), per intervenire su quanto accaduto lo scorso 11 dicembre in occasione della presentazione del libro di Caio Mussolini “L’altra storia come […] L'articolo Como e il libro di Mussolini in biblioteca. Baggi: “Nessun diritto di dibattere pacificamente, nessuna giustificazione per il fascismo” proviene da ComoZero .",
+      "published_at": "2026-12-30T07:20:43+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -70,34 +322,6 @@
       ]
     },
     {
-      "title": "Capodanno a Como, vietati i contenitori in vetro dalle 20 alle 6. Nessun divieto straordinario per i botti",
-      "url": "https://www.ciaocomo.it/2026/12/29/capodanno-a-como-vietati-i-contenitori-in-vetro-dalle-20-alle-6-nessun-divieto-straordinario-per-i-botti/351277",
-      "summary": "L’ordinanza firmata dal sindaco Alessandro Rapinese interessa tutto il territorio comunale. Restano in vigore le norme nazionali in materia di sicurezza e utilizzo di materiale pirotecnico The post Capodanno a Como, vietati i contenitori in vetro dalle 20 alle 6. Nessun divieto straordinario per i botti appeared first on CiaoComo .",
-      "published_at": "2026-12-29T17:00:57+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Spazio Gloria, Como 1907 e Fondazione Como ETS finanziano i lavori per la riapertura",
-      "url": "https://www.ciaocomo.it/2026/12/29/spazio-gloria-como-1907-e-fondazione-como-ets-finanziano-i-lavori-per-la-riapertura/351275",
-      "summary": "Dopo il sostegno al Cinema Astra, il club lariano interviene a favore dello storico cinema di via Varesina, con l’obiettivo di riaprire la sala all’inizio del 2027 The post Spazio Gloria, Como 1907 e Fondazione Como ETS finanziano i lavori per la riapertura appeared first on CiaoComo .",
-      "published_at": "2026-12-29T16:30:55+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Il Calcio Como partecipa alla raccolta fondi per la riapertura del Gloria",
       "url": "https://comozero.it/attualita/il-calco-como-partecipa-alla-raccolta-fondi-per-la-riapertura-del-gloria",
       "summary": "Como 1907 e Fondazione Como ETS hanno deciso di intervenire in modo concreto per sostenere la riapertura dello Spazio Gloria. Situato in Via Varesina 72 e gestito dal 2007 dall’Associazione Circolo Arci Xanadù APS, lo Spazio Gloria rappresenta da quasi vent’anni un presidio culturale e sociale imprescindibile per la città di Como. Con una sala […] L'articolo Il Calcio Como partecipa alla raccolta fondi per la riapertura del Gloria proviene da ComoZero .",
@@ -109,20 +333,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "L’Assigeco chiude il 2026 contro Ferrara, Ghizzinardi “Gara complicata”",
-      "url": "https://www.piacenzasera.it/2026/12/lassigeco-chiude-il-2026-contro-ferrara-ghizzinardi-gara-complicata/676740",
-      "summary": "Cinque vittorie consecutive per i biancorossoblu, che mercoledì 30 dicembre affrontano il primo di due impegni casalinghi consecutivi ravvicinati The post L’Assigeco chiude il 2026 contro Ferrara, Ghizzinardi “Gara complicata” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-29T15:45:36+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "fe"
-      ],
-      "territory_codes": [
-        "FE"
       ]
     },
     {
@@ -142,76 +352,6 @@
       ]
     },
     {
-      "title": "Rap, scrittura, mediazione: laboratori e formazione in carcere con “Verso Itaca”",
-      "url": "https://www.piacenzasera.it/2026/12/carcere-di-piacenza-un-anno-di-laboratori-e-formazione-con-verso-itaca/676734",
-      "summary": "Il progetto “Territori per il reinserimento”, gestito dal Comune di Piacenza con il supporto organizzativo del Centro di Servizio per il Volontariato Emilia - Piacenza, si concluderà a fine dicembre The post Rap, scrittura, mediazione: laboratori e formazione in carcere con “Verso Itaca” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-29T15:35:20+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como, Carrefour di viale Giulio Cesare chiuso dalla vigilia di Natale: venti lavoratori nell’incertezza",
-      "url": "https://www.ciaocomo.it/2026/12/29/como-carrefour-di-viale-giulio-cesare-chiuso-dalla-vigilia-di-natale-venti-lavoratori-nellincertezza/351273",
-      "summary": "La Filcams Cgil di Como denuncia il mancato confronto con Valmarket e chiede garanzie sulle retribuzioni, sull’occupazione e sui tempi di riapertura del supermercato The post Como, Carrefour di viale Giulio Cesare chiuso dalla vigilia di Natale: venti lavoratori nell’incertezza appeared first on CiaoComo .",
-      "published_at": "2026-12-29T15:30:06+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Mcm, Tagliaferri (FdI) “Regione faccia chiarezza sul futuro degli stabilimenti piacentini”",
-      "url": "https://www.piacenzasera.it/2026/12/mcm-tagliaferri-fdi-regione-faccia-chiarezza-sul-futuro-degli-stabilimenti-piacentini/676726",
-      "summary": "\"Occorre conoscere - afferma il consigliere regionale piacentino - le reali prospettive produttive, gli investimenti programmati e le garanzie offerte ai lavoratori\" The post Mcm, Tagliaferri (FdI) “Regione faccia chiarezza sul futuro degli stabilimenti piacentini” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-29T15:21:46+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Provincia di Como, Bongiasca disponibile a un nuovo mandato: San Martino e autosilo di via Borgovico restano le priorità",
-      "url": "https://www.ciaocomo.it/2026/12/29/provincia-di-como-bongiasca-disponibile-a-un-nuovo-mandato-san-martino-e-autosilo-di-via-borgovico-restano-le-priorita/351257",
-      "summary": "A Villa Saporiti il bilancio delle attività del 2026: dagli investimenti sulla rete stradale e sull’edilizia scolastica agli interventi della Polizia provinciale, passando per ambiente e occupazione The post Provincia di Como, Bongiasca disponibile a un nuovo mandato: San Martino e autosilo di via Borgovico restano le priorità appeared first on CiaoComo .",
-      "published_at": "2026-12-29T13:26:06+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "L’arte di Sergio Tagliabue al Sant’Anna, nove opere donate dagli eredi del pittore comasco",
-      "url": "https://www.ciaocomo.it/2026/12/29/larte-di-sergio-tagliabue-al-santanna-nove-opere-donate-dagli-eredi-del-pittore-comasco/351255",
-      "summary": "La direzione di Asst Lariana ha incontrato i familiari dell’artista. Nel 2027, in occasione del centenario della nascita, si ipotizza una mostra dedicata alla sua produzione The post L’arte di Sergio Tagliabue al Sant’Anna, nove opere donate dagli eredi del pittore comasco appeared first on CiaoComo .",
-      "published_at": "2026-12-29T12:29:20+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Como, si amplia il servizio Rapid parking: l’app che monitora i posti liberi in città",
       "url": "https://comozero.it/attualita/como-si-amplia-il-servizio-rapid-parking-lapp-che-monitora-i-posti-liberi-in-citta",
       "summary": "L’applicazione gratuita Como Rapid Parking che monitora in tempo reale la disponibilità dei posti negli autosili cittadini e nei parcheggi a raso lungo il perimetro della città murata si amplia. L’app, una volta scelto il punto di sosta, fornisce indicazioni stradali per raggiungerlo comodamente. Da dicembre 2026, il servizio si è ampliato: oltre agli autosili […] L'articolo Como, si amplia il servizio Rapid parking: l’app che monitora i posti liberi in città proviene da ComoZero .",
@@ -223,156 +363,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, Bongiasca diretto: “Prontissimo a ricandidarmi. Sempre nei piani l’autosilo in via Borgovico e la rinascita del San Martino”",
-      "url": "https://comozero.it/attualita/provincia-di-como-bongiasca-diretto-prontissimo-a-ricandidarmi-sempre-nei-piani-lautosilo-in-via-borgovico-e-la-rinascita-del-san-martino",
-      "summary": "Fine anno come da tradizione a Villa Saporiti. Fiorenzo Bongiasca, presidente della Provincia di Como ha infatti riunito la stampa per fare il punto della situazione e valutare quanto è stato fatto nel 2026. Con un occhio ovviamente rivolto al futuro e un pizzico di emozione. E così ha ripercorso un anno ricco di lavori […] L'articolo Provincia di Como, Bongiasca diretto: “Prontissimo a ricandidarmi. Sempre nei piani l’autosilo in via Borgovico e la rinascita del San Martino” proviene da ComoZero .",
-      "published_at": "2026-12-29T11:15:17+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como Rapid Parking, anche il parcheggio Gallio nell’app che monitora i posti liberi in città",
-      "url": "https://www.ciaocomo.it/2026/12/29/como-rapid-parking-anche-il-parcheggio-gallio-nellapp-che-monitora-i-posti-liberi-in-citta/351249",
-      "summary": "Il servizio gratuito permette di consultare in tempo reale la disponibilità di 3.547 stalli. Fino all’Epifania è attiva anche la navetta natalizia di ASF Autolinee The post Como Rapid Parking, anche il parcheggio Gallio nell’app che monitora i posti liberi in città appeared first on CiaoComo .",
-      "published_at": "2026-12-29T09:23:08+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Provincia di Como, paga solo pochi articoli alle casse automatiche: denunciata",
-      "url": "https://comozero.it/attualita/provincia-di-como-paga-solo-pochi-articoli-alle-casse-automatiche-denunciata",
-      "summary": "Tenta di far passare per spesa regolare solo una minima parte dei prodotti prelevati dagli scaffali, saldando alle casse self-service articoli di scarso valore. Nel corso della mattinata di ieri, lunedì 28 dicembre, i Carabinieri della Stazione di Lurate Caccivio hanno denunciato una donna sorpresa a rubare al centro commerciale “Bennet” di Cassina Rizzardi. L’intervento […] L'articolo Provincia di Como, paga solo pochi articoli alle casse automatiche: denunciata proviene da ComoZero .",
-      "published_at": "2026-12-29T08:46:54+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Furti di profumi per oltre 3mila euro tra Como e Varese: arrestato con una maglia “truccata”",
-      "url": "https://comozero.it/attualita/furti-di-profumi-per-oltre-3mila-euro-tra-varese-e-como-arrestato-con-una-maglia-truccata",
-      "summary": "Avrebbe messo a segno due furti in profumeria nella stessa giornata, tra Varese e il Comasco, per un bottino complessivo stimato in oltre tremila euro. Nel pomeriggio di ieri, lunedì 28 dicembre, i Carabinieri della Stazione di Lurate Caccivio hanno arrestato in flagranza un uomo con l’accusa di furto aggravato al termine di un intervento […] L'articolo Furti di profumi per oltre 3mila euro tra Como e Varese: arrestato con una maglia “truccata” proviene da ComoZero .",
-      "published_at": "2026-12-29T08:35:48+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Statale Regina riaperta in entrambi i sensi dopo la caduta massi",
-      "url": "https://comozero.it/attualita/statale-regina-chiusa-a-laglio-massi-sulla-carreggiata",
-      "summary": "A Laglio, la strada statale 340 “Regina” è chiusa in direzione di Oria Valsolda, per la presenza di massi sulla carreggiata. Il traffico viene deviato sulla SP 71, garantendo la regolare circolazione. Sono in corso le verifiche tecniche da parte del personale Anas. Intanto riapre nella sola direzione di Como la galleria di Cernobbio per […] L'articolo Statale Regina riaperta in entrambi i sensi dopo la caduta massi proviene da ComoZero .",
-      "published_at": "2026-12-29T08:31:01+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Capodanno nei Club, dove si festeggia il 31 dicembre",
-      "url": "https://www.ciaocomo.it/2026/12/29/capodanno-nei-club-dove-si-festeggia-il-31-dicembre/351190",
-      "summary": "Le proposte dei locali a Como e provincia per lasciarsi alle spalle il 2026 e salutare l'arrivo del nuovo anno The post Capodanno nei Club, dove si festeggia il 31 dicembre appeared first on CiaoComo .",
-      "published_at": "2026-12-29T08:30:14+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "A pochi chilometri da Como 590 kg di botti nascosti nel frigo e dietro una stufa a pellet (accesa)",
-      "url": "https://comozero.it/attualita/a-pochi-chilometri-da-como-590-kg-di-botti-nascosti-nel-frigo-e-dietro-una-stufa-a-pellet-accesa",
-      "summary": "I finanzieri del Comando Provinciale della Guardia di Finanza di Varese hanno sequestrato 60.018 articoli pirotecnici, contenenti circa 590 chilogrammi di materiale esplodente, detenuti illegalmente in due esercizi commerciali a Saltrio e Cantello, privi delle necessarie autorizzazioni. Parte degli artifizi non risultava immediatamente identificabile ed era priva della prescritta marcatura CE. Particolarmente gravi le condizioni […] L'articolo A pochi chilometri da Como 590 kg di botti nascosti nel frigo e dietro una stufa a pellet (accesa) proviene da ComoZero .",
-      "published_at": "2026-12-29T07:59:50+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "va"
-      ],
-      "territory_codes": [
-        "CO",
-        "VA"
-      ]
-    },
-    {
-      "title": "Rompi tutto, divertiti. A Como arriva la Rage Room",
-      "url": "https://comozero.it/pubbliredazionale/rompi-tutto-divertiti-a-como-arriva-la-rage-room",
-      "summary": "Tu, i tuoi amici, una mazza in mano e la libertà di spaccare piatti, bicchieri, bottiglie e persino elettrodomestici, senza dovervi preoccupare delle conseguenze. Niente rimproveri, niente vicini che bussano alla porta e soprattutto niente cocci da raccogliere: a quello penserà lo staff. Sembra una scena surreale, eppure è esattamente quello che sarà possibile fare […] L'articolo Rompi tutto, divertiti. A Como arriva la Rage Room proviene da ComoZero .",
-      "published_at": "2026-12-29T07:43:54+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, 200mila euro per ristrutturare la mitica fontana di viale Geno",
-      "url": "https://comozero.it/attualita/como-200mila-euro-per-ristrutturare-la-mitica-fontana-di-viale-geno",
-      "summary": "La fontana di Viale Geno sarà ristrutturata. Il Comune di Como ha affidato l’intervento di manutenzione straordinaria alla Almar Elettrotecnica S.r.l., società di Como. Il famoso manufatto era fermo da tempo per l’usura dei componenti elettromeccanici e degli impianti a corredo. L’assegnazione è arrivata tramite affidamento diretto sulla piattaforma Sintel. L’impresa ha proposto un ribasso […] L'articolo Como, 200mila euro per ristrutturare la mitica fontana di viale Geno proviene da ComoZero .",
-      "published_at": "2026-12-29T07:24:41+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
-      "title": "Como, restyling per il verde del lungolago: investimento da 190mila euro",
-      "url": "https://comozero.it/attualita/como-restyling-per-il-verde-del-lungolago-investimento-da-quasi-190mila-euro",
-      "summary": "Circa 190mila euro per sistemare le aiuole e le aree verdi del lungolago di Como. Palazzo Cernezzi ha chiuso l’iter amministrativo e affidato l’incarico per la riqualificazione del verde nei tratti di piazza Cavour, Lungo Lario Trento e Trieste. Il Comune ha disposto l’affidamento diretto dell’appalto misto tramite la piattaforma Sintel di Aria Lombardia. Ad […] L'articolo Como, restyling per il verde del lungolago: investimento da 190mila euro proviene da ComoZero .",
-      "published_at": "2026-12-28T22:07:02+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "tn",
-        "ts"
-      ],
-      "territory_codes": [
-        "CO",
-        "TN",
-        "TS"
       ]
     },
     {
