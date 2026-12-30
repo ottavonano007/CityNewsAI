@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:05:03.059793+00:00",
+  "generated_at": "2026-12-30T21:20:32.511826+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -9,8 +9,8 @@
     },
     {
       "source": "CiaoComo",
-      "parsed": 8,
-      "inserted": 8,
+      "parsed": 7,
+      "inserted": 7,
       "ok": true
     },
     {
@@ -28,9 +28,135 @@
   ],
   "articles": [
     {
-      "title": "Como inaugura il 2027 in musica con il 38° Concerto di Capodanno della Banda Baradello",
+      "title": "Capodanno tra nuvole e (ancora) pioggia, dove la neve, poi torna il sole: le previsioni per Como e provincia",
+      "url": "https://comozero.it/ambiente/capodanno-tra-nuvole-e-ancora-pioggia-dove-la-neve-poi-torna-il-sole-le-previsioni-per-como-e-provincia",
+      "summary": "San Silvestro con qualche precipitazione, miglioramento nel pomeriggio e un primo giorno dell’anno inizialmente più tranquillo. Nel fine settimana possibili nevicate sui rilievi anche sotto i mille metri. Temperature in città tra 0 e 9 gradi Un ultimo giorno dell’anno con qualche residua precipitazione, un Capodanno all’insegna della variabilità e un fine settimana che potrebbe […] L'articolo Capodanno tra nuvole e (ancora) pioggia, dove la neve, poi torna il sole: le previsioni per Como e provincia proviene da ComoZero .",
+      "published_at": "2026-12-30T21:03:12+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Capodanno a Como: il piano sicurezza, le strade chiuse e gli orari dei fuochi d’artificio",
+      "url": "https://comozero.it/attualita/capodanno-a-como-il-piano-sicurezza-le-strade-chiuse-e-gli-orari-dei-fuochi-dartificio",
+      "summary": "Il conto alla rovescia è ufficialmente iniziato: Como si prepara a vivere una notte di festeggiamenti per salutare il 2026 e dare il benvenuto al nuovo anno. Come da tradizione, però, per il Capodanno in città tornano divieti e limitazioni mirati a garantire il regolare svolgimento dello spettacolo pirotecnico e la sicurezza di residenti e […] L'articolo Capodanno a Como: il piano sicurezza, le strade chiuse e gli orari dei fuochi d’artificio proviene da ComoZero .",
+      "published_at": "2026-12-30T18:16:33+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, attribuito a Stefano “Tete” Pozzi l’Abbondino d’oro 2026",
+      "url": "https://comozero.it/attualita/como-attribuito-a-stefano-tete-pozzi-labbondino-doro-2026",
+      "summary": "La Commissione per le civiche benemerenze del Comune di Como, nella seduta del 30 dicembre 2026, all’unanimità ha attribuito alla memoria l’onorificenza Abbondino d’oro per l’anno 2026 a Stefano “Tete” Pozzi. Le motivazioni dell’onorificenza saranno rese note in occasione della cerimonia di consegna del diploma ai familiari, che si terrà nel corso dell’anno 2027. Tete […] L'articolo Como, attribuito a Stefano “Tete” Pozzi l’Abbondino d’oro 2026 proviene da ComoZero .",
+      "published_at": "2026-12-30T17:11:06+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Operazione “Strade sicure”, a Como 50 militari",
+      "url": "https://comozero.it/attualita/operazione-strade-sicure-a-como-50-militari",
+      "summary": "L’operazione “Strade sicure” si amplia e vede ancora nuove risorse per Como e l’intera regione. “La Lombardia potrà contare su 1750 militari a presidio delle sue città per potenziare il contrasto ai reati predatori da strada, a baby gang, maranza, spaccio e truffe agli anziani. A stabilirlo è il nuovo piano di riparto, distribuzione e […] L'articolo Operazione “Strade sicure”, a Como 50 militari proviene da ComoZero .",
+      "published_at": "2026-12-30T16:31:23+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Piacenza, borse di studio al Tramello in ricordo del geometra Sandro Botti: premiati i neodiplomati del 2026",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-borse-di-studio-al-tramello-in-ricordo-del-geometra-sandro-botti-premiati-i-neodiplomati-del-2026/676876",
+      "summary": "Consegnate al Tramello le borse di studio dedicate a Sandro Botti The post Piacenza, borse di studio al Tramello in ricordo del geometra Sandro Botti: premiati i neodiplomati del 2026 appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T16:21:07+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Carabinieri, il piacentino Ugo Cantoni promosso Generale di corpo d’armata",
+      "url": "https://www.piacenzasera.it/2026/12/carabinieri-il-piacentino-ugo-cantoni-promosso-generale-di-corpo-darmata/676884",
+      "summary": "Nato nel 1966, Cantoni può vantare una lunga e prestigiosa carriera The post Carabinieri, il piacentino Ugo Cantoni promosso Generale di corpo d’armata appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T16:18:25+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Strade Sicure, il Ministro Foti “In arrivo a Piacenza altri quindici militari”",
+      "url": "https://www.piacenzasera.it/2026/12/strade-sicure-il-ministro-foti-in-arrivo-a-piacenza-altri-quindici-militari/676879",
+      "summary": "The post Strade Sicure, il Ministro Foti “In arrivo a Piacenza altri quindici militari” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T15:52:06+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Piacenza Oltre: “Essere contro tutto non significa avere un progetto per la città”",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-oltre-essere-contro-tutto-non-significa-avere-un-progetto-per-la-citta/676867",
+      "summary": "L'associazione replica all'opposizione intervenendo in merito al pronunciamento del Consiglio di Stato che ha bocciato il maxi appalto sull'energia The post Piacenza Oltre: “Essere contro tutto non significa avere un progetto per la città” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T14:56:40+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Incidente in via Brogeda a Como: due feriti",
+      "url": "https://comozero.it/attualita/incidente-in-via-brogeda-a-como-due-feriti",
+      "summary": "Momenti di apprensione questa mattina, intorno alle ore 12, lungo la strada provinciale 16, in via Brogeda a Como, dove si è verificato un incidente stradale che ha richiesto un intervento di soccorso tecnico urgente. Nell’impatto sono rimaste coinvolte due persone, soccorse dal personale sanitario e classificate in codice giallo: le loro condizioni sono quindi […] L'articolo Incidente in via Brogeda a Como: due feriti proviene da ComoZero .",
+      "published_at": "2026-12-30T14:44:56+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como inaugura il 2027 in musica: al Sociale in scena il 38° Concerto di Capodanno con la Banda Baradello",
       "url": "https://www.ciaocomo.it/2026/12/30/como-inaugura-il-2027-in-musica-con-il-38-concerto-di-capodanno-della-banda-baradello/351308",
-      "summary": "Sul palco del Teatro Sociale l’orchestra di fiati diretta dal maestro Edoardo Piazzoli, con la voce di Fabrizio Settegrani e il corno delle Alpi di Stefano Pedratti The post Como inaugura il 2027 in musica con il 38° Concerto di Capodanno della Banda Baradello appeared first on CiaoComo .",
+      "summary": "Sul palco del Teatro Sociale l’orchestra di fiati diretta dal maestro Edoardo Piazzoli, con la voce di Fabrizio Settegrani e il corno delle Alpi di Stefano Pedratti The post Como inaugura il 2027 in musica: al Sociale in scena il 38° Concerto di Capodanno con la Banda Baradello appeared first on CiaoComo .",
       "published_at": "2026-12-30T14:07:25+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -42,9 +168,9 @@
       ]
     },
     {
-      "title": "Como, incidente in via Brogeda: due feriti in codice giallo",
+      "title": "Como, incidente in via Brogeda: scontro tra auto ed un furgone, due feriti in prognosi riservata",
       "url": "https://www.ciaocomo.it/2026/12/30/como-incidente-in-via-brogeda-due-feriti-in-codice-giallo/351300",
-      "summary": "Coinvolti un’auto e un autocarro, entrambi pesantemente danneggiati nella parte anteriore. Sul posto Vigili del Fuoco e personale sanitario The post Como, incidente in via Brogeda: due feriti in codice giallo appeared first on CiaoComo .",
+      "summary": "Coinvolti un’auto e un autocarro, entrambi pesantemente danneggiati nella parte anteriore. Sul posto Vigili del Fuoco e personale sanitario The post Como, incidente in via Brogeda: scontro tra auto ed un furgone, due feriti in prognosi riservata appeared first on CiaoComo .",
       "published_at": "2026-12-30T13:31:40+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -56,23 +182,9 @@
       ]
     },
     {
-      "title": "Vaccinazioni influenza e covid, a Piacenza 15 Open Day programmati dall’Ausl",
-      "url": "https://www.piacenzasera.it/2026/12/vaccinazioni-influenza-e-covid-a-piacenza-15-open-day-programmati-dallausl/676850",
-      "summary": "In tutto sono 15 gli open day previsti a gennaio sul territorio piacentino e dedicati sia alla vaccinazione antinfluenzale che anti-Covid The post Vaccinazioni influenza e covid, a Piacenza 15 Open Day programmati dall’Ausl appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T13:15:45+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como, 110 chili di fuochi d’artificio sequestrati in un ristorante del centro: denunciato il gestore",
+      "title": "Como, oltre 100 chili di fuochi d’artificio tenuti nel magazzino: sequestro in un ristorante del centro, denunciato il gestore",
       "url": "https://www.ciaocomo.it/2026/12/30/como-110-chili-di-fuochi-dartificio-sequestrati-in-un-ristorante-del-centro-denunciato-il-gestore/351298",
-      "summary": "Durante il controllo della Polizia di Stato sono stati individuati anche due lavoratori privi di regolare contratto The post Como, 110 chili di fuochi d’artificio sequestrati in un ristorante del centro: denunciato il gestore appeared first on CiaoComo .",
+      "summary": "Durante il controllo della Polizia di Stato sono stati individuati anche due lavoratori privi di regolare contratto: altro guaio per il commerciante. Materiale detenuto senza alcuna precauzione. The post Como, oltre 100 chili di fuochi d’artificio tenuti nel magazzino: sequestro in un ristorante del centro, denunciato il gestore appeared first on CiaoComo .",
       "published_at": "2026-12-30T12:35:42+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -84,23 +196,9 @@
       ]
     },
     {
-      "title": "Un 2026 da incorniciare per il Piacenza Rugby, l’intervista a Claudio Forte",
-      "url": "https://www.piacenzasera.it/2026/12/un-2026-da-incorniciare-per-il-piacenza-rugby-lintervista-a-claudio-forte/676838",
-      "summary": "Va in archivio un 2026 ricco di soddisfazioni per un Piacenza rugby in una fase di forte crescita The post Un 2026 da incorniciare per il Piacenza Rugby, l’intervista a Claudio Forte appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T12:06:19+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Polveriera in ristorante in centro a Como: 110 chili di botti stipati senza precauzioni",
+      "title": "Polveriera in un ristorante in centro a Como: 110 chili di botti stipati senza precauzioni",
       "url": "https://comozero.it/attualita/polveriera-in-ristorante-in-centro-a-como-110-chili-di-botti-stipati-senza-precauzioni",
-      "summary": "Sequestrati 110 chilogrammi di fuochi d’artificio e denunciato in stato di libertà un uomo di 59 anni, gestore di un’attività di ristorazione, accusato di omessa adozione delle cautele nella custodia di materie esplodenti. Il blitz nel ristorante-pizzeria Nel primo pomeriggio di ieri, gli agenti della Divisione Polizia Amministrativa e di Sicurezza, insieme ai colleghi della […] L'articolo Polveriera in ristorante in centro a Como: 110 chili di botti stipati senza precauzioni proviene da ComoZero .",
+      "summary": "Sequestrati 110 chilogrammi di fuochi d’artificio e denunciato in stato di libertà un uomo di 59 anni, gestore di un’attività di ristorazione, accusato di omessa adozione delle cautele nella custodia di materie esplodenti. Il blitz nel ristorante-pizzeria Nel primo pomeriggio di ieri, gli agenti della Divisione Polizia Amministrativa e di Sicurezza, insieme ai colleghi della […] L'articolo Polveriera in un ristorante in centro a Como: 110 chili di botti stipati senza precauzioni proviene da ComoZero .",
       "published_at": "2026-12-30T11:58:26+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -109,20 +207,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Blitz di Usb al negozio Unieuro “Salari più alti e stop al ricorso ai precari”",
-      "url": "https://www.piacenzasera.it/2026/12/blitz-di-usb-al-negozio-unieuro-salari-piu-alti-e-stop-al-ricorso-ai-precari/676837",
-      "summary": "Un gruppo di lavoratori ha formato un presidio davanti al negozio piacentino di via Emilia Pavese e successivamente è stato messo in atto un blitz The post Blitz di Usb al negozio Unieuro “Salari più alti e stop al ricorso ai precari” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T11:42:12+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -140,9 +224,9 @@
       ]
     },
     {
-      "title": "Como, raccolta rifiuti: le variazioni di Capodanno e dell’Epifania",
+      "title": "Como, raccolta rifiuti: ecco tutte le variazioni di Capodanno e dell’Epifania nelle varie zona della città",
       "url": "https://www.ciaocomo.it/2026/12/30/como-raccolta-rifiuti-le-variazioni-di-capodanno-e-dellepifania/351292",
-      "summary": "Modifiche agli orari di ritiro in diversi quartieri della città. Centro di Raccolta ed Ecosportello chiusi il primo e il 6 gennaio The post Como, raccolta rifiuti: le variazioni di Capodanno e dell’Epifania appeared first on CiaoComo .",
+      "summary": "Modifiche agli orari di ritiro in diversi quartieri della città. Centro di Raccolta ed Ecosportello chiusi il primo e il 6 gennaio The post Como, raccolta rifiuti: ecco tutte le variazioni di Capodanno e dell’Epifania nelle varie zona della città appeared first on CiaoComo .",
       "published_at": "2026-12-30T11:10:12+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -151,20 +235,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Truffatori scatenati tra città e provincia: 4 segnalazioni in poche ore. A Piacenza anziana derubata di 500 euro e dell’oro",
-      "url": "https://www.piacenzasera.it/2026/12/truffuatori-scatenati-tra-citta-e-provincia-4-segnalazioni-in-poche-ore-a-piacenza-anziana-derubata-di-500-euro-e-delloro/676832",
-      "summary": "Quattro segnalazioni in meno di quattro ore nel pomeriggio di martedì 29 dicembre, tra Gossolengo, Rivergaro e Piacenza. In tre casi il raggiro non è andato a segno The post Truffatori scatenati tra città e provincia: 4 segnalazioni in poche ore. A Piacenza anziana derubata di 500 euro e dell’oro appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T11:07:42+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -238,20 +308,6 @@
       ]
     },
     {
-      "title": "Campus Musicale Invernale, 110 giovani musicisti sul palco del Teatro Sociale di Como",
-      "url": "https://www.ciaocomo.it/2026/12/30/campus-musicale-invernale-110-giovani-musicisti-sul-palco-del-teatro-sociale-di-como/351242",
-      "summary": "La dodicesima edizione del progetto promosso dal Corpo Musicale di Lurago d’Erba rende omaggio ad Alessandro Volta nell’anno del bicentenario della sua morte The post Campus Musicale Invernale, 110 giovani musicisti sul palco del Teatro Sociale di Como appeared first on CiaoComo .",
-      "published_at": "2026-12-30T08:30:29+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Dalla ricerca alla cura dell’anziano fragile: premi e riconoscimenti per la Geriatria di Asst Lariana",
       "url": "https://comozero.it/attualita/dalla-ricerca-alla-cura-dellanziano-fragile-premi-e-riconoscimenti-per-la-geriatria-di-asst-lariana",
       "summary": "Dalla prevenzione della fragilità alla gestione delle cronicità, fino all’umanizzazione delle cure: è il bilancio dell’attività clinica e di ricerca della Geriatria di Asst Lariana presentata ai congressi della Società Italiana di Gerontologia e Geriatria (SIGG), sia nell’appuntamento regionale lombardo sia nel congresso nazionale di Napoli. Un percorso che ha portato due riconoscimenti nazionali, tre […] L'articolo Dalla ricerca alla cura dell’anziano fragile: premi e riconoscimenti per la Geriatria di Asst Lariana proviene da ComoZero .",
@@ -284,78 +340,6 @@
       "url": "https://comozero.it/attualita/como-e-il-libro-di-mussolini-in-biblioteca-baggi-nessun-diritto-di-dibattere-pacificamente-nessuna-giustificazione-per-il-fascismo",
       "summary": "Una conferenza dove tutto è accaduto, nel cortile antistante la Biblioteca comunale di Como. E’ quella indetta, questa mattina alle 11.30, dal gruppo politico Como Popolare (composto da Rifondazione Comunista e Potere al Popolo), per intervenire su quanto accaduto lo scorso 11 dicembre in occasione della presentazione del libro di Caio Mussolini “L’altra storia come […] L'articolo Como e il libro di Mussolini in biblioteca. Baggi: “Nessun diritto di dibattere pacificamente, nessuna giustificazione per il fascismo” proviene da ComoZero .",
       "published_at": "2026-12-30T07:20:43+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, chiuso dalla vigilia di Natale il Carrefour di viale Giulio Cesare: ansia per il futuro di 20 famiglie",
-      "url": "https://comozero.it/attualita/como-chiuso-dalla-vigilia-di-natale-il-carrefour-di-viale-giulio-cesare-ansia-per-il-futuro-di-20-famiglie",
-      "summary": "Il Carrefour di viale Giulio Cesare a Como (nella foto d’archivio di due anni fa), chiuso dalla vigilia di Natale con venti famiglie nell’incertezza. “Riteniamo inaccettabile il silenzio di Valmarket. Le lavoratrici e i lavoratori meritano rispetto e risposte. Mentre per molti la vigilia di Natale rappresentava l’occasione per gli ultimi acquisti prima delle festività, […] L'articolo Como, chiuso dalla vigilia di Natale il Carrefour di viale Giulio Cesare: ansia per il futuro di 20 famiglie proviene da ComoZero .",
-      "published_at": "2026-12-29T18:05:24+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, i Pronto Soccorso sotto pressione a fine anno: crescono gli accessi per l’influenza",
-      "url": "https://comozero.it/attualita/como-i-pronto-soccorso-sotto-pressione-a-fine-anno-crescono-gli-accessi-per-linfluenza",
-      "summary": "L’influenza si fa sentire anche in provincia di Como. Solo poche ore fa davamo il conto globale di ciò che sta accadendo nei Pronto Soccorso della Lombardia, ora ecco i numeri del territorio comasco. Secondo l’ultimo report di sorveglianza elaborato da Aria per Regione Lombardia , nella settimana 52 — corrispondente, per il 2026, al […] L'articolo Como, i Pronto Soccorso sotto pressione a fine anno: crescono gli accessi per l’influenza proviene da ComoZero .",
-      "published_at": "2026-12-29T17:03:20+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Il Calcio Como partecipa alla raccolta fondi per la riapertura del Gloria",
-      "url": "https://comozero.it/attualita/il-calco-como-partecipa-alla-raccolta-fondi-per-la-riapertura-del-gloria",
-      "summary": "Como 1907 e Fondazione Como ETS hanno deciso di intervenire in modo concreto per sostenere la riapertura dello Spazio Gloria. Situato in Via Varesina 72 e gestito dal 2007 dall’Associazione Circolo Arci Xanadù APS, lo Spazio Gloria rappresenta da quasi vent’anni un presidio culturale e sociale imprescindibile per la città di Como. Con una sala […] L'articolo Il Calcio Como partecipa alla raccolta fondi per la riapertura del Gloria proviene da ComoZero .",
-      "published_at": "2026-12-29T16:11:09+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Capodanno e fuochi d’artificio a Como. Cosenza: “Più droni e musica, meno fuochi d’artificio”",
-      "url": "https://comozero.it/attualita/capodanno-e-fuochi-dartificio-a-como-cosenza-piu-droni-e-musica-meno-fuochi-dartificio",
-      "summary": "L’attività del futuro candidato del centrosinistra Beppe Cosenza è intensa, nonostante manchino diversi mesi all’appuntamento con le urne. Dopo la presa di posizione dei giorni scorsi in seguito agli sgomberi di senza tetto in città, Cosenza interviene su un tema da sempre dibattuto: i festeggiamenti per l’ultimo dell’anno e l’uso dei fuochi d’artificio. Ecco il […] L'articolo Capodanno e fuochi d’artificio a Como. Cosenza: “Più droni e musica, meno fuochi d’artificio” proviene da ComoZero .",
-      "published_at": "2026-12-29T15:40:44+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Como, si amplia il servizio Rapid parking: l’app che monitora i posti liberi in città",
-      "url": "https://comozero.it/attualita/como-si-amplia-il-servizio-rapid-parking-lapp-che-monitora-i-posti-liberi-in-citta",
-      "summary": "L’applicazione gratuita Como Rapid Parking che monitora in tempo reale la disponibilità dei posti negli autosili cittadini e nei parcheggi a raso lungo il perimetro della città murata si amplia. L’app, una volta scelto il punto di sosta, fornisce indicazioni stradali per raggiungerlo comodamente. Da dicembre 2026, il servizio si è ampliato: oltre agli autosili […] L'articolo Como, si amplia il servizio Rapid parking: l’app che monitora i posti liberi in città proviene da ComoZero .",
-      "published_at": "2026-12-29T11:15:55+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
