@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T02:39:55.308049+00:00",
+  "generated_at": "2026-12-31T10:49:27.658095+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 2,
+      "inserted": 2,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 12,
-      "inserted": 12,
+      "parsed": 13,
+      "inserted": 13,
       "ok": true
     },
     {
@@ -28,10 +28,56 @@
   ],
   "articles": [
     {
-      "title": "Addio al “signore degli aquiloni”, se è andato a 102 anni il partigiano Pietro Satta",
-      "url": "https://www.piacenzasera.it/2026/12/addio-al-signore-degli-aquiloni-se-e-andato-a-102-anni-il-partigiano-pietro-satta/676929",
-      "summary": "Aveva scelto giovanissimo di schierarsi dalla parte della libertà, militando come addetto alle comunicazioni nella 1° Divisione Piacenza \"Giustizia e Libertà\" The post Addio al “signore degli aquiloni”, se è andato a 102 anni il partigiano Pietro Satta appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T23:24:00+00:00",
+      "title": "Como, Gaddi il pirotecnico: “Evviva i fuochi d’artificio che esplodono nel cielo contro la modernità liberticida”",
+      "url": "https://comozero.it/attualita/como-gaddi-il-pirotecnico-evviva-i-fuochi-dartificio-che-esplodono-nel-cielo-contro-la-modernita-liberticida",
+      "summary": "Solo l’altro ieri l’intervento del candidato sindaco di centrosinistra a Como, Giuseppe Cosenza: “Più droni e musica, meno fuochi d’artificio”. Posizione netta in un dibattito trasversale ) che da anni si accende in occasioni come il Capodanno. E da Forza Italia ecco arrivare un’altra posizione netta (chiaramente risposta diretta), è quella del coordinatore provinciale e […] L'articolo Como, Gaddi il pirotecnico: “Evviva i fuochi d’artificio che esplodono nel cielo contro la modernità liberticida” proviene da ComoZero .",
+      "published_at": "2026-12-31T10:06:16+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "Como, lo splendido corto animato su Giuseppe Sinigaglia torna a grande richiesta: il Comune annuncia le proiezioni",
+      "url": "https://comozero.it/attualita/como-lo-splendido-corto-animato-su-giuseppe-sinigaglia-torna-a-grande-richiesta-il-comune-annuncia-le-proiezioni",
+      "summary": "Il Comune di Como, insieme alla Camera di Commercio di Como e Lecco, in collaborazione con l’Ordine degli Architetti della Provincia di Como, il Coni e la Canottieri Lario, come noto, hanno reso omaggio alla figura di Giuseppe Sinigaglia a 110 anni dalla sua scomparsa. Lo scorso venerdì 11 dicembre nella Sala Sacchi dell’ente camerale, […] L'articolo Como, lo splendido corto animato su Giuseppe Sinigaglia torna a grande richiesta: il Comune annuncia le proiezioni proviene da ComoZero .",
+      "published_at": "2026-12-31T09:49:13+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "lc"
+      ],
+      "territory_codes": [
+        "CO",
+        "LC"
+      ]
+    },
+    {
+      "title": "Rinascita del Faro Voltiano, corsa verso il 2027: affidato l’incarico tecnico, intervento da 450mila euro",
+      "url": "https://comozero.it/attualita/rinascita-del-faro-voltiano-corsa-verso-il-2027-affidato-lincarico-tecnico-intervento-da-450mila-euro",
+      "summary": "Il Comune di Como ha individuato il raggruppamento di professionisti che si occuperà della progettazione, della direzione lavori e della sicurezza. L’obiettivo è restituire al pubblico il monumento di Brunate in occasione del bicentenario della morte di Alessandro Volta Il Faro Voltiano si prepara a un intervento di manutenzione straordinaria da 450mila euro, con l’obiettivo […] L'articolo Rinascita del Faro Voltiano, corsa verso il 2027: affidato l’incarico tecnico, intervento da 450mila euro proviene da ComoZero .",
+      "published_at": "2026-12-31T09:47:18+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Piacenza saluta il 2027 in musica: concerto al Municipale, in piazza Roy Paci & Aretuska",
+      "url": "https://www.piacenzasera.it/2026/12/piacenza-saluta-il-2027-in-musica-concerto-al-municipale-in-piazza-roy-paci-aretuska/676905",
+      "summary": "Gli appuntamenti in città per la notte più lunga dell'anno The post Piacenza saluta il 2027 in musica: concerto al Municipale, in piazza Roy Paci & Aretuska appeared first on piacenzasera.it .",
+      "published_at": "2026-12-31T09:25:09+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -42,10 +88,10 @@
       ]
     },
     {
-      "title": "Cambio della guardia ai vigili del fuoco: in pensione il capoturno Gazzola, assunti due giovani “Un sogno che si avvera”",
-      "url": "https://www.piacenzasera.it/2026/12/cambio-della-guardia-ai-vigili-del-fuoco-in-pensione-il-capoturno-gazzola-assunti-due-giovani-un-sogno-che-si-avvera/676873",
-      "summary": "Dal Po ai terremoti, una vita in divisa e il testimone che passa a due nuove generazioni: a Piacenza il saluto di Luigi Gazzola e l'inizio di Michele Suzzani ed Elia Rossini. The post Cambio della guardia ai vigili del fuoco: in pensione il capoturno Gazzola, assunti due giovani “Un sogno che si avvera” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T23:11:13+00:00",
+      "title": "Polizia Locale, 21 agenti neoassunti concludono il corso di prima formazione",
+      "url": "https://www.piacenzasera.it/2026/12/polizia-locale-21-agenti-neoassunti-concludono-il-corso-di-prima-formazione/676936",
+      "summary": "Nove agenti sono destinati al Comando di Piacenza, gli altri dodici a Comuni fuori provincia The post Polizia Locale, 21 agenti neoassunti concludono il corso di prima formazione appeared first on piacenzasera.it .",
+      "published_at": "2026-12-31T08:42:28+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
@@ -56,17 +102,31 @@
       ]
     },
     {
-      "title": "L’Assigeco batte Ferrara e stacca il biglietto per la Final Four di Coppa Italia",
-      "url": "https://www.piacenzasera.it/2026/12/lassigeco-batte-ferrara-e-stacca-il-biglietto-per-la-final-four-di-coppa-italia/676925",
-      "summary": "L’Assigeco chiude in bellezza il 2026: vittoria in volata contro Ferrara The post L’Assigeco batte Ferrara e stacca il biglietto per la Final Four di Coppa Italia appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T22:00:10+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
+      "title": "Pinacoteca di Como, troppi guasti e falsi allarmi: 150mila euro per rifare gli impianti",
+      "url": "https://comozero.it/attualita/pinacoteca-di-como-troppi-guasti-e-falsi-allarmi-150mila-euro-per-rifare-gli-impianti",
+      "summary": "Intervento da 150mila euro per proteggere l’edificio e le opere custodite. Il sistema antincendio sarà completamente sostituito, con nuove apparecchiature distribuite dal piano rialzato al sottotetto. Per l’antintrusione è prevista una revisione complessiva. Lavori affidati a R.S.T. Impianti di Carimate Non soltanto una riparazione degli impianti esistenti, ma un intervento di rinnovamento tecnologico che interesserà […] L'articolo Pinacoteca di Como, troppi guasti e falsi allarmi: 150mila euro per rifare gli impianti proviene da ComoZero .",
+      "published_at": "2026-12-31T08:01:54+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
-        "fe"
+        "como"
       ],
       "territory_codes": [
-        "FE"
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, dopo lo schianto l’appello dal quartiere: “Non aspettiamo un’altra tragedia. Cosa serve subito”",
+      "url": "https://comozero.it/attualita/como-dopo-lo-schianto-lappello-dal-quartiere-non-aspettiamo-unaltra-tragedia-cosa-serve-subito",
+      "summary": "Solo poche ore fa l’incidente, qui la cronaca: Incidente in via Brogeda a Como: due feriti. In questo senso il Movimento 5Stelle invia l’ampia riflessione di un attivista. La pubblichiamo integralmente: Via Asiago e via Brogeda: dopo l’ennesimo incidente, non si può più ignorare il problema della sicurezza Anni di incidenti, due tragedie che hanno […] L'articolo Como, dopo lo schianto l’appello dal quartiere: “Non aspettiamo un’altra tragedia. Cosa serve subito” proviene da ComoZero .",
+      "published_at": "2026-12-31T06:24:29+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
       ]
     },
     {
@@ -126,45 +186,17 @@
       ]
     },
     {
-      "title": "Piacenza, borse di studio al Tramello in ricordo del geometra Sandro Botti: premiati i neodiplomati del 2026",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-borse-di-studio-al-tramello-in-ricordo-del-geometra-sandro-botti-premiati-i-neodiplomati-del-2026/676876",
-      "summary": "Consegnate al Tramello le borse di studio dedicate a Sandro Botti The post Piacenza, borse di studio al Tramello in ricordo del geometra Sandro Botti: premiati i neodiplomati del 2026 appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T16:21:07+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
+      "title": "Albini e Cassano, il Como “blinda” i suoi gioielli mondiali fino al 2029: Cesc:”Cresceranno con noi”",
+      "url": "https://www.ciaocomo.it/2026/12/30/albini-e-cassano-il-como-blinda-i-suoi-gioielli-mondiali-fino-al-2029-cesccresceranno-con-noi/351330",
+      "summary": "Il Como ha annunciato che i due ragazzi hanno firmato il contratto per le prossime stagioni. Entrambi orgogliosi e felici di questa opportunità al fianco dei ragazzi della prima squadra. The post Albini e Cassano, il Como “blinda” i suoi gioielli mondiali fino al 2029: Cesc:”Cresceranno con noi” appeared first on CiaoComo .",
+      "published_at": "2026-12-30T16:11:50+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
-        "piacenza"
+        "como"
       ],
       "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Carabinieri, il piacentino Ugo Cantoni promosso Generale di corpo d’armata",
-      "url": "https://www.piacenzasera.it/2026/12/carabinieri-il-piacentino-ugo-cantoni-promosso-generale-di-corpo-darmata/676884",
-      "summary": "Nato nel 1966, Cantoni può vantare una lunga e prestigiosa carriera The post Carabinieri, il piacentino Ugo Cantoni promosso Generale di corpo d’armata appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T16:18:25+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Strade Sicure, il Ministro Foti “In arrivo a Piacenza altri quindici militari”",
-      "url": "https://www.piacenzasera.it/2026/12/strade-sicure-il-ministro-foti-in-arrivo-a-piacenza-altri-quindici-militari/676879",
-      "summary": "The post Strade Sicure, il Ministro Foti “In arrivo a Piacenza altri quindici militari” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T15:52:06+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
+        "CO"
       ]
     },
     {
@@ -294,82 +326,12 @@
       ]
     },
     {
-      "title": "Dal 2027 l’acqua di Como e Brunate sarà gestita da Como Acqua: cosa cambia per i cittadini",
-      "url": "https://comozero.it/attualita/dal-2027-lacqua-di-como-e-brunate-sara-gestita-da-como-acqua-cosa-cambia-per-i-cittadini",
-      "summary": "Como Acqua ha sottoscritto il contratto che sancisce l’acquisizione del ramo d’azienda idrico di LeReti S.p.A. relativo ai Comuni di Como e Brunate. L’accordo perfeziona un passaggio atteso che, a partire dal 1° gennaio 2027, porterà la società ad assumere direttamente la gestione del servizio acquedotto anche nei due centri lariani. Si tratta di un […] L'articolo Dal 2027 l’acqua di Como e Brunate sarà gestita da Como Acqua: cosa cambia per i cittadini proviene da ComoZero .",
-      "published_at": "2026-12-30T10:04:53+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
       "title": "Asst Lariana, due premi nazionali per la Geriatria: nel 2027 il congresso regionale a Como",
       "url": "https://www.ciaocomo.it/2026/12/30/asst-lariana-due-premi-nazionali-per-la-geriatria-nel-2027-il-congresso-regionale-a-como/351285",
       "summary": "Tra i progetti presentati, l'esperienza dell'Ambulatorio Anziano Fragile di Como e Cantù, che ha preso in carico 1.246 pazienti in quindici mesi The post Asst Lariana, due premi nazionali per la Geriatria: nel 2027 il congresso regionale a Como appeared first on CiaoComo .",
       "published_at": "2026-12-30T09:30:48+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Capodanno a Como, lungolago chiuso al traffico e modifiche al trasporto pubblico",
-      "url": "https://www.ciaocomo.it/2026/12/30/capodanno-a-como-lungolago-chiuso-al-traffico-e-modifiche-al-trasporto-pubblico/351280",
-      "summary": "Il 31 dicembre il servizio urbano degli autobus terminerà alle 23. Il primo gennaio saranno attive soltanto le linee 1 e 6 The post Capodanno a Como, lungolago chiuso al traffico e modifiche al trasporto pubblico appeared first on CiaoComo .",
-      "published_at": "2026-12-30T09:04:54+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Dalla ricerca alla cura dell’anziano fragile: premi e riconoscimenti per la Geriatria di Asst Lariana",
-      "url": "https://comozero.it/attualita/dalla-ricerca-alla-cura-dellanziano-fragile-premi-e-riconoscimenti-per-la-geriatria-di-asst-lariana",
-      "summary": "Dalla prevenzione della fragilità alla gestione delle cronicità, fino all’umanizzazione delle cure: è il bilancio dell’attività clinica e di ricerca della Geriatria di Asst Lariana presentata ai congressi della Società Italiana di Gerontologia e Geriatria (SIGG), sia nell’appuntamento regionale lombardo sia nel congresso nazionale di Napoli. Un percorso che ha portato due riconoscimenti nazionali, tre […] L'articolo Dalla ricerca alla cura dell’anziano fragile: premi e riconoscimenti per la Geriatria di Asst Lariana proviene da ComoZero .",
-      "published_at": "2026-12-30T08:27:21+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "na"
-      ],
-      "territory_codes": [
-        "NA"
-      ]
-    },
-    {
-      "title": "La rinascita dell’area “Ex Combattenti”: addio alla vecchia bocciofila, ecco il nuovo giardino culturale di Como",
-      "url": "https://comozero.it/attualita/la-rinascita-dellarea-ex-combattenti-addio-alla-vecchia-bocciofila-nasce-il-nuovo-giardino-culturale-di-como",
-      "summary": "Addio definitivo all’ex bocciofila di via Balestra e spazio a un polmone verde aperto alla città, pensato per ospitare concerti, spettacoli, presentazioni e momenti di convivialità. L’area esterna “Ex Combattenti” , la cui chiusura provocò molte polemiche – sarà oggetto, come deliberato dalla giunta Rapinese, di un investimento complessivo di 520mila euro. L’obiettivo è chiaro: […] L'articolo La rinascita dell’area “Ex Combattenti”: addio alla vecchia bocciofila, ecco il nuovo giardino culturale di Como proviene da ComoZero .",
-      "published_at": "2026-12-30T08:02:07+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como e il libro di Mussolini in biblioteca. Baggi: “Nessun diritto di dibattere pacificamente, nessuna giustificazione per il fascismo”",
-      "url": "https://comozero.it/attualita/como-e-il-libro-di-mussolini-in-biblioteca-baggi-nessun-diritto-di-dibattere-pacificamente-nessuna-giustificazione-per-il-fascismo",
-      "summary": "Una conferenza dove tutto è accaduto, nel cortile antistante la Biblioteca comunale di Como. E’ quella indetta, questa mattina alle 11.30, dal gruppo politico Como Popolare (composto da Rifondazione Comunista e Potere al Popolo), per intervenire su quanto accaduto lo scorso 11 dicembre in occasione della presentazione del libro di Caio Mussolini “L’altra storia come […] L'articolo Como e il libro di Mussolini in biblioteca. Baggi: “Nessun diritto di dibattere pacificamente, nessuna giustificazione per il fascismo” proviene da ComoZero .",
-      "published_at": "2026-12-30T07:20:43+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
