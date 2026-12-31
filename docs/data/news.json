@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T21:20:32.511826+00:00",
+  "generated_at": "2026-12-31T02:39:55.308049+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "Addio al “signore degli aquiloni”, se è andato a 102 anni il partigiano Pietro Satta",
+      "url": "https://www.piacenzasera.it/2026/12/addio-al-signore-degli-aquiloni-se-e-andato-a-102-anni-il-partigiano-pietro-satta/676929",
+      "summary": "Aveva scelto giovanissimo di schierarsi dalla parte della libertà, militando come addetto alle comunicazioni nella 1° Divisione Piacenza \"Giustizia e Libertà\" The post Addio al “signore degli aquiloni”, se è andato a 102 anni il partigiano Pietro Satta appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T23:24:00+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Cambio della guardia ai vigili del fuoco: in pensione il capoturno Gazzola, assunti due giovani “Un sogno che si avvera”",
+      "url": "https://www.piacenzasera.it/2026/12/cambio-della-guardia-ai-vigili-del-fuoco-in-pensione-il-capoturno-gazzola-assunti-due-giovani-un-sogno-che-si-avvera/676873",
+      "summary": "Dal Po ai terremoti, una vita in divisa e il testimone che passa a due nuove generazioni: a Piacenza il saluto di Luigi Gazzola e l'inizio di Michele Suzzani ed Elia Rossini. The post Cambio della guardia ai vigili del fuoco: in pensione il capoturno Gazzola, assunti due giovani “Un sogno che si avvera” appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T23:11:13+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "L’Assigeco batte Ferrara e stacca il biglietto per la Final Four di Coppa Italia",
+      "url": "https://www.piacenzasera.it/2026/12/lassigeco-batte-ferrara-e-stacca-il-biglietto-per-la-final-four-di-coppa-italia/676925",
+      "summary": "L’Assigeco chiude in bellezza il 2026: vittoria in volata contro Ferrara The post L’Assigeco batte Ferrara e stacca il biglietto per la Final Four di Coppa Italia appeared first on piacenzasera.it .",
+      "published_at": "2026-12-30T22:00:10+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "fe"
+      ],
+      "territory_codes": [
+        "FE"
+      ]
+    },
     {
       "title": "Capodanno tra nuvole e (ancora) pioggia, dove la neve, poi torna il sole: le previsioni per Como e provincia",
       "url": "https://comozero.it/ambiente/capodanno-tra-nuvole-e-ancora-pioggia-dove-la-neve-poi-torna-il-sole-le-previsioni-per-como-e-provincia",
@@ -116,20 +158,6 @@
       "url": "https://www.piacenzasera.it/2026/12/strade-sicure-il-ministro-foti-in-arrivo-a-piacenza-altri-quindici-militari/676879",
       "summary": "The post Strade Sicure, il Ministro Foti “In arrivo a Piacenza altri quindici militari” appeared first on piacenzasera.it .",
       "published_at": "2026-12-30T15:52:06+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Piacenza Oltre: “Essere contro tutto non significa avere un progetto per la città”",
-      "url": "https://www.piacenzasera.it/2026/12/piacenza-oltre-essere-contro-tutto-non-significa-avere-un-progetto-per-la-citta/676867",
-      "summary": "L'associazione replica all'opposizione intervenendo in merito al pronunciamento del Consiglio di Stato che ha bocciato il maxi appalto sull'energia The post Piacenza Oltre: “Essere contro tutto non significa avere un progetto per la città” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-30T14:56:40+00:00",
       "source_id": "piacenzasera",
       "source_name": "PiacenzaSera",
       "territory_ids": [
