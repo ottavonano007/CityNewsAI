@@ -1,22 +1,22 @@
 {
-  "generated_at": "2027-01-01T16:43:37.375596+00:00",
+  "generated_at": "2027-01-01T22:44:11.432721+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 5,
-      "inserted": 5,
-      "ok": true
-    },
-    {
-      "source": "CiaoComo",
       "parsed": 4,
       "inserted": 4,
       "ok": true
     },
     {
+      "source": "CiaoComo",
+      "parsed": 3,
+      "inserted": 3,
+      "ok": true
+    },
+    {
       "source": "ComoZero",
-      "parsed": 15,
-      "inserted": 15,
+      "parsed": 16,
+      "inserted": 16,
       "ok": true
     },
     {
@@ -27,6 +27,92 @@
     }
   ],
   "articles": [
+    {
+      "title": "Como, ma chi si rivede: la neve è abbondante, ecco il video dello spazzaneve nella mitica Colma di Sormano",
+      "url": "https://comozero.it/attualita/como-ma-chi-si-rivede-la-neve-e-abbondante-ecco-il-video-dello-spazzaneve-nella-mitica-colma-di-sormano",
+      "summary": "[Immagine di copertina: frame estratto dal video e lievissimamente migliorato con AI per renderlo più nitida] In città, e comunque in pianura, è uno spettacolo che ormai ha più a che fare con i racconti di chi è di un’età non più giovanissima, memorie proustiane visto il cambiamento climatico ormai oggettivo. Ma tra i monti […] L'articolo Como, ma chi si rivede: la neve è abbondante, ecco il video dello spazzaneve nella mitica Colma di Sormano proviene da ComoZero .",
+      "published_at": "2027-01-01T20:34:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, il vescovo: “L’ingegno tecnico può preparare strumenti di morte. L’intelligenza artificiale sia a servizio della giustizia”",
+      "url": "https://comozero.it/attualita/como-il-vescovo-lingegno-tecnico-puo-preparare-strumenti-di-morte-lintelligenza-artificiale-sia-a-servizio-della-giustizia",
+      "summary": "L’intelligenza artificiale e il ruolo della tecnologia nella società, ma soprattutto la necessità di non lasciare che siano le possibilità tecniche a determinare il futuro dell’umanità. È stato uno dei passaggi più significativi dell’omelia pronunciata dal vescovo di Como, cardinale Oscar Cantoni, durante il solenne pontificale celebrato questo pomeriggio, 1° gennaio, in Cattedrale, nella solennità […] L'articolo Como, il vescovo: “L’ingegno tecnico può preparare strumenti di morte. L’intelligenza artificiale sia a servizio della giustizia” proviene da ComoZero .",
+      "published_at": "2027-01-01T19:17:48+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como-Lecce, domenica al Sinigaglia: strade chiuse e divieti di sosta, ecco divieti e modifiche alla viabilità",
+      "url": "https://comozero.it/attualita/como-lecce-domenica-al-sinigaglia-strade-chiuse-e-divieti-di-sosta-ecco-divieti-e-modifiche-alla-viabilita",
+      "summary": "[Immagine di copertina: archivio] Domenica 3 gennaio, alle 15, il Como 1907 torna in campo allo stadio Sinigaglia per la sfida di Serie A contro il Lecce. In vista della partita, la Polizia Locale ha disposto una serie di provvedimenti temporanei alla circolazione e alla sosta, che interesseranno sia l’area dello stadio sia quella di […] L'articolo Como-Lecce, domenica al Sinigaglia: strade chiuse e divieti di sosta, ecco divieti e modifiche alla viabilità proviene da ComoZero .",
+      "published_at": "2027-01-01T19:15:02+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "le"
+      ],
+      "territory_codes": [
+        "CO",
+        "LE"
+      ]
+    },
+    {
+      "title": "Gas Sales a Modena: domenica in campionato è già rivincita",
+      "url": "https://www.piacenzasera.it/2027/01/gas-sales/677020",
+      "summary": "Sfida numero trentadue quella in arrivo contro la formazione modenese The post Gas Sales a Modena: domenica in campionato è già rivincita appeared first on piacenzasera.it .",
+      "published_at": "2027-01-01T17:24:09+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mo"
+      ],
+      "territory_codes": [
+        "MO"
+      ]
+    },
+    {
+      "title": "Possibilità di neve anche a quote basse, allerta gialla sul piacentino",
+      "url": "https://www.piacenzasera.it/2027/01/possibilita-di-neve-anche-a-quote-basse-allerta-gialla-sul-piacentino/677022",
+      "summary": "Le precipitazioni saranno nevose oltre i 1500 metri poi, dalla serata di sabato, è previsto un abbassamento della quota neve fino a quote collinari The post Possibilità di neve anche a quote basse, allerta gialla sul piacentino appeared first on piacenzasera.it .",
+      "published_at": "2027-01-01T17:18:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, foto e segnalazione: “Un fantasma a Villa Olmo con poltrona vista lago”",
+      "url": "https://comozero.it/attualita/como-foto-e-segnalazione-un-fantasma-a-villa-olmo-con-poltrona-vista-lago",
+      "summary": "“Fantasma a Villa Olmo”, così una lettrice ci invia foto di oggi dal parco del capolavoro neoclassico, patrimonio della città. Ovviamente si tratta di un gioco ma la finestra aperta con poltrona affacciata sul lago è oggettivamente suggestiva, considerando anche che la struttura non è ancora aperta e operativa (vedi le recinzioni di cantiere nella […] L'articolo Como, foto e segnalazione: “Un fantasma a Villa Olmo con poltrona vista lago” proviene da ComoZero .",
+      "published_at": "2027-01-01T17:05:50+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Volo di sei metri nel torrente, miracolo per l’automobilista in provincia di Como: illeso",
       "url": "https://comozero.it/cronaca/volo-di-sei-metri-nel-torrente-miracolo-per-lautomobilista-in-provincia-di-como-illeso",
@@ -42,24 +128,24 @@
       ]
     },
     {
-      "title": "Duplice omicidio nel luganese nella notte di Capodanno: l’autore scappa di notte, ma è braccato fino al nostro territorio",
-      "url": "https://www.ciaocomo.it/2027/01/01/duplice-omicidio-nel-luganese-lautore-scappa-di-notte-ma-e-braccato-fino-al-nostro-territorio/351382",
-      "summary": "L'episodio nella notte, cause ancora da accertare. L'autore sarebbe stato posto in stato di fermo poco fa. Manca ancora la conferma delle autorità. The post Duplice omicidio nel luganese nella notte di Capodanno: l’autore scappa di notte, ma è braccato fino al nostro territorio appeared first on CiaoComo .",
-      "published_at": "2027-01-01T15:12:31+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "fm"
-      ],
-      "territory_codes": [
-        "FM"
-      ]
-    },
-    {
       "title": "Meteo per Como e provincia: nuvole e pioggia, poi il sole ma farà freddo. Sottozero sul lago e in valle",
       "url": "https://comozero.it/attualita/meteo-per-como-e-provincia-nuvole-e-pioggia-poi-il-sole-ma-fara-freddo-sottozero-sul-lago-e-in-valle",
       "summary": "Dopo un primo giorno dell’anno caratterizzato da cielo prevalentemente nuvoloso e qualche precipitazione, il tempo si prepara a cambiare sul territorio comasco. Le prossime ore saranno ancora instabili, con possibili piogge in serata e nevicate sui rilievi, mentre sabato 2 gennaio è attesa una giornata decisamente più tranquilla. Domenica 3 gennaio, invece, dovrebbero arrivare schiarite […] L'articolo Meteo per Como e provincia: nuvole e pioggia, poi il sole ma farà freddo. Sottozero sul lago e in valle proviene da ComoZero .",
       "published_at": "2027-01-01T14:25:39+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Fermato in provincia di Como per il duplice omicidio di Capodanno in Ticino",
+      "url": "https://comozero.it/cronaca/capodanno-di-sangue-a-in-ticino-uomo-e-donna-uccisi-a-coltellate-una-persona-e-ricercata",
+      "summary": "[Articolo uscito alle 14.32, poi aggiornato alle 17.40 e alle 17.52] L’uomo, 43 anni, è stato individuato dai Carabinieri in via Brachetti, nei pressi del Burger King. Era fuggito in Italia con l’auto della donna uccisa. Le prime notizie sulla sua nazionalità sono discordanti: la Polizia Cantonale lo indica come italiano, i Carabinieri di Como […] L'articolo Fermato in provincia di Como per il duplice omicidio di Capodanno in Ticino proviene da ComoZero .",
+      "published_at": "2027-01-01T13:32:15+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
@@ -86,7 +172,7 @@
     {
       "title": "Como, il giustiziere delle aiuole beffato: “Addio al cipressino, è il rischio d’impresa. Ma lo ripianto”",
       "url": "https://comozero.it/attualita/como-il-giustiziere-delle-aiuole-beffato-addio-al-cipressino-e-il-rischio-dimpresa-ma-lo-ripianto",
-      "summary": "Ieri l’addio del giustiziere delle strisce blu ma c’è ne è un altro che da tempo s’aggira per la città con altri obiettivi, parliamo di questo personaggio: Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde”. Ebbene il principe […] L'articolo Como, il giustiziere delle aiuole beffato: “Addio al cipressino, è il rischio d’impresa. Ma lo ripianto” proviene da ComoZero .",
+      "summary": "Ieri l’addio del giustiziere delle strisce blu ma c’è ne è un altro che da tempo s’aggira per la città con altri obiettivi, parliamo di questo personaggio: Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde”. Ebbene, il principe […] L'articolo Como, il giustiziere delle aiuole beffato: “Addio al cipressino, è il rischio d’impresa. Ma lo ripianto” proviene da ComoZero .",
       "published_at": "2027-01-01T12:11:43+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -142,9 +228,9 @@
       ]
     },
     {
-      "title": "Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi del 2027",
+      "title": "Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi di mezzanotte, poi arriva Jainaba",
       "url": "https://www.ciaocomo.it/2027/01/01/santanna-il-piccolo-eros-batte-tutti-sul-tempo-nasce-quattro-minuti-dopo-il-brindisi-del-2027/351373",
-      "summary": "Il bambino, terzo genito di una coppia di Faggeto Lario, nato quasi allo scoccare della mezzanotte, E dopo di lui, a dieci minuti di distanza, una bambina. Avvio d'anno super anche qui The post Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi del 2027 appeared first on CiaoComo .",
+      "summary": "Il bambino, terzo genito di una coppia di Faggeto Lario, nato quasi allo scoccare della mezzanotte, E dopo di lui, a dieci minuti di distanza, una bambina. Avvio d'anno super anche qui The post Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi di mezzanotte, poi arriva Jainaba appeared first on CiaoComo .",
       "published_at": "2027-01-01T11:20:25+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
@@ -181,20 +267,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Botti e incendi nella notte di Capodanno, vigili del fuoco al lavoro",
-      "url": "https://www.piacenzasera.it/2027/01/botti-e-incendi-nella-notte-di-capodanno-vigili-del-fuoco-al-lavoro/676994",
-      "summary": "I vigili del fuoco sono intervenuti a Piacenza in tre casi, e ancora a Fiorenzuola, Castelsangiovanni e a Pontenure The post Botti e incendi nella notte di Capodanno, vigili del fuoco al lavoro appeared first on piacenzasera.it .",
-      "published_at": "2027-01-01T09:31:30+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -242,20 +314,6 @@
       ]
     },
     {
-      "title": "Danza al Municipale, musica, mostre: cosa fare a Piacenza nel primo week end del 2027",
-      "url": "https://www.piacenzasera.it/2027/01/danza-al-municipale-musica-mostre-cosa-fare-a-piacenza-nel-primo-week-end-del-2027/676969",
-      "summary": "Un week end di eventi nel piacentino per inaugurare il 2027 The post Danza al Municipale, musica, mostre: cosa fare a Piacenza nel primo week end del 2027 appeared first on piacenzasera.it .",
-      "published_at": "2027-01-01T07:34:29+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo, cosa serve sapere per festeggiare Capodanno",
       "url": "https://comozero.it/attualita/como-aspetta-il-2027-con-i-fuochi-sul-lago-25-minuti-di-spettacolo-ma-attenzione-a-divieti-e-chiusure",
       "summary": "Dalla chiusura del lungolago al divieto di contenitori in vetro, ecco le misure previste per la notte di San Silvestro. Lo spettacolo pirotecnico partirà a mezzanotte e durerà 25 minuti Como si prepara ad accogliere il nuovo anno con il tradizionale spettacolo dei fuochi d’artificio sul primo bacino del lago. Ma la notte di San […] L'articolo Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo, cosa serve sapere per festeggiare Capodanno proviene da ComoZero .",
@@ -288,76 +346,6 @@
       "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-dice-addio-cantando-edith-piaf-e-da-domani-parcometri-attivi",
       "summary": "Il “Giustiziere delle strisce blu” saluta e se ne va. A poche ore dall’entrata in vigore delle tariffe che trasformeranno gli stalli gratuiti in parcheggi a pagamento nella zona di via Don Guanella, infatti, il misterioso cittadino – che da mesi, con inequivocabile ironia, punzecchia Comune e automobilisti a suon di cartelli – ha infatti […] L'articolo Como, il giustiziere delle strisce blu dice addio cantando Edith Piaf. E da domani parcometri attivi proviene da ComoZero .",
       "published_at": "2026-12-31T18:11:39+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Esami superati a pieni voti: due nuove cinture nere per il Karate Piacenza Farnesiana",
-      "url": "https://www.piacenzasera.it/2026/12/esami-superati-a-pieni-voti-due-nuove-cinture-nere-per-il-karate-piacenza-farnesiana/676978",
-      "summary": "Prova superata per Andrea Carnevale e Tommaso Curtarelli The post Esami superati a pieni voti: due nuove cinture nere per il Karate Piacenza Farnesiana appeared first on piacenzasera.it .",
-      "published_at": "2026-12-31T17:32:55+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Como, in centro storico via (quasi) tutti i tavolini dalla piazza l’ultimo giorno dell’anno: ecco perché",
-      "url": "https://comozero.it/attualita/como-in-centro-storico-via-quasi-tutti-i-tavolini-dalla-piazza-lultimo-giorno-dellanno-ecco-perche",
-      "summary": "Non c’è bisogno di una particolare vista per cogliere il cambiamento. Oggi piazza Mazzini, pieno centro storico di Como, si mostrava in tutta la sua nudità. Dopo anni infatti i tavolini di quasi tutti i locali sono stati tolti dagli esercenti. Motivo? Lo hanno spiegato alla redazione i titolari: i permessi di occupazione del […] L'articolo Como, in centro storico via (quasi) tutti i tavolini dalla piazza l’ultimo giorno dell’anno: ecco perché proviene da ComoZero .",
-      "published_at": "2026-12-31T16:20:21+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Porta Torre, il Comune di Como mette sul tavolo 220mila euro per il progetto sicurezza. Le foto: in che condizioni si trova",
-      "url": "https://comozero.it/attualita/porta-torre-il-comune-di-como-mette-sul-tavolo-220mila-euro-per-il-progetto-sicurezza-le-foto-in-che-condizioni-si-trova",
-      "summary": "Approvato il progetto di fattibilità tecnico-economica. Gli studi hanno confermato la sostanziale stabilità complessiva del monumento, ma restano criticità localizzate che possono provocare distacchi di pietra. L’obiettivo è arrivare agli interventi necessari per riaprire in sicurezza l’area. (NB: per gli appassionati alleghiamo in fondo l’interessantissima relazione sullo stato complessivo di Porta Torre redatta dalla società […] L'articolo Porta Torre, il Comune di Como mette sul tavolo 220mila euro per il progetto sicurezza. Le foto: in che condizioni si trova proviene da ComoZero .",
-      "published_at": "2026-12-31T16:02:56+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Lombardia, D’Annunzio fa il pieno di visitatori: il Vittoriale supera ogni record",
-      "url": "https://comozero.it/cultura-e-spettacolo/lombardia-dannunzio-fa-il-pieno-di-visitatori-il-vittoriale-supera-ogni-record",
-      "summary": "Nuovo record di visitatori per il Vittoriale degli Italiani di Gardone Riviera (Brescia), che ha già raggiunto quota 305.000 ingressi nel 2026, superando il primato del 2025. Il risultato segue il via libera del ministro della Cultura Alessandro Giuli alla conferma di Giordano Bruno Guerri alla presidenza della Fondazione. Nel 2026 record dei visitatori al Vittoriale degli Italiani “Il traguardo […] L'articolo Lombardia, D’Annunzio fa il pieno di visitatori: il Vittoriale supera ogni record proviene da ComoZero .",
-      "published_at": "2026-12-31T15:00:50+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "bs"
-      ],
-      "territory_codes": [
-        "BS"
-      ]
-    },
-    {
-      "title": "Pass Ztl a Como, nuovo affondo: “Il Comune si contraddice e vi mostro come, rettifichi immediatamente”",
-      "url": "https://comozero.it/attualita/pass-ztl-a-como-nuovo-affondo-il-comune-si-contraddice-e-vi-mostro-come-rettifichi-immediatamente",
-      "summary": "Ancora la Ztl e i relativi pass d’ingresso al centro delle cronache di questa fine 2026. Solo poco fa parlavamo dei permessi per i genitori legati alle scuole del centro storico (qui i dettagli); ma la rivoluzione varata dalla giunta lo scorso agosto investe moltissime persone con esigenze diverse. A intervenire è ancora una volta […] L'articolo Pass Ztl a Como, nuovo affondo: “Il Comune si contraddice e vi mostro come, rettifichi immediatamente” proviene da ComoZero .",
-      "published_at": "2026-12-31T13:44:31+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
