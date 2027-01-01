@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T00:31:16.616462+00:00",
+  "generated_at": "2027-01-01T08:14:51.812427+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 3,
-      "inserted": 3,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -27,6 +27,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "Infortuni, un ubriaco in centro Como, litigio a Mariano ed incidenti stradali: ecco come è andata la notte di Capodanno da noi",
+      "url": "https://www.ciaocomo.it/2027/01/01/infortuni-un-ubriaco-in-centro-como-litigio-a-mariano-ed-incidenti-stradali-ecco-come-e-andata-la-notte-di-capodanno-da-noi/351364",
+      "summary": "Nessuno in condizioni critiche. Una serie importante di interventi sul territorio. All'alba schianti con le vetture a Sagnino e Alzate The post Infortuni, un ubriaco in centro Como, litigio a Mariano ed incidenti stradali: ecco come è andata la notte di Capodanno da noi appeared first on CiaoComo .",
+      "published_at": "2027-01-01T07:55:27+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Danza al Municipale, musica, mostre: cosa fare a Piacenza nel primo week end del 2027",
+      "url": "https://www.piacenzasera.it/2027/01/danza-al-municipale-musica-mostre-cosa-fare-a-piacenza-nel-primo-week-end-del-2027/676969",
+      "summary": "Un week end di eventi nel piacentino per inaugurare il 2027 The post Danza al Municipale, musica, mostre: cosa fare a Piacenza nel primo week end del 2027 appeared first on piacenzasera.it .",
+      "published_at": "2027-01-01T07:34:29+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Migliaia a brindare sul lungolago di Como, lo spettacolo pirotecnico per accogliere il 2027: tutte le immagini",
+      "url": "https://www.ciaocomo.it/2027/01/01/migliaia-a-brindare-sul-lungolago-di-como-lo-spettacolo-pirotecnico-per-accogliere-il-2027-tutte-le-immagini/351358",
+      "summary": "The post Migliaia a brindare sul lungolago di Como, lo spettacolo pirotecnico per accogliere il 2027: tutte le immagini appeared first on CiaoComo .",
+      "published_at": "2027-01-01T00:11:49+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Esami superati a pieni voti: due nuove cinture nere per il Karate Piacenza Farnesiana",
       "url": "https://www.piacenzasera.it/2026/12/esami-superati-a-pieni-voti-due-nuove-cinture-nere-per-il-karate-piacenza-farnesiana/676978",
