@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T08:14:51.812427+00:00",
+  "generated_at": "2027-01-01T16:43:37.375596+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
       "source": "CiaoComo",
-      "parsed": 5,
-      "inserted": 5,
+      "parsed": 4,
+      "inserted": 4,
       "ok": true
     },
     {
@@ -27,6 +27,206 @@
     }
   ],
   "articles": [
+    {
+      "title": "Volo di sei metri nel torrente, miracolo per l’automobilista in provincia di Como: illeso",
+      "url": "https://comozero.it/cronaca/volo-di-sei-metri-nel-torrente-miracolo-per-lautomobilista-in-provincia-di-como-illeso",
+      "summary": "Una notte particolarmente impegnativa per i vigili del fuoco in provincia di Como, con circa 20 interventi per incendi di cassonetti e rifiuti, soccorsi a persone e aperture di porte. Tra gli episodi più rilevanti, un incidente stradale avvenuto ad Alzate Brianza, dove un’automobile è uscita di strada ed è precipitata in un torrente dopo […] L'articolo Volo di sei metri nel torrente, miracolo per l’automobilista in provincia di Como: illeso proviene da ComoZero .",
+      "published_at": "2027-01-01T16:21:17+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Duplice omicidio nel luganese nella notte di Capodanno: l’autore scappa di notte, ma è braccato fino al nostro territorio",
+      "url": "https://www.ciaocomo.it/2027/01/01/duplice-omicidio-nel-luganese-lautore-scappa-di-notte-ma-e-braccato-fino-al-nostro-territorio/351382",
+      "summary": "L'episodio nella notte, cause ancora da accertare. L'autore sarebbe stato posto in stato di fermo poco fa. Manca ancora la conferma delle autorità. The post Duplice omicidio nel luganese nella notte di Capodanno: l’autore scappa di notte, ma è braccato fino al nostro territorio appeared first on CiaoComo .",
+      "published_at": "2027-01-01T15:12:31+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "fm"
+      ],
+      "territory_codes": [
+        "FM"
+      ]
+    },
+    {
+      "title": "Meteo per Como e provincia: nuvole e pioggia, poi il sole ma farà freddo. Sottozero sul lago e in valle",
+      "url": "https://comozero.it/attualita/meteo-per-como-e-provincia-nuvole-e-pioggia-poi-il-sole-ma-fara-freddo-sottozero-sul-lago-e-in-valle",
+      "summary": "Dopo un primo giorno dell’anno caratterizzato da cielo prevalentemente nuvoloso e qualche precipitazione, il tempo si prepara a cambiare sul territorio comasco. Le prossime ore saranno ancora instabili, con possibili piogge in serata e nevicate sui rilievi, mentre sabato 2 gennaio è attesa una giornata decisamente più tranquilla. Domenica 3 gennaio, invece, dovrebbero arrivare schiarite […] L'articolo Meteo per Como e provincia: nuvole e pioggia, poi il sole ma farà freddo. Sottozero sul lago e in valle proviene da ComoZero .",
+      "published_at": "2027-01-01T14:25:39+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Benvenuto a Ishak, primo nato del 2027 a Piacenza. In un anno 1779 nuovi nati",
+      "url": "https://www.piacenzasera.it/2027/01/benvenuto-a-ishak-primo-nato-del-2027-a-piacenza-in-un-anno-1779-nuovi-nati/677002",
+      "summary": "Il piccolo è venuto alla luce poco dopo l'1 di notte e pesa tre chilogrammi. A lui, a mamma Mariem e papà Mahjoub i migliori auguri di buon anno The post Benvenuto a Ishak, primo nato del 2027 a Piacenza. In un anno 1779 nuovi nati appeared first on piacenzasera.it .",
+      "published_at": "2027-01-01T13:31:53+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, il giustiziere delle aiuole beffato: “Addio al cipressino, è il rischio d’impresa. Ma lo ripianto”",
+      "url": "https://comozero.it/attualita/como-il-giustiziere-delle-aiuole-beffato-addio-al-cipressino-e-il-rischio-dimpresa-ma-lo-ripianto",
+      "summary": "Ieri l’addio del giustiziere delle strisce blu ma c’è ne è un altro che da tempo s’aggira per la città con altri obiettivi, parliamo di questo personaggio: Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde”. Ebbene il principe […] L'articolo Como, il giustiziere delle aiuole beffato: “Addio al cipressino, è il rischio d’impresa. Ma lo ripianto” proviene da ComoZero .",
+      "published_at": "2027-01-01T12:11:43+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Prende alloggio a Piacenza, ma deve scontare 4 mesi. Arrestato dopo la segnalazione",
+      "url": "https://www.piacenzasera.it/2027/01/prende-alloggio-a-piacenza-ma-deve-scontare-4-mesi-arrestato-dopo-la-segnalazione/677000",
+      "summary": "Rintracciato e arrestato dalla polizia cittadino italiano ricercato in esecuzione di un ordine di carcerazione The post Prende alloggio a Piacenza, ma deve scontare 4 mesi. Arrestato dopo la segnalazione appeared first on piacenzasera.it .",
+      "published_at": "2027-01-01T11:53:53+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "“A Como deve tornare il bike sharing e no alle vie blindate per le bici. Le nostre proposte”",
+      "url": "https://comozero.it/attualita/a-como-deve-tornare-il-bike-sharing-e-no-alle-vie-blindate-per-le-bici-le-nostre-proposte",
+      "summary": "Dopo la sospensione del servizio e la rimozione delle postazioni, i Giovani Democratici tornano a chiedere una soluzione per la mobilità sostenibile. Alessandro Rossi: “La domanda c’è, quello che è mancato è la volontà di darle una risposta stabile”. Nel mirino anche il divieto di circolazione delle biciclette in una trentina di vie del centro […] L'articolo “A Como deve tornare il bike sharing e no alle vie blindate per le bici. Le nostre proposte” proviene da ComoZero .",
+      "published_at": "2027-01-01T11:43:59+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, benvenuto Eros: primo nato del 2027 all’ospedale Sant’Anna (e 10 minuti dopo la piccola Jainaba)",
+      "url": "https://comozero.it/attualita/como-benvenuto-eros-primo-nato-del-2027-allospedale-santanna-e-10-minuti-dopo-la-piccola-jainaba",
+      "summary": "Il primo nato del 2027 all’ospedale Sant’Anna è Eros, venuto alla luce alle 00.04. È il terzo figlio di Elena Soffiati e Davide Notaro, e insieme ai fratellini Rebecca Maria e Samuele vivrà a Palanzo (Faggeto Lario). A portare i saluti dell’amministrazione comunale di San Fermo della Battaglia e a consegnare il tradizionale omaggio floreale alla mamma è intervenuto […] L'articolo Como, benvenuto Eros: primo nato del 2027 all’ospedale Sant’Anna (e 10 minuti dopo la piccola Jainaba) proviene da ComoZero .",
+      "published_at": "2027-01-01T11:32:20+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "fm"
+      ],
+      "territory_codes": [
+        "CO",
+        "FM"
+      ]
+    },
+    {
+      "title": "Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi del 2027",
+      "url": "https://www.ciaocomo.it/2027/01/01/santanna-il-piccolo-eros-batte-tutti-sul-tempo-nasce-quattro-minuti-dopo-il-brindisi-del-2027/351373",
+      "summary": "Il bambino, terzo genito di una coppia di Faggeto Lario, nato quasi allo scoccare della mezzanotte, E dopo di lui, a dieci minuti di distanza, una bambina. Avvio d'anno super anche qui The post Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi del 2027 appeared first on CiaoComo .",
+      "published_at": "2027-01-01T11:20:25+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "br"
+      ],
+      "territory_codes": [
+        "BR"
+      ]
+    },
+    {
+      "title": "Concorso AsLiCo, oltre 100 giovani cantanti lirici in gara al Teatro Sociale di Como",
+      "url": "https://www.ciaocomo.it/2027/01/01/concorso-aslico-oltre-100-giovani-cantanti-lirici-in-gara-al-teatro-sociale-di-como/351244",
+      "summary": "La giuria internazionale sarà presieduta da Dominique Meyer. Già in distribuzione i biglietti gratuiti per la finale del 6 gennaio The post Concorso AsLiCo, oltre 100 giovani cantanti lirici in gara al Teatro Sociale di Como appeared first on CiaoComo .",
+      "published_at": "2027-01-01T11:00:05+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, sbronzi al volante: denuncia e addio alla patente dopo il controllo",
+      "url": "https://comozero.it/attualita/como-sbronzi-al-volante-denuncia-e-addio-alla-patente-dopo-il-controllo",
+      "summary": "Due automobilisti denunciati, entrambi con la patente ritirata e valori di alcol nel sangue ben oltre i limiti consentiti. È il bilancio dei controlli notturni effettuati dai Carabinieri a Como nella notte tra il 26 e il 27 dicembre, nell’ambito dei servizi di prevenzione contro la guida in stato di ebbrezza. A far registrare il […] L'articolo Como, sbronzi al volante: denuncia e addio alla patente dopo il controllo proviene da ComoZero .",
+      "published_at": "2027-01-01T09:31:48+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Botti e incendi nella notte di Capodanno, vigili del fuoco al lavoro",
+      "url": "https://www.piacenzasera.it/2027/01/botti-e-incendi-nella-notte-di-capodanno-vigili-del-fuoco-al-lavoro/676994",
+      "summary": "I vigili del fuoco sono intervenuti a Piacenza in tre casi, e ancora a Fiorenzuola, Castelsangiovanni e a Pontenure The post Botti e incendi nella notte di Capodanno, vigili del fuoco al lavoro appeared first on piacenzasera.it .",
+      "published_at": "2027-01-01T09:31:30+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Elezioni Como 2027, sfida tra linguaggi e matematica pura: Rapinese, Cosenza e la città che non va più a votare",
+      "url": "https://comozero.it/punti-di-vista/elezioni-como-2027-sfida-di-due-linguaggi-antropologici-rapinese-cosenza-e-quella-citta-che-non-va-piu-a-votare",
+      "summary": "A distanza di alcuni giorni dalla presentazione di Giuseppe Cosenza al cinema Astra bisogna pensare alle suggestioni che da qui a giugno ci accompagneranno verso le amministrative del 2027. Senza entrare nel dibattito se il pubblico visto in sala non fosse un prodotto di laboratorio ma un sincero mosaico di popolo oppure – come sottolineato […] L'articolo Elezioni Como 2027, sfida tra linguaggi e matematica pura: Rapinese, Cosenza e la città che non va più a votare proviene da ComoZero .",
+      "published_at": "2027-01-01T09:31:28+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "cs"
+      ],
+      "territory_codes": [
+        "CO",
+        "CS"
+      ]
+    },
+    {
+      "title": "Como, quel quadro che non avete mai visto così: l’occhio del maestro Pozzoni e la magia della luce",
+      "url": "https://comozero.it/cultura-e-spettacolo/como-quel-quadro-che-non-avete-mai-visto-cosi-locchio-del-maestro-pozzoni-e-la-magia-della-luce-svelati-in-centro-storico",
+      "summary": "Una fotografia nata durante i mesi di lavoro per il libro Cattedrale di Luce offre uno sguardo inedito sull’«Adorazione dei Magi» di Bernardino Luini. L’immagine del grande fotografo comasco Carlo Pozzoni è esposta nella vetrina del Museo della Cattedrale, in via Maestri Comacini, fino al 2 febbraio A volte basta un particolare, insieme alla luce […] L'articolo Como, quel quadro che non avete mai visto così: l’occhio del maestro Pozzoni e la magia della luce proviene da ComoZero .",
+      "published_at": "2027-01-01T09:01:57+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Infortuni, un ubriaco in centro Como, litigio a Mariano ed incidenti stradali: ecco come è andata la notte di Capodanno da noi",
       "url": "https://www.ciaocomo.it/2027/01/01/infortuni-un-ubriaco-in-centro-como-litigio-a-mariano-ed-incidenti-stradali-ecco-come-e-andata-la-notte-di-capodanno-da-noi/351364",
@@ -56,12 +256,40 @@
       ]
     },
     {
-      "title": "Migliaia a brindare sul lungolago di Como, lo spettacolo pirotecnico per accogliere il 2027: tutte le immagini",
-      "url": "https://www.ciaocomo.it/2027/01/01/migliaia-a-brindare-sul-lungolago-di-como-lo-spettacolo-pirotecnico-per-accogliere-il-2027-tutte-le-immagini/351358",
-      "summary": "The post Migliaia a brindare sul lungolago di Como, lo spettacolo pirotecnico per accogliere il 2027: tutte le immagini appeared first on CiaoComo .",
-      "published_at": "2027-01-01T00:11:49+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
+      "title": "Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo, cosa serve sapere per festeggiare Capodanno",
+      "url": "https://comozero.it/attualita/como-aspetta-il-2027-con-i-fuochi-sul-lago-25-minuti-di-spettacolo-ma-attenzione-a-divieti-e-chiusure",
+      "summary": "Dalla chiusura del lungolago al divieto di contenitori in vetro, ecco le misure previste per la notte di San Silvestro. Lo spettacolo pirotecnico partirà a mezzanotte e durerà 25 minuti Como si prepara ad accogliere il nuovo anno con il tradizionale spettacolo dei fuochi d’artificio sul primo bacino del lago. Ma la notte di San […] L'articolo Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo, cosa serve sapere per festeggiare Capodanno proviene da ComoZero .",
+      "published_at": "2026-12-31T19:58:30+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "“Sto per concludere il mio ministero e vi ringrazio”, il gentile e intenso saluto del vescovo di Como in Duomo",
+      "url": "https://comozero.it/attualita/sto-per-concludere-il-mio-ministero-e-vi-ringrazio-il-gentile-e-intenso-saluto-del-vescovo-di-como-in-duomo",
+      "summary": "[Copertina: foto d’archivio] Alle 17 di oggi, 31 dicembre, il vescovo di Como, cardinale Oscar Cantoni, ha presieduto la Santa Messa con il tradizionale canto del Te Deum, l’antico inno di lode e ringraziamento con cui la comunità cristiana chiude l’anno e affida a Dio fatiche, gioie e speranze per quello che si apre. Non […] L'articolo “Sto per concludere il mio ministero e vi ringrazio”, il gentile e intenso saluto del vescovo di Como in Duomo proviene da ComoZero .",
+      "published_at": "2026-12-31T19:55:34+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, il giustiziere delle strisce blu dice addio cantando Edith Piaf. E da domani parcometri attivi",
+      "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-dice-addio-cantando-edith-piaf-e-da-domani-parcometri-attivi",
+      "summary": "Il “Giustiziere delle strisce blu” saluta e se ne va. A poche ore dall’entrata in vigore delle tariffe che trasformeranno gli stalli gratuiti in parcheggi a pagamento nella zona di via Don Guanella, infatti, il misterioso cittadino – che da mesi, con inequivocabile ironia, punzecchia Comune e automobilisti a suon di cartelli – ha infatti […] L'articolo Como, il giustiziere delle strisce blu dice addio cantando Edith Piaf. E da domani parcometri attivi proviene da ComoZero .",
+      "published_at": "2026-12-31T18:11:39+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
@@ -84,12 +312,12 @@
       ]
     },
     {
-      "title": "La lunga notte del 118: organico rafforzato per San Silvestro anche a Como, migliaia di soccorsi nell’anno che si chiude",
-      "url": "https://www.ciaocomo.it/2026/12/31/la-lunga-notte-del-118-organico-rafforzato-per-san-silvestro-anche-a-como-migliaia-di-soccorsi-nellanno-che-si-chiude/351343",
-      "summary": "Oggi da noi i responsabili della struttura operativa di Como. Numeri impressionanti per il 2026 ormai agli sgoccioli. E per le prossime ore più personale in servizio sperando che non serva... The post La lunga notte del 118: organico rafforzato per San Silvestro anche a Como, migliaia di soccorsi nell’anno che si chiude appeared first on CiaoComo .",
-      "published_at": "2026-12-31T15:29:58+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
+      "title": "Como, in centro storico via (quasi) tutti i tavolini dalla piazza l’ultimo giorno dell’anno: ecco perché",
+      "url": "https://comozero.it/attualita/como-in-centro-storico-via-quasi-tutti-i-tavolini-dalla-piazza-lultimo-giorno-dellanno-ecco-perche",
+      "summary": "Non c’è bisogno di una particolare vista per cogliere il cambiamento. Oggi piazza Mazzini, pieno centro storico di Como, si mostrava in tutta la sua nudità. Dopo anni infatti i tavolini di quasi tutti i locali sono stati tolti dagli esercenti. Motivo? Lo hanno spiegato alla redazione i titolari: i permessi di occupazione del […] L'articolo Como, in centro storico via (quasi) tutti i tavolini dalla piazza l’ultimo giorno dell’anno: ecco perché proviene da ComoZero .",
+      "published_at": "2026-12-31T16:20:21+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
@@ -98,31 +326,31 @@
       ]
     },
     {
-      "title": "Appaltone annullato, Piacenza Futura contro il Comune “Ha sbagliato e non chiede scusa”",
-      "url": "https://www.piacenzasera.it/2026/12/appaltone-annullato-piacenza-futura-contro-il-comune-ha-sbagliato-e-non-chiede-scusa/676956",
-      "summary": "Il portavoce Settineri \"Governare vuol dire dare l'esempio, dire la verità e assumersi le responsabilità quando le cose vanno male\" The post Appaltone annullato, Piacenza Futura contro il Comune “Ha sbagliato e non chiede scusa” appeared first on piacenzasera.it .",
-      "published_at": "2026-12-31T14:58:38+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
+      "title": "Porta Torre, il Comune di Como mette sul tavolo 220mila euro per il progetto sicurezza. Le foto: in che condizioni si trova",
+      "url": "https://comozero.it/attualita/porta-torre-il-comune-di-como-mette-sul-tavolo-220mila-euro-per-il-progetto-sicurezza-le-foto-in-che-condizioni-si-trova",
+      "summary": "Approvato il progetto di fattibilità tecnico-economica. Gli studi hanno confermato la sostanziale stabilità complessiva del monumento, ma restano criticità localizzate che possono provocare distacchi di pietra. L’obiettivo è arrivare agli interventi necessari per riaprire in sicurezza l’area. (NB: per gli appassionati alleghiamo in fondo l’interessantissima relazione sullo stato complessivo di Porta Torre redatta dalla società […] L'articolo Porta Torre, il Comune di Como mette sul tavolo 220mila euro per il progetto sicurezza. Le foto: in che condizioni si trova proviene da ComoZero .",
+      "published_at": "2026-12-31T16:02:56+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
-        "piacenza"
+        "como"
       ],
       "territory_codes": [
-        "PC"
+        "CO"
       ]
     },
     {
-      "title": "Il 2027 si apre con vento forte di burrasca, allerta nel piacentino",
-      "url": "https://www.piacenzasera.it/2026/12/il-2027-si-apre-con-vento-forte-di-burrasca-allerta-nel-piacentino/676951",
-      "summary": "Attese raffiche fino a 88 km/h The post Il 2027 si apre con vento forte di burrasca, allerta nel piacentino appeared first on piacenzasera.it .",
-      "published_at": "2026-12-31T14:48:13+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
+      "title": "Lombardia, D’Annunzio fa il pieno di visitatori: il Vittoriale supera ogni record",
+      "url": "https://comozero.it/cultura-e-spettacolo/lombardia-dannunzio-fa-il-pieno-di-visitatori-il-vittoriale-supera-ogni-record",
+      "summary": "Nuovo record di visitatori per il Vittoriale degli Italiani di Gardone Riviera (Brescia), che ha già raggiunto quota 305.000 ingressi nel 2026, superando il primato del 2025. Il risultato segue il via libera del ministro della Cultura Alessandro Giuli alla conferma di Giordano Bruno Guerri alla presidenza della Fondazione. Nel 2026 record dei visitatori al Vittoriale degli Italiani “Il traguardo […] L'articolo Lombardia, D’Annunzio fa il pieno di visitatori: il Vittoriale supera ogni record proviene da ComoZero .",
+      "published_at": "2026-12-31T15:00:50+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
       "territory_ids": [
-        "piacenza"
+        "bs"
       ],
       "territory_codes": [
-        "PC"
+        "BS"
       ]
     },
     {
@@ -130,234 +358,6 @@
       "url": "https://comozero.it/attualita/pass-ztl-a-como-nuovo-affondo-il-comune-si-contraddice-e-vi-mostro-come-rettifichi-immediatamente",
       "summary": "Ancora la Ztl e i relativi pass d’ingresso al centro delle cronache di questa fine 2026. Solo poco fa parlavamo dei permessi per i genitori legati alle scuole del centro storico (qui i dettagli); ma la rivoluzione varata dalla giunta lo scorso agosto investe moltissime persone con esigenze diverse. A intervenire è ancora una volta […] L'articolo Pass Ztl a Como, nuovo affondo: “Il Comune si contraddice e vi mostro come, rettifichi immediatamente” proviene da ComoZero .",
       "published_at": "2026-12-31T13:44:31+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Saldi, a Como gireranno 63 milioni e il caro vecchio negozio piace ancora. Ma è polemica sulle date",
-      "url": "https://comozero.it/attualita/saldi-a-como-gireranno-63-milioni-e-il-caro-vecchio-negozio-piace-ancora-ma-e-polemica-sulle-date",
-      "summary": "Si parte il 5 gennaio anche in Lombardia: secondo le stime di Confesercenti-Ipsos, il mercato nazionale dei saldi vale 6 miliardi di euro. Il 94% degli italiani è interessato agli sconti, ma cresce la prudenza: sei consumatori su dieci compreranno soltanto davanti a un’offerta conveniente L’anno nuovo si apre con i saldi invernali. In Lombardia […] L'articolo Saldi, a Como gireranno 63 milioni e il caro vecchio negozio piace ancora. Ma è polemica sulle date proviene da ComoZero .",
-      "published_at": "2026-12-31T13:21:15+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo (ma attenzione a divieti e chiusure)",
-      "url": "https://comozero.it/attualita/como-aspetta-il-2027-con-i-fuochi-sul-lago-25-minuti-di-spettacolo-ma-attenzione-a-divieti-e-chiusure",
-      "summary": "Dalla chiusura del lungolago al divieto di contenitori in vetro, ecco le misure previste per la notte di San Silvestro. Lo spettacolo pirotecnico partirà a mezzanotte e durerà 25 minuti Como si prepara ad accogliere il nuovo anno con il tradizionale spettacolo dei fuochi d’artificio sul primo bacino del lago. Ma la notte di San […] L'articolo Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo (ma attenzione a divieti e chiusure) proviene da ComoZero .",
-      "published_at": "2026-12-31T13:08:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Scuole in Ztl a Como, pass da rinnovare e doppio pagamento per i genitori. Due lettere alle famiglie: “Amarezza, non c’è spazio per il dialogo”",
-      "url": "https://comozero.it/attualita/scuole-del-centro-storico-di-como-pass-da-rinnovare-e-doppio-pagamento-lettera-alle-famiglie-amarezza-non-ce-altro-spazio-per-il-dialogo",
-      "summary": "Tra le tante questioni sollevate in queste settimane a proposito dei pass Ztl e delle novità varate dal Comune c’è quella legata ai permessi concessi ai genitori di ragazzi che frequentano le scuole della città murata. Ne avevamo parlato, per esempio, qui: Ztl e scuole del centro storico, protesta dei genitori a Como: “Pass già […] L'articolo Scuole in Ztl a Como, pass da rinnovare e doppio pagamento per i genitori. Due lettere alle famiglie: “Amarezza, non c’è spazio per il dialogo” proviene da ComoZero .",
-      "published_at": "2026-12-31T12:58:54+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, Peter Pan e l’asilo che non c’è: “Come volevasi dimostrare, i fondi Pnnr andranno perduti”",
-      "url": "https://comozero.it/attualita/como-peter-pan-e-lasilo-che-non-ce-come-volevasi-dimostrare-i-fondi-pnnr-andranno-perduti",
-      "summary": "Il Partito Democratico di Como interviene ancora una volta a proposito della lunga e complicata vicenda legata all’asilo Peter Pan di via Longhena ad Albate. Ecco quanto fa sapere Francesco Finizio, referente scuole PD Como: VIA LONGHENA, COME VOLEVASI DIMOSTRARE: I FONDI DEL PNRR ANDRANNO PERDUTI Ora che siamo arrivati al 31 dicembre si sta […] L'articolo Como, Peter Pan e l’asilo che non c’è: “Come volevasi dimostrare, i fondi Pnnr andranno perduti” proviene da ComoZero .",
-      "published_at": "2026-12-31T12:36:22+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Saldi invernali 2027, in provincia di Como atteso un giro d’affari di 62,7 milioni di euro",
-      "url": "https://www.ciaocomo.it/2026/12/31/saldi-invernali-2027-in-provincia-di-como-atteso-un-giro-daffari-di-627-milioni-di-euro/351334",
-      "summary": "Sconti al via martedì 5 gennaio: la Lombardia guida la classifica nazionale con quasi 1,25 miliardi di euro di vendite previste. Cresce l’interesse dei consumatori, ma anche la prudenza negli acquisti The post Saldi invernali 2027, in provincia di Como atteso un giro d’affari di 62,7 milioni di euro appeared first on CiaoComo .",
-      "published_at": "2026-12-31T12:13:56+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "La Como Nuoto celebra l’Abbondino a Tete Pozzi:”Orgogliosi di te, cuore pieno di gioia: per sempre uno di noi!”",
-      "url": "https://www.ciaocomo.it/2026/12/31/la-como-nuoto-celebra-labbondino-a-tete-pozziorgogliosi-di-te-per-sempre-uno-di-noi/351345",
-      "summary": "La sua ex società piena di orgoglio per questa scelta della Commissione comunale:\"Prima da giocatore, poi da allenatore, ha accompagnato nella crescita intere generazioni di atleti\" The post La Como Nuoto celebra l’Abbondino a Tete Pozzi:”Orgogliosi di te, cuore pieno di gioia: per sempre uno di noi!” appeared first on CiaoComo .",
-      "published_at": "2026-12-31T11:28:57+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, Gaddi il pirotecnico: “Evviva i fuochi d’artificio che esplodono nel cielo contro la modernità liberticida”",
-      "url": "https://comozero.it/attualita/como-gaddi-il-pirotecnico-evviva-i-fuochi-dartificio-che-esplodono-nel-cielo-contro-la-modernita-liberticida",
-      "summary": "Solo l’altro ieri l’intervento del candidato sindaco di centrosinistra a Como, Giuseppe Cosenza: “Più droni e musica, meno fuochi d’artificio”. Posizione netta in un dibattito trasversale ) che da anni si accende in occasioni come il Capodanno. E da Forza Italia ecco arrivare un’altra posizione netta (chiaramente risposta diretta), è quella del coordinatore provinciale e […] L'articolo Como, Gaddi il pirotecnico: “Evviva i fuochi d’artificio che esplodono nel cielo contro la modernità liberticida” proviene da ComoZero .",
-      "published_at": "2026-12-31T10:06:16+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Como, lo splendido corto animato su Giuseppe Sinigaglia torna a grande richiesta: il Comune annuncia le proiezioni",
-      "url": "https://comozero.it/attualita/como-lo-splendido-corto-animato-su-giuseppe-sinigaglia-torna-a-grande-richiesta-il-comune-annuncia-le-proiezioni",
-      "summary": "Il Comune di Como, insieme alla Camera di Commercio di Como e Lecco, in collaborazione con l’Ordine degli Architetti della Provincia di Como, il Coni e la Canottieri Lario, come noto, hanno reso omaggio alla figura di Giuseppe Sinigaglia a 110 anni dalla sua scomparsa. Lo scorso venerdì 11 dicembre nella Sala Sacchi dell’ente camerale, […] L'articolo Como, lo splendido corto animato su Giuseppe Sinigaglia torna a grande richiesta: il Comune annuncia le proiezioni proviene da ComoZero .",
-      "published_at": "2026-12-31T09:49:13+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "lc"
-      ],
-      "territory_codes": [
-        "CO",
-        "LC"
-      ]
-    },
-    {
-      "title": "Rinascita del Faro Voltiano, corsa verso il 2027: affidato l’incarico tecnico, intervento da 450mila euro",
-      "url": "https://comozero.it/attualita/rinascita-del-faro-voltiano-corsa-verso-il-2027-affidato-lincarico-tecnico-intervento-da-450mila-euro",
-      "summary": "Il Comune di Como ha individuato il raggruppamento di professionisti che si occuperà della progettazione, della direzione lavori e della sicurezza. L’obiettivo è restituire al pubblico il monumento di Brunate in occasione del bicentenario della morte di Alessandro Volta Il Faro Voltiano si prepara a un intervento di manutenzione straordinaria da 450mila euro, con l’obiettivo […] L'articolo Rinascita del Faro Voltiano, corsa verso il 2027: affidato l’incarico tecnico, intervento da 450mila euro proviene da ComoZero .",
-      "published_at": "2026-12-31T09:47:18+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Pinacoteca di Como, troppi guasti e falsi allarmi: 150mila euro per rifare gli impianti",
-      "url": "https://comozero.it/attualita/pinacoteca-di-como-troppi-guasti-e-falsi-allarmi-150mila-euro-per-rifare-gli-impianti",
-      "summary": "Intervento da 150mila euro per proteggere l’edificio e le opere custodite. Il sistema antincendio sarà completamente sostituito, con nuove apparecchiature distribuite dal piano rialzato al sottotetto. Per l’antintrusione è prevista una revisione complessiva. Lavori affidati a R.S.T. Impianti di Carimate Non soltanto una riparazione degli impianti esistenti, ma un intervento di rinnovamento tecnologico che interesserà […] L'articolo Pinacoteca di Como, troppi guasti e falsi allarmi: 150mila euro per rifare gli impianti proviene da ComoZero .",
-      "published_at": "2026-12-31T08:01:54+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, dopo lo schianto l’appello dal quartiere: “Non aspettiamo un’altra tragedia. Cosa serve subito”",
-      "url": "https://comozero.it/attualita/como-dopo-lo-schianto-lappello-dal-quartiere-non-aspettiamo-unaltra-tragedia-cosa-serve-subito",
-      "summary": "Solo poche ore fa l’incidente, qui la cronaca: Incidente in via Brogeda a Como: due feriti. In questo senso il Movimento 5Stelle invia l’ampia riflessione di un attivista. La pubblichiamo integralmente: Via Asiago e via Brogeda: dopo l’ennesimo incidente, non si può più ignorare il problema della sicurezza Anni di incidenti, due tragedie che hanno […] L'articolo Como, dopo lo schianto l’appello dal quartiere: “Non aspettiamo un’altra tragedia. Cosa serve subito” proviene da ComoZero .",
-      "published_at": "2026-12-31T06:24:29+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Capodanno tra nuvole e (ancora) pioggia, dove la neve, poi torna il sole: le previsioni per Como e provincia",
-      "url": "https://comozero.it/ambiente/capodanno-tra-nuvole-e-ancora-pioggia-dove-la-neve-poi-torna-il-sole-le-previsioni-per-como-e-provincia",
-      "summary": "San Silvestro con qualche precipitazione, miglioramento nel pomeriggio e un primo giorno dell’anno inizialmente più tranquillo. Nel fine settimana possibili nevicate sui rilievi anche sotto i mille metri. Temperature in città tra 0 e 9 gradi Un ultimo giorno dell’anno con qualche residua precipitazione, un Capodanno all’insegna della variabilità e un fine settimana che potrebbe […] L'articolo Capodanno tra nuvole e (ancora) pioggia, dove la neve, poi torna il sole: le previsioni per Como e provincia proviene da ComoZero .",
-      "published_at": "2026-12-30T21:03:12+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Capodanno a Como: il piano sicurezza, le strade chiuse e gli orari dei fuochi d’artificio",
-      "url": "https://comozero.it/attualita/capodanno-a-como-il-piano-sicurezza-le-strade-chiuse-e-gli-orari-dei-fuochi-dartificio",
-      "summary": "Il conto alla rovescia è ufficialmente iniziato: Como si prepara a vivere una notte di festeggiamenti per salutare il 2026 e dare il benvenuto al nuovo anno. Come da tradizione, però, per il Capodanno in città tornano divieti e limitazioni mirati a garantire il regolare svolgimento dello spettacolo pirotecnico e la sicurezza di residenti e […] L'articolo Capodanno a Como: il piano sicurezza, le strade chiuse e gli orari dei fuochi d’artificio proviene da ComoZero .",
-      "published_at": "2026-12-30T18:16:33+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, attribuito a Stefano “Tete” Pozzi l’Abbondino d’oro 2026",
-      "url": "https://comozero.it/attualita/como-attribuito-a-stefano-tete-pozzi-labbondino-doro-2026",
-      "summary": "La Commissione per le civiche benemerenze del Comune di Como, nella seduta del 30 dicembre 2026, all’unanimità ha attribuito alla memoria l’onorificenza Abbondino d’oro per l’anno 2026 a Stefano “Tete” Pozzi. Le motivazioni dell’onorificenza saranno rese note in occasione della cerimonia di consegna del diploma ai familiari, che si terrà nel corso dell’anno 2027. Tete […] L'articolo Como, attribuito a Stefano “Tete” Pozzi l’Abbondino d’oro 2026 proviene da ComoZero .",
-      "published_at": "2026-12-30T17:11:06+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Operazione “Strade sicure”, a Como 50 militari",
-      "url": "https://comozero.it/attualita/operazione-strade-sicure-a-como-50-militari",
-      "summary": "L’operazione “Strade sicure” si amplia e vede ancora nuove risorse per Como e l’intera regione. “La Lombardia potrà contare su 1750 militari a presidio delle sue città per potenziare il contrasto ai reati predatori da strada, a baby gang, maranza, spaccio e truffe agli anziani. A stabilirlo è il nuovo piano di riparto, distribuzione e […] L'articolo Operazione “Strade sicure”, a Como 50 militari proviene da ComoZero .",
-      "published_at": "2026-12-30T16:31:23+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Incidente in via Brogeda a Como: due feriti",
-      "url": "https://comozero.it/attualita/incidente-in-via-brogeda-a-como-due-feriti",
-      "summary": "Momenti di apprensione questa mattina, intorno alle ore 12, lungo la strada provinciale 16, in via Brogeda a Como, dove si è verificato un incidente stradale che ha richiesto un intervento di soccorso tecnico urgente. Nell’impatto sono rimaste coinvolte due persone, soccorse dal personale sanitario e classificate in codice giallo: le loro condizioni sono quindi […] L'articolo Incidente in via Brogeda a Como: due feriti proviene da ComoZero .",
-      "published_at": "2026-12-30T14:44:56+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
