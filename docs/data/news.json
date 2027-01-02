@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T11:27:24.707959+00:00",
+  "generated_at": "2027-01-02T18:21:25.129129+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 6,
-      "inserted": 6,
+      "parsed": 5,
+      "inserted": 5,
       "ok": true
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "source": "ComoZero",
-      "parsed": 16,
-      "inserted": 16,
+      "parsed": 15,
+      "inserted": 15,
       "ok": true
     },
     {
@@ -27,6 +27,104 @@
     }
   ],
   "articles": [
+    {
+      "title": "Il 2027 al Milestone parte all’insegna dello swing e del lindy hop",
+      "url": "https://www.piacenzasera.it/2027/01/il-2027-al-milestone-parte-allinsegna-dello-swing-e-del-lindy-hop/677083",
+      "summary": "Il Piacenza Jazz Club sceglie di ripartire con una serata all'insegna dello Swing e del Lindy Hop, sabato 9 gennaio 2027 alle ore 21 The post Il 2027 al Milestone parte all’insegna dello swing e del lindy hop appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T17:01:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Potature in via Palmerio, dal 4 gennaio modifiche alla viabilità tra via Beverora e piazzale Genova",
+      "url": "https://www.piacenzasera.it/2027/01/potature-in-via-palmerio-dal-4-gennaio-modifiche-alla-viabilita-tra-via-beverora-e-piazzale-genova/677084",
+      "summary": "Le operazioni, che rientrano nell’ambito del piano di manutenzione straordinaria del verde cittadino The post Potature in via Palmerio, dal 4 gennaio modifiche alla viabilità tra via Beverora e piazzale Genova appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T16:58:18+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "ge"
+      ],
+      "territory_codes": [
+        "GE"
+      ]
+    },
+    {
+      "title": "Botti di Capodanno a Castelsangiovanni, la minoranza attacca “Dov’è il filo rosso con Roma?”",
+      "url": "https://www.piacenzasera.it/2027/01/botti-di-capodanno-a-castelsangiovanni-la-minoranza-attacca-dove-il-filo-rosso-con-roma/677074",
+      "summary": "Per i consiglieri di Piacere Castello, quello di Capodanno è stato “Un disastro annunciato. Ordinanza ignorata, piazza abbandonata e zero idee: ora sindaca e assessori chiedano scusa” The post Botti di Capodanno a Castelsangiovanni, la minoranza attacca “Dov’è il filo rosso con Roma?” appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T13:32:55+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "rm"
+      ],
+      "territory_codes": [
+        "RM"
+      ]
+    },
+    {
+      "title": "Vento e maltempo, prosegue l’allerta nel piacentino. Domenica migliora",
+      "url": "https://www.piacenzasera.it/2027/01/vento-e-maltempo-prosegue-lallerta-nel-piacentino-domenica-migliora/677070",
+      "summary": "Allerta gialla per piene dei fiumi domenica in provincia di Piacenza, che tuttavia è tra le meno esposte al maltempo della Regione The post Vento e maltempo, prosegue l’allerta nel piacentino. Domenica migliora appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T13:20:38+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, 100mila euro per i bagni maschili della palestra Negretti: pagano i fondi dei frontalieri",
+      "url": "https://comozero.it/attualita/como-100mila-euro-per-i-bagni-maschili-della-palestra-negretti-pagano-i-fondi-dei-frontalieri",
+      "summary": "Intervento di manutenzione straordinaria negli spogliatoi della Sala Scherma, al secondo piano dell’edificio di via dei Partigiani. Approvato il progetto di fattibilità, si passa alla progettazione esecutiva. Centomila euro per sistemare i servizi igienici e le docce dello spogliatoio maschile della Sala Scherma, all’interno della palestra Gino Negretti di via dei Partigiani 8, a Como. […] L'articolo Como, 100mila euro per i bagni maschili della palestra Negretti: pagano i fondi dei frontalieri proviene da ComoZero .",
+      "published_at": "2027-01-02T13:01:27+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, piano da 800mila euro per la nuova sede della Protezione civile: cantiere da metà 2028",
+      "url": "https://comozero.it/attualita/como-piano-da-800mila-euro-per-la-nuova-sede-della-protezione-civile-cantiere-da-meta-2028",
+      "summary": "Il Comune di Como avvia la procedura per riorganizzare l’edificio e l’area verde circostante. Previsti 475mila euro per i lavori. Per l’incarico professionale individuato lo studio Architetti Associati Cappelletti Cerliani di Mariano Comense. Il cronoprogramma si sviluppa tra il 2026 e il 2029 Villa Bellingardi e l’area verde contigua sono al centro di un progetto […] L'articolo Como, piano da 800mila euro per la nuova sede della Protezione civile: cantiere da metà 2028 proviene da ComoZero .",
+      "published_at": "2027-01-02T12:51:01+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
+      "title": "Como, la statua di Volta verso il restauro: 43mila euro dalla storica azienda leader del tessile",
+      "url": "https://comozero.it/attualita/como-la-statua-di-volta-verso-il-restauro-43mila-euro-dalla-storica-azienda-leader-del-tessile",
+      "summary": "La proposta della società comasca, nell’anno del bicentenario dalla morte dello scienziato, è stata approvata dalla Giunta e formalizzata con una determina del 31 dicembre. Si tratta di una sponsorizzazione tecnica La statua di Alessandro Volta sarà restaurata grazie a una sponsorizzazione tecnica della società Achille Pinto S.p.A. L’intervento ha un valore complessivo di 43.210,48 […] L'articolo Como, la statua di Volta verso il restauro: 43mila euro dalla storica azienda leader del tessile proviene da ComoZero .",
+      "published_at": "2027-01-02T12:30:06+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Gas Sales a Modena, Bovolenta “Dimostrare il nostro valore”",
       "url": "https://www.piacenzasera.it/2027/01/gas-sales-a-modena-bovolenta-dimostrare-il-nostro-valore/677060",
@@ -44,45 +142,17 @@
       ]
     },
     {
-      "title": "Direzione amministrativa Ausl: in pensione Marco Chiari va in pensione, gli succede Morris Montalti",
-      "url": "https://www.piacenzasera.it/2027/01/direzione-amministrativa-ausl-in-pensione-marco-chiari-va-in-pensione-gli-succede-morris-montalti/677050",
-      "summary": "Dal 18 gennaio 2027 l’incarico di direttore amministrativo dell’Azienda Usl di Piacenza sarà assunto dal dottor Morris Montalti The post Direzione amministrativa Ausl: in pensione Marco Chiari va in pensione, gli succede Morris Montalti appeared first on piacenzasera.it .",
-      "published_at": "2027-01-02T10:44:28+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
+      "title": "Un grande choc nello sport lariano, l’annuncio della famiglia: addio ad Elena Marzorati, una vita per il Judo",
+      "url": "https://www.ciaocomo.it/2027/01/02/choc-nello-sport-lariano-lannuncio-della-famiglia-addio-ad-elena-marzorati-una-vita-per-il-judo/351394",
+      "summary": "Tecnico, istruttrice, tanti anni con il Sankaku Judo Como. Il dolore di Fratelli d'Italia: da anni era vicina a loro. La ricordano in tanti. The post Un grande choc nello sport lariano, l’annuncio della famiglia: addio ad Elena Marzorati, una vita per il Judo appeared first on CiaoComo .",
+      "published_at": "2027-01-02T10:48:47+00:00",
+      "source_id": "ciaocomo",
+      "source_name": "CiaoComo",
       "territory_ids": [
-        "piacenza"
+        "como"
       ],
       "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "“A Piacenza quanto è largo il campo largo?”",
-      "url": "https://www.piacenzasera.it/2027/01/a-piacenza-quanto-e-largo-il-campo-largo/677052",
-      "summary": "Claudia Gnocchi, passata dalla maggioranza all'opposizione, contesta la coerenza di Ms5 e Sinistra Italiana nel far parte del 'campo largo' che sosterrà Tarasconi alle prossime elezioni The post “A Piacenza quanto è largo il campo largo?” appeared first on piacenzasera.it .",
-      "published_at": "2027-01-02T10:41:24+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
-      "title": "Il 2026 è stato l’anno più “caldo” a Piacenza da quando si registrano i dati (1871)",
-      "url": "https://www.piacenzasera.it/2027/01/il-2026-e-stato-lanno-piu-caldo-a-piacenza-da-quando-si-registrano-i-dati-1871/677044",
-      "summary": "Lo dicono i dati dell'Osservatorio Alberoni di Piacenza elaborati come ogni mese dalla Società Meteorologica Italiana diretta da Luca Mercalli The post Il 2026 è stato l’anno più “caldo” a Piacenza da quando si registrano i dati (1871) appeared first on piacenzasera.it .",
-      "published_at": "2027-01-02T10:29:38+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
+        "CO"
       ]
     },
     {
@@ -104,7 +174,7 @@
     {
       "title": "Como, Rapinese accende Villa Olmo: “Dopo decenni di tenebre, bellezza e sicurezza”",
       "url": "https://comozero.it/attualita/como-rapinese-accende-villa-olmo-dopo-decenni-di-tenebre-bellezza-e-sicurezza",
-      "summary": "“Dopo decenni di tenebre… E’ stato un lavoraccio tra soprintendenza, i nostri ingegneri, illuminotecnici. E’ un bene protetto e tutelato”. Così il sindaco di Como ha presentato, con tradizionale video sui suoi social, il nuovo sistema di illuminazione di Villa Olmo. Ieri, primo gennaio, alla presenza di alcuni cittadini Rapinese ha acceso la luce sulla […] L'articolo Como, Rapinese accende Villa Olmo: “Dopo decenni di tenebre, bellezza e sicurezza” proviene da ComoZero .",
+      "summary": "[Tutte le foto per gentile concessione di Stefano Peduzzi] “Dopo decenni di tenebre… E’ stato un lavoraccio tra soprintendenza, i nostri ingegneri, illuminotecnici. E’ un bene protetto e tutelato”. Così il sindaco di Como ha presentato, con tradizionale video sui suoi social, il nuovo sistema di illuminazione di Villa Olmo. Ieri, primo gennaio, alla presenza […] L'articolo Como, Rapinese accende Villa Olmo: “Dopo decenni di tenebre, bellezza e sicurezza” proviene da ComoZero .",
       "published_at": "2027-01-02T09:42:44+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -171,34 +241,6 @@
       "territory_codes": [
         "CO",
         "LE"
-      ]
-    },
-    {
-      "title": "Gas Sales a Modena: domenica in campionato è già rivincita",
-      "url": "https://www.piacenzasera.it/2027/01/gas-sales/677020",
-      "summary": "Sfida numero trentadue quella in arrivo contro la formazione modenese The post Gas Sales a Modena: domenica in campionato è già rivincita appeared first on piacenzasera.it .",
-      "published_at": "2027-01-01T17:24:09+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "mo"
-      ],
-      "territory_codes": [
-        "MO"
-      ]
-    },
-    {
-      "title": "Possibilità di neve anche a quote basse, allerta gialla sul piacentino",
-      "url": "https://www.piacenzasera.it/2027/01/possibilita-di-neve-anche-a-quote-basse-allerta-gialla-sul-piacentino/677022",
-      "summary": "Le precipitazioni saranno nevose oltre i 1500 metri poi, dalla serata di sabato, è previsto un abbassamento della quota neve fino a quote collinari The post Possibilità di neve anche a quote basse, allerta gialla sul piacentino appeared first on piacenzasera.it .",
-      "published_at": "2027-01-01T17:18:18+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -286,22 +328,6 @@
       ]
     },
     {
-      "title": "Como, benvenuto Eros: primo nato del 2027 all’ospedale Sant’Anna (e 10 minuti dopo la piccola Jainaba)",
-      "url": "https://comozero.it/attualita/como-benvenuto-eros-primo-nato-del-2027-allospedale-santanna-e-10-minuti-dopo-la-piccola-jainaba",
-      "summary": "Il primo nato del 2027 all’ospedale Sant’Anna è Eros, venuto alla luce alle 00.04. È il terzo figlio di Elena Soffiati e Davide Notaro, e insieme ai fratellini Rebecca Maria e Samuele vivrà a Palanzo (Faggeto Lario). A portare i saluti dell’amministrazione comunale di San Fermo della Battaglia e a consegnare il tradizionale omaggio floreale alla mamma è intervenuto […] L'articolo Como, benvenuto Eros: primo nato del 2027 all’ospedale Sant’Anna (e 10 minuti dopo la piccola Jainaba) proviene da ComoZero .",
-      "published_at": "2027-01-01T11:32:20+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "fm"
-      ],
-      "territory_codes": [
-        "CO",
-        "FM"
-      ]
-    },
-    {
       "title": "Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi di mezzanotte, poi arriva Jainaba",
       "url": "https://www.ciaocomo.it/2027/01/01/santanna-il-piccolo-eros-batte-tutti-sul-tempo-nasce-quattro-minuti-dopo-il-brindisi-del-2027/351373",
       "summary": "Il bambino, terzo genito di una coppia di Faggeto Lario, nato quasi allo scoccare della mezzanotte, E dopo di lui, a dieci minuti di distanza, una bambina. Avvio d'anno super anche qui The post Sant’Anna, il piccolo Eros batte tutti sul tempo: nasce quattro minuti dopo il brindisi di mezzanotte, poi arriva Jainaba appeared first on CiaoComo .",
@@ -320,64 +346,6 @@
       "url": "https://www.ciaocomo.it/2027/01/01/concorso-aslico-oltre-100-giovani-cantanti-lirici-in-gara-al-teatro-sociale-di-como/351244",
       "summary": "La giuria internazionale sarà presieduta da Dominique Meyer. Già in distribuzione i biglietti gratuiti per la finale del 6 gennaio The post Concorso AsLiCo, oltre 100 giovani cantanti lirici in gara al Teatro Sociale di Como appeared first on CiaoComo .",
       "published_at": "2027-01-01T11:00:05+00:00",
-      "source_id": "ciaocomo",
-      "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, sbronzi al volante: denuncia e addio alla patente dopo il controllo",
-      "url": "https://comozero.it/attualita/como-sbronzi-al-volante-denuncia-e-addio-alla-patente-dopo-il-controllo",
-      "summary": "Due automobilisti denunciati, entrambi con la patente ritirata e valori di alcol nel sangue ben oltre i limiti consentiti. È il bilancio dei controlli notturni effettuati dai Carabinieri a Como nella notte tra il 26 e il 27 dicembre, nell’ambito dei servizi di prevenzione contro la guida in stato di ebbrezza. A far registrare il […] L'articolo Como, sbronzi al volante: denuncia e addio alla patente dopo il controllo proviene da ComoZero .",
-      "published_at": "2027-01-01T09:31:48+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Elezioni Como 2027, sfida tra linguaggi e matematica pura: Rapinese, Cosenza e la città che non va più a votare",
-      "url": "https://comozero.it/punti-di-vista/elezioni-como-2027-sfida-di-due-linguaggi-antropologici-rapinese-cosenza-e-quella-citta-che-non-va-piu-a-votare",
-      "summary": "A distanza di alcuni giorni dalla presentazione di Giuseppe Cosenza al cinema Astra bisogna pensare alle suggestioni che da qui a giugno ci accompagneranno verso le amministrative del 2027. Senza entrare nel dibattito se il pubblico visto in sala non fosse un prodotto di laboratorio ma un sincero mosaico di popolo oppure – come sottolineato […] L'articolo Elezioni Como 2027, sfida tra linguaggi e matematica pura: Rapinese, Cosenza e la città che non va più a votare proviene da ComoZero .",
-      "published_at": "2027-01-01T09:31:28+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como",
-        "cs"
-      ],
-      "territory_codes": [
-        "CO",
-        "CS"
-      ]
-    },
-    {
-      "title": "Como, quel quadro che non avete mai visto così: l’occhio del maestro Pozzoni e la magia della luce",
-      "url": "https://comozero.it/cultura-e-spettacolo/como-quel-quadro-che-non-avete-mai-visto-cosi-locchio-del-maestro-pozzoni-e-la-magia-della-luce-svelati-in-centro-storico",
-      "summary": "Una fotografia nata durante i mesi di lavoro per il libro Cattedrale di Luce offre uno sguardo inedito sull’«Adorazione dei Magi» di Bernardino Luini. L’immagine del grande fotografo comasco Carlo Pozzoni è esposta nella vetrina del Museo della Cattedrale, in via Maestri Comacini, fino al 2 febbraio A volte basta un particolare, insieme alla luce […] L'articolo Como, quel quadro che non avete mai visto così: l’occhio del maestro Pozzoni e la magia della luce proviene da ComoZero .",
-      "published_at": "2027-01-01T09:01:57+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Infortuni, un ubriaco in centro Como, litigio a Mariano ed incidenti stradali: ecco come è andata la notte di Capodanno da noi",
-      "url": "https://www.ciaocomo.it/2027/01/01/infortuni-un-ubriaco-in-centro-como-litigio-a-mariano-ed-incidenti-stradali-ecco-come-e-andata-la-notte-di-capodanno-da-noi/351364",
-      "summary": "Nessuno in condizioni critiche. Una serie importante di interventi sul territorio. All'alba schianti con le vetture a Sagnino e Alzate The post Infortuni, un ubriaco in centro Como, litigio a Mariano ed incidenti stradali: ecco come è andata la notte di Capodanno da noi appeared first on CiaoComo .",
-      "published_at": "2027-01-01T07:55:27+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
       "territory_ids": [
