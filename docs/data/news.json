@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:44:11.432721+00:00",
+  "generated_at": "2027-01-02T03:27:46.839730+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
@@ -28,9 +28,23 @@
   ],
   "articles": [
     {
+      "title": "Como: “Notte barbarica, animali impazziti”. Capodanno da incubo nel quartiere con fuochi d’artificio tra case e boschi",
+      "url": "https://comozero.it/attualita/como-notte-barbarica-animali-impazziti-capodanno-da-incubo-nel-quartiere-con-fuochi-dartificio-tra-case-e-boschi",
+      "summary": "[Immagine di copertina: i fuochi sparati a Civiglio a Capodanno] “E’ stata una notte barbarica”. Poche parole lapidarie per definire la notte di Capodanno appena trascorsa tra le viuzze e i boschi di Civiglio, quartiere quasi montano di Como, ma anche di Brunate. A raccontarcelo, alcuni residenti esasperati da una lunga notte trascorsa a tranquillizzare […] L'articolo Como: “Notte barbarica, animali impazziti”. Capodanno da incubo nel quartiere con fuochi d’artificio tra case e boschi proviene da ComoZero .",
+      "published_at": "2027-01-02T00:45:14+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
+    {
       "title": "Como, ma chi si rivede: la neve è abbondante, ecco il video dello spazzaneve nella mitica Colma di Sormano",
       "url": "https://comozero.it/attualita/como-ma-chi-si-rivede-la-neve-e-abbondante-ecco-il-video-dello-spazzaneve-nella-mitica-colma-di-sormano",
-      "summary": "[Immagine di copertina: frame estratto dal video e lievissimamente migliorato con AI per renderlo più nitida] In città, e comunque in pianura, è uno spettacolo che ormai ha più a che fare con i racconti di chi è di un’età non più giovanissima, memorie proustiane visto il cambiamento climatico ormai oggettivo. Ma tra i monti […] L'articolo Como, ma chi si rivede: la neve è abbondante, ecco il video dello spazzaneve nella mitica Colma di Sormano proviene da ComoZero .",
+      "summary": "[Immagine di copertina: frame estratto dal video e lievissimamente migliorato con AI per renderlo più nitido] In città, e comunque in pianura, è uno spettacolo che ormai ha più a che fare con i racconti di chi è di un’età non più giovanissima, memorie proustiane visto il cambiamento climatico ormai oggettivo. Ma tra i monti […] L'articolo Como, ma chi si rivede: la neve è abbondante, ecco il video dello spazzaneve nella mitica Colma di Sormano proviene da ComoZero .",
       "published_at": "2027-01-01T20:34:15+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
@@ -332,20 +346,6 @@
       "url": "https://comozero.it/attualita/sto-per-concludere-il-mio-ministero-e-vi-ringrazio-il-gentile-e-intenso-saluto-del-vescovo-di-como-in-duomo",
       "summary": "[Copertina: foto d’archivio] Alle 17 di oggi, 31 dicembre, il vescovo di Como, cardinale Oscar Cantoni, ha presieduto la Santa Messa con il tradizionale canto del Te Deum, l’antico inno di lode e ringraziamento con cui la comunità cristiana chiude l’anno e affida a Dio fatiche, gioie e speranze per quello che si apre. Non […] L'articolo “Sto per concludere il mio ministero e vi ringrazio”, il gentile e intenso saluto del vescovo di Como in Duomo proviene da ComoZero .",
       "published_at": "2026-12-31T19:55:34+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como, il giustiziere delle strisce blu dice addio cantando Edith Piaf. E da domani parcometri attivi",
-      "url": "https://comozero.it/attualita/como-il-giustiziere-delle-strisce-blu-dice-addio-cantando-edith-piaf-e-da-domani-parcometri-attivi",
-      "summary": "Il “Giustiziere delle strisce blu” saluta e se ne va. A poche ore dall’entrata in vigore delle tariffe che trasformeranno gli stalli gratuiti in parcheggi a pagamento nella zona di via Don Guanella, infatti, il misterioso cittadino – che da mesi, con inequivocabile ironia, punzecchia Comune e automobilisti a suon di cartelli – ha infatti […] L'articolo Como, il giustiziere delle strisce blu dice addio cantando Edith Piaf. E da domani parcometri attivi proviene da ComoZero .",
-      "published_at": "2026-12-31T18:11:39+00:00",
       "source_id": "comozero",
       "source_name": "ComoZero",
       "territory_ids": [
