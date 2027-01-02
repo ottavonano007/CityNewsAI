@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T03:27:46.839730+00:00",
+  "generated_at": "2027-01-02T11:27:24.707959+00:00",
   "source_status": [
     {
       "source": "PiacenzaSera",
-      "parsed": 4,
-      "inserted": 4,
+      "parsed": 6,
+      "inserted": 6,
       "ok": true
     },
     {
@@ -27,6 +27,94 @@
     }
   ],
   "articles": [
+    {
+      "title": "Gas Sales a Modena, Bovolenta “Dimostrare il nostro valore”",
+      "url": "https://www.piacenzasera.it/2027/01/gas-sales-a-modena-bovolenta-dimostrare-il-nostro-valore/677060",
+      "summary": "Per Gas Sales Bluenergy Volley Piacenza sarà l'occasione per cercare un immediato riscatto The post Gas Sales a Modena, Bovolenta “Dimostrare il nostro valore” appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T10:56:55+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "mo",
+        "piacenza"
+      ],
+      "territory_codes": [
+        "MO",
+        "PC"
+      ]
+    },
+    {
+      "title": "Direzione amministrativa Ausl: in pensione Marco Chiari va in pensione, gli succede Morris Montalti",
+      "url": "https://www.piacenzasera.it/2027/01/direzione-amministrativa-ausl-in-pensione-marco-chiari-va-in-pensione-gli-succede-morris-montalti/677050",
+      "summary": "Dal 18 gennaio 2027 l’incarico di direttore amministrativo dell’Azienda Usl di Piacenza sarà assunto dal dottor Morris Montalti The post Direzione amministrativa Ausl: in pensione Marco Chiari va in pensione, gli succede Morris Montalti appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T10:44:28+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "“A Piacenza quanto è largo il campo largo?”",
+      "url": "https://www.piacenzasera.it/2027/01/a-piacenza-quanto-e-largo-il-campo-largo/677052",
+      "summary": "Claudia Gnocchi, passata dalla maggioranza all'opposizione, contesta la coerenza di Ms5 e Sinistra Italiana nel far parte del 'campo largo' che sosterrà Tarasconi alle prossime elezioni The post “A Piacenza quanto è largo il campo largo?” appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T10:41:24+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Il 2026 è stato l’anno più “caldo” a Piacenza da quando si registrano i dati (1871)",
+      "url": "https://www.piacenzasera.it/2027/01/il-2026-e-stato-lanno-piu-caldo-a-piacenza-da-quando-si-registrano-i-dati-1871/677044",
+      "summary": "Lo dicono i dati dell'Osservatorio Alberoni di Piacenza elaborati come ogni mese dalla Società Meteorologica Italiana diretta da Luca Mercalli The post Il 2026 è stato l’anno più “caldo” a Piacenza da quando si registrano i dati (1871) appeared first on piacenzasera.it .",
+      "published_at": "2027-01-02T10:29:38+00:00",
+      "source_id": "piacenzasera",
+      "source_name": "PiacenzaSera",
+      "territory_ids": [
+        "piacenza"
+      ],
+      "territory_codes": [
+        "PC"
+      ]
+    },
+    {
+      "title": "Como, la doppia furbata dei turisti stranieri in piazza Roma dura poco: arrivano i carroattrezzi",
+      "url": "https://comozero.it/attualita/como-la-doppia-furbata-dei-turisti-stranieri-in-piazza-roma-dura-poco-arrivano-i-carroattrezzi",
+      "summary": "Alla sgradevolissima e ampiamente diffusa abitudine dei turisti di parcheggiare in divieto di sosta ha benissimo replicato la polizia locale cittadina. E’ successo stamani in piazza Roma dove due auto straniere (francese e tedesca) sono state caricate da altrettanti carroattrezzi. Da ricordare peraltro che piazza Roma è destinata ai parcheggi gialli per residenti. Il viziaccio […] L'articolo Como, la doppia furbata dei turisti stranieri in piazza Roma dura poco: arrivano i carroattrezzi proviene da ComoZero .",
+      "published_at": "2027-01-02T10:23:15+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como",
+        "rm"
+      ],
+      "territory_codes": [
+        "CO",
+        "RM"
+      ]
+    },
+    {
+      "title": "Como, Rapinese accende Villa Olmo: “Dopo decenni di tenebre, bellezza e sicurezza”",
+      "url": "https://comozero.it/attualita/como-rapinese-accende-villa-olmo-dopo-decenni-di-tenebre-bellezza-e-sicurezza",
+      "summary": "“Dopo decenni di tenebre… E’ stato un lavoraccio tra soprintendenza, i nostri ingegneri, illuminotecnici. E’ un bene protetto e tutelato”. Così il sindaco di Como ha presentato, con tradizionale video sui suoi social, il nuovo sistema di illuminazione di Villa Olmo. Ieri, primo gennaio, alla presenza di alcuni cittadini Rapinese ha acceso la luce sulla […] L'articolo Como, Rapinese accende Villa Olmo: “Dopo decenni di tenebre, bellezza e sicurezza” proviene da ComoZero .",
+      "published_at": "2027-01-02T09:42:44+00:00",
+      "source_id": "comozero",
+      "source_name": "ComoZero",
+      "territory_ids": [
+        "como"
+      ],
+      "territory_codes": [
+        "CO"
+      ]
+    },
     {
       "title": "Como: “Notte barbarica, animali impazziti”. Capodanno da incubo nel quartiere con fuochi d’artificio tra case e boschi",
       "url": "https://comozero.it/attualita/como-notte-barbarica-animali-impazziti-capodanno-da-incubo-nel-quartiere-con-fuochi-dartificio-tra-case-e-boschi",
@@ -170,20 +258,6 @@
       ]
     },
     {
-      "title": "Benvenuto a Ishak, primo nato del 2027 a Piacenza. In un anno 1779 nuovi nati",
-      "url": "https://www.piacenzasera.it/2027/01/benvenuto-a-ishak-primo-nato-del-2027-a-piacenza-in-un-anno-1779-nuovi-nati/677002",
-      "summary": "Il piccolo è venuto alla luce poco dopo l'1 di notte e pesa tre chilogrammi. A lui, a mamma Mariem e papà Mahjoub i migliori auguri di buon anno The post Benvenuto a Ishak, primo nato del 2027 a Piacenza. In un anno 1779 nuovi nati appeared first on piacenzasera.it .",
-      "published_at": "2027-01-01T13:31:53+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
-      ]
-    },
-    {
       "title": "Como, il giustiziere delle aiuole beffato: “Addio al cipressino, è il rischio d’impresa. Ma lo ripianto”",
       "url": "https://comozero.it/attualita/como-il-giustiziere-delle-aiuole-beffato-addio-al-cipressino-e-il-rischio-dimpresa-ma-lo-ripianto",
       "summary": "Ieri l’addio del giustiziere delle strisce blu ma c’è ne è un altro che da tempo s’aggira per la città con altri obiettivi, parliamo di questo personaggio: Como, il giustiziere delle aiuole è tornato nel parcheggio: “Pianto anche i peri, ma quelli buoni. La mia guerrilla gardening per un Regolamento del Verde”. Ebbene, il principe […] L'articolo Como, il giustiziere delle aiuole beffato: “Addio al cipressino, è il rischio d’impresa. Ma lo ripianto” proviene da ComoZero .",
@@ -195,20 +269,6 @@
       ],
       "territory_codes": [
         "CO"
-      ]
-    },
-    {
-      "title": "Prende alloggio a Piacenza, ma deve scontare 4 mesi. Arrestato dopo la segnalazione",
-      "url": "https://www.piacenzasera.it/2027/01/prende-alloggio-a-piacenza-ma-deve-scontare-4-mesi-arrestato-dopo-la-segnalazione/677000",
-      "summary": "Rintracciato e arrestato dalla polizia cittadino italiano ricercato in esecuzione di un ordine di carcerazione The post Prende alloggio a Piacenza, ma deve scontare 4 mesi. Arrestato dopo la segnalazione appeared first on piacenzasera.it .",
-      "published_at": "2027-01-01T11:53:53+00:00",
-      "source_id": "piacenzasera",
-      "source_name": "PiacenzaSera",
-      "territory_ids": [
-        "piacenza"
-      ],
-      "territory_codes": [
-        "PC"
       ]
     },
     {
@@ -320,34 +380,6 @@
       "published_at": "2027-01-01T07:55:27+00:00",
       "source_id": "ciaocomo",
       "source_name": "CiaoComo",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo, cosa serve sapere per festeggiare Capodanno",
-      "url": "https://comozero.it/attualita/como-aspetta-il-2027-con-i-fuochi-sul-lago-25-minuti-di-spettacolo-ma-attenzione-a-divieti-e-chiusure",
-      "summary": "Dalla chiusura del lungolago al divieto di contenitori in vetro, ecco le misure previste per la notte di San Silvestro. Lo spettacolo pirotecnico partirà a mezzanotte e durerà 25 minuti Como si prepara ad accogliere il nuovo anno con il tradizionale spettacolo dei fuochi d’artificio sul primo bacino del lago. Ma la notte di San […] L'articolo Como aspetta il 2027 con i fuochi sul Lago: 25 minuti di spettacolo, cosa serve sapere per festeggiare Capodanno proviene da ComoZero .",
-      "published_at": "2026-12-31T19:58:30+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
-      "territory_ids": [
-        "como"
-      ],
-      "territory_codes": [
-        "CO"
-      ]
-    },
-    {
-      "title": "“Sto per concludere il mio ministero e vi ringrazio”, il gentile e intenso saluto del vescovo di Como in Duomo",
-      "url": "https://comozero.it/attualita/sto-per-concludere-il-mio-ministero-e-vi-ringrazio-il-gentile-e-intenso-saluto-del-vescovo-di-como-in-duomo",
-      "summary": "[Copertina: foto d’archivio] Alle 17 di oggi, 31 dicembre, il vescovo di Como, cardinale Oscar Cantoni, ha presieduto la Santa Messa con il tradizionale canto del Te Deum, l’antico inno di lode e ringraziamento con cui la comunità cristiana chiude l’anno e affida a Dio fatiche, gioie e speranze per quello che si apre. Non […] L'articolo “Sto per concludere il mio ministero e vi ringrazio”, il gentile e intenso saluto del vescovo di Como in Duomo proviene da ComoZero .",
-      "published_at": "2026-12-31T19:55:34+00:00",
-      "source_id": "comozero",
-      "source_name": "ComoZero",
       "territory_ids": [
         "como"
       ],
